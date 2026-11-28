@@ -1,3 +1,13 @@
 [
-  {"slug": "2026-11-28", "games_date": "2026-11-27", "status": "built, not posted (account not set up yet)", "stories": ["Lakers blew 20 vs Spurs", "Celtics blew 17 vs Hawks (26 TO)", "Heat held on vs Knicks, Giannis 22-23", "Blazers 37-11 first quarter vs Warriors"]}
+  {
+    "slug": "2026-11-28",
+    "games_date": "2026-11-27",
+    "status": "scheduled in Buffer for 2026-11-28 09:00 CT",
+    "stories": [
+      "Lakers blew 20 vs Spurs",
+      "Celtics blew 17 vs Hawks (26 TO)",
+      "Heat held on vs Knicks, Giannis 22-23",
+      "Blazers 37-11 first quarter vs Warriors"
+    ]
+  }
 ]

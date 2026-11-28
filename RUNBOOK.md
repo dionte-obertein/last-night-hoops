@@ -7,7 +7,8 @@ The daily scheduled task follows this sheet, 7 days a week. One run = one fact-c
 cd <repo>/last-night-hoops && bash pipeline/setup.sh
 ```
 
-## 1. Was there basketball last night?
+## 1. Already done today? Was there basketball last night?
+- If `history.json` already has today's slug, or list_posts shows a lastnight.hoops post scheduled or sent today, stop and report "today's episode already exists".
 - "Last night" = games that started yesterday, US Central time (the run's date minus one day).
 - Get the slate: if the `fetch_sports_data` tool exists, call it with `data_type: "scores", league: "nba"` and keep games with status `closed` whose `local_start` is yesterday. Otherwise web search "NBA scores <Month Day, Year>" (mode: extended) and use NBA.com / ESPN / CBS / AP results.
 - **No games** (offseason, All-Star break, holidays): do not make a video. Report "no games last night" and stop.
