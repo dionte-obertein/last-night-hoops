@@ -1,0 +1,323 @@
+{
+  "slug": "2026-11-28",
+  "games_date": "2026-11-27",
+  "date_label": "FRI NOV 27",
+  "theme": "Blown leads night",
+  "segments": [
+    {
+      "type": "hook",
+      "accent": "#3a3a10",
+      "card": {
+        "big": "3",
+        "kicker": "TEAMS LED BY 17+",
+        "punch": "ONLY 1 WON"
+      },
+      "lines": [
+        {
+          "say": "Three teams led by seventeen or more last night.",
+          "cap": "*3* TEAMS LED BY *17+* LAST NIGHT"
+        },
+        {
+          "say": "Only one of them won.",
+          "cap": "ONLY *ONE* OF THEM WON",
+          "do": "punch"
+        }
+      ]
+    },
+    {
+      "type": "lead",
+      "team": "LAL",
+      "card": {
+        "team": "LAL",
+        "opp": "SAS",
+        "lead": 20,
+        "final": {
+          "SAS": 99,
+          "LAL": 96
+        },
+        "tag": "LAKERS: OUT OF THE CUP"
+      },
+      "lines": [
+        {
+          "say": "The Lakers were up twenty in San Antonio.",
+          "cap": "LAKERS WERE UP *20* IN SAN ANTONIO",
+          "do": "up"
+        },
+        {
+          "say": "Then a thirteen-nothing Spurs run flipped it.",
+          "cap": "THEN A *13-0* SPURS RUN FLIPPED IT",
+          "do": "collapse"
+        },
+        {
+          "say": "Spurs win, ninety-nine, ninety-six. The Lakers are out of the Cup.",
+          "cap": "SPURS WIN *99-96* / LAKERS ARE OUT OF THE CUP",
+          "do": "final"
+        }
+      ]
+    },
+    {
+      "type": "lead",
+      "team": "BOS",
+      "card": {
+        "team": "BOS",
+        "opp": "ATL",
+        "lead": 17,
+        "final": {
+          "ATL": 87,
+          "BOS": 86
+        },
+        "stat": {
+          "v": 26,
+          "k": "TURNOVERS"
+        },
+        "tag": "HAWKS WIN THE GROUP"
+      },
+      "lines": [
+        {
+          "say": "Boston led Atlanta by seventeen. At home.",
+          "cap": "BOSTON LED ATLANTA BY *17*. AT HOME.",
+          "do": "up"
+        },
+        {
+          "say": "Twenty-six turnovers later, the Hawks won by one and took the group.",
+          "cap": "*26* TURNOVERS LATER / HAWKS WON BY *1* AND TOOK THE GROUP",
+          "do": "collapse"
+        }
+      ]
+    },
+    {
+      "type": "lead",
+      "team": "MIA",
+      "card": {
+        "team": "MIA",
+        "opp": "NYK",
+        "lead": 23,
+        "dip": -1,
+        "final": {
+          "MIA": 108,
+          "NYK": 105
+        }
+      },
+      "lines": [
+        {
+          "say": "Miami was the one that held on.",
+          "cap": "MIAMI WAS THE ONE THAT *HELD ON*",
+          "do": "up"
+        },
+        {
+          "say": "Up twenty-three at the Garden, the Knicks took the lead anyway.",
+          "cap": "UP *23* AT THE GARDEN / KNICKS TOOK THE LEAD ANYWAY",
+          "do": "collapse"
+        },
+        {
+          "say": "Heat still win, one-oh-eight, one-oh-five.",
+          "cap": "HEAT STILL WIN *108-105*",
+          "do": "final"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "team": "MIA",
+      "same_story": true,
+      "card": {
+        "first": "GIANNIS",
+        "last": "ANTETOKOUNMPO",
+        "team": "MIA",
+        "stats": [
+          {
+            "v": 22,
+            "k": "PTS"
+          },
+          {
+            "v": 23,
+            "k": "REB",
+            "hi": true
+          }
+        ],
+        "badge": "20-20 GAME",
+        "sub": "KNICKS' 6-GAME WIN STREAK: OVER"
+      },
+      "lines": [
+        {
+          "say": "Yahnis, in a Heat jersey: twenty-two points, twenty-three rebounds.",
+          "cap": "GIANNIS IN A HEAT JERSEY: *22* POINTS, *23* REBOUNDS",
+          "do": "stats"
+        },
+        {
+          "say": "And the champs' six-game win streak? Gone.",
+          "cap": "THE CHAMPS' *6-GAME* WIN STREAK? *GONE*",
+          "do": "badge"
+        }
+      ]
+    },
+    {
+      "type": "quarter",
+      "home": "POR",
+      "card": {
+        "label": "1ST QUARTER",
+        "a": {
+          "t": "POR",
+          "s": 37
+        },
+        "b": {
+          "t": "GSW",
+          "s": 11
+        },
+        "lead": 36,
+        "note": "NO DAME",
+        "final": {
+          "POR": 116,
+          "GSW": 94
+        },
+        "intro": "NO COMEBACK NEEDED"
+      },
+      "lines": [
+        {
+          "say": "And Portland didn't need a comeback.",
+          "cap": "PORTLAND DIDN'T NEED A *COMEBACK*"
+        },
+        {
+          "say": "Blazers beat the Warriors thirty-seven to eleven in the first quarter.",
+          "cap": "BLAZERS BEAT THE WARRIORS *37-11* IN THE FIRST",
+          "do": "quarter"
+        },
+        {
+          "say": "Up thirty-six, without Dame.",
+          "cap": "UP *36*, WITHOUT DAME",
+          "do": "lead"
+        },
+        {
+          "say": "Final: one-sixteen, ninety-four.",
+          "cap": "FINAL: *116-94*",
+          "do": "final"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "accent": "#3a3a10",
+      "nocap": true,
+      "card": {},
+      "lines": [
+        {
+          "say": "Tired of keeping up with the NBA?",
+          "do": "ask"
+        },
+        {
+          "say": "We'll do it for you. Follow Last Night Hoops.",
+          "do": "follow"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "caption": "Blown leads night. The Lakers led the Spurs by 20 and lost 99-96, and they're out of the NBA Cup. The Celtics led the Hawks by 17 at home, turned it over 26 times and lost 87-86. The Heat blew almost all of a 23-point lead at Madison Square Garden but held on 108-105 behind Giannis Antetokounmpo's 22 points and 23 rebounds. And the Blazers beat the Warriors 37-11 in the first quarter on the way to a 116-94 win without Damian Lillard.",
+    "hashtags": "#nba #nbacup #basketball #lakers #celtics"
+  },
+  "fact_check": [
+    {
+      "claim": "Spurs 99, Lakers 96",
+      "sources": [
+        "SportRadar box score (sports data tool)",
+        "AP via abcnews.com",
+        "yardbarker.com"
+      ]
+    },
+    {
+      "claim": "Lakers led by as many as 20",
+      "sources": [
+        "SportRadar team stats biggest_lead 20",
+        "sofascore.com (Spurs back from 20 down)",
+        "onesports.ph"
+      ]
+    },
+    {
+      "claim": "13-0 Spurs run in the third quarter",
+      "sources": [
+        "yardbarker.com",
+        "SportRadar most_unanswered 13"
+      ]
+    },
+    {
+      "claim": "Lakers eliminated from NBA Cup",
+      "sources": [
+        "AP via yourvalley.net",
+        "onesports.ph (Spurs took West wild card)"
+      ]
+    },
+    {
+      "claim": "Hawks 87, Celtics 86; Celtics led by 17",
+      "sources": [
+        "SportRadar (BOS biggest_lead 17)",
+        "nbcboston.com",
+        "AP via yahoo/cbsnews"
+      ]
+    },
+    {
+      "claim": "Celtics committed 26 turnovers (season high)",
+      "sources": [
+        "SportRadar total_turnovers 26",
+        "joxfm.com / Field Level Media",
+        "Pro Football Network via Yahoo"
+      ]
+    },
+    {
+      "claim": "Hawks won East Group C",
+      "sources": [
+        "AP via cbsnews.com",
+        "Yahoo Sports / Roundtable",
+        "clutchpoints.com"
+      ]
+    },
+    {
+      "claim": "Heat 108, Knicks 105 at MSG; Heat led by 23; Knicks took the lead in the 4th",
+      "sources": [
+        "AP via Yahoo",
+        "Bleacher Report live blog",
+        "SportRadar (MIA biggest_lead 23, NYK biggest_lead 1)"
+      ]
+    },
+    {
+      "claim": "Giannis 22 points, 23 rebounds",
+      "sources": [
+        "SportRadar box score",
+        "AP via Yahoo",
+        "HoopsHype"
+      ]
+    },
+    {
+      "claim": "Heat ended Knicks' six-game win streak",
+      "sources": [
+        "AP via Yahoo",
+        "misryoum.com"
+      ]
+    },
+    {
+      "claim": "Knicks are defending NBA champs",
+      "sources": [
+        "flashscore (Knicks beat Spurs in NBA Finals)",
+        "nba.com Starting 5 (Knicks title defense)"
+      ]
+    },
+    {
+      "claim": "Blazers 37-11 first quarter; led by 36; final 116-94",
+      "sources": [
+        "SportRadar scoring_by_period + biggest_lead 36",
+        "sofascore.com (37-11 first quarter)",
+        "nba.com Warriors recap (behind by as many as 36)"
+      ]
+    },
+    {
+      "claim": "Damian Lillard did not play",
+      "sources": [
+        "AP via abc7news.com",
+        "world-today-news / ClutchPoints"
+      ]
+    }
+  ],
+  "cut_or_softened": [
+    "Giannis 'career-high' 23 rebounds: AP says career high, another outlet says career regular-season high. Dropped the phrase; used '20-20 game' instead.",
+    "Deni Avdija rebounds: AP says 8, box score feed says 7. Not used."
+  ]
+}

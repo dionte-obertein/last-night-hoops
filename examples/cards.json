@@ -1,0 +1,82 @@
+{
+  "_note": "FICTIONAL example data, only to show the score/number card types. Never post.",
+  "slug": "example-cards",
+  "date_label": "WED JAN 14",
+  "segments": [
+    {
+      "type": "hook",
+      "card": {
+        "big": "58",
+        "kicker": "POINTS. OFF THE BENCH.",
+        "punch": "CAREER HIGH"
+      },
+      "lines": [
+        {
+          "say": "Fifty-eight points. Off the bench."
+        },
+        {
+          "say": "And it wasn't even close to his old career high.",
+          "do": "punch"
+        }
+      ]
+    },
+    {
+      "type": "score",
+      "team": "DET",
+      "card": {
+        "title": "THE UPSET",
+        "final": {
+          "DET": 121,
+          "OKC": 101
+        },
+        "note": "BY 20"
+      },
+      "lines": [
+        {
+          "say": "The Pistons beat the Thunder.",
+          "do": "score"
+        },
+        {
+          "say": "By twenty.",
+          "do": "note"
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "team": "CHI",
+      "card": {
+        "top": "BULLS IN THE PAINT",
+        "value": 74,
+        "label": "PAINT POINTS",
+        "sub": "MOST THIS SEASON",
+        "team": "CHI"
+      },
+      "lines": [
+        {
+          "say": "The Bulls scored seventy-four in the paint.",
+          "do": "number"
+        },
+        {
+          "say": "Most by anyone this season.",
+          "do": "sub"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "nocap": true,
+      "card": {},
+      "lines": [
+        {
+          "say": "Tired of keeping up with the NBA?",
+          "do": "ask"
+        },
+        {
+          "say": "We'll do it for you. Follow Last Night Hoops.",
+          "do": "follow"
+        }
+      ]
+    }
+  ]
+}

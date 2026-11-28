@@ -1,0 +1,308 @@
+// Last Night Hoops video engine (2D canvas). Reads stories/<slug>/spec.json (+ timing.json from voice.py).
+// Everything is a pure function of (segment, time) so frames can be rendered in any order.
+import { TEAMS } from './teams.js';
+
+const W = 1080, H = 1920;
+const VOLT = '#D8FF2A', RED = '#FF3B30', INK = '#09090B', WHITE = '#F6F6F1', GREY = '#8C8C92', PANEL = '#17171B';
+const F = (s, w = 900, it = true) => `${it ? 'italic ' : ''}${w} ${s}px "Barlow Condensed"`;
+const FI = (s, w = 800) => `${w} ${s}px Inter`;
+await Promise.all([F(100), F(100, 800), F(100, 800, false), FI(100), FI(100, 600)].map(f => document.fonts.load(f)));
+
+const SLUG = new URLSearchParams(location.search).get('story');
+const spec = await (await fetch(`stories/${SLUG}/spec.json?${Date.now()}`)).json();
+let timing = null;
+try { const r = await fetch(`stories/${SLUG}/timing.json?${Date.now()}`); if (r.ok) timing = await r.json(); } catch (e) { }
+const CFG = await (await fetch(`config.json?${Date.now()}`)).json().catch(() => ({}));
+const BRAND = spec.brand || CFG.brand || 'LAST NIGHT HOOPS';
+const HANDLE = spec.handle || CFG.handle || '@lastnight.hoops';
+
+// ---------- utils ----------
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const eOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const eIO = t => { t = clamp(t); return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const eBack = t => { const c = 2.2; t = clamp(t); return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const HR = (i, k = 0) => { const x = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
+const team = a => TEAMS[a] || { name: a, city: '', c: '#444', c2: '#999' };
+
+// ---------- segments & timing ----------
+const SEGS = spec.segments.map((s, i) => ({ ...s, i, lines: s.lines || [] }));
+const MIN = { hook: 3.2, lead: 5, stat: 4.2, quarter: 5, score: 3.5, number: 3.5, cta: 4.5 };
+SEGS.forEach((s, i) => {
+  const tm = timing?.segs?.[i];
+  if (tm) { s.dur = tm.dur; s.lines.forEach((l, k) => Object.assign(l, tm.lines[k] || {})); }
+  else { let t = 0.25; s.lines.forEach(l => { l.t = t; l.dur = Math.max(0.8, (l.say || '').split(' ').length * 0.34); t += l.dur + 0.12; }); s.dur = Math.max(MIN[s.type] || 3.5, t + 0.4); }
+});
+let acc = 0; SEGS.forEach(s => { s.start = acc; acc += s.dur; });
+const TOTAL = acc;
+// story counter: every segment that isn't hook/cta belongs to a story; segments with "same_story": true continue the previous one
+let sc = 0; SEGS.forEach(s => { if (s.type === 'hook' || s.type === 'cta') return; if (!s.same_story || sc === 0) sc++; s.storyN = sc; });
+const STORIES = sc;
+
+// phase times: a line can carry "do": "<phase>"; otherwise the default line index for that phase is used
+const DEF = { hook: { big: 0, punch: 1 }, lead: { up: 0, collapse: 1, final: 2 }, stat: { name: 0, badge: 1 }, quarter: { quarter: 0, lead: 1, final: 2 }, score: { score: 0, note: 1 }, number: { number: 0, sub: 1 }, cta: { ask: 0, follow: 1 } };
+function phase(s, name, fallback) {
+  const l = s.lines.find(l => l.do === name); if (l) return l.t;
+  const k = DEF[s.type]?.[name]; if (k !== undefined && s.lines[k] && !s.lines.some(x => x.do)) return s.lines[k].t;
+  return fallback;
+}
+SEGS.forEach(s => {
+  const L = s.lines, last = L.length ? L[L.length - 1] : { t: 0.2, dur: 1 };
+  const P = s.P = {};
+  if (s.type === 'hook') { P.big = 0.08; P.punch = phase(s, 'punch', last.t); }
+  if (s.type === 'lead') { P.up = phase(s, 'up', 0.15); P.collapse = phase(s, 'collapse', Math.min(s.dur - 2.2, P.up + 1.6)); P.final = Math.max(phase(s, 'final', Math.min(s.dur - 1.1, P.collapse + 1.9)), P.collapse + 1.4); }
+  if (s.type === 'stat') { P.name = phase(s, 'name', 0.1); P.stats = phase(s, 'stats', P.name + 0.45); P.badge = phase(s, 'badge', Math.max(P.stats + 1.2, last.t)); }
+  if (s.type === 'quarter') { P.quarter = phase(s, 'quarter', 0.15); P.lead = phase(s, 'lead', P.quarter + 1.6); P.final = phase(s, 'final', Math.min(s.dur - 1, P.lead + 1.4)); }
+  if (s.type === 'score') { P.score = phase(s, 'score', 0.12); P.note = phase(s, 'note', P.score + 1); }
+  if (s.type === 'number') { P.number = phase(s, 'number', 0.12); P.sub = phase(s, 'sub', P.number + 0.9); }
+  if (s.type === 'cta') { P.ask = phase(s, 'ask', 0.1); P.follow = phase(s, 'follow', P.ask + 1.4); }
+});
+
+// ---------- sound cues (global seconds) ----------
+const cues = [];
+const cue = (s, t, type, extra = {}) => cues.push({ t: +(s.start + t).toFixed(3), type, ...extra });
+SEGS.forEach(s => {
+  const P = s.P;
+  if (s.i > 0) cue(s, 0, 'whoosh');
+  if (s.type === 'hook') { cue(s, P.big + 0.12, 'slam'); cue(s, P.punch + 0.05, 'stamp'); }
+  if (s.type === 'lead') { cue(s, P.up + 0.1, 'ticks', { len: 0.6 }); cue(s, P.collapse, 'drop'); cue(s, P.collapse + 1.0, 'slam'); cue(s, P.final, 'buzzer'); }
+  if (s.type === 'stat') { cue(s, P.name + 0.05, 'hit'); cue(s, P.stats + 0.1, 'ticks', { len: 0.7 }); cue(s, P.badge, 'stamp'); }
+  if (s.type === 'quarter') { cue(s, P.quarter + 0.1, 'ticks', { len: 0.8 }); cue(s, P.lead, 'slam'); cue(s, P.final, 'buzzer'); }
+  if (s.type === 'score') { cue(s, P.score, 'slam'); }
+  if (s.type === 'number') { cue(s, P.number + 0.1, 'slam'); }
+  if (s.type === 'cta') { cue(s, P.ask, 'hit'); cue(s, P.follow, 'stamp'); }
+});
+
+// ---------- canvas ----------
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const grain = Array.from({ length: 4 }, (_, k) => { const c = document.createElement('canvas'); c.width = 360; c.height = 640; const x = c.getContext('2d'); const id = x.createImageData(360, 640); for (let i = 0; i < id.data.length; i += 4) { const v = HR(i, k) * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 255; } x.putImageData(id, 0, 0); return c; });
+const halftone = (() => { const c = document.createElement('canvas'); c.width = W; c.height = 700; const x = c.getContext('2d'); for (let y = 0; y < 700; y += 22) for (let xx = (y / 22) % 2 ? 11 : 0; xx < W; xx += 22) { const r = 5.5 * (y / 700); x.fillStyle = '#fff'; x.beginPath(); x.arc(xx, y, r, 0, 7); x.fill(); } return c; })();
+
+function para(x, y, w, h, sk = 0.22) { const o = h * sk; g.beginPath(); g.moveTo(x + o, y); g.lineTo(x + w + o, y); g.lineTo(x + w - o, y + h); g.lineTo(x - o, y + h); g.closePath(); }
+function fit(str, font, size, maxW) { let s = size; g.font = font(s); while (g.measureText(str).width > maxW && s > 20) { s -= 4; g.font = font(s); } return s; }
+function text(str, x, y, size, o = {}) {
+  const font = o.font || F; let s = o.maxW ? fit(str, font, size, o.maxW) : size; g.font = font(s);
+  g.textAlign = o.align || 'center'; g.textBaseline = o.base || 'alphabetic';
+  if (o.block) { g.fillStyle = o.block; g.fillText(str, x + s * 0.045, y + s * 0.045); }
+  if (o.stroke) { g.lineJoin = 'round'; g.lineWidth = o.sw || s * 0.12; g.strokeStyle = o.stroke; g.strokeText(str, x, y); }
+  g.fillStyle = o.color || WHITE; g.fillText(str, x, y); return s;
+}
+function chip(abbr, x, y, h = 86, o = {}) {
+  const T = team(abbr); const label = o.label || abbr; g.font = F(h * 0.78);
+  const w = g.measureText(label).width + h * 0.9; const x0 = o.align === 'right' ? x - w : o.align === 'center' ? x - w / 2 : x;
+  para(x0, y, w, h); g.fillStyle = T.c; g.fill();
+  para(x0 - h * 0.04, y + h - h * 0.12, w, h * 0.12); g.fillStyle = T.c2; g.fill();
+  text(label, x0 + w / 2, y + h * 0.8, h * 0.78, { color: '#fff' }); return w;
+}
+function stamp(str, x, y, size, color, t, rot = -0.07, txtColor = INK) {
+  if (t <= 0) return; const k = eBack(t / 0.28), sc = lerp(2.2, 1, k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(sc, sc); g.globalAlpha = clamp(t / 0.1);
+  g.font = F(size); const w = g.measureText(str).width + size * 0.7, h = size * 1.08; para(-w / 2, -h / 2, w, h, 0.18); g.fillStyle = color; g.fill();
+  text(str, 0, h * 0.36, size, { color: txtColor }); g.restore();
+}
+function countTo(v, t, d = 0.6) { return Math.round(v * eOut(t / d)); }
+
+// ---------- background ----------
+function background(s, t, T) {
+  g.fillStyle = INK; g.fillRect(0, 0, W, H);
+  const acc = s.accent || (s.team ? team(s.team).c : s.home ? team(s.home).c : '#2b2b33');
+  const gr = g.createRadialGradient(W * 0.5, H * 0.32, 50, W * 0.5, H * 0.32, 1100); gr.addColorStop(0, acc + 'AA'); gr.addColorStop(0.55, acc + '22'); gr.addColorStop(1, '#00000000');
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  // diagonal speed stripes
+  g.save(); g.globalAlpha = 0.07; g.fillStyle = '#fff'; const off = (T * 160) % 120;
+  for (let x = -H; x < W + H; x += 120) { g.beginPath(); g.moveTo(x + off, 0); g.lineTo(x + off + 38, 0); g.lineTo(x + off + 38 - H * 0.5, H); g.lineTo(x + off - H * 0.5, H); g.fill(); }
+  g.restore();
+  // court lines motif (generic half court)
+  g.save(); g.globalAlpha = 0.09; g.strokeStyle = '#fff'; g.lineWidth = 6; g.translate(W / 2, H * 0.92);
+  g.beginPath(); g.arc(0, 0, 820, Math.PI, 2 * Math.PI); g.stroke(); g.strokeRect(-260, -640, 520, 640); g.beginPath(); g.arc(0, -640, 190, Math.PI, 2 * Math.PI); g.stroke(); g.restore();
+  g.save(); g.globalAlpha = 0.06; g.drawImage(halftone, 0, H - 700); g.restore();
+  const v = g.createRadialGradient(W / 2, H / 2, 500, W / 2, H / 2, 1250); v.addColorStop(0, '#0000'); v.addColorStop(1, '#000c'); g.fillStyle = v; g.fillRect(0, 0, W, H);
+}
+function topBar(s, t) {
+  const a = clamp((t - (s.type === 'hook' ? 0.5 : 0)) / 0.25); if (a <= 0) return; g.save(); g.globalAlpha = a;
+  g.font = F(54); const bw = g.measureText(BRAND).width + 50; para(70, 150, bw, 70); g.fillStyle = VOLT; g.fill(); text(BRAND, 70 + bw / 2, 205, 54, { color: INK });
+  text(spec.date_label || '', 70 + bw + 34, 205, 50, { align: 'left', color: WHITE, font: s => F(s, 800) });
+  if (s.storyN) { const lbl = `${String(s.storyN).padStart(2, '0')}/${String(STORIES).padStart(2, '0')}`; text(lbl, W - 90, 205, 56, { align: 'right', color: GREY }); }
+  g.restore();
+}
+
+// ---------- captions (word-by-word) ----------
+function richWords(str) { const out = []; str.split(/\s+/).filter(Boolean).forEach(w => { const hi = /\*/.test(w); out.push({ w: w.replace(/\*/g, ''), hi }); }); return out; }
+function captions(s, t) {
+  if (s.nocap) return;
+  const L = s.lines.find(l => l.say && t >= l.t - 0.05 && t < l.t + l.dur + 0.2); if (!L) return;
+  const src = L.cap || L.say.toUpperCase(); const words = richWords(src.toUpperCase());
+  const wts = words.map(w => w.w === '/' ? 0 : w.w.length + 2), tot = wts.reduce((a, b) => a + b, 0); let c = 0; words.forEach((w, k) => { w.at = L.t + (c / tot) * L.dur * 0.92; c += wts[k]; });
+  let size = 78, space, rows; const maxW = 920;
+  for (; size >= 54; size -= 6) {
+    g.font = F(size); space = size * 0.24; rows = [[]]; let rw = 0;
+    words.forEach(w => { if (w.w === '/') { if (rows[rows.length - 1].length) rows.push([]); rw = 0; return; } w.wd = g.measureText(w.w).width; if (rw + w.wd > maxW && rows[rows.length - 1].length) { rows.push([]); rw = 0; } rows[rows.length - 1].push(w); rw += w.wd + space; });
+    if (rows.length <= 2) break;
+  }
+  const show = rows.slice(-2); const y0 = 1565 - (show.length - 1) * size * 0.98;
+  show.forEach((row, ri) => {
+    const totalW = row.reduce((a, w) => a + w.wd, 0) + space * (row.length - 1); let x = W / 2 - totalW / 2;
+    row.forEach(w => {
+      const dt = t - w.at; if (dt < 0) { x += w.wd + space; return; }
+      const pop = 1 + 0.16 * Math.exp(-dt * 14); const cur = dt < 0.32; g.save(); g.translate(x + w.wd / 2, y0 + ri * size * 0.98); g.scale(pop, pop);
+      text(w.w, 0, 0, size, { stroke: '#000', sw: 13, color: (w.hi || cur) ? VOLT : WHITE }); g.restore(); x += w.wd + space;
+    });
+  });
+}
+
+// ---------- cards ----------
+function finalStrip(fin, y, t, o = {}) {
+  if (t <= 0) return; const ks = Object.keys(fin); const [a, b] = ks; const win = fin[a] >= fin[b] ? a : b; const lose = win === a ? b : a;
+  const x = lerp(-900, 0, eOut(t / 0.35)); g.save(); g.translate(x, 0);
+  para(110, y, 860, 250, 0.08); g.fillStyle = PANEL + 'F0'; g.fill(); para(110, y, 160, 250, 0.08); g.fillStyle = VOLT; g.fill();
+  g.save(); g.translate(185, y + 125); g.rotate(-Math.PI / 2); text(o.label || 'FINAL', 0, 22, 62, { color: INK }); g.restore();
+  [[win, 0], [lose, 1]].forEach(([ab, r]) => {
+    const yy = y + 28 + r * 108; chip(ab, 300, yy, 86, { label: team(ab).name.length > 9 ? ab : team(ab).name });
+    text(String(fin[ab]), 920, yy + 82, 104, { align: 'right', color: r === 0 ? VOLT : GREY });
+  });
+  g.restore();
+}
+function shakeOf(s, t) { let a = 0; const hits = []; const P = s.P;
+  if (s.type === 'hook') hits.push([P.big + 0.12, 26], [P.punch + 0.05, 14]);
+  if (s.type === 'lead') hits.push([P.collapse + 1.0, 18], [P.final, 8]);
+  if (s.type === 'stat') hits.push([P.badge, 12], [P.name, 8]);
+  if (s.type === 'quarter') hits.push([P.lead, 16]);
+  if (s.type === 'number' || s.type === 'score') hits.push([(P.number ?? P.score) + 0.1, 16]);
+  if (s.type === 'cta') hits.push([P.follow, 10]);
+  for (const [ts, A] of hits) if (t > ts) a += A * Math.exp(-(t - ts) * 9);
+  return a;
+}
+
+function drawHook(s, t) {
+  const P = s.P, c = s.card; const u = t - P.big;
+  if (u > 0) {
+    const k = eOut(u / 0.22), sc = lerp(3.2, 1, k);
+    for (let gh = 3; gh >= 0; gh--) { const uu = u - gh * 0.03; if (uu < 0) continue; const kk = eOut(uu / 0.22), ss = lerp(3.2, 1, kk); g.save(); g.globalAlpha = gh ? 0.18 : 1; g.translate(W / 2, 880); g.scale(ss, ss); text(c.big, 0, 0, 760, { color: VOLT, block: '#000', maxW: 980 }); g.restore(); }
+    if (u < 0.25) { g.save(); g.globalAlpha = (0.25 - u) * 2.4; g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.restore(); }
+    // radial speed lines
+    g.save(); g.globalAlpha = clamp(1 - u * 1.2) * 0.5; g.strokeStyle = VOLT; g.lineWidth = 8; for (let i = 0; i < 26; i++) { const an = i / 26 * Math.PI * 2 + 0.2, r0 = 520 + 200 * HR(i), r1 = r0 + 260 + 300 * k; g.beginPath(); g.moveTo(W / 2 + Math.cos(an) * r0, 700 + Math.sin(an) * r0); g.lineTo(W / 2 + Math.cos(an) * r1, 700 + Math.sin(an) * r1); g.stroke(); } g.restore();
+    const kt = u - 0.3; if (kt > 0 && c.kicker) { const x = lerp(-W, 0, eOut(kt / 0.3)); g.save(); g.translate(x, 0); g.font = F(96); const w = g.measureText(c.kicker).width + 80; para(W / 2 - w / 2, 960, w, 120); g.fillStyle = '#000'; g.fill(); text(c.kicker, W / 2, 1056, 96, { color: WHITE }); g.restore(); }
+  }
+  if (c.top) { const a = clamp((t - 0.05) / 0.2); g.save(); g.globalAlpha = a; text(c.top, W / 2, 330, 84, { color: WHITE, maxW: 940 }); g.restore(); }
+  if (c.punch) stamp(c.punch, W / 2, 1210, 120, RED, t - P.punch, -0.06, '#fff');
+}
+
+function drawLead(s, t) {
+  const P = s.P, c = s.card, T = team(c.team), O = team(c.opp);
+  const lead = c.lead, fm = c.final[c.team] - c.final[c.opp]; const held = fm > 0;
+  // value curve
+  let v; const up = t - P.up, co = t - P.collapse;
+  if (co < 0) v = lead * eOut(up / 0.6);
+  else if (held) { const dip = c.dip ?? -1; v = co < 1.0 ? lerp(lead, dip, eIO(co / 1.0)) : lerp(dip, fm, eOut((co - 1.0) / 0.5)); }
+  else v = lerp(lead, fm, eIO(co / 1.0));
+  const vr = Math.round(v), neg = vr < 0;
+  // header
+  const ha = clamp(up / 0.2); g.save(); g.globalAlpha = ha; g.translate(lerp(-200, 0, eOut(up / 0.3)), 0);
+  chip(c.team, W / 2, 300, 104, { align: 'center', label: T.name }); text(`VS ${O.name}`, W / 2, 470, 60, { color: GREY, font: s => F(s, 800) }); g.restore();
+  // big number
+  const fin = t - P.final; const shrink = fin > 0 ? eOut(fin / 0.4) : 0;
+  g.save(); g.translate(W / 2, lerp(860, 760, shrink)); const sc = lerp(1, 0.72, shrink); g.scale(sc, sc);
+  const word = vr === 0 ? 'TIED' : neg ? 'DOWN' : 'UP'; const col = neg ? RED : vr === 0 ? WHITE : VOLT;
+  if (vr === 0) text('TIED', 0, 60, 300, { color: WHITE, block: '#000' });
+  else { text(word, 0, -230, 110, { color: col }); text(String(Math.abs(vr)), 0, 120, 400, { color: col, block: T.c }); }
+  g.restore();
+  // meter
+  const my = lerp(1020, 900, shrink), mw = 860, mx = W / 2; const scale = (mw / 2) / (lead * 1.08);
+  g.fillStyle = '#ffffff18'; g.fillRect(mx - mw / 2, my, mw, 34); g.fillStyle = WHITE; g.fillRect(mx - 3, my - 14, 6, 62);
+  const bw = Math.abs(v) * scale; g.fillStyle = neg ? RED : T.c; g.fillRect(neg ? mx - bw : mx, my + 4, bw, 26);
+  text(c.team, mx + mw / 2 + 6, my + 30, 40, { align: 'left', color: GREY }); text(c.opp, mx - mw / 2 - 6, my + 30, 40, { align: 'right', color: GREY });
+  if (c.stat && co > 0 && fin < 0) stamp(`${c.stat.v} ${c.stat.k}`, W / 2, 1180, 92, RED, co - 0.15, -0.05, '#fff');
+  if (!c.stat && co > 1.0 && fin < 0) { const lbl = held ? 'HELD ON' : 'LEAD GONE'; stamp(lbl, W / 2, 1180, 92, held ? VOLT : WHITE, co - 1.0, -0.05, INK); }
+  finalStrip(c.final, 1030, fin); if (c.tag && fin > 0.35) stamp(c.tag, W / 2, 1345, 64, VOLT, fin - 0.35, -0.04, INK);
+}
+
+function drawStat(s, t) {
+  const P = s.P, c = s.card, T = team(c.team); const n = t - P.name;
+  if (n > 0) {
+    const x = lerp(W, 0, eOut(n / 0.3)); g.save(); g.translate(x, 0);
+    text(c.first || '', W / 2, 420, 120, { color: WHITE, maxW: 940 }); text(c.last, W / 2, 640, 280, { color: VOLT, block: T.c, maxW: 980 }); g.restore();
+    const ca = clamp((n - 0.2) / 0.2); g.save(); g.globalAlpha = ca; chip(c.team, W / 2, 690, 80, { align: 'center', label: c.team_label || T.name }); g.restore();
+  }
+  const st = t - P.stats; const items = c.stats || []; const gap = 28, tw = (880 - gap * (items.length - 1)) / items.length;
+  items.forEach((it, k) => {
+    const u = st - k * 0.12; if (u <= 0) return; const x0 = 100 + k * (tw + gap), yy = lerp(1200, 850, eOut(u / 0.3));
+    g.save(); g.globalAlpha = clamp(u / 0.15); para(x0, yy, tw, 300, 0.06); g.fillStyle = PANEL + 'F2'; g.fill(); para(x0, yy, tw, 14, 0.06); g.fillStyle = it.hi ? VOLT : T.c; g.fill();
+    const num = typeof it.v === 'number' ? String(countTo(it.v, u, 0.7)) : it.v;
+    text(num, x0 + tw / 2, yy + 210, items.length > 2 ? 190 : 230, { color: it.hi ? VOLT : WHITE, maxW: tw - 30 }); text(it.k, x0 + tw / 2, yy + 278, 60, { color: GREY }); g.restore();
+  });
+  if (c.badge) stamp(c.badge, W / 2, 1240, 92, RED, t - P.badge, -0.05, '#fff');
+  if (c.sub && t - P.badge > 0.3) { const a = clamp((t - P.badge - 0.3) / 0.25); g.save(); g.globalAlpha = a; text(c.sub, W / 2, 1345, 58, { color: WHITE, maxW: 920, font: s => F(s, 800) }); g.restore(); }
+}
+
+function drawQuarter(s, t) {
+  const P = s.P, c = s.card; const q = t - P.quarter;
+  if (q < 0.25) { // matchup intro before the quarter graphic
+    const a = clamp(t / 0.2) * clamp(1 - q / 0.25); g.save(); g.globalAlpha = a;
+    const A = team(c.a.t), Bt = team(c.b.t); g.translate(lerp(-300, 0, eOut(t / 0.35)), 0);
+    text(A.name, W / 2, 640, 190, { color: WHITE, block: A.c, maxW: 960 }); text('VS', W / 2, 790, 110, { color: VOLT });
+    text(Bt.name, W / 2, 980, 190, { color: WHITE, block: Bt.c, maxW: 960 }); if (c.intro) stamp(c.intro, W / 2, 1150, 80, VOLT, t - 0.3, -0.05, INK); g.restore();
+  }
+  if (q > 0) {
+    g.save(); g.globalAlpha = clamp(q / 0.15); g.font = F(70); const lw = g.measureText(c.label).width + 60; para(W / 2 - lw / 2, 300, lw, 92); g.fillStyle = VOLT; g.fill(); text(c.label, W / 2, 372, 70, { color: INK }); g.restore();
+    const rows = [c.a, c.b], mx = Math.max(c.a.s, c.b.s);
+    rows.forEach((r, k) => {
+      const u = q - 0.1 - k * 0.1; if (u <= 0) return; const yy = 470 + k * 200, T = team(r.t);
+      g.save(); g.translate(lerp(-W, 0, eOut(u / 0.3)), 0);
+      chip(r.t, 90, yy, 92, { label: r.t }); const bx = 330, bwMax = 500, val = countTo(r.s, u - 0.2, 0.8);
+      g.fillStyle = '#ffffff14'; g.fillRect(bx, yy + 10, bwMax, 72); g.fillStyle = T.c; g.fillRect(bx, yy + 10, bwMax * (val / mx), 72); g.fillStyle = T.c2; g.fillRect(bx, yy + 74, bwMax * (val / mx), 8);
+      text(String(val), 1000, yy + 82, 120, { align: 'right', color: r.s === mx ? VOLT : WHITE }); g.restore();
+    });
+  }
+  const l = t - P.lead; if (l > 0 && c.lead) { g.save(); const k = eBack(l / 0.3), sc = lerp(2, 1, k); g.translate(W / 2, 1000); g.scale(sc, sc); g.globalAlpha = clamp(l / 0.1); text('LED BY', 0, -170, 80, { color: WHITE }); text(String(c.lead), 0, 70, 300, { color: VOLT, block: team(c.a.t).c }); g.restore();
+    if (c.note) stamp(c.note, 810, 940, 54, RED, l - 0.35, 0.09, '#fff'); }
+  const f = t - P.final; if (c.final && f > 0) { g.save(); g.globalAlpha = 1; g.fillStyle = INK + 'C0'; g.fillRect(0, 1085, W, 290); g.restore(); finalStrip(c.final, 1100, f); }
+}
+
+function drawScore(s, t) {
+  const P = s.P, c = s.card; if (c.title) text(c.title, W / 2, 520, 110, { color: WHITE, maxW: 940 }); finalStrip(c.final, 640, t - P.score, { label: c.label });
+  if (c.note) stamp(c.note, W / 2, 1060, 80, VOLT, t - P.note, -0.05, INK);
+}
+function drawNumber(s, t) {
+  const P = s.P, c = s.card; const u = t - P.number;
+  if (c.top) text(c.top, W / 2, 420, 92, { color: WHITE, maxW: 940 });
+  if (u > 0) { g.save(); const k = eBack(u / 0.3); g.translate(W / 2, 860); g.scale(lerp(2.4, 1, k), lerp(2.4, 1, k)); g.globalAlpha = clamp(u / 0.1); text(String(c.value), 0, 0, 460, { color: c.color === 'red' ? RED : VOLT, block: c.team ? team(c.team).c : '#000', maxW: 980 }); g.restore();
+    text(c.label || '', W / 2, 990, 100, { color: WHITE, maxW: 940 }); }
+  if (c.sub) stamp(c.sub, W / 2, 1170, 70, RED, t - P.sub, -0.05, '#fff');
+}
+function drawCta(s, t) {
+  const P = s.P, c = s.card || {}; const a = t - P.ask;
+  const lines = c.ask || ['TIRED OF', 'KEEPING UP', 'WITH THE NBA?'];
+  lines.forEach((ln, k) => { const u = a - k * 0.12; if (u <= 0) return; g.save(); g.translate(lerp(k % 2 ? W : -W, 0, eOut(u / 0.3)), 0); text(ln, W / 2, 470 + k * 150, 160, { color: k === 1 ? VOLT : WHITE, maxW: 960, block: '#000' }); g.restore(); });
+  const f = t - P.follow;
+  if (f > 0) {
+    g.save(); g.globalAlpha = clamp(f / 0.2); text(c.line || "WE'LL DO IT FOR YOU.", W / 2, 1000, 84, { color: WHITE, font: s => F(s, 800), maxW: 940 }); g.restore();
+    const pulse = 1 + 0.04 * Math.sin(Math.max(0, f - 0.4) * 9); g.save(); g.translate(W / 2, 1170); g.scale(eBack(f / 0.3) * pulse, eBack(f / 0.3) * pulse);
+    para(-330, -80, 660, 160, 0.15); g.fillStyle = VOLT; g.fill(); text('FOLLOW', 0, 50, 140, { color: INK }); g.restore();
+    g.save(); g.globalAlpha = clamp((f - 0.2) / 0.2); text(HANDLE, W / 2, 1335, 70, { color: WHITE, font: s => FI(s, 800) }); g.restore();
+  }
+}
+const DRAW = { hook: drawHook, lead: drawLead, stat: drawStat, quarter: drawQuarter, score: drawScore, number: drawNumber, cta: drawCta };
+
+// ---------- frame ----------
+function wipe(t) { // volt slab sweeping off screen at the start of each segment
+  if (t > 0.3) return; const k = eIO(t / 0.3); const x = lerp(-200, W + 1400, k);
+  g.save(); g.fillStyle = VOLT; g.beginPath(); g.moveTo(x - 1400, 0); g.lineTo(x, 0); g.lineTo(x - 700, H); g.lineTo(x - 2100, H); g.fill();
+  g.fillStyle = '#000'; g.beginPath(); g.moveTo(x, 0); g.lineTo(x + 60, 0); g.lineTo(x - 640, H); g.lineTo(x - 700, H); g.fill(); g.restore();
+}
+function frame(si, t, fno) {
+  const s = SEGS[si], T = s.start + t;
+  g.setTransform(1, 0, 0, 1, 0, 0); background(s, t, T);
+  const sh = shakeOf(s, t); const bx = (HR(fno, 1) - 0.5) * sh, by = (HR(fno, 2) - 0.5) * sh; const br = 1 + 0.008 * Math.sin(T * 2.1);
+  g.save(); g.translate(W / 2 + bx, H / 2 + by); g.scale(br, br); g.translate(-W / 2, -H / 2);
+  DRAW[s.type]?.(s, t); g.restore();
+  topBar(s, t); captions(s, t);
+  if (si > 0) wipe(t);
+  // progress bar
+  g.fillStyle = '#ffffff22'; g.fillRect(0, H - 8, W, 8); g.fillStyle = VOLT; g.fillRect(0, H - 8, W * (T / TOTAL), 8);
+  g.save(); g.globalAlpha = 0.035; g.globalCompositeOperation = 'overlay'; g.drawImage(grain[fno % 4], 0, 0, W, H); g.restore();
+  return cv.toDataURL('image/jpeg', 0.9);
+}
+
+window.SCENES = SEGS.map(s => ({ name: s.type, dur: s.dur, start: s.start }));
+window.CUES = cues;
+window.renderFrame = (si, t, fno) => frame(si, t, fno);
+window.READY = true;

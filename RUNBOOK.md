@@ -1,0 +1,73 @@
+# Last Night Hoops: daily video runbook
+
+The daily scheduled task follows this sheet, 7 days a week. One run = one fact-checked recap of LAST NIGHT's NBA games, posted to @lastnight.hoops via Buffer. Dionte does not review videos: the fact-check and frame check below are the only safeguard. Read `VOICE.md` before writing.
+
+## 0. Setup
+```
+cd <repo>/last-night-hoops && bash pipeline/setup.sh
+```
+
+## 1. Was there basketball last night?
+- "Last night" = games that started yesterday, US Central time (the run's date minus one day).
+- Get the slate: if the `fetch_sports_data` tool exists, call it with `data_type: "scores", league: "nba"` and keep games with status `closed` whose `local_start` is yesterday. Otherwise web search "NBA scores <Month Day, Year>" (mode: extended) and use NBA.com / ESPN / CBS / AP results.
+- **No games** (offseason, All-Star break, holidays): do not make a video. Report "no games last night" and stop.
+- **1 or 2 games:** still make a video, with 2 stories (one per game, or the best 2 things from one game).
+
+## 2. Find the stories
+- For each game, get the box score (`fetch_sports_data` `data_type: "game_stats"` with the game id) and the AP recap (web search "<Team> <Team> <score>" mode extended; AP copies run on ABC News, Yahoo, CBS, ESPN, local TV sites).
+- Useful box-score fields: `biggest_lead` (blown leads), `scoring_by_period` (crazy quarters), `most_unanswered` (runs), `ejections`, `flagrant_fouls`, `player_tech_fouls`, player `points`/`rebounds`/`assists`/`three_points_made`, `double_double`, `triple_double`, team `total_turnovers`.
+- Search the news too: "NBA ejection <date>", "career high <date> NBA", "NBA record <date>". Ejections and records often aren't obvious in the box score.
+- Pick the 3 or 4 biggest per `VOICE.md` priority. Find the hook: the single most shocking fact, or a theme that ties 2+ stories together.
+
+## 3. Fact-check (required, do not skip)
+- Every number and claim in `say`, `cap`, card data and the post caption needs **2 independent sources**: the box score feed counts as one; the second must be a published recap or box score (AP, NBA.com, ESPN, CBS, team site, Bleacher Report, Yahoo, local paper).
+- "Career high", "record", "first ever", "franchise history": only if a major outlet (AP, NBA.com, ESPN, team site) says it AND a second source agrees on the exact wording. If one says "career regular-season high", say that or drop the phrase.
+- If sources disagree on a number (e.g. 7 vs 8 rebounds), don't use it.
+- Ejections: say only who was ejected and when; give the reason only if reported ("after a second technical").
+- Record every claim and its sources in `fact_check` in spec.json, and anything dropped in `cut_or_softened`.
+
+## 4. Write `stories/<YYYY-MM-DD>/spec.json` (date = posting date, today)
+Copy the shape of `stories/2026-11-28/spec.json` (it uses every card type except score/number; `examples/cards.json` has those).
+- Top level: `slug`, `games_date`, `date_label` ("FRI NOV 27" = the GAMES date), `segments`, `post`, `fact_check`, `cut_or_softened`.
+- Segment order: `hook`, then 3 or 4 stories (each 1 or 2 segments; a 2nd segment about the same game gets `"same_story": true`), then `cta` (copy it exactly from the example).
+- Each segment: `type`, optional `team`/`home`/`accent` (background glow), `card` (data for the graphic), `lines` (`say`, `cap`, optional `do` = which part of the graphic each line triggers).
+
+Card types:
+| type | card fields | `do` phases |
+|---|---|---|
+| hook | `big` (1 to 4 chars), `kicker`, `punch` | punch |
+| lead (blown or held lead) | `team` (team that had the lead), `opp`, `lead`, `final` {ABBR: pts, ABBR: pts}, optional `dip` (if they held on: how far they fell behind, negative, e.g. -1), `stat` {v, k} (shown instead of "LEAD GONE"), `tag` | up, collapse, final |
+| stat (player line) | `first`, `last`, `team`, `stats` [{v, k, hi}] (2 or 3), `badge`, `sub` | stats, badge |
+| quarter (crazy quarter / blowout) | `label`, `a` {t, s}, `b` {t, s}, `lead`, `note`, `intro`, `final` | quarter, lead, final |
+| score (simple result, upsets) | `title`, `final`, `label`, `note` | score, note |
+| number (one wild number) | `top`, `value`, `label`, `sub`, `team`, `color` ("red") | number, sub |
+| cta | (empty) | ask, follow |
+Team codes: ATL BOS BKN CHA CHI CLE DAL DEN DET GSW HOU IND LAC LAL MEM MIA MIL MIN NOP NYK OKC ORL PHI PHX POR SAC SAS TOR UTA WAS.
+
+- `post.caption`: 3 to 5 plain sentences with the real numbers. `post.hashtags`: EXACTLY 5 or fewer (Buffer rejects more). Always #nba.
+
+## 5. Preview, then build
+```
+python3 -I pipeline/voice.py <slug>
+python3 pipeline/render.py <slug> test 0:1.5 0:3.0 1:2.0 1:5.0 1:7.0 ...   (2 to 3 frames per segment, include each segment's last second)
+```
+Look at every JPG in `stories/<slug>/build/test/`. Check: no text overlapping other text, nothing cut off, the right team colors, numbers match the spec, captions max 2 rows. Fix the spec and re-run. Then:
+```
+python3 pipeline/make_video.py <slug>     # about 2 to 3 minutes
+```
+Output: `videos/<slug>.mp4` + `.jpg`. Check duration 35 to 60 s and pull 6 frames from the mp4 to confirm.
+
+## 6. Publish the file
+- Add the episode to `history.json` (`slug`, `games_date`, `stories`: short list).
+- Delete files in `videos/` older than 14 days.
+- `git pull --rebase` first (another account's task shares this repo), then `git add` the new video, cover, spec, timing and history, commit, push.
+- Video link: `https://raw.githubusercontent.com/<owner>/<repo>/main/<path-to>/videos/<slug>.mp4`. Confirm HTTP 200 before posting.
+
+## 7. Send to Buffer
+- Read `config.json`. If `buffer_channel_id` is null: **do not post**. Report "Buffer channel not set up yet" with the video link and stop.
+- Otherwise: organization `buffer_org_id`; confirm the channel with list_channels (service instagram, name lastnight.hoops). Never guess an id.
+- `create_post`: video asset = raw link (thumbnailOffset 1200), `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `schedulingType: "automatic"`, text = caption + blank line + hashtags.
+- `review_mode` true → `saveToDraft: true`. false → `mode: "customScheduled"`, `dueAt` = today `post_time_ct` (America/Chicago). If that time has passed, schedule 15 minutes from now. Check list_posts first so the same day is never posted twice. Never `shareNow`.
+
+## 8. Report
+Short summary: the stories picked and why the hook, the video link, Buffer status and time, and anything cut or softened in fact-checking.

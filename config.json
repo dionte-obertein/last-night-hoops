@@ -1,0 +1,12 @@
+{
+  "brand": "LAST NIGHT HOOPS",
+  "handle": "@lastnight.hoops",
+  "voice": "am_puck",
+  "voice_speed": 1.2,
+  "review_mode": false,
+  "post_time_ct": "09:00",
+  "buffer_org_id": "6b0a638043223ca0e29946cc",
+  "buffer_org_name": "My organization",
+  "buffer_channel_id": null,
+  "buffer_channel_note": "Set this to the Last Night Hoops Instagram channel id once it is connected in Buffer. While it is null the daily run builds and publishes the video but does NOT post."
+}
