@@ -7,6 +7,6 @@
   "post_time_ct": "09:00",
   "buffer_org_id": "6b0a638043223ca0e29946cc",
   "buffer_org_name": "My organization",
-  "buffer_channel_id": null,
-  "buffer_channel_note": "Set this to the Last Night Hoops Instagram channel id once it is connected in Buffer. While it is null the daily run builds and publishes the video but does NOT post."
+  "buffer_channel_id": "6b0a93f58541f09ecbd084b8",
+  "buffer_channel_note": "lastnight.hoops Instagram channel in Buffer (org My organization)."
 }
