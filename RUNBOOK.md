@@ -64,7 +64,7 @@ Output: `videos/<slug>.mp4` + `.jpg`. Check duration 35 to 60 s and pull 6 frame
 - Video link: `https://raw.githubusercontent.com/<owner>/<repo>/main/<path-to>/videos/<slug>.mp4`. Confirm HTTP 200 before posting.
 
 ## 7. Send to Buffer
-- Read `config.json`. If `buffer_channel_id` is null: **do not post**. Report "Buffer channel not set up yet" with the video link and stop.
+- Read `config.json`. If `buffer_channel_id` is null: call list_channels for `buffer_org_id` and look for an Instagram channel whose name is `lastnight.hoops`. If found, save its id into `config.json` (commit + push) and continue. If not found: **do not post**. Report "Buffer channel not connected yet" with the video link and stop.
 - Otherwise: organization `buffer_org_id`; confirm the channel with list_channels (service instagram, name lastnight.hoops). Never guess an id.
 - `create_post`: video asset = raw link (thumbnailOffset 1200), `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `schedulingType: "automatic"`, text = caption + blank line + hashtags.
 - `review_mode` true → `saveToDraft: true`. false → `mode: "customScheduled"`, `dueAt` = today `post_time_ct` (America/Chicago). If that time has passed, schedule 15 minutes from now. Check list_posts first so the same day is never posted twice. Never `shareNow`.
