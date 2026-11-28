@@ -90,6 +90,7 @@ for c in tl['cues']:
     elif ty == 'drop': add(sfx, t, DR, 0.5)
     elif ty == 'buzzer': add(sfx, t, BZ, 0.45)
     elif ty == 'hit': add(sfx, t, HT, 0.6)
+    elif ty == 'swish': add(sfx, t, hp(noise(0.35), 3000) * env(int(0.35 * SR), 0.01, 0.08), 0.5)
 add(sfx, outro_cut, SL, 0.6)
 
 def write(name, buf):

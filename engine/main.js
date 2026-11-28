@@ -27,7 +27,7 @@ const team = a => TEAMS[a] || { name: a, city: '', c: '#444', c2: '#999' };
 
 // ---------- segments & timing ----------
 const SEGS = spec.segments.map((s, i) => ({ ...s, i, lines: s.lines || [] }));
-const MIN = { hook: 3.2, lead: 5, stat: 4.2, quarter: 5, score: 3.5, number: 3.5, cta: 4.5 };
+const MIN = { play: 5, jersey: 4.2, trade: 5, leaders: 5, hook: 3.2, lead: 5, stat: 4.2, quarter: 5, score: 3.5, number: 3.5, cta: 4.5 };
 SEGS.forEach((s, i) => {
   const tm = timing?.segs?.[i];
   if (tm) { s.dur = tm.dur; s.lines.forEach((l, k) => Object.assign(l, tm.lines[k] || {})); }
@@ -40,7 +40,7 @@ let sc = 0; SEGS.forEach(s => { if (s.type === 'hook' || s.type === 'cta') retur
 const STORIES = sc;
 
 // phase times: a line can carry "do": "<phase>"; otherwise the default line index for that phase is used
-const DEF = { hook: { big: 0, punch: 1 }, lead: { up: 0, collapse: 1, final: 2 }, stat: { name: 0, badge: 1 }, quarter: { quarter: 0, lead: 1, final: 2 }, score: { score: 0, note: 1 }, number: { number: 0, sub: 1 }, cta: { ask: 0, follow: 1 } };
+const DEF = { hook: { big: 0, punch: 1 }, lead: { up: 0, collapse: 1, final: 2 }, stat: { name: 0, badge: 1 }, quarter: { quarter: 0, lead: 1, final: 2 }, score: { score: 0, note: 1 }, number: { number: 0, sub: 1 }, cta: { ask: 0, follow: 1 }, play: { setup: 0, shot: 1, result: 2 }, jersey: { jersey: 0, stats: 0, badge: 1 }, trade: { a: 0, b: 1, note: 2 }, leaders: { rows: 0, note: 1 } };
 function phase(s, name, fallback) {
   const l = s.lines.find(l => l.do === name); if (l) return l.t;
   const k = DEF[s.type]?.[name]; if (k !== undefined && s.lines[k] && !s.lines.some(x => x.do)) return s.lines[k].t;
@@ -56,6 +56,10 @@ SEGS.forEach(s => {
   if (s.type === 'score') { P.score = phase(s, 'score', 0.12); P.note = phase(s, 'note', P.score + 1); }
   if (s.type === 'number') { P.number = phase(s, 'number', 0.12); P.sub = phase(s, 'sub', P.number + 0.9); }
   if (s.type === 'cta') { P.ask = phase(s, 'ask', 0.1); P.follow = phase(s, 'follow', P.ask + 1.4); }
+  if (s.type === 'play') { P.setup = phase(s, 'setup', 0.1); P.shot = Math.max(P.setup + 0.8, phase(s, 'shot', P.setup + 1.6)); P.result = Math.max(P.shot + 1.0, phase(s, 'result', P.shot + 1.2)); }
+  if (s.type === 'jersey') { P.jersey = phase(s, 'jersey', 0.1); P.stats = Math.max(P.jersey + 0.6, phase(s, 'stats', P.jersey + 0.8)); P.badge = Math.max(P.stats + 1.0, phase(s, 'badge', P.stats + 1.4)); }
+  if (s.type === 'trade') { P.a = phase(s, 'a', 0.15); P.b = Math.max(P.a + 0.8, phase(s, 'b', P.a + 1.6)); P.note = Math.max(P.b + 0.8, phase(s, 'note', P.b + 1.6)); }
+  if (s.type === 'leaders') { P.rows = phase(s, 'rows', 0.15); P.note = Math.max(P.rows + 1.4, phase(s, 'note', P.rows + 2.2)); }
 });
 
 // ---------- sound cues (global seconds) ----------
@@ -71,6 +75,10 @@ SEGS.forEach(s => {
   if (s.type === 'score') { cue(s, P.score, 'slam'); }
   if (s.type === 'number') { cue(s, P.number + 0.1, 'slam'); }
   if (s.type === 'cta') { cue(s, P.ask, 'hit'); cue(s, P.follow, 'stamp'); }
+  if (s.type === 'play') { cue(s, P.setup + 0.1, 'ticks', { len: 0.5 }); cue(s, P.shot, 'whoosh'); cue(s, P.shot + 0.75, 'swish'); cue(s, P.shot + 0.8, 'buzzer'); cue(s, P.result, 'slam'); }
+  if (s.type === 'jersey') { cue(s, P.jersey + 0.1, 'hit'); cue(s, P.stats + 0.1, 'ticks', { len: 0.7 }); cue(s, P.badge, 'stamp'); }
+  if (s.type === 'trade') { cue(s, P.a, 'slam'); cue(s, P.b, 'hit'); cue(s, P.note, 'stamp'); }
+  if (s.type === 'leaders') { cue(s, P.rows, 'hit'); cue(s, P.rows + 0.2, 'ticks', { len: 1.0 }); cue(s, P.note, 'stamp'); }
 });
 
 // ---------- canvas ----------
@@ -168,6 +176,10 @@ function shakeOf(s, t) { let a = 0; const hits = []; const P = s.P;
   if (s.type === 'quarter') hits.push([P.lead, 16]);
   if (s.type === 'number' || s.type === 'score') hits.push([(P.number ?? P.score) + 0.1, 16]);
   if (s.type === 'cta') hits.push([P.follow, 10]);
+  if (s.type === 'play') hits.push([P.shot + 0.75, 10], [P.result, 18]);
+  if (s.type === 'jersey') hits.push([P.jersey + 0.3, 8], [P.badge, 12]);
+  if (s.type === 'trade') hits.push([P.a, 14]);
+  if (s.type === 'leaders') hits.push([P.note, 8]);
   for (const [ts, A] of hits) if (t > ts) a += A * Math.exp(-(t - ts) * 9);
   return a;
 }
@@ -280,7 +292,128 @@ function drawCta(s, t) {
     g.save(); g.globalAlpha = clamp((f - 0.2) / 0.2); text(HANDLE, W / 2, 1335, 70, { color: WHITE, font: s => FI(s, 800) }); g.restore();
   }
 }
-const DRAW = { hook: drawHook, lead: drawLead, stat: drawStat, quarter: drawQuarter, score: drawScore, number: drawNumber, cta: drawCta };
+
+// ---------- big play on a court diagram ----------
+const ZONES = { 'left-corner': [-22, 3], 'right-corner': [22, 3], 'left-wing': [-17, 18], 'right-wing': [17, 18], 'top': [0, 25.5], 'deep': [0, 33], 'halfcourt': [0, 41],
+  'paint': [0, 3], 'left-block': [-6, 2], 'right-block': [6, 2], 'left-elbow': [-8, 14], 'right-elbow': [8, 14], 'ft-line': [0, 14], 'left-baseline': [-13, 3], 'right-baseline': [13, 3],
+  'left-midrange': [-13, 11], 'right-midrange': [13, 11] };
+function drawPlay(s, t) {
+  const P = s.P, c = s.card, T = team(c.team), O = team(c.opp);
+  const sc = 15, cx = W / 2, by = 300, hx = cx, hy = by + 5.25 * sc; // feet -> px, hoop
+  const fx = f => cx + f * sc, fy = f => hy + f * sc;
+  const a0 = clamp((t - P.setup) / 0.3);
+  g.save(); g.globalAlpha = a0;
+  // floor
+  para(cx - 25 * sc, by, 50 * sc, 47 * sc, 0); g.fillStyle = '#ffffff08'; g.fill();
+  g.strokeStyle = '#ffffff55'; g.lineWidth = 6;
+  g.strokeRect(cx - 25 * sc, by, 50 * sc, 47 * sc);
+  g.strokeRect(cx - 8 * sc, by, 16 * sc, 19 * sc);
+  g.beginPath(); g.arc(hx, by + 19 * sc, 6 * sc, 0, Math.PI); g.stroke();
+  const ca = Math.asin(14 / 23.75 * 0); g.beginPath(); g.moveTo(fx(-22), by); g.lineTo(fx(-22), by + 14 * sc);
+  const ang = Math.acos(22 / 23.75); g.arc(hx, hy, 23.75 * sc, Math.PI - ang, ang, true); g.lineTo(fx(22), by); g.stroke();
+  g.beginPath(); g.arc(hx, by + 47 * sc, 6 * sc, Math.PI, 2 * Math.PI); g.stroke();
+  // rim
+  g.strokeStyle = '#FF7A1A'; g.lineWidth = 7; g.beginPath(); g.arc(hx, hy, 0.75 * sc + 4, 0, 7); g.stroke();
+  g.fillStyle = WHITE; g.fillRect(hx - 3 * sc, by + 4 * sc - 4, 6 * sc, 8);
+  g.restore();
+  // header: matchup + period/clock
+  if (a0 > 0) { g.save(); g.globalAlpha = a0; chip(c.team, 70, 250 - 10, 70, { label: T.name.length > 9 ? c.team : T.name });
+    text(`${c.period || '4TH'}  ${c.clock_label || ''}`.trim(), W - 70, 300, 64, { align: 'right', color: WHITE }); g.restore(); }
+  // spot + clock + score bug
+  const z = c.spot ? (Array.isArray(c.spot) ? c.spot : ZONES[c.spot] || ZONES.top) : ZONES.top; const sx = fx(z[0]), sy = fy(z[1]);
+  const st = t - P.shot, rs = t - P.result;
+  if (t > P.setup + 0.2) {
+    const pulse = 1 + 0.25 * Math.sin((t - P.setup) * 10) * (st < 0 ? 1 : 0);
+    g.save(); g.fillStyle = T.c; g.strokeStyle = WHITE; g.lineWidth = 6; g.beginPath(); g.arc(sx, sy, 24 * pulse, 0, 7); g.fill(); g.stroke(); g.restore();
+    if (c.player) text(c.player, sx, sy - 44, 56, { color: WHITE, stroke: '#000', sw: 10, maxW: 600 });
+  }
+  if (st < 0.9 && c.clock) { // big clock
+    const a = clamp((t - P.setup - 0.25) / 0.2) * clamp(1 - (st - 0.6) / 0.3);
+    g.save(); g.globalAlpha = a; text(c.clock, W / 2, 900, 200, { color: RED, block: '#000' }); text('SECONDS LEFT', W / 2, 965, 52, { color: WHITE }); g.restore();
+  }
+  if (st > 0) { // ball flight
+    const k = clamp(st / 0.75), x = lerp(sx, hx, k), y = lerp(sy, hy, k) - Math.sin(Math.PI * k) * 230, r = 22 + 16 * Math.sin(Math.PI * k);
+    if (k < 1) { for (let i = 1; i <= 6; i++) { const kk = clamp(k - i * 0.035); g.save(); g.globalAlpha = 0.12 * (7 - i) / 6; g.fillStyle = '#FF8A2A'; g.beginPath(); g.arc(lerp(sx, hx, kk), lerp(sy, hy, kk) - Math.sin(Math.PI * kk) * 230, r, 0, 7); g.fill(); g.restore(); }
+      g.save(); g.fillStyle = '#FF8A2A'; g.strokeStyle = '#000'; g.lineWidth = 4; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(x - r, y); g.lineTo(x + r, y); g.moveTo(x, y - r); g.lineTo(x, y + r); g.stroke(); g.restore(); }
+    const b = st - 0.75; if (b > 0 && b < 0.8) { g.save(); g.strokeStyle = VOLT; g.globalAlpha = 1 - b / 0.8; for (let i = 0; i < 3; i++) { g.lineWidth = 10 - i * 3; g.beginPath(); g.arc(hx, hy, 20 + (b * 420) * (1 - i * 0.25), 0, 7); g.stroke(); } g.restore(); }
+  }
+  // score bug: before -> after
+  const sb = clamp((t - P.setup - 0.3) / 0.3); if (sb > 0) {
+    const flip = rs > 0, sc2 = flip ? c.after : c.before; const yy = 1080;
+    g.save(); g.globalAlpha = sb; para(130, yy, 820, 150, 0.08); g.fillStyle = PANEL + 'F2'; g.fill();
+    [c.team, c.opp].forEach((ab, k) => { const x0 = 180 + k * 410; chip(ab, x0, yy + 32, 86, { label: ab });
+      const v = sc2?.[ab]; const changed = flip && c.before?.[ab] !== c.after?.[ab]; const pop = changed ? 1 + 0.35 * Math.exp(-rs * 6) : 1;
+      g.save(); g.translate(x0 + 300, yy + 112); g.scale(pop, pop); text(String(v ?? ''), 0, 0, 110, { align: 'right', color: changed ? VOLT : WHITE }); g.restore(); });
+    g.restore();
+  }
+  if (c.label) stamp(c.label, W / 2, 680, 120, VOLT, rs, -0.06, INK);
+  if (c.sub && rs > 0.3) { g.save(); g.globalAlpha = clamp((rs - 0.3) / 0.25); text(c.sub, W / 2, 1300, 58, { color: WHITE, maxW: 920, font: s => F(s, 800) }); g.restore(); }
+}
+
+// ---------- player spotlight on a jersey (no likeness, no logos) ----------
+function jerseyPath(x, y, w, h) {
+  const n = w * 0.2; g.beginPath();
+  g.moveTo(x + w * 0.2, y); g.lineTo(x + w / 2 - n, y); g.quadraticCurveTo(x + w / 2, y + h * 0.14, x + w / 2 + n, y); g.lineTo(x + w * 0.8, y);
+  g.quadraticCurveTo(x + w * 0.83, y + h * 0.22, x + w, y + h * 0.3); g.lineTo(x + w, y + h); g.lineTo(x, y + h); g.lineTo(x, y + h * 0.3);
+  g.quadraticCurveTo(x + w * 0.17, y + h * 0.22, x + w * 0.2, y); g.closePath();
+}
+function tiles(items, st, yTop, T) {
+  const gap = 28, tw = (880 - gap * (items.length - 1)) / items.length;
+  items.forEach((it, k) => { const u = st - k * 0.12; if (u <= 0) return; const x0 = 100 + k * (tw + gap), yy = lerp(yTop + 300, yTop, eOut(u / 0.3));
+    g.save(); g.globalAlpha = clamp(u / 0.15); para(x0, yy, tw, 260, 0.06); g.fillStyle = PANEL + 'F2'; g.fill(); para(x0, yy, tw, 12, 0.06); g.fillStyle = it.hi ? VOLT : T.c; g.fill();
+    const num = typeof it.v === 'number' ? String(countTo(it.v, u, 0.7)) : it.v;
+    text(num, x0 + tw / 2, yy + 180, items.length > 3 ? 150 : 200, { color: it.hi ? VOLT : WHITE, maxW: tw - 30 }); text(it.k, x0 + tw / 2, yy + 240, 54, { color: GREY, maxW: tw - 20 }); g.restore(); });
+}
+function drawJersey(s, t) {
+  const P = s.P, c = s.card, T = team(c.team); const j = t - P.jersey;
+  if (j > 0) {
+    const k = eBack(j / 0.45); g.save(); g.translate(W / 2, lerp(1200, 590, k)); g.rotate(lerp(0.25, 0, k)); g.translate(-W / 2, -590);
+    const x = 270, y = 300, w = 540, h = 600; jerseyPath(x, y, w, h);
+    const gr = g.createLinearGradient(x, y, x + w, y + h); gr.addColorStop(0, T.c); gr.addColorStop(1, T.c + 'CC'); g.fillStyle = gr; g.fill();
+    g.lineWidth = 14; g.strokeStyle = T.c2; g.stroke();
+    g.save(); jerseyPath(x, y, w, h); g.clip(); g.globalAlpha = 0.08; g.fillStyle = '#000'; for (let yy = y; yy < y + h; yy += 10) g.fillRect(x, yy, w, 4); g.restore();
+    text(c.last, W / 2, y + 210, 92, { color: '#fff', maxW: 380, block: '#0006' });
+    text(String(c.number ?? ''), W / 2, y + 520, 330, { color: '#fff', block: T.c2 === '#FFFFFF' ? '#000' : T.c2 });
+    g.restore();
+    if (c.first) { g.save(); g.globalAlpha = clamp((j - 0.3) / 0.2); text(`${c.first} ${c.last}`, W / 2, 970, 76, { color: VOLT, maxW: 940 }); g.restore(); }
+  }
+  tiles(c.stats || [], t - P.stats, 1010, T);
+  if (c.badge) stamp(c.badge, W / 2, 330, 84, RED, t - P.badge, -0.05, '#fff');
+}
+
+// ---------- trade / signing ----------
+function drawTrade(s, t) {
+  const P = s.P, c = s.card;
+  stamp(c.title || 'TRADE', W / 2, 330, 110, VOLT, t - P.a + 0.2, -0.04, INK);
+  [[c.a, P.a, 450], [c.b, P.b, 830]].forEach(([side, ph, y]) => {
+    if (!side) return; const u = t - ph; if (u <= 0) return; const T = team(side.t);
+    g.save(); g.translate(lerp(side === c.a ? -W : W, 0, eOut(u / 0.35)), 0);
+    para(90, y, 900, 340, 0.05); g.fillStyle = PANEL + 'F2'; g.fill(); para(90, y, 18, 340, 0.05); g.fillStyle = T.c; g.fill();
+    chip(side.t, 140, y + 30, 84, { label: `${T.name} ${side.verb || 'GET'}` });
+    (side.gets || []).slice(0, 3).forEach((item, i) => { const v = u - 0.3 - i * 0.15; if (v <= 0) return; g.save(); g.globalAlpha = clamp(v / 0.15);
+      text('+', 150, y + 185 + i * 70, 62, { color: VOLT, align: 'left' }); text(item, 200, y + 185 + i * 70, 62, { color: WHITE, align: 'left', maxW: 760 }); g.restore(); });
+    g.restore();
+  });
+  if (c.note) stamp(c.note, W / 2, 1270, 66, RED, t - P.note, -0.04, '#fff');
+}
+
+// ---------- leaders / rankings ----------
+function drawLeaders(s, t) {
+  const P = s.P, c = s.card; const rows = (c.rows || []).slice(0, 5); const mx = Math.max(...rows.map(r => +r.v || 0));
+  g.save(); g.globalAlpha = clamp((t - P.rows + 0.2) / 0.2); text(c.title, W / 2, 350, 96, { color: WHITE, maxW: 960 }); if (c.unit) text(c.unit, W / 2, 415, 50, { color: GREY }); g.restore();
+  rows.forEach((r, i) => {
+    const u = t - P.rows - 0.15 - i * 0.14; if (u <= 0) return; const y = 460 + i * 160, T = team(r.team), hi = i === (c.hi ?? 0);
+    g.save(); g.translate(lerp(W, 0, eOut(u / 0.3)), 0);
+    para(80, y, 920, 136, 0.06); g.fillStyle = hi ? VOLT + '22' : PANEL + 'E6'; g.fill();
+    text(String(i + 1), 135, y + 100, 90, { color: hi ? VOLT : GREY });
+    text(r.name, 200, y + 68, 64, { align: 'left', color: WHITE, maxW: 560 }); chip(r.team, 200, y + 82, 40, { label: r.team });
+    const bw = 520 * (+r.v || 0) / mx * eOut((u - 0.2) / 0.6); g.fillStyle = T.c; g.fillRect(300, y + 92, Math.max(0, bw), 22);
+    text(String(r.label ?? r.v), 970, y + 100, 92, { align: 'right', color: hi ? VOLT : WHITE });
+    g.restore();
+  });
+  if (c.note) stamp(c.note, W / 2, 1320, 66, RED, t - P.note, -0.04, '#fff');
+}
+const DRAW = { hook: drawHook, lead: drawLead, stat: drawStat, quarter: drawQuarter, score: drawScore, number: drawNumber, cta: drawCta, play: drawPlay, jersey: drawJersey, trade: drawTrade, leaders: drawLeaders };
 
 // ---------- frame ----------
 function wipe(t) { // volt slab sweeping off screen at the start of each segment

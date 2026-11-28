@@ -7,9 +7,9 @@ from kokoro_onnx import Kokoro
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(ROOT, 'config.json')))
 VOICE, SPEED, SR = cfg.get('voice', 'am_puck'), cfg.get('voice_speed', 1.2), 24000
-MIN = {'hook': 3.0, 'lead': 4.6, 'stat': 3.8, 'quarter': 4.6, 'score': 3.2, 'number': 3.2, 'cta': 3.8}
+MIN = {'play': 4.8, 'jersey': 4.0, 'trade': 4.8, 'leaders': 4.8, 'hook': 3.0, 'lead': 4.6, 'stat': 3.8, 'quarter': 4.6, 'score': 3.2, 'number': 3.2, 'cta': 3.8}
 LEAD = {'hook': 0.35}            # seconds before the first line of a segment (default below)
-TAILX = {'lead': 0.9, 'quarter': 0.7, 'stat': 0.6, 'cta': 1.6}   # extra hold after the last line so the final graphic lands
+TAILX = {'play': 0.9, 'trade': 0.7, 'leaders': 0.7, 'jersey': 0.6, 'lead': 0.9, 'quarter': 0.7, 'stat': 0.6, 'cta': 1.6}   # extra hold after the last line so the final graphic lands
 GAP, TAIL, DEF_LEAD = 0.1, 0.3, 0.28
 
 slug = sys.argv[1]

@@ -9,6 +9,20 @@
 - Neutral on teams. No favorites, no "my Lakers". Roasting a collapse is fine ("Twenty-six turnovers later..."), roasting a person is not.
 - No betting talk, no injury speculation, no rumors, no off-court drama. Only what happened in games, from public stats.
 
+## Episode formats (pick one every morning)
+- **Full slate (5+ games):** hook, the 3 or 4 biggest stories, CTA. 40 to 55 s.
+- **Light night (1 to 4 games):** go DEEPER, not shorter. 2 or 3 stories with more detail: the key play (play card), the player who decided it (jersey card), the stat that explains it, what it means (standings, streak, Cup, playoff race). 45 to 65 s.
+- **Off day (no games):** still post. Pick the best of:
+  1. **News:** trades, signings, major confirmed news from the last 24 h (trade card). Only confirmed deals, never rumors or "sources say talks are happening".
+  2. **The race:** a stat leaders race or standings battle (leaders card), e.g. scoring title, MVP-type stats, a tight division.
+  3. **On this day:** a famous NBA moment on today's date (number / score / jersey cards), e.g. a 60-point game, a historic trade, a record.
+  4. **Week ahead:** the 3 biggest games coming up and why they matter.
+  Off-day hook still leads with a number or twist ("No games last night. But the Lakers just made a trade.").
+- **All-Star weekend / special events:** cover them like games (dunk contest winner, 3-point contest score, All-Star MVP).
+
+## Signature moments (always look for these first)
+Game-winners, buzzer-beaters, go-ahead shots in the final minute, 40/50/60-point games, triple-doubles, ejections, career highs. Show a game-winner with the **play card**: the clock, the spot on the floor, the ball going in, the score flipping. Show a monster player night with the **jersey card** (name + number, never a photo).
+
 ## Structure (every episode)
 1. **Hook (3 to 4 s).** One sentence with the single most shocking thing from the night, then a twist line. Must make sense with the sound off (the big graphic says it too).
 2. **3 to 4 stories (8 s each max).** Biggest first. Each story: setup line, turn line, payoff line with the final score or stat.

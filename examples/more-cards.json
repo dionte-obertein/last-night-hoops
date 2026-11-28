@@ -1,0 +1,18 @@
+{
+  "_note": "FICTIONAL demo data for the play, jersey, trade and leaders cards. Never post.",
+  "slug": "test-new", "date_label": "SUN FEB 15",
+  "segments": [
+    { "type": "play", "team": "DAL",
+      "card": { "team": "DAL", "opp": "PHX", "period": "4TH", "clock": "0.4", "spot": "left-wing", "player": "SAMPLE PLAYER", "before": { "DAL": 110, "PHX": 111 }, "after": { "DAL": 113, "PHX": 111 }, "label": "GAME WINNER", "sub": "FROM 28 FEET, OVER TWO DEFENDERS" },
+      "lines": [ { "say": "Down one. Zero point four seconds left.", "cap": "DOWN *1*. *0.4* SECONDS LEFT", "do": "setup" }, { "say": "He catches it on the left wing", "do": "shot" }, { "say": "and buries it. Ballgame.", "cap": "AND BURIES IT. *BALLGAME.*", "do": "result" } ] },
+    { "type": "jersey", "team": "BOS",
+      "card": { "first": "SAMPLE", "last": "PLAYERSON", "number": 0, "team": "BOS", "stats": [ { "v": 44, "k": "PTS", "hi": true }, { "v": 11, "k": "REB" }, { "v": 9, "k": "AST" } ], "badge": "SEASON HIGH" },
+      "lines": [ { "say": "Forty-four, eleven and nine.", "cap": "*44* / *11* / *9*", "do": "stats" }, { "say": "His best night of the season.", "do": "badge" } ] },
+    { "type": "trade", "accent": "#2b2b33",
+      "card": { "title": "TRADE", "a": { "t": "LAL", "gets": ["SAMPLE GUARD", "2028 1ST-ROUND PICK"] }, "b": { "t": "UTA", "gets": ["SAMPLE CENTER", "TWO 2ND-ROUND PICKS"] }, "note": "PER ESPN + NBA.COM" },
+      "lines": [ { "say": "Trade news.", "do": "a" }, { "say": "Utah gets a center and two seconds.", "do": "b" }, { "say": "Both teams confirmed it.", "do": "note" } ] },
+    { "type": "leaders", "accent": "#2b2b33",
+      "card": { "title": "SCORING RACE", "unit": "POINTS PER GAME", "rows": [ { "name": "PLAYER ONE", "team": "OKC", "v": 32.1 }, { "name": "PLAYER TWO", "team": "DAL", "v": 30.4 }, { "name": "PLAYER THREE", "team": "MIL", "v": 29.8 }, { "name": "PLAYER FOUR", "team": "DEN", "v": 28.2 }, { "name": "PLAYER FIVE", "team": "BOS", "v": 27.3 } ], "note": "ONLY 1.7 BETWEEN TOP 2" },
+      "lines": [ { "say": "The scoring race right now.", "do": "rows" }, { "say": "Only one point seven separates the top two.", "do": "note" } ] }
+  ]
+}
