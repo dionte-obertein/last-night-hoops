@@ -1,0 +1,61 @@
+{
+  "slug": "2026-11-29",
+  "games_date": "2026-11-28",
+  "date_label": "SAT NOV 28",
+  "theme": "Bulls comeback + game winner",
+  "segments": [
+    { "type": "hook", "accent": "#3a1010",
+      "card": { "big": "17", "kicker": "DOWN. THEN THIS.", "punch": "WON BY 1" },
+      "lines": [
+        { "say": "The Bulls were down seventeen to the Pacers.", "cap": "THE BULLS WERE DOWN *17* TO THE PACERS" },
+        { "say": "They won by one.", "cap": "THEY WON BY *ONE*", "do": "punch" } ] },
+    { "type": "play", "team": "CHI",
+      "card": { "team": "CHI", "opp": "IND", "period": "4TH", "clock": "55.1", "spot": "paint", "player": "BUZELIS", "before": { "CHI": 106, "IND": 107 }, "after": { "CHI": 108, "IND": 107 }, "label": "GAME WINNER", "sub": "BULLS: 3 STRAIGHT WINS" },
+      "lines": [
+        { "say": "Down one. Fifty-five seconds left.", "cap": "DOWN *1*. *55* SECONDS LEFT", "do": "setup" },
+        { "say": "Matas Buzelis gets to the rim,", "cap": "MATAS BUZELIS GETS TO THE RIM", "do": "shot" },
+        { "say": "finger roll. Game winner. Third straight win for Chicago.", "cap": "FINGER ROLL. *GAME WINNER.* / *3RD* STRAIGHT WIN FOR CHICAGO", "do": "result" } ] },
+    { "type": "lead", "team": "BKN",
+      "card": { "team": "BKN", "opp": "CHA", "lead": 27, "dip": 2, "final": { "BKN": 118, "CHA": 116 } },
+      "lines": [
+        { "say": "The Nets were up twenty-seven in Charlotte.", "cap": "THE NETS WERE UP *27* IN CHARLOTTE", "do": "up" },
+        { "say": "The Hornets cut it to two.", "cap": "THE HORNETS CUT IT TO *2*", "do": "collapse" },
+        { "say": "Nets hang on, one-eighteen, one-sixteen.", "cap": "NETS HANG ON *118-116*", "do": "final" } ] },
+    { "type": "stat", "team": "MIL",
+      "card": { "first": "KEL'EL", "last": "WARE", "team": "MIL", "stats": [ { "v": 30, "k": "PTS", "hi": true }, { "v": 13, "k": "REB" } ], "badge": "CAREER HIGH", "sub": "BUCKS 119, THUNDER 111" },
+      "lines": [
+        { "say": "The Bucks had two wins all season. They just beat the Thunder.", "cap": "THE BUCKS HAD *2* WINS ALL SEASON. / THEY JUST BEAT THE THUNDER", "do": "name" },
+        { "say": "Kell-el Ware: career-high thirty, plus thirteen boards.", "cap": "KEL'EL WARE: CAREER-HIGH *30*, PLUS *13* BOARDS", "do": "stats" },
+        { "say": "Oklahoma City has now lost four straight.", "cap": "OKC HAS NOW LOST *4* STRAIGHT", "do": "badge" } ] },
+    { "type": "score", "team": "HOU",
+      "card": { "title": "HOUSTON ROLLS", "final": { "HOU": 131, "PHI": 93 }, "note": "38-POINT WIN" },
+      "lines": [
+        { "say": "And Houston ran the Sixers off the floor.", "cap": "HOUSTON RAN THE SIXERS OFF THE FLOOR", "do": "score" },
+        { "say": "One thirty-one, ninety-three. A thirty-eight point win.", "cap": "*131-93*. A *38*-POINT WIN", "do": "note" } ] },
+    { "type": "cta", "accent": "#3a3a10", "nocap": true, "card": {},
+      "lines": [
+        { "say": "Tired of keeping up with the NBA?", "do": "ask" },
+        { "say": "We'll do it for you. Follow Last Night Hoops.", "do": "follow" } ] }
+  ],
+  "post": {
+    "caption": "The Bulls trailed the Pacers by 17 and won 108-107 when Matas Buzelis hit a go-ahead finger roll with 55.1 seconds left, their third straight win. The Nets led the Hornets by 27 and held on 118-116. Kel'el Ware scored a career-high 30 with 13 rebounds as the Bucks beat the Thunder 119-111 for their third win of the season, OKC's fourth straight loss. And the Rockets beat the 76ers 131-93.",
+    "hashtags": "#nba #basketball #bulls #bucks #nets"
+  },
+  "fact_check": [
+    { "claim": "Bulls 108, Pacers 107; Bulls trailed by 17", "sources": ["AP via newsbeep.com", "WIBC", "Daily Herald", "Sofascore", "NBA.com recap (score)"] },
+    { "claim": "Buzelis go-ahead finger roll with 55.1 seconds left, stood as the game winner; 22 points", "sources": ["AP via newsbeep.com", "Particle", "Daily Herald", "WIBC"] },
+    { "claim": "Score before the basket 106-107 (his basket put Chicago up 1 and was the last score)", "sources": ["Daily Herald (put the Bulls up by a point, stood as the game-winner)", "final 108-107 from NBA.com + AP"] },
+    { "claim": "Bulls third straight win", "sources": ["AP via newsbeep.com", "WIBC", "Bleacher Nation"] },
+    { "claim": "Nets 118, Hornets 116; Nets led by 27; lead cut to 2", "sources": ["ESPN (AP) recap", "JKN", "NetsDaily", "Sofascore"] },
+    { "claim": "Bucks 119, Thunder 111; Ware career-high 30 and 13 rebounds", "sources": ["AP via Fox Sports / ESPN", "Inquirer (AP)", "TalkBasket", "Yardbarker"] },
+    { "claim": "Bucks' third win of the season (had 2 before)", "sources": ["Inquirer (AP)", "TalkBasket", "World Today News", "Yardbarker (3-18)"] },
+    { "claim": "Thunder lost fourth straight", "sources": ["Inquirer (AP)", "Yahoo Sports / Fadeaway World"] },
+    { "claim": "Rockets 131, 76ers 93", "sources": ["ESPN", "ABC News (AP)", "Washington Post"] }
+  ],
+  "cut_or_softened": [
+    "Bulls' biggest deficit: one outlet said 20, AP and others said 17. Used 17.",
+    "Buzelis' final defensive play: WIBC says he blocked Nesmith, Bleacher Nation describes a Nembhard miss. Not used.",
+    "Coby White 37 points and 76ers missing LeBron/Embiid: only one independent source each. Not used.",
+    "Ware's jersey number only had one source, so used the stat card instead of the jersey card."
+  ]
+}

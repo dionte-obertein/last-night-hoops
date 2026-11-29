@@ -9,5 +9,16 @@
       "Heat held on vs Knicks, Giannis 22-23",
       "Blazers 37-11 first quarter vs Warriors"
     ]
+  },
+  {
+    "slug": "2026-11-29",
+    "games_date": "2026-11-28",
+    "status": "made manually after the 6:13 AM run failed; scheduled in Buffer",
+    "stories": [
+      "Bulls back from 17, Buzelis game-winner",
+      "Nets nearly blow 27",
+      "Ware career-high 30, Bucks beat Thunder",
+      "Rockets by 38 over 76ers"
+    ]
   }
 ]

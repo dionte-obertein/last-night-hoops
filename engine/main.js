@@ -325,7 +325,7 @@ function drawPlay(s, t) {
   if (t > P.setup + 0.2) {
     const pulse = 1 + 0.25 * Math.sin((t - P.setup) * 10) * (st < 0 ? 1 : 0);
     g.save(); g.fillStyle = T.c; g.strokeStyle = WHITE; g.lineWidth = 6; g.beginPath(); g.arc(sx, sy, 24 * pulse, 0, 7); g.fill(); g.stroke(); g.restore();
-    if (c.player) text(c.player, sx, sy - 44, 56, { color: WHITE, stroke: '#000', sw: 10, maxW: 600 });
+    if (c.player) text(c.player, sx, z[1] < 8 ? sy + 76 : sy - 44, 56, { color: WHITE, stroke: '#000', sw: 10, maxW: 600 });
   }
   if (st < 0.9 && c.clock) { // big clock
     const a = clamp((t - P.setup - 0.25) / 0.2) * clamp(1 - (st - 0.6) / 0.3);
