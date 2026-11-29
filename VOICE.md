@@ -50,15 +50,22 @@ Rules: lead with a number or a twist, never with "Hey guys" or "Last night in th
 7. Streaks starting or ending.
 If 2 stories share a theme, make that the hook ("blown leads night").
 
+## Visuals first, words last (most important rule)
+People scroll past text. They stop for something to look at. Every segment should be built around a visual: the 3D play, the player spotlight on the jersey, a number slamming in, a lead meter draining.
+- On-screen captions are OPTIONAL and SHORT: only put a `cap` on the 1 or 2 lines per segment where a key word or number lands, 2 to 4 words max ("*55* SECONDS LEFT", "*GAME WINNER*", "DOWN *17*"). Most lines get no caption at all. No full sentences on screen.
+- Card text (tags, subs, notes) max 4 words. Drop anything the narrator already says unless it is the number.
+- Use the play card (3D recreation) for every game-winner, buzzer-beater, go-ahead shot or big dunk. Use the jersey card (3D spotlight) for the night's best individual performance when its jersey number is verified.
+
 ## Writing the lines
 - `say` is what the narrator reads. Write numbers as words ("ninety-nine, ninety-six", "one-oh-eight"). Spell tricky names phonetically: Giannis = "Yahnis", Jokic = "Yokitch", Doncic = "Dawn-chitch", Wembanyama = "Wem-ban-yama", Sengun = "Shen-goon", Porzingis = "Por-zing-is".
-- `cap` is the on-screen caption, ALL CAPS, real spelling, digits ("*99-96*"). `*word*` = volt highlight. ` / ` = new row. Max 2 rows.
+- `cap` (optional) is the on-screen caption: ALL CAPS, real spelling, digits, 2 to 4 words ("*99-96*"). `*word*` = volt highlight.
 - Each line under 14 words. Each story 2 to 3 lines.
 - Use first names or last names the way fans do ("Luka", "Wemby", "Giannis", "Brunson").
 
 ## Look
 - Black, volt yellow (#D8FF2A), alert red (#FF3B30), white. Team colors only as accents. Barlow Condensed Black Italic.
-- **Never:** team logos, league logos, player photos, game clips, broadcast screenshots, arena footage. Team names and colors are fine. The video is 100% our own graphics.
+- Every card sits on a blurred 3D arena in the home team's colors. Teams get ORIGINAL badges (team colors + a letter), drawn automatically. Players are faceless figures in team colors with their number.
+- **Never:** real team logos (or anything copying them), league logos, player photos or likenesses, game clips, broadcast screenshots, arena footage. Team names and colors are fine. The video is 100% our own graphics.
 
 ## Caption (Instagram post text)
 - 3 to 5 plain sentences recapping the stories with the real numbers. No emojis spam (one is ok). Max 5 hashtags: always #nba, plus up to 4 of #nbacup (in Cup season) / #basketball / team or player tags from the night.

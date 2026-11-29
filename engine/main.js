@@ -1,6 +1,7 @@
 // Last Night Hoops video engine (2D canvas). Reads stories/<slug>/spec.json (+ timing.json from voice.py).
 // Everything is a pure function of (segment, time) so frames can be rendered in any order.
 import { TEAMS } from './teams.js';
+import { makeArena } from './court.js';
 
 const W = 1080, H = 1920;
 const VOLT = '#D8FF2A', RED = '#FF3B30', INK = '#09090B', WHITE = '#F6F6F1', GREY = '#8C8C92', PANEL = '#17171B';
@@ -97,10 +98,11 @@ function text(str, x, y, size, o = {}) {
 }
 function chip(abbr, x, y, h = 86, o = {}) {
   const T = team(abbr); const label = o.label || abbr; g.font = F(h * 0.78);
-  const w = g.measureText(label).width + h * 0.9; const x0 = o.align === 'right' ? x - w : o.align === 'center' ? x - w / 2 : x;
+  const bs = h * 1.25; const w = g.measureText(label).width + h * 0.9 + bs * 0.75; const x0 = o.align === 'right' ? x - w : o.align === 'center' ? x - w / 2 : x;
   para(x0, y, w, h); g.fillStyle = T.c; g.fill();
   para(x0 - h * 0.04, y + h - h * 0.12, w, h * 0.12); g.fillStyle = T.c2; g.fill();
-  text(label, x0 + w / 2, y + h * 0.8, h * 0.78, { color: '#fff' }); return w;
+  if (!o.noBadge) g.drawImage(badgeCanvas(abbr), x0 - bs * 0.3, y + h / 2 - bs / 2, bs, bs);
+  text(label, x0 + bs * 0.62 + (w - bs * 0.62) / 2, y + h * 0.8, h * 0.78, { color: '#fff' }); return w;
 }
 function stamp(str, x, y, size, color, t, rot = -0.07, txtColor = INK) {
   if (t <= 0) return; const k = eBack(t / 0.28), sc = lerp(2.2, 1, k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(sc, sc); g.globalAlpha = clamp(t / 0.1);
@@ -109,18 +111,53 @@ function stamp(str, x, y, size, color, t, rot = -0.07, txtColor = INK) {
 }
 function countTo(v, t, d = 0.6) { return Math.round(v * eOut(t / d)); }
 
+
+// ---------- original team badges (team colors + a letter; never a real logo) ----------
+const BADGE_CACHE = {};
+function badgeCanvas(ab, size = 256) {
+  const key = ab + size; if (BADGE_CACHE[key]) return BADGE_CACHE[key];
+  const T = team(ab); const c = document.createElement('canvas'); c.width = c.height = size; const b = c.getContext('2d'); const s = size / 256;
+  let h = 0; for (const ch of ab) h = (h * 31 + ch.charCodeAt(0)) % 997; const shape = h % 4;
+  b.translate(size / 2, size / 2); b.scale(s, s);
+  const path = (r) => { b.beginPath(); if (shape === 0) b.arc(0, 0, r, 0, 7); else if (shape === 1) { b.moveTo(-r * 0.85, -r * 0.9); b.lineTo(r * 0.85, -r * 0.9); b.lineTo(r * 0.85, r * 0.15); b.quadraticCurveTo(r * 0.8, r * 0.75, 0, r); b.quadraticCurveTo(-r * 0.8, r * 0.75, -r * 0.85, r * 0.15); b.closePath(); }
+    else if (shape === 2) { for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2 + Math.PI / 6; b.lineTo(Math.cos(a) * r, Math.sin(a) * r); } b.closePath(); } else { b.moveTo(0, -r); b.lineTo(r, 0); b.lineTo(0, r); b.lineTo(-r, 0); b.closePath(); } };
+  path(122); b.fillStyle = T.c2 === '#1A1A1A' ? '#f2f2f2' : T.c2; b.fill();
+  path(104); b.fillStyle = T.c; b.fill();
+  b.save(); path(104); b.clip(); b.fillStyle = 'rgba(255,255,255,0.10)'; b.fillRect(-130, -130, 260, 95); b.fillStyle = 'rgba(0,0,0,0.18)'; b.beginPath(); b.moveTo(-130, 60); b.lineTo(130, 10); b.lineTo(130, 130); b.lineTo(-130, 130); b.fill(); b.restore();
+  const nm = T.name; const letter = /^\d/.test(nm) ? nm.slice(0, 2) : nm[0];
+  b.font = `italic 900 ${letter.length > 1 ? 120 : 160}px "Barlow Condensed"`; b.textAlign = 'center'; b.textBaseline = 'middle';
+  b.lineWidth = 14; b.strokeStyle = T.c2 === '#1A1A1A' ? '#111' : T.c2; b.strokeText(letter, 4, 10); b.fillStyle = '#fff'; b.fillText(letter, 4, 10);
+  BADGE_CACHE[key] = c; return c;
+}
+
+
+// ---------- 3D arena ----------
+const ARENA = makeArena(W, H, TEAMS, badgeCanvas);
+const BACKDROPS = {};
+function backdrop(ab) {
+  if (!ab) return null; if (BACKDROPS[ab]) return BACKDROPS[ab];
+  const raw = ARENA.renderBackdrop(ab); const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+  x.filter = 'blur(10px) brightness(0.55) saturate(1.1)'; x.drawImage(raw, -40, -40, W + 80, H + 80); x.filter = 'none';
+  BACKDROPS[ab] = c; return c;
+}
+const segTeam = s => s.team || s.home || s.card?.team || s.card?.a?.t || null;
+const FIRST_TEAM = SEGS.map(segTeam).find(Boolean) || 'LAL';
+SEGS.forEach(s => backdrop(segTeam(s) || FIRST_TEAM));
+let FNO = 0;
+
 // ---------- background ----------
 function background(s, t, T) {
   g.fillStyle = INK; g.fillRect(0, 0, W, H);
+  const bd = backdrop(segTeam(s) || FIRST_TEAM); if (bd) { g.save(); const z = 1.04 + 0.02 * Math.sin(T * 0.3); g.translate(W / 2, H / 2); g.scale(z, z); g.drawImage(bd, -W / 2, -H / 2); g.restore(); g.fillStyle = 'rgba(9,9,11,0.35)'; g.fillRect(0, 0, W, H); }
   const acc = s.accent || (s.team ? team(s.team).c : s.home ? team(s.home).c : '#2b2b33');
   const gr = g.createRadialGradient(W * 0.5, H * 0.32, 50, W * 0.5, H * 0.32, 1100); gr.addColorStop(0, acc + 'AA'); gr.addColorStop(0.55, acc + '22'); gr.addColorStop(1, '#00000000');
   g.fillStyle = gr; g.fillRect(0, 0, W, H);
   // diagonal speed stripes
-  g.save(); g.globalAlpha = 0.07; g.fillStyle = '#fff'; const off = (T * 160) % 120;
+  g.save(); g.globalAlpha = 0.035; g.fillStyle = '#fff'; const off = (T * 160) % 120;
   for (let x = -H; x < W + H; x += 120) { g.beginPath(); g.moveTo(x + off, 0); g.lineTo(x + off + 38, 0); g.lineTo(x + off + 38 - H * 0.5, H); g.lineTo(x + off - H * 0.5, H); g.fill(); }
   g.restore();
   // court lines motif (generic half court)
-  g.save(); g.globalAlpha = 0.09; g.strokeStyle = '#fff'; g.lineWidth = 6; g.translate(W / 2, H * 0.92);
+  g.save(); g.globalAlpha = 0.0; g.strokeStyle = '#fff'; g.lineWidth = 6; g.translate(W / 2, H * 0.92);
   g.beginPath(); g.arc(0, 0, 820, Math.PI, 2 * Math.PI); g.stroke(); g.strokeRect(-260, -640, 520, 640); g.beginPath(); g.arc(0, -640, 190, Math.PI, 2 * Math.PI); g.stroke(); g.restore();
   g.save(); g.globalAlpha = 0.06; g.drawImage(halftone, 0, H - 700); g.restore();
   const v = g.createRadialGradient(W / 2, H / 2, 500, W / 2, H / 2, 1250); v.addColorStop(0, '#0000'); v.addColorStop(1, '#000c'); g.fillStyle = v; g.fillRect(0, 0, W, H);
@@ -137,8 +174,8 @@ function topBar(s, t) {
 function richWords(str) { const out = []; str.split(/\s+/).filter(Boolean).forEach(w => { const hi = /\*/.test(w); out.push({ w: w.replace(/\*/g, ''), hi }); }); return out; }
 function captions(s, t) {
   if (s.nocap) return;
-  const L = s.lines.find(l => l.say && t >= l.t - 0.05 && t < l.t + l.dur + 0.2); if (!L) return;
-  const src = L.cap || L.say.toUpperCase(); const words = richWords(src.toUpperCase());
+  const L = s.lines.find(l => l.cap && t >= l.t - 0.05 && t < l.t + l.dur + 0.2); if (!L) return;
+  if (!L.cap) return; const src = L.cap; const words = richWords(src.toUpperCase());
   const wts = words.map(w => w.w === '/' ? 0 : w.w.length + 2), tot = wts.reduce((a, b) => a + b, 0); let c = 0; words.forEach((w, k) => { w.at = L.t + (c / tot) * L.dur * 0.92; c += wts[k]; });
   let size = 78, space, rows; const maxW = 920;
   for (; size >= 54; size -= 6) {
@@ -298,56 +335,22 @@ const ZONES = { 'left-corner': [-22, 3], 'right-corner': [22, 3], 'left-wing': [
   'paint': [0, 3], 'left-block': [-6, 2], 'right-block': [6, 2], 'left-elbow': [-8, 14], 'right-elbow': [8, 14], 'ft-line': [0, 14], 'left-baseline': [-13, 3], 'right-baseline': [13, 3],
   'left-midrange': [-13, 11], 'right-midrange': [13, 11] };
 function drawPlay(s, t) {
-  const P = s.P, c = s.card, T = team(c.team), O = team(c.opp);
-  const sc = 15, cx = W / 2, by = 300, hx = cx, hy = by + 5.25 * sc; // feet -> px, hoop
-  const fx = f => cx + f * sc, fy = f => hy + f * sc;
-  const a0 = clamp((t - P.setup) / 0.3);
-  g.save(); g.globalAlpha = a0;
-  // floor
-  para(cx - 25 * sc, by, 50 * sc, 47 * sc, 0); g.fillStyle = '#ffffff08'; g.fill();
-  g.strokeStyle = '#ffffff55'; g.lineWidth = 6;
-  g.strokeRect(cx - 25 * sc, by, 50 * sc, 47 * sc);
-  g.strokeRect(cx - 8 * sc, by, 16 * sc, 19 * sc);
-  g.beginPath(); g.arc(hx, by + 19 * sc, 6 * sc, 0, Math.PI); g.stroke();
-  const ca = Math.asin(14 / 23.75 * 0); g.beginPath(); g.moveTo(fx(-22), by); g.lineTo(fx(-22), by + 14 * sc);
-  const ang = Math.acos(22 / 23.75); g.arc(hx, hy, 23.75 * sc, Math.PI - ang, ang, true); g.lineTo(fx(22), by); g.stroke();
-  g.beginPath(); g.arc(hx, by + 47 * sc, 6 * sc, Math.PI, 2 * Math.PI); g.stroke();
-  // rim
-  g.strokeStyle = '#FF7A1A'; g.lineWidth = 7; g.beginPath(); g.arc(hx, hy, 0.75 * sc + 4, 0, 7); g.stroke();
-  g.fillStyle = WHITE; g.fillRect(hx - 3 * sc, by + 4 * sc - 4, 6 * sc, 8);
-  g.restore();
-  // header: matchup + period/clock
-  if (a0 > 0) { g.save(); g.globalAlpha = a0; chip(c.team, 70, 250 - 10, 70, { label: T.name.length > 9 ? c.team : T.name });
-    text(`${c.period || '4TH'}  ${c.clock_label || ''}`.trim(), W - 70, 300, 64, { align: 'right', color: WHITE }); g.restore(); }
-  // spot + clock + score bug
-  const z = c.spot ? (Array.isArray(c.spot) ? c.spot : ZONES[c.spot] || ZONES.top) : ZONES.top; const sx = fx(z[0]), sy = fy(z[1]);
+  const P = s.P, c = s.card, T = team(c.team);
+  const img = ARENA.renderPlay(c, P, t, FNO); g.drawImage(img, 0, 0);
+  const gr = g.createLinearGradient(0, 0, 0, 520); gr.addColorStop(0, 'rgba(0,0,0,0.75)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, 420);
+  const gb = g.createLinearGradient(0, H - 700, 0, H); gb.addColorStop(0, 'rgba(0,0,0,0)'); gb.addColorStop(1, 'rgba(0,0,0,0.75)'); g.fillStyle = gb; g.fillRect(0, H - 700, W, 700);
   const st = t - P.shot, rs = t - P.result;
-  if (t > P.setup + 0.2) {
-    const pulse = 1 + 0.25 * Math.sin((t - P.setup) * 10) * (st < 0 ? 1 : 0);
-    g.save(); g.fillStyle = T.c; g.strokeStyle = WHITE; g.lineWidth = 6; g.beginPath(); g.arc(sx, sy, 24 * pulse, 0, 7); g.fill(); g.stroke(); g.restore();
-    if (c.player) text(c.player, sx, z[1] < 8 ? sy + 76 : sy - 44, 56, { color: WHITE, stroke: '#000', sw: 10, maxW: 600 });
-  }
-  if (st < 0.9 && c.clock) { // big clock
-    const a = clamp((t - P.setup - 0.25) / 0.2) * clamp(1 - (st - 0.6) / 0.3);
-    g.save(); g.globalAlpha = a; text(c.clock, W / 2, 900, 200, { color: RED, block: '#000' }); text('SECONDS LEFT', W / 2, 965, 52, { color: WHITE }); g.restore();
-  }
-  if (st > 0) { // ball flight
-    const k = clamp(st / 0.75), x = lerp(sx, hx, k), y = lerp(sy, hy, k) - Math.sin(Math.PI * k) * 230, r = 22 + 16 * Math.sin(Math.PI * k);
-    if (k < 1) { for (let i = 1; i <= 6; i++) { const kk = clamp(k - i * 0.035); g.save(); g.globalAlpha = 0.12 * (7 - i) / 6; g.fillStyle = '#FF8A2A'; g.beginPath(); g.arc(lerp(sx, hx, kk), lerp(sy, hy, kk) - Math.sin(Math.PI * kk) * 230, r, 0, 7); g.fill(); g.restore(); }
-      g.save(); g.fillStyle = '#FF8A2A'; g.strokeStyle = '#000'; g.lineWidth = 4; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(x - r, y); g.lineTo(x + r, y); g.moveTo(x, y - r); g.lineTo(x, y + r); g.stroke(); g.restore(); }
-    const b = st - 0.75; if (b > 0 && b < 0.8) { g.save(); g.strokeStyle = VOLT; g.globalAlpha = 1 - b / 0.8; for (let i = 0; i < 3; i++) { g.lineWidth = 10 - i * 3; g.beginPath(); g.arc(hx, hy, 20 + (b * 420) * (1 - i * 0.25), 0, 7); g.stroke(); } g.restore(); }
-  }
-  // score bug: before -> after
+  if (c.clock && st < 0.6) { const a = clamp((t - P.setup - 0.2) / 0.2) * clamp(1 - st / 0.6); g.save(); g.globalAlpha = a; text(c.clock, W / 2, 680, 200, { color: RED, block: '#000' }); text(c.clock_label || 'SECONDS LEFT', W / 2, 745, 52, { color: WHITE }); g.restore(); }
   const sb = clamp((t - P.setup - 0.3) / 0.3); if (sb > 0) {
-    const flip = rs > 0, sc2 = flip ? c.after : c.before; const yy = 1080;
-    g.save(); g.globalAlpha = sb; para(130, yy, 820, 150, 0.08); g.fillStyle = PANEL + 'F2'; g.fill();
-    [c.team, c.opp].forEach((ab, k) => { const x0 = 180 + k * 410; chip(ab, x0, yy + 32, 86, { label: ab });
+    const flip = rs > 0, sc2 = flip ? c.after : c.before; const yy = 250;
+    g.save(); g.globalAlpha = sb; para(130, yy, 820, 150, 0.08); g.fillStyle = PANEL + 'E6'; g.fill();
+    [c.team, c.opp].forEach((ab, k) => { const x0 = 175 + k * 410; chip(ab, x0, yy + 32, 86, { label: ab });
       const v = sc2?.[ab]; const changed = flip && c.before?.[ab] !== c.after?.[ab]; const pop = changed ? 1 + 0.35 * Math.exp(-rs * 6) : 1;
-      g.save(); g.translate(x0 + 300, yy + 112); g.scale(pop, pop); text(String(v ?? ''), 0, 0, 110, { align: 'right', color: changed ? VOLT : WHITE }); g.restore(); });
-    g.restore();
+      g.save(); g.translate(x0 + 320, yy + 112); g.scale(pop, pop); text(String(v ?? ''), 0, 0, 110, { align: 'right', color: changed ? VOLT : WHITE }); g.restore(); });
+    text(c.period || '4TH', W / 2, yy + 190, 46, { color: WHITE }); g.restore();
   }
-  if (c.label) stamp(c.label, W / 2, 680, 120, VOLT, rs, -0.06, INK);
-  if (c.sub && rs > 0.3) { g.save(); g.globalAlpha = clamp((rs - 0.3) / 0.25); text(c.sub, W / 2, 1300, 58, { color: WHITE, maxW: 920, font: s => F(s, 800) }); g.restore(); }
+  if (c.label) stamp(c.label, W / 2, 1180, 120, VOLT, rs, -0.06, INK);
+  if (c.player && rs > 0.25) { g.save(); g.globalAlpha = clamp((rs - 0.25) / 0.25); text(c.player, W / 2, 1330, 84, { color: WHITE, block: T.c, maxW: 940 }); g.restore(); }
 }
 
 // ---------- player spotlight on a jersey (no likeness, no logos) ----------
@@ -365,20 +368,12 @@ function tiles(items, st, yTop, T) {
     text(num, x0 + tw / 2, yy + 180, items.length > 3 ? 150 : 200, { color: it.hi ? VOLT : WHITE, maxW: tw - 30 }); text(it.k, x0 + tw / 2, yy + 240, 54, { color: GREY, maxW: tw - 20 }); g.restore(); });
 }
 function drawJersey(s, t) {
-  const P = s.P, c = s.card, T = team(c.team); const j = t - P.jersey;
-  if (j > 0) {
-    const k = eBack(j / 0.45); g.save(); g.translate(W / 2, lerp(1200, 590, k)); g.rotate(lerp(0.25, 0, k)); g.translate(-W / 2, -590);
-    const x = 270, y = 300, w = 540, h = 600; jerseyPath(x, y, w, h);
-    const gr = g.createLinearGradient(x, y, x + w, y + h); gr.addColorStop(0, T.c); gr.addColorStop(1, T.c + 'CC'); g.fillStyle = gr; g.fill();
-    g.lineWidth = 14; g.strokeStyle = T.c2; g.stroke();
-    g.save(); jerseyPath(x, y, w, h); g.clip(); g.globalAlpha = 0.08; g.fillStyle = '#000'; for (let yy = y; yy < y + h; yy += 10) g.fillRect(x, yy, w, 4); g.restore();
-    text(c.last, W / 2, y + 210, 92, { color: '#fff', maxW: 380, block: '#0006' });
-    text(String(c.number ?? ''), W / 2, y + 520, 330, { color: '#fff', block: T.c2 === '#FFFFFF' ? '#000' : T.c2 });
-    g.restore();
-    if (c.first) { g.save(); g.globalAlpha = clamp((j - 0.3) / 0.2); text(`${c.first} ${c.last}`, W / 2, 970, 76, { color: VOLT, maxW: 940 }); g.restore(); }
-  }
-  tiles(c.stats || [], t - P.stats, 1010, T);
-  if (c.badge) stamp(c.badge, W / 2, 330, 84, RED, t - P.badge, -0.05, '#fff');
+  const P = s.P, c = s.card, T = team(c.team);
+  g.drawImage(ARENA.renderSpotlight(c, P, t), 0, 0);
+  const gb = g.createLinearGradient(0, H - 900, 0, H); gb.addColorStop(0, 'rgba(0,0,0,0)'); gb.addColorStop(1, 'rgba(0,0,0,0.85)'); g.fillStyle = gb; g.fillRect(0, H - 900, W, 900);
+  const j = t - P.jersey; if (j > 0.3) { g.save(); g.globalAlpha = clamp((j - 0.3) / 0.25); chip(c.team, W / 2, 250, 74, { align: 'center', label: T.name.length > 9 ? c.team : T.name }); text(`${c.first || ''} ${c.last}`.trim(), W / 2, 1000, 96, { color: VOLT, maxW: 960, block: '#000' }); g.restore(); }
+  tiles(c.stats || [], t - P.stats, 1040, T);
+  if (c.badge) stamp(c.badge, W / 2, 400, 84, RED, t - P.badge, -0.05, '#fff');
 }
 
 // ---------- trade / signing ----------
@@ -422,7 +417,7 @@ function wipe(t) { // volt slab sweeping off screen at the start of each segment
   g.fillStyle = '#000'; g.beginPath(); g.moveTo(x, 0); g.lineTo(x + 60, 0); g.lineTo(x - 640, H); g.lineTo(x - 700, H); g.fill(); g.restore();
 }
 function frame(si, t, fno) {
-  const s = SEGS[si], T = s.start + t;
+  const s = SEGS[si], T = s.start + t; FNO = fno;
   g.setTransform(1, 0, 0, 1, 0, 0); background(s, t, T);
   const sh = shakeOf(s, t); const bx = (HR(fno, 1) - 0.5) * sh, by = (HR(fno, 2) - 0.5) * sh; const br = 1 + 0.008 * Math.sin(T * 2.1);
   g.save(); g.translate(W / 2 + bx, H / 2 + by); g.scale(br, br); g.translate(-W / 2, -H / 2);

@@ -34,6 +34,7 @@ cd <repo>/last-night-hoops && bash pipeline/setup.sh
 Copy the shape of `stories/2026-11-28/spec.json`. `examples/cards.json` (score, number) and `examples/more-cards.json` (play, jersey, trade, leaders) show the other cards with FAKE data: never copy their numbers.
 - Top level: `slug`, `games_date`, `date_label` ("FRI NOV 27" = the GAMES date), `segments`, `post`, `fact_check`, `cut_or_softened`.
 - Segment order: `hook`, then 3 or 4 stories (each 1 or 2 segments; a 2nd segment about the same game gets `"same_story": true`), then `cta` (copy it exactly from the example).
+- Captions: put `cap` only on the 1 or 2 key lines per segment, 2 to 4 words each. Most lines have NO cap. See VOICE.md "Visuals first".
 - Each segment: `type`, optional `team`/`home`/`accent` (background glow), `card` (data for the graphic), `lines` (`say`, `cap`, optional `do` = which part of the graphic each line triggers).
 
 Card types:
@@ -46,8 +47,8 @@ Card types:
 | score (simple result, upsets) | `title`, `final`, `label`, `note` | score, note |
 | number (one wild number) | `top`, `value`, `label`, `sub`, `team`, `color` ("red") | number, sub |
 | cta | (empty) | ask, follow |
-| play (game-winner, buzzer-beater, big shot) | `team` (shooting team), `opp`, `period` ("4TH", "OT"), `clock` ("0.4"), `clock_label`, `spot` (left-corner, right-corner, left-wing, right-wing, top, deep, halfcourt, paint, left-block, right-block, left-elbow, right-elbow, ft-line, left-baseline, right-baseline, left-midrange, right-midrange), `player`, `before` {ABBR: pts, ABBR: pts}, `after`, `label` ("GAME WINNER"), `sub` | setup, shot, result |
-| jersey (player spotlight, no photo) | `first`, `last`, `number` (verified), `team`, `stats` [{v,k,hi}] (2 to 4), `badge` | jersey, stats, badge |
+| play (3D recreation: game-winner, buzzer-beater, big shot) | `team` (shooting team), `opp`, `home` (home team, sets the court colors), `shot` (three, jumper, layup, floater, dunk), `number` (shooter's jersey number, ONLY if verified by 2 sources, else omit), `period` ("4TH", "OT"), `clock` ("0.4"), `clock_label`, `spot` (left-corner, right-corner, left-wing, right-wing, top, deep, halfcourt, paint, left-block, right-block, left-elbow, right-elbow, ft-line, left-baseline, right-baseline, left-midrange, right-midrange), `player`, `before` {ABBR: pts, ABBR: pts}, `after`, `label` ("GAME WINNER"), `sub` | setup, shot, result |
+| jersey (3D player spotlight at center court, no photo) | `first`, `last`, `number` (verified by 2 sources), `team`, `stats` [{v,k,hi}] (2 to 4), `badge` | jersey, stats, badge |
 | trade (trade / signing / news) | `title` ("TRADE", "SIGNED", "WAIVED"), `a` {t, gets[], verb}, `b` {t, gets[]}, `note` | a, b, note |
 | leaders (stat race, standings) | `title`, `unit`, `rows` [{name, team, v, label}] (up to 5), `hi` (row index to highlight), `note` | rows, note |
 `examples/more-cards.json` shows play / jersey / trade / leaders with fake data.
@@ -60,7 +61,7 @@ Team codes: ATL BOS BKN CHA CHI CLE DAL DEN DET GSW HOU IND LAC LAL MEM MIA MIL 
 python3 -I pipeline/voice.py <slug>
 python3 pipeline/render.py <slug> test 0:1.5 0:3.0 1:2.0 1:5.0 1:7.0 ...   (2 to 3 frames per segment, include each segment's last second)
 ```
-Look at every JPG in `stories/<slug>/build/test/`. Check: no text overlapping other text, nothing cut off, the right team colors, numbers match the spec, captions max 2 rows. Fix the spec and re-run. Then:
+For play and jersey cards include frames from the setup, the shot and the result. Look at every JPG in `stories/<slug>/build/test/`: players not hidden behind graphics, nobody huge in the foreground, ball visible at the rim. Check: no text overlapping other text, nothing cut off, the right team colors, numbers match the spec, captions max 2 rows. Fix the spec and re-run. Then:
 ```
 python3 pipeline/make_video.py <slug>     # about 2 to 3 minutes
 ```
