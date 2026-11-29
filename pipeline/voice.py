@@ -1,8 +1,9 @@
 """Generate the narrator track for an episode and write timing.json (segment lengths follow the voice).
 Usage: python3 -I pipeline/voice.py <slug>
-Needs models/kokoro-v1.0.onnx and models/voices-v1.0.bin (pipeline/setup.sh downloads them)."""
+Narrator: ElevenLabs (config voice_engine "elevenlabs", voice eleven_voice_id) made through GitHub Actions,
+see pipeline/eleven.py. If that fails, falls back to Kokoro (models/*, pipeline/setup.sh downloads them) so the post still goes out."""
 import sys, os, json, numpy as np, soundfile as sf
-from kokoro_onnx import Kokoro
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(ROOT, 'config.json')))
@@ -15,7 +16,20 @@ GAP, TAIL, DEF_LEAD = 0.1, 0.3, 0.28
 slug = sys.argv[1]
 S = os.path.join(ROOT, 'stories', slug)
 spec = json.load(open(f'{S}/spec.json'))
-k = Kokoro(f'{ROOT}/models/kokoro-v1.0.onnx', f'{ROOT}/models/voices-v1.0.bin')
+ENGINE, CLIPS, k = cfg.get('voice_engine', 'kokoro'), None, None
+if ENGINE == 'elevenlabs':
+    from eleven import get_clips
+    texts = [ln['say'] for seg in spec['segments'] for ln in seg.get('lines', []) if ln.get('say')]
+    CLIPS = get_clips(slug, texts, cfg)
+    if CLIPS is None:
+        print('WARNING: ElevenLabs narration failed, using the Kokoro backup voice for this video'); ENGINE = 'kokoro'
+if ENGINE != 'elevenlabs':
+    from kokoro_onnx import Kokoro
+    k = Kokoro(f'{ROOT}/models/kokoro-v1.0.onnx', f'{ROOT}/models/voices-v1.0.bin')
+
+def speak(say):
+    if CLIPS is not None: return CLIPS[say]
+    return k.create(say, voice=VOICE, speed=SPEED, lang='en-us')[0]
 
 def trim(a, thr=0.008):
     i = np.where(np.abs(a) > thr)[0]
@@ -27,13 +41,13 @@ for seg in spec['segments']:
     for ln in seg.get('lines', []):
         say = ln.get('say')
         if not say: lines.append({'t': round(t, 3), 'dur': 0.8}); t += 0.8 + GAP; continue
-        a, _ = k.create(say, voice=VOICE, speed=SPEED, lang='en-us'); a = trim(a)
+        a = trim(speak(say))
         d = len(a) / SR; lines.append({'t': round(t, 3), 'dur': round(d, 3)})
         clips.append((start + t, a)); t += d + GAP
     dur = round(max(MIN.get(seg['type'], 3.2), t - GAP + TAIL + TAILX.get(seg['type'], 0)), 3)
     segs.append({'type': seg['type'], 'dur': dur, 'lines': lines}); start += dur
 
-json.dump({'segs': segs, 'total': round(start, 3), 'voice': VOICE, 'speed': SPEED}, open(f'{S}/timing.json', 'w'), indent=1)
+json.dump({'segs': segs, 'total': round(start, 3), 'engine': ENGINE, 'voice': cfg.get('eleven_voice_name') if ENGINE == 'elevenlabs' else VOICE, 'speed': SPEED}, open(f'{S}/timing.json', 'w'), indent=1)
 os.makedirs(f'{S}/build', exist_ok=True)
 track = np.zeros(int((start + 0.5) * SR))
 for t0, a in clips:

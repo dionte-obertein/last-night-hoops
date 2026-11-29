@@ -58,7 +58,7 @@ Team codes: ATL BOS BKN CHA CHI CLE DAL DEN DET GSW HOU IND LAC LAL MEM MIA MIL 
 
 ## 5. Preview, then build
 ```
-python3 -I pipeline/voice.py <slug>
+python3 -I pipeline/voice.py <slug>      # ElevenLabs "Winward": pushes a request, GitHub makes the clips, takes 1 to 3 min
 python3 pipeline/render.py <slug> test 0:1.5 0:3.0 1:2.0 1:5.0 1:7.0 ...   (2 to 3 frames per segment, include each segment's last second)
 ```
 For play and jersey cards include frames from the setup, the shot and the result. Look at every JPG in `stories/<slug>/build/test/`: players not hidden behind graphics, nobody huge in the foreground, ball visible at the rim. Check: no text overlapping other text, nothing cut off, the right team colors, numbers match the spec, captions max 2 rows. Fix the spec and re-run. Then:
@@ -67,9 +67,11 @@ python3 pipeline/make_video.py <slug>     # about 2 to 3 minutes
 ```
 Output: `videos/<slug>.mp4` + `.jpg`. Check duration 35 to 70 s and pull 6 frames from the mp4 to confirm.
 
+Narration: `voice.py` uses ElevenLabs (voice "Winward", set in `config.json`) through the GitHub Actions workflow `ElevenLabs voiceover`, because this machine can't reach ElevenLabs directly. Clips are cached, so the second voice.py run (inside make_video.py) is instant unless you changed a line. If it prints `WARNING: ElevenLabs narration failed`, the video uses the Kokoro backup voice: still post it, and put the warning text in your report. Write numbers the way they should be spoken ("forty-one points", "one-twelve to one-oh-nine") only if ElevenLabs misreads them in the preview; it normally reads digits fine.
+
 ## 6. Publish the file
 - Add the episode to `history.json` (`slug`, `games_date`, `stories`: short list).
-- Delete files in `videos/` older than 14 days.
+- Delete files in `videos/` older than 14 days, and `stories/<slug>/eleven/` folders older than 14 days.
 - `git pull --rebase` first (another account's task shares this repo), then `git add` the new video, cover, spec, timing and history, commit, push.
 - Video link: `https://raw.githubusercontent.com/<owner>/<repo>/main/<path-to>/videos/<slug>.mp4`. Confirm HTTP 200 before posting.
 

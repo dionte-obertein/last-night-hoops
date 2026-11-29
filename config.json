@@ -1,7 +1,12 @@
 {
   "brand": "LAST NIGHT HOOPS",
   "handle": "@lastnight.hoops",
+  "voice_engine": "elevenlabs",
+  "eleven_voice_name": "Winward",
+  "eleven_voice_id": "WTSLwvHBMU91BVDo2QhJ",
+  "eleven_model": "eleven_v3",
   "voice": "am_puck",
+  "voice_note": "voice / voice_speed = Kokoro backup, only used if ElevenLabs fails",
   "voice_speed": 1.2,
   "review_mode": false,
   "post_time_ct": "09:00",
