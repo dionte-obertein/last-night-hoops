@@ -4,6 +4,7 @@ Narrator: ElevenLabs (config voice_engine "elevenlabs", voice eleven_voice_id) m
 see pipeline/eleven.py. If that fails, falls back to Kokoro (models/*, pipeline/setup.sh downloads them) so the post still goes out."""
 import sys, os, json, numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pronounce import say as pron   # real names -> spoken respellings (pipeline/pronunciations.json)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(ROOT, 'config.json')))
@@ -19,7 +20,7 @@ spec = json.load(open(f'{S}/spec.json'))
 ENGINE, CLIPS, k = cfg.get('voice_engine', 'kokoro'), None, None
 if ENGINE == 'elevenlabs':
     from eleven import get_clips
-    texts = [ln['say'] for seg in spec['segments'] for ln in seg.get('lines', []) if ln.get('say')]
+    texts = [pron(ln['say']) for seg in spec['segments'] for ln in seg.get('lines', []) if ln.get('say')]
     CLIPS = get_clips(slug, texts, cfg)
     if CLIPS is None:
         print('WARNING: ElevenLabs narration failed, using the Kokoro backup voice for this video'); ENGINE = 'kokoro'
@@ -28,6 +29,7 @@ if ENGINE != 'elevenlabs':
     k = Kokoro(f'{ROOT}/models/kokoro-v1.0.onnx', f'{ROOT}/models/voices-v1.0.bin')
 
 def speak(say):
+    say = pron(say)
     if CLIPS is not None: return CLIPS[say]
     return k.create(say, voice=VOICE, speed=SPEED, lang='en-us')[0]
 
