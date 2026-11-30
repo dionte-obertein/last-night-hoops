@@ -1,0 +1,379 @@
+{
+ "slug": "2026-11-30",
+ "games_date": "2026-11-29",
+ "date_label": "SUN NOV 29",
+ "theme": "Wemby 40 + Santos at the buzzer",
+ "hook_type": "monster number + contradiction",
+ "primary_keyword": "NBA recap last night",
+ "segments": [
+  {
+   "type": "hook",
+   "accent": "#10203a",
+   "card": {
+    "big": "40",
+    "kicker": "WEMBY + 7 BLOCKS",
+    "punch": "NOT THE BEST ENDING"
+   },
+   "lines": [
+    {
+     "say": "NBA recap, last night. Wem-ban-yama dropped forty with seven blocks.",
+     "cap": "WEMBANYAMA: *40* & *7* BLOCKS"
+    },
+    {
+     "say": "And it wasn't even the best ending.",
+     "cap": "NOT EVEN THE *BEST ENDING*",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "GSW",
+   "home": "GSW",
+   "card": {
+    "team": "GSW",
+    "opp": "LAC",
+    "home": "GSW",
+    "shot": "layup",
+    "period": "4TH",
+    "clock": "2.5",
+    "clock_label": "SECONDS LEFT",
+    "spot": "paint",
+    "player": "GUI SANTOS",
+    "before": {
+     "GSW": 103,
+     "LAC": 103
+    },
+    "after": {
+     "GSW": 105,
+     "LAC": 103
+    },
+    "label": "AT THE BUZZER",
+    "sub": "WARRIORS WERE DOWN 16"
+   },
+   "lines": [
+    {
+     "say": "Warriors were down sixteen to the Clippers.",
+     "cap": "DOWN *16* TO THE CLIPPERS",
+     "do": "setup"
+    },
+    {
+     "say": "Tied at one-oh-three, two point five seconds left.",
+     "cap": "TIED. *2.5* SECONDS LEFT"
+    },
+    {
+     "say": "Lendeborg finds Gui Santos cutting to the rim,",
+     "do": "shot"
+    },
+    {
+     "say": "layup at the horn. Warriors win, one-oh-five, one-oh-three.",
+     "cap": "*AT THE HORN*. *105-103*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAC",
+   "same_story": true,
+   "card": {
+    "top": "CLIPPERS HAVE LOST",
+    "value": "7",
+    "label": "STRAIGHT",
+    "sub": "WARRIORS: 9 STRAIGHT AT HOME",
+    "team": "LAC",
+    "color": "red"
+   },
+   "lines": [
+    {
+     "say": "That's seven straight losses for the Clippers.",
+     "cap": "*7* STRAIGHT LOSSES",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "stats": [
+     {
+      "v": 40,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 10,
+      "k": "REB"
+     },
+     {
+      "v": 7,
+      "k": "BLK",
+      "hi": true
+     }
+    ],
+    "badge": "SPURS 126, CELTICS 105",
+    "sub": "BOSTON: 6 LOSSES IN 7"
+   },
+   "lines": [
+    {
+     "say": "Now Wemby. Forty points, ten boards, seven blocks.",
+     "cap": "*40* / *10* / *7* BLOCKS",
+     "do": "stats"
+    },
+    {
+     "say": "Spurs smash Boston, one twenty-six, one-oh-five.",
+     "cap": "*126-105*",
+     "do": "badge"
+    },
+    {
+     "say": "The Celtics have lost six of their last seven.",
+     "cap": "BOSTON: *6* LOSSES IN *7*"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "SAS",
+   "same_story": true,
+   "card": {
+    "top": "CAREER 40-10-5 GAMES",
+    "value": "4",
+    "label": "IN HIS CAREER",
+    "sub": "ALL THIS SEASON",
+    "team": "SAS"
+   },
+   "lines": [
+    {
+     "say": "He's had four career games of forty, ten and five blocks.",
+     "do": "number"
+    },
+    {
+     "say": "All four came this season.",
+     "cap": "ALL *4* THIS SEASON",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "TOR",
+   "card": {
+    "first": "SCOTTIE",
+    "last": "BARNES",
+    "team": "TOR",
+    "stats": [
+     {
+      "v": 41,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 10,
+      "k": "REB"
+     }
+    ],
+    "badge": "TIED CAREER HIGH",
+    "sub": "RAPTORS 118, NUGGETS 105"
+   },
+   "lines": [
+    {
+     "say": "Scottie Barnes went for forty-one and ten.",
+     "cap": "*41* AND *10*",
+     "do": "stats"
+    },
+    {
+     "say": "That ties his career high.",
+     "cap": "TIES HIS *CAREER HIGH*",
+     "do": "badge"
+    },
+    {
+     "say": "And Toronto snaps a seven-game skid against Denver.",
+     "cap": "SNAPS A *7*-GAME SKID VS DENVER"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "ATL",
+   "card": {
+    "title": "NEVER TRAILED",
+    "final": {
+     "ATL": 132,
+     "NYK": 108
+    },
+    "label": "AT MSG",
+    "note": "6 STRAIGHT WINS"
+   },
+   "lines": [
+    {
+     "say": "The Hawks went into the Garden and never trailed.",
+     "cap": "NEVER TRAILED. *AT MSG*",
+     "do": "score"
+    },
+    {
+     "say": "Up as many as thirty. One thirty-two, one-oh-eight.",
+     "cap": "*132-108*"
+    },
+    {
+     "say": "Six straight wins, the longest active streak in the league.",
+     "cap": "*6* STRAIGHT. LONGEST IN THE NBA",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "team": "LAL",
+    "stats": [
+     {
+      "v": 38,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 10,
+      "k": "IN LAST 4 MIN"
+     }
+    ],
+    "badge": "LAKERS 103, GRIZZLIES 95",
+    "sub": "12 WINS IN 14 GAMES"
+   },
+   "lines": [
+    {
+     "say": "And Luka scored thirty-eight in Memphis,",
+     "cap": "LUKA: *38*",
+     "do": "stats"
+    },
+    {
+     "say": "ten of them in the final four minutes.",
+     "cap": "*10* IN THE FINAL *4* MINUTES"
+    },
+    {
+     "say": "Lakers win, one-oh-three, ninety-five.",
+     "cap": "*103-95*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {},
+   "lines": [
+    {
+     "say": "Tired of keeping up with the NBA?",
+     "do": "ask"
+    },
+    {
+     "say": "We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: Victor Wembanyama had 40 points, 10 rebounds and 7 blocks as the Spurs beat the Celtics 126-105, and all four of his career 40-10-5 games have come this season. The Warriors came back from 16 down and beat the Clippers 105-103 on a Gui Santos layup at the buzzer, the Clippers' seventh straight loss. Scottie Barnes tied his career high with 41 points and 10 rebounds in the Raptors' 118-105 win over the Nuggets. The Hawks never trailed in a 132-108 win at Madison Square Garden for six straight, and Luka Doncic scored 38 as the Lakers beat the Grizzlies 103-95.",
+  "hashtags": "#nba #nbarecap #wembanyama #warriors #spurs"
+ },
+ "fact_check": [
+  {
+   "claim": "Spurs 126, Celtics 105; Wembanyama 40 pts, 10 reb, 7 blk",
+   "sources": [
+    "AP via ESPN recap",
+    "AP via KSAT / ABC News / WCVB",
+    "CBS Sports news story",
+    "CBS gametracker box score"
+   ]
+  },
+  {
+   "claim": "All four of Wembanyama's career 40-10-5 games came this season; 14th career 30-10-5 game",
+   "sources": [
+    "AP via KSAT",
+    "CBS Sports news story",
+    "AP via ESPN recap"
+   ]
+  },
+  {
+   "claim": "Celtics lost for the sixth time in seven games",
+   "sources": [
+    "AP via KSAT",
+    "CBS Sports news story"
+   ]
+  },
+  {
+   "claim": "Warriors 105, Clippers 103; trailed by 16; Gui Santos layup as time expired",
+   "sources": [
+    "AP via CBS San Francisco",
+    "HERE Columbia",
+    "Ball Exclusives",
+    "CBS gametracker box score (0:00 layup)"
+   ]
+  },
+  {
+   "claim": "Tied 103-103 with 2.5 seconds left; Lendeborg pass to Santos",
+   "sources": [
+    "HERE Columbia",
+    "Ball Exclusives",
+    "CBS gametracker play-by-play (assist Lendeborg, 103-103 to 105-103)"
+   ]
+  },
+  {
+   "claim": "Clippers seventh straight loss; Warriors ninth straight home win",
+   "sources": [
+    "AP via CBS San Francisco",
+    "HERE Columbia",
+    "CBS gametracker"
+   ]
+  },
+  {
+   "claim": "Raptors 118, Nuggets 105; Barnes 41 pts (tied/matched career high), 10 reb",
+   "sources": [
+    "AP via ESPN recap",
+    "Field Level Media",
+    "TSN"
+   ]
+  },
+  {
+   "claim": "Raptors ended a seven-game losing streak against Denver",
+   "sources": [
+    "Field Level Media",
+    "AP via ESPN recap"
+   ]
+  },
+  {
+   "claim": "Hawks 132, Knicks 108 at MSG; never trailed; biggest lead 30; six straight wins, NBA's longest current streak",
+   "sources": [
+    "AP via ESPN recap",
+    "AP via CBS New York",
+    "AJC headline",
+    "CBS gametracker"
+   ]
+  },
+  {
+   "claim": "Lakers 103, Grizzlies 95; Doncic 38 points, 10 in the final four minutes; Lakers 12 wins in last 14",
+   "sources": [
+    "AP via ESPN recap",
+    "Sofascore / Inquirer headlines (38)",
+    "Archysport (10 in final minutes, 12th win in 14)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Exact time of Santos' layup: Ball Exclusives says 0.3 seconds left, AP says as the final buzzer sounded. Said 'at the horn' and used the 2.5-second inbound clock instead.",
+  "Santos and Wembanyama jersey numbers: not confirmed by 2 sources, so no jersey cards; play card shows no number.",
+  "Wembanyama tying Tim Duncan for 6th in 30-10-5 games: only AP wire copies. Not used.",
+  "Jalen Johnson's 12 rebounds / 7 assists and Knicks technical fouls: sources disagreed or single-source. Not used.",
+  "Grizzlies 'even at 88' line in AP conflicted with the rest of the recap. Not used.",
+  "Timberwolves-Kings, Magic-Pistons and Pelicans-Blazers: no verified box score read. Not used.",
+  "'First win over Denver since March 2023' only in Field Level Media: said 'snaps a seven-game skid' instead."
+ ]
+}
