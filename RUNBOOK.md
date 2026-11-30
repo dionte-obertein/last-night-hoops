@@ -1,6 +1,6 @@
 # Last Night Hoops: daily video runbook
 
-The daily scheduled task follows this sheet, 7 days a week. One run = one fact-checked recap of LAST NIGHT's NBA games, posted to @lastnight.hoops via Buffer. Dionte does not review videos: the fact-check and frame check below are the only safeguard. Read `VOICE.md` before writing.
+The daily scheduled task follows this sheet, 7 days a week. One run = one fact-checked recap of LAST NIGHT's NBA games, posted to @lastnight.hoops via Buffer. Dionte does not review videos: the fact-check and frame check below are the only safeguard. Read `VOICE.md` before writing. Also read `PLAYBOOK.md` (hooks, completion, search keywords, safe zone, first comment) and apply it to every video.
 
 ## 0. Setup
 ```
