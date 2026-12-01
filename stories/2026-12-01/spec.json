@@ -1,0 +1,397 @@
+{
+ "slug": "2026-12-01",
+ "games_date": "2026-11-30",
+ "date_label": "MON NOV 30",
+ "theme": "OKC back from 20 + Bucks 20 threes without Wemby",
+ "structure": "Classic recap, closing on Stat of the Night",
+ "hook_type": "open loop",
+ "ending": "binary comment question",
+ "primary_keyword": "NBA recap last night",
+ "segments": [
+  {
+   "type": "hook",
+   "accent": "#0b2a4a",
+   "card": {
+    "big": "20",
+    "kicker": "THUNDER WERE DOWN",
+    "punch": "THEN THE 3RD QUARTER"
+   },
+   "lines": [
+    {
+     "say": "NBA recap, last night. The Thunder were down twenty in Brooklyn.",
+     "cap": "OKC DOWN *20*"
+    },
+    {
+     "say": "Then came the third quarter.",
+     "cap": "THEN THE *3RD QUARTER*",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "quarter",
+   "home": "BKN",
+   "card": {
+    "label": "3RD QUARTER",
+    "a": {
+     "t": "OKC",
+     "s": 37
+    },
+    "b": {
+     "t": "BKN",
+     "s": 18
+    },
+    "intro": "DOWN 60-40",
+    "final": {
+     "OKC": 109,
+     "BKN": 101
+    }
+   },
+   "lines": [
+    {
+     "say": "Brooklyn led sixty to forty in the second quarter.",
+     "cap": "NETS LED *60-40*"
+    },
+    {
+     "say": "OKC won the third quarter thirty-seven to eighteen.",
+     "cap": "*37-18* IN THE THIRD",
+     "do": "quarter"
+    },
+    {
+     "say": "Thunder win, one-oh-nine, one-oh-one. Four-game skid, over.",
+     "cap": "*109-101*. SKID OVER",
+     "do": "final"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "OKC",
+   "same_story": true,
+   "card": {
+    "first": "SHAI",
+    "last": "GILGEOUS-ALEXANDER",
+    "number": 2,
+    "team": "OKC",
+    "stats": [
+     {
+      "v": 31,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 6,
+      "k": "REB"
+     },
+     {
+      "v": 6,
+      "k": "AST"
+     }
+    ],
+    "badge": "15 IN THE 3RD"
+   },
+   "lines": [
+    {
+     "say": "Shai had thirty-one, six boards, six assists.",
+     "cap": "*31* / *6* / *6*",
+     "do": "stats"
+    },
+    {
+     "say": "Fifteen of those points came in that third quarter.",
+     "cap": "*15* IN THE THIRD",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "CHA",
+   "card": {
+    "first": "COBY",
+    "last": "WHITE",
+    "team": "CHA",
+    "stats": [
+     {
+      "v": 32,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 7,
+      "k": "3PM",
+      "hi": true
+     }
+    ],
+    "badge": "7-GAME SKID SNAPPED",
+    "sub": "HORNETS 115, WIZARDS 103"
+   },
+   "lines": [
+    {
+     "say": "Coby White hit seven threes for thirty-two.",
+     "cap": "*7* THREES, *32* POINTS",
+     "do": "stats"
+    },
+    {
+     "say": "Hornets snap a seven-game skid.",
+     "cap": "SKID SNAPPED AT *7*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DET",
+   "card": {
+    "first": "JOHN",
+    "last": "COLLINS",
+    "team": "DET",
+    "stats": [
+     {
+      "v": 33,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "6-9",
+      "k": "3PT"
+     }
+    ],
+    "badge": "SEASON HIGH",
+    "sub": "PISTONS 112, NUGGETS 99"
+   },
+   "lines": [
+    {
+     "say": "John Collins, a season-high thirty-three, six of nine from three.",
+     "cap": "SEASON-HIGH *33*",
+     "do": "stats"
+    },
+    {
+     "say": "Pistons beat Denver without Cade.",
+     "cap": "*112-99*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "NOP",
+   "card": {
+    "first": "ZION",
+    "last": "WILLIAMSON",
+    "team": "NOP",
+    "stats": [
+     {
+      "v": 34,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 12,
+      "k": "REB"
+     }
+    ],
+    "badge": "FIRST 30 THIS SEASON",
+    "sub": "PELICANS 113, KINGS 105"
+   },
+   "lines": [
+    {
+     "say": "Zion went for thirty-four and twelve in Sacramento.",
+     "cap": "ZION: *34* & *12*",
+     "do": "stats"
+    },
+    {
+     "say": "His first thirty this season. Pelicans win.",
+     "cap": "FIRST *30* THIS SEASON",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "HOU",
+   "card": {
+    "title": "4 STRAIGHT",
+    "final": {
+     "HOU": 110,
+     "LAL": 105
+    },
+    "label": "IN HOUSTON",
+    "note": "SENGUN 27 ON 10-14"
+   },
+   "lines": [
+    {
+     "say": "Shen-goon scored twenty-seven on ten of fourteen.",
+     "cap": "SENGUN *27* ON *10-14*",
+     "do": "score"
+    },
+    {
+     "say": "Rockets beat the Lakers, one-ten, one-oh-five. Four straight.",
+     "cap": "*4* STRAIGHT",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BOS",
+   "card": {
+    "title": "STREAK OVER",
+    "final": {
+     "BOS": 125,
+     "DAL": 101
+    },
+    "label": "IN DALLAS",
+    "note": "MAVS WON 5 STRAIGHT"
+   },
+   "lines": [
+    {
+     "say": "Celtics crush Dallas, one twenty-five, one-oh-one.",
+     "cap": "*125-101*",
+     "do": "score"
+    },
+    {
+     "say": "Mavs' five-game win streak, gone.",
+     "cap": "MAVS' *5*-GAME STREAK: *GONE*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "MIL",
+   "card": {
+    "top": "STAT OF THE NIGHT",
+    "value": "20",
+    "label": "BUCKS THREES",
+    "sub": "NO WEMBY. 132-125",
+    "team": "MIL"
+   },
+   "lines": [
+    {
+     "say": "Stat of the night: twenty.",
+     "cap": "*STAT OF THE NIGHT*"
+    },
+    {
+     "say": "With Wemby sitting, the Bucks hit a season-high twenty threes.",
+     "cap": "*20* THREES",
+     "do": "number"
+    },
+    {
+     "say": "Bucks win, one thirty-two, one twenty-five.",
+     "cap": "*132-125*",
+     "do": "sub"
+    },
+    {
+     "say": "A team that started one and sixteen has won three of five."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "ARE THE",
+     "THUNDER BACK?",
+     "YES OR NO"
+    ],
+    "line": "TELL US IN THE COMMENTS"
+   },
+   "lines": [
+    {
+     "say": "So, are the Thunder back? Yes or no.",
+     "do": "ask"
+    },
+    {
+     "say": "Tell us in the comments, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: Shai Gilgeous-Alexander scored 31 as the Thunder came back from 20 down to beat the Nets 109-101, winning the third quarter 37-18 to end a four-game skid. The Bucks hit a season-high 20 threes and beat the Wembanyama-less Spurs 132-125. Coby White made seven threes for 32 as the Hornets snapped a seven-game skid, John Collins scored a season-high 33 for the Pistons, and Zion Williamson had 34 and 12 in a win at Sacramento. Alperen Sengun scored 27 as the Rockets beat the Lakers 110-105 for four straight, and the Celtics ended Dallas' five-game win streak 125-101.",
+  "hashtags": "#nba #nbarecap #thunder #shai #bucks",
+  "first_comment": "Are the Thunder back? Yes or no?"
+ },
+ "fact_check": [
+  {
+   "claim": "Thunder 109, Nets 101 at Brooklyn; Nets led 60-40 / by 20; OKC 37-18 third quarter; ended four-game losing streak",
+   "sources": [
+    "AP via ESPN recap",
+    "AP via WRAL",
+    "Yahoo Sports (The Oklahoman)"
+   ]
+  },
+  {
+   "claim": "Gilgeous-Alexander 31 pts, 6 reb, 6 ast; 15 in the third; jersey #2; OKC without Jalen Williams, Chet Holmgren",
+   "sources": [
+    "AP via WRAL",
+    "AP via ESPN recap",
+    "Yahoo Sports verbatim (6 ast, 6 boards; photo caption #2)",
+    "ESPN scoreboard (#2, 31/6/6)"
+   ]
+  },
+  {
+   "claim": "Hornets 115, Wizards 103; Coby White 32 pts, 7 threes; snapped seven-game skid; debut of interim coach Adam Caporn",
+   "sources": [
+    "AP via ABC News",
+    "AP via ESPN recap",
+    "Field Level Media"
+   ]
+  },
+  {
+   "claim": "Pistons 112, Nuggets 99; Collins season-high 33, 6-of-9 3PT; Jokic 28 pts 18 reb; Cunningham out",
+   "sources": [
+    "AP via ESPN recap",
+    "AP via Denver7",
+    "Field Level Media (33, six 3s, Jokic 28/18, Cunningham out)"
+   ]
+  },
+  {
+   "claim": "Pelicans 113, Kings 105 in Sacramento; Zion 34 pts, 12 reb; first 30-point game of the season",
+   "sources": [
+    "AP via Fox8 Live",
+    "FinChannel",
+    "ESPN scoreboard (34/12)"
+   ]
+  },
+  {
+   "claim": "Rockets 110, Lakers 105; Sengun 27 on 10-of-14; fourth straight win; Doncic 2-of-11 from three",
+   "sources": [
+    "AP via ESPN recap (27, 4th straight)",
+    "Yardbarker/Fastbreak Journal (10-of-14, 2-of-11)",
+    "Field Level Media roundup via West Hawaii Today (10-of-14, missed 9 of 11 threes)",
+    "Yahoo Sports headline (4th straight)"
+   ]
+  },
+  {
+   "claim": "Celtics 125, Mavericks 101 in Dallas; ended Dallas five-game winning streak; all five starters in double figures",
+   "sources": [
+    "AP via NBC DFW",
+    "AP via ESPN recap",
+    "Field Level Media via West Hawaii Today (streak)",
+    "CBS box score (starters Tatum 22, White 12, Queta 12, Scheierman 19, Walsh 17)"
+   ]
+  },
+  {
+   "claim": "Bucks 132, Spurs 125; season-high 20 threes; Wembanyama out; Bucks started 1-16, won three of five",
+   "sources": [
+    "AP via ESPN recap",
+    "KTSA",
+    "Field Level Media via West Hawaii Today (score, Wembanyama out)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Mavericks turnovers: AP says 24, CBS box score 23. Not used.",
+  "Celtics biggest lead: AP 27 midway through third, CBS 29, FLM 32. Not used.",
+  "John Collins tying his career high in made threes: only Field Level Media (twice). Not used.",
+  "Sengun 'breaks Harden record': single low-quality site. Not used.",
+  "SGA 'ties Michael Jordan' mark: headline only, not read/confirmed. Not used.",
+  "'Bucks first consecutive wins this season': AP only (KTSA says 'second consecutive win'). Not used.",
+  "Bucks 43-point first quarter / Spurs 43-point fourth: from ESPN line score only. Not used.",
+  "Kings 2-18 and Acuff 32: confirmed but cut for time."
+ ]
+}

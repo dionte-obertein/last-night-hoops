@@ -32,5 +32,23 @@
    "Hawks never trail at MSG, 6 straight",
    "Luka 38, Lakers beat Grizzlies"
   ]
+ },
+ {
+  "slug": "2026-12-01",
+  "games_date": "2026-11-30",
+  "status": "made by the backup check after the 6:13 AM run failed; scheduled in Buffer",
+  "structure": "Classic recap, closing on Stat of the Night",
+  "hook_type": "open loop",
+  "ending": "binary comment question",
+  "cover": "20 / THUNDER WERE DOWN",
+  "stories": [
+   "Thunder back from 20 at Brooklyn, 37-18 third, SGA 31",
+   "Coby White 7 threes, Hornets snap 7-game skid",
+   "John Collins season-high 33",
+   "Zion 34-12, first 30 of season",
+   "Sengun 27, Rockets 4 straight over Lakers",
+   "Celtics end Mavs' 5-game streak",
+   "Stat of the Night: Bucks 20 threes without Wemby"
+  ]
  }
 ]
