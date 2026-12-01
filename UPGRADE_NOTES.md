@@ -3,7 +3,7 @@
 Branch `visual-upgrade` holds the new 3D engine (engine/players.js rigged players, court.js scoring montages /
 live celebrate+walkoff scenes / jumbotron / crowd / haze, main.js 3D card variants, sfx crowd sounds) and the
 pronunciation list (pipeline/pronunciations.json + pronounce.py, wired into voice.py). Test: stories/test-upgrade.
-NOT live yet: daily runs still use main. Turn on only after Dionte approves the fixed version.
+LIVE on main since Dec 1, 2026 (Dionte: "do it all, never want to see those videos again"). v2 fixes done: loose jerseys + baggy knee shorts, per-player `skin` tone, nicknames rule in VOICE.md, smootherstep pose blending, render.py style guard, RUNBOOK reality check.
 
 ## Dionte's feedback on test v2 (fix these before turning on)
 - Uniforms look like bathing suits. Make real basketball uniforms: looser tank jersey with proper arm holes and

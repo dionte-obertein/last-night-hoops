@@ -30,6 +30,20 @@ cd <repo>/last-night-hoops && bash pipeline/setup.sh
 - Ejections: say only who was ejected and when; give the reason only if reported ("after a second technical").
 - Record every claim and its sources in `fact_check` in spec.json, and anything dropped in `cut_or_softened`.
 
+## 3D scenes (REQUIRED, live since Dec 1, 2026)
+Every video is an animated 3D arena video: faceless player figures in real loose jerseys and baggy knee-length shorts, made-up team badges, crowd, jumbotron. The old flat "jersey card + numbers" style is retired. `pipeline/render.py` refuses to build a spec whose hook is not a 3D scene or that has more than 1 flat card (cta not counted); if it fails, add scenes, never work around it.
+- Copy `stories/test-upgrade/spec.json` for the shape. 3D segments are: `play`, `jersey`, and `hook` / `stat` / `number` / `score` cards with a `card.scene`.
+- `scene` fields: `team`, `opp`, `home` (court colors), `number` (verified jersey #), `player`, `skin`, `final` {ABBR: pts} (jumbotron), `mode`:
+  - `score` (scoring montage: shot after shot from `spots`), `blocks` (swat after swat), set per line with `beats` [{line, mode, value, label}] on stat cards;
+  - `celebrate` (team jumping at center court, crowd roaring: wins, streaks, upsets), `walkoff` (losing team walking off, heads down: losing streaks, collapses).
+  - hook extras: `freeze` (seconds before the freeze frame), `freeze_cam`.
+- **Skin tone (required on every featured player):** `skin` = "light" | "medium" | "tan" | "dark" | "deep", on the play card, the jersey card and every scene with a featured player. Check it against the player's photos/bios (e.g. Luka Doncic light, Wembanyama dark, Gui Santos tan). It is only a tone, never a likeness.
+- Invent at least one fresh scene idea per video (e.g. a team celebrating at center court, a losing team walking off, a block montage), don't use the same template every day.
+- At most ONE flat card per video (lead tracker for a collapse, quarter, trade, leaders). Everything else must move.
+
+## REALITY CHECK (every video, before make_video.py)
+Look at preview frames from every segment (start, middle, last second) and fix anything that looks like "AI slop": nobody floating or running in the air (feet on the floor unless jumping), nobody inside another player, the hoop or the stands, the ball visibly going through the rim on every make, uniforms not clipping, no text on top of text. If something looks wrong, change spots/mode/camera and re-preview.
+
 ## 4. Write `stories/<YYYY-MM-DD>/spec.json` (date = posting date, today)
 Copy the shape of `stories/2026-11-28/spec.json`. `examples/cards.json` (score, number) and `examples/more-cards.json` (play, jersey, trade, leaders) show the other cards with FAKE data: never copy their numbers.
 - Top level: `slug`, `games_date`, `date_label` ("FRI NOV 27" = the GAMES date), `segments`, `post`, `fact_check`, `cut_or_softened`.
@@ -47,8 +61,8 @@ Card types:
 | score (simple result, upsets) | `title`, `final`, `label`, `note` | score, note |
 | number (one wild number) | `top`, `value`, `label`, `sub`, `team`, `color` ("red") | number, sub |
 | cta | (empty) | ask, follow |
-| play (3D recreation: game-winner, buzzer-beater, big shot) | `team` (shooting team), `opp`, `home` (home team, sets the court colors), `shot` (three, jumper, layup, floater, dunk), `number` (shooter's jersey number, ONLY if verified by 2 sources, else omit), `period` ("4TH", "OT"), `clock` ("0.4"), `clock_label`, `spot` (left-corner, right-corner, left-wing, right-wing, top, deep, halfcourt, paint, left-block, right-block, left-elbow, right-elbow, ft-line, left-baseline, right-baseline, left-midrange, right-midrange), `player`, `before` {ABBR: pts, ABBR: pts}, `after`, `label` ("GAME WINNER"), `sub` | setup, shot, result |
-| jersey (3D player spotlight at center court, no photo) | `first`, `last`, `number` (verified by 2 sources), `team`, `stats` [{v,k,hi}] (2 to 4), `badge` | jersey, stats, badge |
+| play (3D recreation: game-winner, buzzer-beater, big shot) | `team` (shooting team), `opp`, `home` (home team, sets the court colors), `shot` (three, jumper, layup, floater, dunk), `number` (shooter's jersey number, ONLY if verified by 2 sources, else omit), `skin` (shooter's tone), `period` ("4TH", "OT"), `clock` ("0.4"), `clock_label`, `spot` (left-corner, right-corner, left-wing, right-wing, top, deep, halfcourt, paint, left-block, right-block, left-elbow, right-elbow, ft-line, left-baseline, right-baseline, left-midrange, right-midrange), `player`, `before` {ABBR: pts, ABBR: pts}, `after`, `label` ("GAME WINNER"), `sub` | setup, shot, result |
+| jersey (3D player spotlight at center court, no photo) | `first`, `last`, `number` (verified by 2 sources), `team`, `skin`, `stats` [{v,k,hi}] (2 to 4), `badge` | jersey, stats, badge |
 | trade (trade / signing / news) | `title` ("TRADE", "SIGNED", "WAIVED"), `a` {t, gets[], verb}, `b` {t, gets[]}, `note` | a, b, note |
 | leaders (stat race, standings) | `title`, `unit`, `rows` [{name, team, v, label}] (up to 5), `hi` (row index to highlight), `note` | rows, note |
 `examples/more-cards.json` shows play / jersey / trade / leaders with fake data.

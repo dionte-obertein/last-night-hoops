@@ -21,7 +21,7 @@
 - **All-Star weekend / special events:** cover them like games (dunk contest winner, 3-point contest score, All-Star MVP).
 
 ## Signature moments (always look for these first)
-Game-winners, buzzer-beaters, go-ahead shots in the final minute, 40/50/60-point games, triple-doubles, ejections, career highs. Show a game-winner with the **play card**: the clock, the spot on the floor, the ball going in, the score flipping. Show a monster player night with the **jersey card** (name + number, never a photo).
+Game-winners, buzzer-beaters, go-ahead shots in the final minute, 40/50/60-point games, triple-doubles, ejections, career highs. Show a game-winner with the **play card**: the clock, the spot on the floor, the ball going in, the score flipping. Show a monster player night with a 3D scoring montage (stat card with `scene`) or the 3D jersey spotlight (never a photo). Every story is an animated 3D scene, see RUNBOOK "3D scenes".
 
 ## Structure (every episode)
 Every video is 65 to 80 seconds (about 170 to 210 spoken words), never 60 or less (TikTok Creator Rewards only pays on videos over 1 minute). Check with ffprobe; under 62 s = add depth and re-render. Fill with depth, not slow pacing.
@@ -65,6 +65,10 @@ People scroll past text. They stop for something to look at. Every segment shoul
 - On-screen captions are OPTIONAL and SHORT: only put a `cap` on the 1 or 2 lines per segment where a key word or number lands, 2 to 4 words max ("*55* SECONDS LEFT", "*GAME WINNER*", "DOWN *17*"). Most lines get no caption at all. No full sentences on screen.
 - Card text (tags, subs, notes) max 4 words. Drop anything the narrator already says unless it is the number.
 - Use the play card (3D recreation) for every game-winner, buzzer-beater, go-ahead shot or big dunk. Use the jersey card (3D spotlight) for the night's best individual performance when its jersey number is verified.
+
+## Names (how fans say them)
+Use the name fans use: "Wemby", "LeBron", "Luka", "Giannis", "Steph", "KD", "SGA", "Ant", "Jokic". Full name at most once, and only for less-known players. Check `pipeline/pronunciations.json` so every name is said right (add new names there).
+Player background (one quick human detail) only for lesser-known or role players, not stars everyone knows.
 
 ## Writing the lines
 - `say` is what the narrator reads. Write numbers as words ("ninety-nine, ninety-six", "one-oh-eight"). Spell tricky names phonetically: Giannis = "Yahnis", Jokic = "Yokitch", Doncic = "Dawn-chitch", Wembanyama = "Wem-ban-yama", Sengun = "Shen-goon", Porzingis = "Por-zing-is".
