@@ -1,0 +1,351 @@
+{
+ "slug": "test-upgrade",
+ "games_date": "2026-11-29",
+ "date_label": "SUN NOV 29",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "SAS",
+   "home": "SAS",
+   "card": {
+    "big": "40",
+    "kicker": "AND 7 BLOCKS",
+    "punch": "NOT EVEN THE CRAZIEST",
+    "scene": {
+     "team": "SAS",
+     "opp": "BOS",
+     "home": "SAS",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "mode": "blocks",
+     "spots": [
+      "right-wing"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0,
+     "skin": "dark"
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Forty points. Ten rebounds. Seven blocks."
+    },
+    {
+     "say": "Wemby has done that four times in his career. All four this season.",
+     "cap": "ALL *4* THIS SEASON"
+    },
+    {
+     "say": "And that's not even the craziest thing from last night.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "GSW",
+   "home": "GSW",
+   "card": {
+    "team": "GSW",
+    "opp": "LAC",
+    "home": "GSW",
+    "shot": "layup",
+    "number": 15,
+    "period": "4TH",
+    "clock": "2.5",
+    "clock_label": "SECONDS LEFT",
+    "spot": "paint",
+    "player": "GUI SANTOS",
+    "before": {
+     "GSW": 103,
+     "LAC": 103
+    },
+    "after": {
+     "GSW": 105,
+     "LAC": 103
+    },
+    "label": "AT THE BUZZER",
+    "sub": "WARRIORS WERE DOWN 16",
+    "skin": "tan"
+   },
+   "lines": [
+    {
+     "say": "Warriors were down sixteen to the Clippers.",
+     "cap": "DOWN *16*",
+     "do": "setup"
+    },
+    {
+     "say": "Tied at one-oh-three. Two point five seconds left.",
+     "cap": "*2.5* SECONDS"
+    },
+    {
+     "say": "The ball goes to Gui Santos, the fifty-fifth pick in his draft,",
+     "do": "shot"
+    },
+    {
+     "say": "layup at the horn. Warriors win it.",
+     "cap": "*AT THE HORN*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAC",
+   "same_story": true,
+   "card": {
+    "top": "CLIPPERS HAVE LOST",
+    "value": "7",
+    "label": "STRAIGHT",
+    "color": "red",
+    "team": "LAC",
+    "scene": {
+     "mode": "walkoff",
+     "team": "LAC",
+     "opp": "GSW",
+     "home": "GSW",
+     "final": {
+      "GSW": 105,
+      "LAC": 103
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "That's seven straight losses for the Clippers.",
+     "cap": "*7* STRAIGHT",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "SPURS 126, CELTICS 105",
+    "scene": {
+     "opp": "BOS",
+     "home": "SAS",
+     "number": 1,
+     "final": {
+      "SAS": 126,
+      "BOS": 105
+     },
+     "spots": [
+      "paint",
+      "top",
+      "left-elbow",
+      "paint",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 40,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "blocks",
+       "value": 7,
+       "label": "BLOCKS"
+      }
+     ],
+     "skin": "dark"
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Back to Wemby. Forty on the Celtics,",
+     "do": "stats"
+    },
+    {
+     "say": "and seven of their shots sent right back."
+    },
+    {
+     "say": "Spurs roll, one twenty-six, one-oh-five.",
+     "cap": "*126-105*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "TOR",
+   "card": {
+    "first": "SCOTTIE",
+    "last": "BARNES",
+    "team": "TOR",
+    "badge": "TIES HIS CAREER HIGH",
+    "scene": {
+     "opp": "DEN",
+     "home": "TOR",
+     "number": 4,
+     "final": {
+      "TOR": 118,
+      "DEN": 105
+     },
+     "spots": [
+      "right-elbow",
+      "paint",
+      "left-wing",
+      "ft-line",
+      "paint",
+      "right-corner"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 41,
+       "label": "POINTS"
+      }
+     ],
+     "skin": "dark"
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "A month ago, Scottie Barnes scored a career-high forty-one.",
+     "do": "stats"
+    },
+    {
+     "say": "Last night? Forty-one again."
+    },
+    {
+     "say": "Toronto beats Denver, one-eighteen, one-oh-five.",
+     "cap": "*118-105*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "ATL",
+   "card": {
+    "title": "NEVER TRAILED",
+    "final": {
+     "ATL": 132,
+     "NYK": 108
+    },
+    "label": "AT MSG",
+    "note": "6 STRAIGHT WINS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "ATL",
+     "opp": "NYK",
+     "home": "NYK",
+     "final": {
+      "ATL": 132,
+      "NYK": 108
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The Hawks walked into Madison Square Garden and never trailed.",
+     "do": "score"
+    },
+    {
+     "say": "Up as many as thirty. One thirty-two, one-oh-eight.",
+     "cap": "*132-108*"
+    },
+    {
+     "say": "Six straight wins, the longest active streak in the league.",
+     "cap": "*6* STRAIGHT",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "team": "LAL",
+    "badge": "LAKERS 103, GRIZZLIES 95",
+    "scene": {
+     "opp": "MEM",
+     "home": "MEM",
+     "number": 77,
+     "final": {
+      "LAL": 103,
+      "MEM": 95
+     },
+     "spots": [
+      "top",
+      "left-wing",
+      "deep",
+      "right-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 38,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 10,
+       "label": "IN THE LAST 4 MINUTES"
+      }
+     ],
+     "skin": "light"
+    },
+    "skin": "light"
+   },
+   "lines": [
+    {
+     "say": "And Luka dropped thirty-eight in Memphis,",
+     "do": "stats"
+    },
+    {
+     "say": "ten of them in the final four minutes."
+    },
+    {
+     "say": "Lakers win, one-oh-three, ninety-five.",
+     "cap": "*103-95*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {},
+   "lines": [
+    {
+     "say": "Tired of keeping up with the NBA?",
+     "do": "ask"
+    },
+    {
+     "say": "We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "TEST VIDEO, not for posting.",
+  "hashtags": [
+   "#nba"
+  ]
+ },
+ "fact_check": {
+  "_note": "Facts reused from stories/2026-11-30 (2-source checked by the backup run). New: Gui Santos 2022 #55 pick (ESPN bio, NBC Sports Bay Area, Hoops Rumors); Santos #15 (Getty caption via Heavy, NBA.com); Barnes career-high 41 set Oct 30 2026 vs Orlando (AP/theScore, Global News, ClutchPoints); Barnes #4 (Canadian Press caption, AP/Getty caption); Wembanyama #1, Doncic #77."
+ },
+ "cut_or_softened": [
+  "Dropped 'Lendeborg finds' (not needed); dropped Boston 6-of-7 line for length."
+ ]
+}

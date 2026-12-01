@@ -71,15 +71,28 @@ SEGS.forEach(s => {
   if (s.i > 0) cue(s, 0, 'whoosh');
   if (s.type === 'hook') { cue(s, P.big + 0.12, 'slam'); cue(s, P.punch + 0.05, 'stamp'); }
   if (s.type === 'lead') { cue(s, P.up + 0.1, 'ticks', { len: 0.6 }); cue(s, P.collapse, 'drop'); cue(s, P.collapse + 1.0, 'slam'); cue(s, P.final, 'buzzer'); }
-  if (s.type === 'stat') { cue(s, P.name + 0.05, 'hit'); cue(s, P.stats + 0.1, 'ticks', { len: 0.7 }); cue(s, P.badge, 'stamp'); }
+  if (s.type === 'stat') { if (!s.card?.scene) { cue(s, P.name + 0.05, 'hit'); cue(s, P.stats + 0.1, 'ticks', { len: 0.7 }); } cue(s, P.badge, 'stamp'); }
   if (s.type === 'quarter') { cue(s, P.quarter + 0.1, 'ticks', { len: 0.8 }); cue(s, P.lead, 'slam'); cue(s, P.final, 'buzzer'); }
   if (s.type === 'score') { cue(s, P.score, 'slam'); }
-  if (s.type === 'number') { cue(s, P.number + 0.1, 'slam'); }
+  if (s.type === 'number') { cue(s, P.number + 0.1, s.card?.scene ? 'stamp' : 'slam'); }
   if (s.type === 'cta') { cue(s, P.ask, 'hit'); cue(s, P.follow, 'stamp'); }
   if (s.type === 'play') { cue(s, P.setup + 0.1, 'ticks', { len: 0.5 }); cue(s, P.shot, 'whoosh'); cue(s, P.shot + 0.75, 'swish'); cue(s, P.shot + 0.8, 'buzzer'); cue(s, P.result, 'slam'); }
   if (s.type === 'jersey') { cue(s, P.jersey + 0.1, 'hit'); cue(s, P.stats + 0.1, 'ticks', { len: 0.7 }); cue(s, P.badge, 'stamp'); }
   if (s.type === 'trade') { cue(s, P.a, 'slam'); cue(s, P.b, 'hit'); cue(s, P.note, 'stamp'); }
   if (s.type === 'leaders') { cue(s, P.rows, 'hit'); cue(s, P.rows + 0.2, 'ticks', { len: 1.0 }); cue(s, P.note, 'stamp'); }
+  // arena sound for 3D segments: crowd bed, sneaker squeaks, swishes, swats, roars
+  const sc = s.card?.scene; const is3D = sc || s.type === 'play';
+  if (is3D) cue(s, 0, 'crowd', { len: s.dur, gain: 0.13 });
+  if (s.type === 'play') { cue(s, P.setup + 0.3, 'squeak'); cue(s, P.shot - 0.2, 'squeak'); cue(s, P.result + 0.05, 'roar', { gain: 0.6 }); }
+  if (sc && s.type === 'stat') {
+    const B = s.lines.length ? (sc.beats || [{ line: 0, mode: sc.mode || 'score' }]).map(b => ({ ...b, at: (s.lines[b.line] || s.lines[0]).t - 0.15 })) : [];
+    B.forEach((b, i) => { const end = i + 1 < B.length ? B[i + 1].at : s.dur; const st = i === 0 ? 0 : Math.max(0, b.at); const off = i === 0 ? 0.25 : 0;
+      const hits = []; for (let k = 0; ; k++) { const at = st + k * 1.6 + 1.2 - off; if (at >= end) break; if (at > st) hits.push(at); }
+      hits.forEach((at, k) => { if (k % 2 === 0) cue(s, at - 0.6, 'squeak'); cue(s, at, 'swish', { gain: 0.12 }); }); // quiet net sound on every make
+      const big = hits[hits.length - 1]; if (big !== undefined) { if (b.mode === 'blocks') cue(s, big, 'swat'); cue(s, big + 0.05, 'roar', { gain: 0.38 }); } }); // the big one only
+  }
+  if (sc && s.type === 'hook') { cue(s, Math.max(0.05, ((sc.freeze ?? 1.05) + 0.02 < 1.07 ? 0.33 : 0.05)), 'swat'); cue(s, 0.4, 'roar', { gain: 0.5 }); }
+  if (sc && (s.type === 'number' || s.type === 'score')) cue(s, 0.1, 'roar', { gain: sc.mode === 'walkoff' ? 0.15 : 0.35 });
 });
 
 // ---------- canvas ----------
@@ -343,10 +356,10 @@ function drawPlay(s, t) {
   if (c.clock && st < 0.6) { const a = clamp((t - P.setup - 0.2) / 0.2) * clamp(1 - st / 0.6); g.save(); g.globalAlpha = a; text(c.clock, W / 2, 680, 200, { color: RED, block: '#000' }); text(c.clock_label || 'SECONDS LEFT', W / 2, 745, 52, { color: WHITE }); g.restore(); }
   const sb = clamp((t - P.setup - 0.3) / 0.3); if (sb > 0) {
     const flip = rs > 0, sc2 = flip ? c.after : c.before; const yy = 250;
-    g.save(); g.globalAlpha = sb; para(130, yy, 820, 150, 0.08); g.fillStyle = PANEL + 'E6'; g.fill();
-    [c.team, c.opp].forEach((ab, k) => { const x0 = 175 + k * 410; chip(ab, x0, yy + 32, 86, { label: ab });
+    g.save(); g.globalAlpha = sb; para(110, yy, 860, 150, 0.08); g.fillStyle = PANEL + 'E6'; g.fill();
+    [c.team, c.opp].forEach((ab, k) => { const x0 = 165 + k * 420; chip(ab, x0, yy + 40, 70, { label: ab });
       const v = sc2?.[ab]; const changed = flip && c.before?.[ab] !== c.after?.[ab]; const pop = changed ? 1 + 0.35 * Math.exp(-rs * 6) : 1;
-      g.save(); g.translate(x0 + 320, yy + 112); g.scale(pop, pop); text(String(v ?? ''), 0, 0, 110, { align: 'right', color: changed ? VOLT : WHITE }); g.restore(); });
+      g.save(); g.translate(x0 + 360, yy + 112); g.scale(pop, pop); text(String(v ?? ''), 0, 0, 100, { align: 'right', color: changed ? VOLT : WHITE }); g.restore(); });
     text(c.period || '4TH', W / 2, yy + 190, 46, { color: WHITE }); g.restore();
   }
   if (c.label) stamp(c.label, W / 2, 1180, 120, VOLT, rs, -0.06, INK);
@@ -408,6 +421,55 @@ function drawLeaders(s, t) {
   });
   if (c.note) stamp(c.note, W / 2, 1320, 66, RED, t - P.note, -0.04, '#fff');
 }
+
+// ---------- 3D scene segments (spec: card.scene) ----------
+// beats: [{line: i, mode: 'score'|'blocks', value: 40, label: 'POINTS'}]  -> 3D montage + one big counter per beat
+function beatsOf(s) { const sc = s.card.scene; const B = (sc.beats || [{ line: 0, mode: sc.mode || 'score', value: sc.value, label: sc.label }]).map(b => ({ ...b, at: (s.lines[b.line] || s.lines[0] || { t: 0.1 }).t - 0.15 })); return B; }
+function lowerFade(top = 0.55, bot = 0.8) {
+  const gr = g.createLinearGradient(0, 0, 0, 560); gr.addColorStop(0, `rgba(0,0,0,${top})`); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, 560);
+  const gb = g.createLinearGradient(0, H - 820, 0, H); gb.addColorStop(0, 'rgba(0,0,0,0)'); gb.addColorStop(1, `rgba(0,0,0,${bot})`); g.fillStyle = gb; g.fillRect(0, H - 820, W, 820);
+}
+function counter(value, label, u, y, T, color = VOLT) {
+  if (u <= 0) return; const v = typeof value === 'number' ? Math.round(value * eOut(u / 1.4)) : value; const pop = 1 + 0.08 * Math.exp(-((u * 6) % 1) * 3) * (u < 1.4 ? 1 : 0);
+  g.save(); g.globalAlpha = clamp(u / 0.12); g.translate(W / 2, y); g.scale(pop, pop);
+  const s2 = text(String(v), 0, 0, 330, { color, block: T.c, maxW: 900 }); g.restore();
+  g.save(); g.globalAlpha = clamp((u - 0.1) / 0.2); g.font = F(84); const w = g.measureText(label).width + 70; para(W / 2 - w / 2, y + 30, w, 104, 0.15); g.fillStyle = '#000'; g.fill(); text(label, W / 2, y + 112, 84, { color: WHITE }); g.restore();
+}
+function drawStat3D(s, t) {
+  const P = s.P, c = s.card, T = team(c.team), sc = c.scene; const B = beatsOf(s);
+  let bi = 0; B.forEach((b, i) => { if (t >= b.at) bi = i; }); const b = B[bi]; const lt = bi === 0 ? t : Math.max(0, t - b.at);
+  g.drawImage(ARENA.renderScoring({ ...sc, team: c.team, mode: b.mode, player: c.last }, lt + (bi === 0 ? 0.25 : 0), FNO), 0, 0); lowerFade();
+  const n = t - P.name; if (n > 0) { g.save(); g.globalAlpha = clamp(n / 0.2); g.translate(lerp(-120, 0, eOut(n / 0.3)), 0);
+    text(c.first || '', W / 2, 335, 72, { color: WHITE, maxW: 900 }); text(c.last, W / 2, 470, 150, { color: VOLT, block: T.c, maxW: 960 }); g.restore();
+    g.save(); g.globalAlpha = clamp((n - 0.2) / 0.2); chip(c.team, W / 2, 505, 62, { align: 'center', label: c.team_label || T.name }); g.restore(); }
+  const cu = t - Math.max(P.name + 0.3, b.at + 0.2), bd = t - P.badge;
+  if (b.value !== undefined && bd < 0.25) { g.save(); g.globalAlpha = clamp(1 - bd / 0.25); counter(b.value, b.label || '', cu, 1420, T, b.mode === 'blocks' ? WHITE : VOLT); g.restore(); }
+  if (c.badge) stamp(c.badge, W / 2, 1380, 76, RED, bd, -0.05, '#fff');
+}
+function drawHook3D(s, t) {
+  const P = s.P, c = s.card, sc = c.scene; const T = team(sc.team || c.team || 'SAS');
+  const fz = (sc.freeze ?? 1.05) + Math.min(t, 1.2) * 0.06 + Math.max(0, t - 1.2) * 0.32; // slow-mo into the frozen swat, then let it play out
+  g.drawImage(ARENA.renderScoring({ ...sc, freeze_rep: sc.freeze_rep ?? 0 }, t, FNO, fz), 0, 0); lowerFade(0.6, 0.85);
+  const u = t - P.big; if (u > 0) { const k = eOut(u / 0.22), sc2 = lerp(2.6, 1, k);
+    if (u < 0.2) { g.save(); g.globalAlpha = (0.2 - u) * 3; g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.restore(); }
+    g.save(); g.translate(W / 2, 520); g.scale(sc2, sc2); text(c.big, 0, 0, 340, { color: VOLT, block: '#000', maxW: 980 }); g.restore();
+    const kt = u - 0.25; if (kt > 0 && c.kicker) { g.save(); g.globalAlpha = clamp(kt / 0.15); g.translate(lerp(-W, 0, eOut(kt / 0.3)), 0); g.font = F(92); const w = g.measureText(c.kicker).width + 80; para(W / 2 - w / 2, 560, w, 116); g.fillStyle = '#000'; g.fill(); text(c.kicker, W / 2, 652, 92, { color: WHITE }); g.restore(); } }
+  if (c.punch) stamp(c.punch, W / 2, 1330, 96, RED, t - P.punch, -0.05, '#fff');
+}
+function drawNumber3D(s, t) {
+  const P = s.P, c = s.card; g.drawImage(ARENA.renderLive({ ...c.scene, team: c.scene.team || c.team }, t, FNO), 0, 0); lowerFade(0.7, 0.8);
+  const u = t - P.number; if (c.top) { g.save(); g.globalAlpha = clamp(t / 0.2); text(c.top, W / 2, 330, 76, { color: WHITE, maxW: 920 }); g.restore(); }
+  if (u > 0) { g.save(); const k = eBack(u / 0.3); g.translate(W / 2, 640); g.scale(lerp(2.2, 1, k), lerp(2.2, 1, k)); g.globalAlpha = clamp(u / 0.1); text(String(c.value), 0, 0, 330, { color: c.color === 'red' ? RED : VOLT, block: c.team ? team(c.team).c : '#000', maxW: 900 }); g.restore();
+    g.save(); g.globalAlpha = clamp((u - 0.1) / 0.2); text(c.label || '', W / 2, 745, 84, { color: WHITE, maxW: 920 }); g.restore(); }
+  if (c.sub) stamp(c.sub, W / 2, 1330, 64, RED, t - P.sub, -0.05, '#fff');
+}
+function drawScore3D(s, t) {
+  const P = s.P, c = s.card; g.drawImage(ARENA.renderLive({ ...c.scene, team: c.scene.team || s.team }, t, FNO), 0, 0); lowerFade(0.7, 0.8);
+  if (c.title) { g.save(); g.globalAlpha = clamp(t / 0.2); text(c.title, W / 2, 330, 96, { color: WHITE, maxW: 920, block: '#000' }); g.restore(); }
+  finalStrip(c.final, 390, t - P.score, { label: c.label });
+  if (c.note) stamp(c.note, W / 2, 1330, 72, VOLT, t - P.note, -0.05, INK);
+}
+
 const DRAW = { hook: drawHook, lead: drawLead, stat: drawStat, quarter: drawQuarter, score: drawScore, number: drawNumber, cta: drawCta, play: drawPlay, jersey: drawJersey, trade: drawTrade, leaders: drawLeaders };
 
 // ---------- frame ----------
@@ -421,7 +483,7 @@ function frame(si, t, fno) {
   g.setTransform(1, 0, 0, 1, 0, 0); background(s, t, T);
   const sh = shakeOf(s, t); const bx = (HR(fno, 1) - 0.5) * sh, by = (HR(fno, 2) - 0.5) * sh; const br = 1 + 0.008 * Math.sin(T * 2.1);
   g.save(); g.translate(W / 2 + bx, H / 2 + by); g.scale(br, br); g.translate(-W / 2, -H / 2);
-  DRAW[s.type]?.(s, t); g.restore();
+  (s.card?.scene ? ({ hook: drawHook3D, stat: drawStat3D, number: drawNumber3D, score: drawScore3D })[s.type] || DRAW[s.type] : DRAW[s.type])?.(s, t); g.restore();
   topBar(s, t); captions(s, t);
   if (si > 0) wipe(t);
   // progress bar

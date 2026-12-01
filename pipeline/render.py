@@ -8,6 +8,17 @@ from playwright.sync_api import sync_playwright
 FPS = 30
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 slug, mode = sys.argv[1], sys.argv[2]
+# ---- STYLE GUARD (Dec 1, 2026): no more text-card videos. ----
+# Dionte never wants the old flat "jersey card + numbers" look again. Every story must be an animated 3D scene:
+# a `play` or `jersey` card, or a hook/stat/number/score card with a `card.scene`. Only the cta and at most ONE
+# flat card (lead/quarter/trade/leaders, e.g. a collapse lead-tracker or an off-day trade) are allowed per video.
+_spec = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'stories', slug, 'spec.json')))
+_is3d = lambda g: g['type'] in ('play', 'jersey') or bool((g.get('card') or {}).get('scene'))
+_flat = [i for i, g in enumerate(_spec['segments']) if g['type'] != 'cta' and not _is3d(g)]
+_hook = _spec['segments'][0]
+if not _is3d(_hook) or len(_flat) > 1:
+    sys.exit(f'STYLE GUARD FAILED: hook must be a 3D scene and at most 1 flat card is allowed (flat segments: {_flat}). '
+             'Add card.scene (see RUNBOOK "3D scenes") or use play/jersey cards. Do NOT post the old text-card style.')
 B = os.path.join(ROOT, 'stories', slug, 'build'); os.makedirs(B, exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass

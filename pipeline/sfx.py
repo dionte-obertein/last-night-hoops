@@ -80,7 +80,18 @@ def buzzer():
     t = tt(0.7); s = np.sign(np.sin(2 * np.pi * 233 * t)) + 0.7 * np.sign(np.sin(2 * np.pi * 311 * t)); return lp(s, 1800) * np.minimum(1, t / 0.01) * np.clip((0.7 - t) / 0.05, 0, 1) * 0.35
 def hit(): t = tt(0.6); f = 70 * (1 + np.exp(-t * 25)); return np.sin(2 * np.pi * np.cumsum(f) / SR) * env(len(t), 0.001, 0.15)
 
+def roar(sec=2.2):  # crowd eruption: band-limited noise, fast swell, long tail, a little flutter
+    t = tt(sec); n = bp(noise(sec), 250, 3200) + 0.5 * bp(noise(sec), 900, 5000)
+    return n * np.minimum(1, t / 0.12) * np.exp(-np.maximum(0, t - 0.35) / 0.9) * (1 + 0.15 * np.sin(2 * np.pi * 5.5 * t)) * 0.6
+def murmur(sec):  # arena bed
+    t = tt(sec); return bp(noise(sec), 200, 1800) * (0.8 + 0.2 * np.sin(2 * np.pi * 0.23 * t)) * 0.35
+def squeak():
+    t = tt(0.09); f = 2300 + 9000 * t; s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.4 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+    return s * env(len(t), 0.004, 0.035) * 0.5
+def swat():
+    t = tt(0.4); return (lp(noise(0.4), 900) * 2 + np.sin(2 * np.pi * 120 * t)) * env(len(t), 0.001, 0.06)
 WH, SL, ST, DR, BZ, HT = whoosh(), slam(), stampfx(), drop(), buzzer(), hit()
+RO, SQ, SW = roar(), squeak(), swat()
 for c in tl['cues']:
     t, ty = c['t'], c['type']
     if ty == 'whoosh': add(sfx, t - 0.12, WH, 0.45)
@@ -90,7 +101,11 @@ for c in tl['cues']:
     elif ty == 'drop': add(sfx, t, DR, 0.5)
     elif ty == 'buzzer': add(sfx, t, BZ, 0.45)
     elif ty == 'hit': add(sfx, t, HT, 0.6)
-    elif ty == 'swish': add(sfx, t, hp(noise(0.35), 3000) * env(int(0.35 * SR), 0.01, 0.08), 0.5)
+    elif ty == 'swish': add(sfx, t, hp(noise(0.35), 3000) * env(int(0.35 * SR), 0.01, 0.08), c.get('gain', 0.5))
+    elif ty == 'roar': add(sfx, t, RO, c.get('gain', 0.45))
+    elif ty == 'squeak': add(sfx, t, SQ, 0.35, pan=(hash(str(t)) % 7 - 3) / 6)
+    elif ty == 'swat': add(sfx, t, SW, 0.7)
+    elif ty == 'crowd': add(sfx, t, murmur(c.get('len', 3)), c.get('gain', 0.12))
 add(sfx, outro_cut, SL, 0.6)
 
 def write(name, buf):
