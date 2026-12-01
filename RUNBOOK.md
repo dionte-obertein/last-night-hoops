@@ -65,12 +65,12 @@ For play and jersey cards include frames from the setup, the shot and the result
 ```
 python3 pipeline/make_video.py <slug>     # about 2 to 3 minutes
 ```
-Output: `videos/<slug>.mp4` + `.jpg`. Check duration 35 to 70 s and pull 6 frames from the mp4 to confirm.
+Output: `videos/<slug>.mp4` + `.jpg`. Check duration 65 to 80 s with ffprobe (under 62 s = add depth and re-render) and pull 6 frames from the mp4 to confirm.
 
 Narration: `voice.py` uses ElevenLabs (voice "Winward", set in `config.json`) through the GitHub Actions workflow `ElevenLabs voiceover`, because this machine can't reach ElevenLabs directly. Clips are cached, so the second voice.py run (inside make_video.py) is instant unless you changed a line. If it prints `WARNING: ElevenLabs narration failed`, the video uses the Kokoro backup voice: still post it, and put the warning text in your report. Write numbers the way they should be spoken ("forty-one points", "one-twelve to one-oh-nine") only if ElevenLabs misreads them in the preview; it normally reads digits fine.
 
 ## 6. Publish the file
-- Add the episode to `history.json` (`slug`, `games_date`, `stories`: short list).
+- Add the episode to `history.json` (`slug`, `games_date`, `stories`: short list, plus `structure`, `hook_type`, `ending`, cover headline).
 - Delete files in `videos/` older than 14 days, and `stories/<slug>/eleven/` folders older than 14 days.
 - `git pull --rebase` first (another account's task shares this repo), then `git add` the new video, cover, spec, timing and history, commit, push.
 - Video link: `https://raw.githubusercontent.com/<owner>/<repo>/main/<path-to>/videos/<slug>.mp4`. Confirm HTTP 200 before posting.
@@ -78,8 +78,9 @@ Narration: `voice.py` uses ElevenLabs (voice "Winward", set in `config.json`) th
 ## 7. Send to Buffer
 - Read `config.json`. If `buffer_channel_id` is null: call list_channels for `buffer_org_id` and look for an Instagram channel whose name is `lastnight.hoops`. If found, save its id into `config.json` (commit + push) and continue. If not found: **do not post**. Report "Buffer channel not connected yet" with the video link and stop.
 - Otherwise: organization `buffer_org_id`; confirm the channel with list_channels (service instagram, name lastnight.hoops). Never guess an id.
-- `create_post`: video asset = raw link (thumbnailOffset 1200), `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `schedulingType: "automatic"`, text = caption + blank line + hashtags.
-- `review_mode` true → `saveToDraft: true`. false → `mode: "customScheduled"`, `dueAt` = today `post_time_ct` (America/Chicago). If that time has passed, schedule 15 minutes from now. Check list_posts first so the same day is never posted twice. Never `shareNow`.
+- Post the SAME video to BOTH channels: Instagram lastnight.hoops (`6b0a93f58541f09ecbd084b8`) and TikTok lastnight.hoops (`6b0cb1c78541f09ecbec2f38`). Never the disaster.rewind channel.
+- `create_post`: video asset = raw link with `metadata.thumbnailOffset` = the cover moment time in ms (see VOICE.md, no fixed value), Instagram gets `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `schedulingType: "automatic"`, text = caption + blank line + hashtags (max 5). If TikTok fails, keep Instagram and report the exact error.
+- `review_mode` true → `saveToDraft: true`. false → `mode: "customScheduled"`, `dueAt` = today `post_time_ct` (America/Chicago). If that time has passed, schedule 15 minutes from now. Check list_posts on both channels first so the same day is never posted twice on a channel. Never `shareNow` (Game of the Night is the only exception, see its task). Sunday power ranking: 4:00 PM America/Chicago.
 
 ## 8. Report
 Short summary: the stories picked and why the hook, the video link, Buffer status and time, and anything cut or softened in fact-checking.

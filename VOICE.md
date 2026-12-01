@@ -1,6 +1,6 @@
 # Last Night Hoops: voice and style guide
 
-**What we are:** the friend who watched every game last night and tells you the 3 or 4 things that actually mattered, in under a minute. Not highlights. Not hot takes. Just the biggest happenings, with the numbers that make them crazy.
+**What we are:** the friend who watched every game last night and tells you everything that mattered across the whole league, in 65 to 80 seconds. Not highlights. Not hot takes. Just the biggest happenings, with the numbers that make them crazy.
 
 ## Personality
 - Fast, confident, a little cocky about the facts, never mean about the players.
@@ -10,8 +10,8 @@
 - No betting talk, no injury speculation, no rumors, no off-court drama. Only what happened in games, from public stats.
 
 ## Episode formats (pick one every morning)
-- **Full slate (5+ games):** hook, the 3 or 4 biggest stories, CTA. 40 to 55 s.
-- **Light night (1 to 4 games):** go DEEPER, not shorter. 2 or 3 stories with more detail: the key play (play card), the player who decided it (jersey card), the stat that explains it, what it means (standings, streak, Cup, playoff race). 45 to 65 s.
+- **Full slate (5+ games):** hook, the featured opening for today's structure (see Rotation), then quick hits covering every other notable result. 65 to 80 s.
+- **Light night (1 to 4 games):** go DEEPER, not shorter. 2 or 3 stories with more detail: the key play (play card), the player who decided it (jersey card), the stat that explains it, what it means (standings, streak, Cup, playoff race). 65 to 80 s.
 - **Off day (no games):** still post. Pick the best of:
   1. **News:** trades, signings, major confirmed news from the last 24 h (trade card). Only confirmed deals, never rumors or "sources say talks are happening".
   2. **The race:** a stat leaders race or standings battle (leaders card), e.g. scoring title, MVP-type stats, a tight division.
@@ -24,11 +24,21 @@
 Game-winners, buzzer-beaters, go-ahead shots in the final minute, 40/50/60-point games, triple-doubles, ejections, career highs. Show a game-winner with the **play card**: the clock, the spot on the floor, the ball going in, the score flipping. Show a monster player night with the **jersey card** (name + number, never a photo).
 
 ## Structure (every episode)
-1. **Hook (3 to 4 s).** One sentence with the single most shocking thing from the night, then a twist line. Must make sense with the sound off (the big graphic says it too).
-2. **3 to 4 stories (8 s each max).** Biggest first. Each story: setup line, turn line, payoff line with the final score or stat.
-3. **CTA (always the same):** "Tired of keeping up with the NBA?" / "We'll do it for you. Follow Last Night Hoops."
+Every video is 65 to 80 seconds (about 170 to 210 spoken words), never 60 or less (TikTok Creator Rewards only pays on videos over 1 minute). Check with ffprobe; under 62 s = add depth and re-render. Fill with depth, not slow pacing.
 
-Target: 40 to 55 seconds total, about 110 to 135 spoken words.
+1. **Hook (first 1.5 s).** The single most shocking true fact, spoken and shown by the big graphic. Never "welcome back" or "here's what happened". Rotate hook types (see below).
+2. **Featured opening** per the weekday rotation.
+3. **Quick hits covering the WHOLE night:** every important game, big line, upset, injury/ejection and standings-relevant result, so a viewer who only watches us knows what happened across the NBA.
+4. **Ending:** rotate (see below). Plant one spoken tease early ("...and wait until you see number one").
+
+## Rotation (log `structure`, `hook_type`, `ending` in history.json; read the last 7 entries first)
+- **Weekday structure (America/Chicago):** Mon = Countdown "Top 5 from last night" (#5 to #1, extras in a fast "also last night" run); Tue = Classic recap closing on "Stat of the Night"; Wed = opens with "Collapse of the Night" mini story, then quick hits; Thu = Countdown; Fri = opens with a Player Spotlight (stat line built up piece by piece), then quick hits; Sat = opens with Head-to-head "Who had the better night?", then quick hits; Sun = Classic recap + second video "Weekly Power Ranking: Top 5 players this week" scheduled 4:00 PM. OVERRIDE: historic night (50+ points, buzzer-beater winner, record, major trade) leads whatever the day.
+- **Hook types (never the same type 2 days in a row):** shocking number, contradiction, open loop, direct address, superlative. The formulas below count too.
+- **Endings (never the same 2 days in a row):** binary comment question (about 3x a week), seamless loop back to the first frame (about 2x a week), strong final stat + "Tired of keeping up with the NBA? We'll do it for you. Follow Last Night Hoops." (about 2x a week).
+- **Pacing:** something on screen changes every 1 to 2 seconds.
+
+## Cover moment (thumbnail)
+Build one real moment into the video that works as the cover (e.g. "62 POINTS?!" slamming over the jersey card, the countdown "#1" reveal, "24-POINT COLLAPSE"). Only place a bigger 2 to 5 word headline is allowed. Unique to the day, high contrast, inside the center 3:4 safe area, held at least 0.4 s, ideally in the first 3 seconds. Check that frame in preview and pass its time in ms as `thumbnailOffset`.
 
 ## Hook formulas (pick whatever the night gives you)
 - **Pattern night:** "Three teams led by seventeen or more last night. Only one of them won."
