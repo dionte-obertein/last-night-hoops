@@ -22,15 +22,17 @@
       "right-wing"
      ],
      "freeze": 1.0,
-     "freeze_cam": 0
-    }
+     "freeze_cam": 0,
+     "skin": "dark"
+    },
+    "skin": "dark"
    },
    "lines": [
     {
      "say": "Forty points. Ten rebounds. Seven blocks."
     },
     {
-     "say": "Wembanyama has done that four times in his career. All four this season.",
+     "say": "Wemby has done that four times in his career. All four this season.",
      "cap": "ALL *4* THIS SEASON"
     },
     {
@@ -63,7 +65,8 @@
      "LAC": 103
     },
     "label": "AT THE BUZZER",
-    "sub": "WARRIORS WERE DOWN 16"
+    "sub": "WARRIORS WERE DOWN 16",
+    "skin": "tan"
    },
    "lines": [
     {
@@ -151,8 +154,10 @@
        "value": 7,
        "label": "BLOCKS"
       }
-     ]
-    }
+     ],
+     "skin": "dark"
+    },
+    "skin": "dark"
    },
    "lines": [
     {
@@ -200,8 +205,10 @@
        "value": 41,
        "label": "POINTS"
       }
-     ]
-    }
+     ],
+     "skin": "dark"
+    },
+    "skin": "dark"
    },
    "lines": [
     {
@@ -292,12 +299,14 @@
        "value": 10,
        "label": "IN THE LAST 4 MINUTES"
       }
-     ]
-    }
+     ],
+     "skin": "light"
+    },
+    "skin": "light"
    },
    "lines": [
     {
-     "say": "And Luka Doncic dropped thirty-eight in Memphis,",
+     "say": "And Luka dropped thirty-eight in Memphis,",
      "do": "stats"
     },
     {

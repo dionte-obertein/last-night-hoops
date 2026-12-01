@@ -177,7 +177,7 @@ export function makeArena(W, H, TEAMS, badgeCanvas) {
   function setCast(key, list) {
     if (castCache.key === key) return castCache.players;
     (castCache.players || []).forEach(p => scene.remove(p.g)); castCache.key = key;
-    castCache.players = list.map((p, i) => makeRig(scene, TEAMS[p.ab] || { c: '#444', c2: '#ddd' }, p.num ?? '', p.name || '', p.seed ?? (p.ab + i + (p.name || ''))));
+    castCache.players = list.map((p, i) => makeRig(scene, TEAMS[p.ab] || { c: '#444', c2: '#ddd' }, p.num ?? '', p.name || '', p.seed ?? (p.ab + i + (p.name || '')), { skin: p.skin }));
     return castCache.players;
   }
   const faceTo = (x, z, tx, tz) => Math.atan2(tx - x, tz - z);
@@ -213,7 +213,7 @@ export function makeArena(W, H, TEAMS, badgeCanvas) {
   function renderPlay(c, P, t, fno) {
     const home = c.home || c.team; setHome(home); crowdColors(home); ribbonColor(home); spot.intensity = 0; key.intensity = 2600; glowRing.material.opacity = 0;
     setJumbo(t < P.result ? c.before : c.after, (c.period || '4TH') + '  ' + (t < P.result ? c.clock : '0.0'));
-    const cast = setCast('play|' + JSON.stringify([c.team, c.opp, c.number, c.player]), [{ ab: c.team, num: c.number ?? '', name: (c.player || '').split(' ').slice(-1)[0] }, { ab: c.opp, num: c.defender_number ?? '' },
+    const cast = setCast('play|' + JSON.stringify([c.team, c.opp, c.number, c.player, c.skin]), [{ ab: c.team, num: c.number ?? '', name: (c.player || '').split(' ').slice(-1)[0], skin: c.skin }, { ab: c.opp, num: c.defender_number ?? '' },
       { ab: c.team }, { ab: c.team }, { ab: c.opp }, { ab: c.opp }, { ab: c.team }, { ab: c.opp }, { ab: c.opp }, { ab: c.team }]);
     const sp = Array.isArray(c.spot) ? c.spot : (SPOTS[c.spot] || SPOTS.top); const dist = Math.hypot(sp[0], sp[1]);
     const type = c.shot || (dist < 7 ? 'layup' : dist > 22 ? 'three' : 'jumper'); const drive = type === 'layup' || type === 'dunk' || type === 'floater';
@@ -264,7 +264,7 @@ export function makeArena(W, H, TEAMS, badgeCanvas) {
     const home = c.home || c.team; setHome(home); crowdColors(home); ribbonColor(home); spot.intensity = 0; key.intensity = 2600;
     if (c.final) setJumbo(c.final, c.jumbo_label || 'FINAL'); else setJumbo({ [c.team]: c.count_to || '', [c.opp]: '' }, '');
     const name = (c.player || c.last || '').split(' ').slice(-1)[0];
-    const cast = setCast('scoring|' + JSON.stringify([c.team, c.opp, c.number, name, c.mode]), [{ ab: c.team, num: c.number ?? '', name }, { ab: c.opp, num: '' }, { ab: c.team }, { ab: c.opp }, { ab: c.opp }, { ab: c.team }]);
+    const cast = setCast('scoring|' + JSON.stringify([c.team, c.opp, c.number, name, c.mode, c.skin]), [{ ab: c.team, num: c.number ?? '', name, skin: c.skin }, { ab: c.opp, num: '' }, { ab: c.team }, { ab: c.opp }, { ab: c.opp }, { ab: c.team }]);
     const n = Math.floor(t / REP), u = freezeAt ?? (t - n * REP), rep = freezeAt != null ? (c.freeze_rep ?? 0) : n;
     const spots = c.spots || DEFAULT_SPOTS; const spName = spots[rep % spots.length]; const sp = Array.isArray(spName) ? spName : (SPOTS[spName] || SPOTS.top);
     const dist = Math.hypot(sp[0], sp[1]); const blocks = c.mode === 'blocks';
@@ -356,7 +356,7 @@ export function makeArena(W, H, TEAMS, badgeCanvas) {
   // ---- player spotlight: figure at center court under a single spotlight ----
   function renderSpotlight(c, P, t) {
     setHome(c.team); crowdColors(c.team); ribbonColor(c.team); key.intensity = 450; spot.intensity = 1900; glowRing.material.opacity = 0;
-    const cast = setCast('spot|' + c.team + c.number + c.last, [{ ab: c.team, num: c.number ?? '', name: c.last }]);
+    const cast = setCast('spot|' + c.team + c.number + c.last + (c.skin || ''), [{ ab: c.team, num: c.number ?? '', name: c.last, skin: c.skin }]);
     hideTrail(); netSnap(0);
     const p = cast[0]; const j = t - P.jersey; const turn = lerp(Math.PI, 0.35, smooth(0.4, 2.2, j)) + Math.sin(t * 0.6) * 0.05;
     place(p, 0, 47, 0, turn); apply(p, mix(POSE.stand, POSE.flex, smooth(P.badge - 0.3, P.badge + 0.2, t) * 0.0 + 0));
