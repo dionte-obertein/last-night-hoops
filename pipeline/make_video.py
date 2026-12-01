@@ -1,5 +1,5 @@
 """One command: voice -> render -> music/sfx -> mix -> videos/<slug>.mp4 (+ .jpg cover)
-Usage: python3 pipeline/make_video.py <slug>   (add --mix-only to skip voice + render)"""
+Usage: python3 pipeline/make_video.py <slug>   (add --mix-only to skip voice + render, --resume to keep already-rendered segments after a crash/timeout)"""
 import sys, os, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 slug = sys.argv[1]
@@ -8,7 +8,7 @@ def run(*a): print('>>', ' '.join(a), flush=True); subprocess.run(a, check=True,
 
 if '--mix-only' not in sys.argv:
     run('python3', '-I', 'pipeline/voice.py', slug)
-    run('python3', 'pipeline/render.py', slug, 'full')
+    run('python3', 'pipeline/render.py', slug, 'full', *(['--resume'] if '--resume' in sys.argv else []))
 run('python3', '-I', 'pipeline/sfx.py', slug)
 run('ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{B}/scenes/list.txt', '-c', 'copy', f'{B}/silent.mp4')
 os.makedirs(f'{ROOT}/videos', exist_ok=True)

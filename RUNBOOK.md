@@ -77,8 +77,9 @@ python3 pipeline/render.py <slug> test 0:1.5 0:3.0 1:2.0 1:5.0 1:7.0 ...   (2 to
 ```
 For play and jersey cards include frames from the setup, the shot and the result. Look at every JPG in `stories/<slug>/build/test/`: players not hidden behind graphics, nobody huge in the foreground, ball visible at the rim. Check: no text overlapping other text, nothing cut off, the right team colors, numbers match the spec, captions max 2 rows. Fix the spec and re-run. Then:
 ```
-python3 pipeline/make_video.py <slug>     # about 2 to 3 minutes
+python3 pipeline/make_video.py <slug>     # 3D render: about 60 to 70 minutes for a 70 s video
 ```
+**Render time:** the 3D render runs at about 1.5 to 2 s per frame, so a full video takes about an hour. Run make_video.py in the background with the longest timeout allowed and check its log every few minutes. If it gets cut off, re-run with `--resume`: segments already rendered are kept and only the rest are rendered.
 Output: `videos/<slug>.mp4` + `.jpg`. Check duration 65 to 80 s with ffprobe (under 62 s = add depth and re-render) and pull 6 frames from the mp4 to confirm.
 
 Narration: `voice.py` uses ElevenLabs (voice "Winward", set in `config.json`) through the GitHub Actions workflow `ElevenLabs voiceover`, because this machine can't reach ElevenLabs directly. Clips are cached, so the second voice.py run (inside make_video.py) is instant unless you changed a line. If it prints `WARNING: ElevenLabs narration failed`, the video uses the Kokoro backup voice: still post it, and put the warning text in your report. Write numbers the way they should be spoken ("forty-one points", "one-twelve to one-oh-nine") only if ElevenLabs misreads them in the preview; it normally reads digits fine.

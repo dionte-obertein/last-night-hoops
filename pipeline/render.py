@@ -50,6 +50,7 @@ with sync_playwright() as p:
         for si in range(len(scenes)):
             n = round(scenes[si]['dur'] * FPS)
             tmp, final = f'{B}/scenes/tmp_{si}.mp4', f'{B}/scenes/s{si}.mp4'
+            if '--resume' in sys.argv and os.path.exists(final): print('segment', si, 'already rendered, skipping', flush=True); continue
             ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', str(FPS), '-c:v', 'mjpeg', '-i', '-',
                                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(FPS), tmp], stdin=subprocess.PIPE)
             t0 = time.time()
