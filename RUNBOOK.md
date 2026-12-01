@@ -45,9 +45,9 @@ Every video is an animated 3D arena video: faceless player figures in real loose
 Look at preview frames from every segment (start, middle, last second) and fix anything that looks like "AI slop": nobody floating or running in the air (feet on the floor unless jumping), nobody inside another player, the hoop or the stands, the ball visibly going through the rim on every make, uniforms not clipping, no text on top of text. If something looks wrong, change spots/mode/camera and re-preview.
 
 ## 4. Write `stories/<YYYY-MM-DD>/spec.json` (date = posting date, today)
-Copy the shape of `stories/2026-11-28/spec.json`. `examples/cards.json` (score, number) and `examples/more-cards.json` (play, jersey, trade, leaders) show the other cards with FAKE data: never copy their numbers.
+Copy the shape of `stories/test-upgrade/spec.json` (the 3D style; older episode specs like 2026-11-28 are the retired flat style, never copy them). `examples/cards.json` (score, number) and `examples/more-cards.json` (play, jersey, trade, leaders) show the other cards with FAKE data: never copy their numbers.
 - Top level: `slug`, `games_date`, `date_label` ("FRI NOV 27" = the GAMES date), `segments`, `post`, `fact_check`, `cut_or_softened`.
-- Segment order: `hook`, then 3 or 4 stories (each 1 or 2 segments; a 2nd segment about the same game gets `"same_story": true`), then `cta` (copy it exactly from the example).
+- Segment order: `hook`, then the stories (as many as the night needs for full coverage, each 1 or 2 segments; a 2nd segment about the same game gets `"same_story": true`), then `cta` (the ending from the day's rotation).
 - Captions: put `cap` only on the 1 or 2 key lines per segment, 2 to 4 words each. Most lines have NO cap. See VOICE.md "Visuals first".
 - Each segment: `type`, optional `team`/`home`/`accent` (background glow), `card` (data for the graphic), `lines` (`say`, `cap`, optional `do` = which part of the graphic each line triggers).
 
