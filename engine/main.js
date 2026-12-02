@@ -443,7 +443,7 @@ function drawStat3D(s, t) {
     text(c.first || '', W / 2, 335, 72, { color: WHITE, maxW: 900 }); text(c.last, W / 2, 470, 150, { color: VOLT, block: T.c, maxW: 960 }); g.restore();
     g.save(); g.globalAlpha = clamp((n - 0.2) / 0.2); chip(c.team, W / 2, 505, 62, { align: 'center', label: c.team_label || T.name }); g.restore(); }
   const cu = t - Math.max(P.name + 0.3, b.at + 0.2), bd = t - P.badge;
-  if (b.value !== undefined && bd < 0.25) { g.save(); g.globalAlpha = clamp(1 - bd / 0.25); counter(b.value, b.label || '', cu, 1420, T, b.mode === 'blocks' ? WHITE : VOLT); g.restore(); }
+  if (b.value !== undefined && bd < 0) { g.save(); g.globalAlpha = clamp(-bd / 0.2); counter(b.value, b.label || '', cu, 1420, T, b.mode === 'blocks' ? WHITE : VOLT); g.restore(); }
   if (c.badge) stamp(c.badge, W / 2, 1380, 76, RED, bd, -0.05, '#fff');
 }
 function drawHook3D(s, t) {
@@ -452,8 +452,9 @@ function drawHook3D(s, t) {
   g.drawImage(ARENA.renderScoring({ ...sc, freeze_rep: sc.freeze_rep ?? 0 }, t, FNO, fz), 0, 0); lowerFade(0.6, 0.85);
   const u = t - P.big; if (u > 0) { const k = eOut(u / 0.22), sc2 = lerp(2.6, 1, k);
     if (u < 0.2) { g.save(); g.globalAlpha = (0.2 - u) * 3; g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.restore(); }
-    g.save(); g.translate(W / 2, 520); g.scale(sc2, sc2); text(c.big, 0, 0, 340, { color: VOLT, block: '#000', maxW: 980 }); g.restore();
-    const kt = u - 0.25; if (kt > 0 && c.kicker) { g.save(); g.globalAlpha = clamp(kt / 0.15); g.translate(lerp(-W, 0, eOut(kt / 0.3)), 0); g.font = F(92); const w = g.measureText(c.kicker).width + 80; para(W / 2 - w / 2, 560, w, 116); g.fillStyle = '#000'; g.fill(); text(c.kicker, W / 2, 652, 92, { color: WHITE }); g.restore(); } }
+    const by = c.big_y || 520; // big_y: move the headline down so a cover frame stays inside the 3:4 grid crop
+    g.save(); g.translate(W / 2, by); g.scale(sc2, sc2); text(c.big, 0, 0, 340, { color: VOLT, block: '#000', maxW: 980 }); g.restore();
+    const kt = u - 0.25; if (kt > 0 && c.kicker) { g.save(); g.globalAlpha = clamp(kt / 0.15); g.translate(lerp(-W, 0, eOut(kt / 0.3)), 0); g.font = F(92); const w = g.measureText(c.kicker).width + 80; para(W / 2 - w / 2, by + 40, w, 116); g.fillStyle = '#000'; g.fill(); text(c.kicker, W / 2, by + 132, 92, { color: WHITE }); g.restore(); } }
   if (c.punch) stamp(c.punch, W / 2, 1330, 96, RED, t - P.punch, -0.05, '#fff');
 }
 function drawNumber3D(s, t) {

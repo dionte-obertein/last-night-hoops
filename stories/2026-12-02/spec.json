@@ -1,0 +1,544 @@
+{
+ "slug": "2026-12-02",
+ "games_date": "2026-12-01",
+ "date_label": "TUE DEC 1",
+ "theme": "Collapse of the Night: Warriors blow 21 to the Jazz; Knicks blow 17 in Chicago",
+ "structure": "Collapse of the Night opener, then quick-hit recap",
+ "hook_type": "contradiction",
+ "ending": "final stat + follow line",
+ "primary_keyword": "NBA recap last night",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "UTA",
+   "home": "GSW",
+   "card": {
+    "big": "21",
+    "kicker": "POINT COLLAPSE",
+    "punch": "TO A 5-17 TEAM",
+    "scene": {
+     "team": "UTA",
+     "opp": "GSW",
+     "home": "GSW",
+     "number": 19,
+     "player": "BAILEY",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    },
+    "big_y": 640
+   },
+   "lines": [
+    {
+     "say": "NBA recap: the Warriors led by twenty-one. At home."
+    },
+    {
+     "say": "They lost to a five-and-seventeen team.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "lead",
+   "home": "GSW",
+   "card": {
+    "team": "GSW",
+    "opp": "UTA",
+    "lead": 21,
+    "final": {
+     "GSW": 110,
+     "UTA": 114
+    },
+    "tag": "COLLAPSE OF THE NIGHT"
+   },
+   "lines": [
+    {
+     "say": "Collapse of the Night: up fifty-two to thirty-one.",
+     "cap": "*COLLAPSE* OF THE NIGHT",
+     "do": "up"
+    },
+    {
+     "say": "Then Utah ran off sixty-two to twenty-eight.",
+     "cap": "*62-28* RUN",
+     "do": "collapse"
+    },
+    {
+     "say": "Two of twenty-three from three after halftime.",
+     "cap": "*2 OF 23* FROM THREE",
+     "do": "final"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "UTA",
+   "same_story": true,
+   "card": {
+    "first": "ACE",
+    "last": "BAILEY",
+    "team": "UTA",
+    "badge": "HOME STREAK OVER",
+    "scene": {
+     "opp": "GSW",
+     "home": "GSW",
+     "number": 19,
+     "skin": "dark",
+     "final": {
+      "UTA": 114,
+      "GSW": 110
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top",
+      "right-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 26,
+       "label": "SEASON HIGH"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Ace Bailey: season-high twenty-six.",
+     "do": "stats"
+    },
+    {
+     "say": "Stick around. Klay's chasing a legend.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "CHI",
+   "card": {
+    "title": "DOWN 17. WON.",
+    "final": {
+     "CHI": 123,
+     "NYK": 117
+    },
+    "label": "IN CHICAGO",
+    "note": "4 STRAIGHT",
+    "scene": {
+     "mode": "celebrate",
+     "team": "CHI",
+     "opp": "NYK",
+     "home": "CHI",
+     "final": {
+      "CHI": 123,
+      "NYK": 117
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The Knicks blew seventeen too. Buzelis and Jalen Smith, twenty-six each.",
+     "cap": "*26* EACH",
+     "do": "score"
+    },
+    {
+     "say": "Four straight for the Bulls.",
+     "cap": "*4* STRAIGHT",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIA",
+   "card": {
+    "first": "GIANNIS",
+    "last": "ANTETOKOUNMPO",
+    "team": "MIA",
+    "badge": "HAWKS' STREAK OVER",
+    "scene": {
+     "opp": "ATL",
+     "home": "MIA",
+     "number": 7,
+     "skin": "dark",
+     "final": {
+      "MIA": 105,
+      "ATL": 100
+     },
+     "spots": [
+      "left-elbow",
+      "paint",
+      "right-block",
+      "left-wing",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Giannis, twenty-seven and the go-ahead layup.",
+     "do": "stats"
+    },
+    {
+     "say": "Atlanta's six-game streak, over.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "IND",
+   "card": {
+    "first": "PASCAL",
+    "last": "SIAKAM",
+    "team": "IND",
+    "badge": "HALIBURTON IS BACK",
+    "scene": {
+     "opp": "CLE",
+     "home": "CLE",
+     "number": 43,
+     "skin": "dark",
+     "final": {
+      "IND": 124,
+      "CLE": 107
+     },
+     "spots": [
+      "left-elbow",
+      "paint",
+      "right-block",
+      "ft-line",
+      "paint",
+      "left-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 38,
+       "label": "SEASON HIGH"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Siakam, season-high thirty-eight on seventeen of twenty-three.",
+     "do": "stats"
+    },
+    {
+     "say": "Haliburton's back too. Pacers win.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "TOR",
+   "card": {
+    "first": "SCOTTIE",
+    "last": "BARNES",
+    "team": "TOR",
+    "badge": "ROCKETS: 5 STRAIGHT",
+    "scene": {
+     "opp": "HOU",
+     "home": "HOU",
+     "number": 4,
+     "skin": "dark",
+     "final": {
+      "HOU": 119,
+      "TOR": 114
+     },
+     "spots": [
+      "right-elbow",
+      "left-wing",
+      "paint",
+      "top",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 39,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Scottie Barnes followed his forty-one with thirty-nine.",
+     "do": "stats"
+    },
+    {
+     "say": "Still lost. Houston's won five straight.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "PHI",
+   "card": {
+    "title": "15-2 FINISH",
+    "final": {
+     "PHI": 103,
+     "MEM": 97
+    },
+    "label": "IN PHILLY",
+    "note": "TIED FOR BEST RECORD",
+    "scene": {
+     "mode": "celebrate",
+     "team": "PHI",
+     "opp": "MEM",
+     "home": "PHI",
+     "final": {
+      "PHI": 103,
+      "MEM": 97
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Philly closed on a fifteen-two run. Maxey twenty-nine.",
+     "cap": "*15-2* RUN",
+     "do": "score"
+    },
+    {
+     "say": "Now tied for the league's best record.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "LAC",
+   "card": {
+    "title": "FIRST ROAD WIN",
+    "final": {
+     "LAC": 104,
+     "PHX": 94
+    },
+    "label": "IN PHOENIX",
+    "note": "7-GAME SKID OVER",
+    "scene": {
+     "mode": "celebrate",
+     "team": "LAC",
+     "opp": "PHX",
+     "home": "PHX",
+     "final": {
+      "LAC": 104,
+      "PHX": 94
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The Clippers were oh-and-ten on the road.",
+     "cap": "*0-10* ON THE ROAD",
+     "do": "score"
+    },
+    {
+     "say": "Not anymore. Garland had twenty-eight.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "POR",
+   "card": {
+    "title": "WOLVES WIN",
+    "final": {
+     "MIN": 113,
+     "POR": 104
+    },
+    "label": "IN PORTLAND",
+    "note": "KUMINGA 20",
+    "scene": {
+     "mode": "walkoff",
+     "team": "POR",
+     "opp": "MIN",
+     "home": "POR",
+     "final": {
+      "MIN": 113,
+      "POR": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Wolves won in Portland, too.",
+     "do": "score"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "MIA",
+   "card": {
+    "top": "FINAL STAT: KLAY",
+    "value": "1",
+    "label": "THREE FROM RAY ALLEN",
+    "sub": "2,972 AND COUNTING",
+    "team": "MIA",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MIA",
+     "opp": "ATL",
+     "home": "MIA",
+     "final": {
+      "MIA": 105,
+      "ATL": 100
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Final stat: Klay, seven threes.",
+     "cap": "*7* THREES"
+    },
+    {
+     "say": "One more ties Ray Allen for third all-time.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {},
+   "lines": [
+    {
+     "say": "Tired of keeping up with the NBA?",
+     "do": "ask"
+    },
+    {
+     "say": "We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: the Warriors led the Jazz 52-31 and lost 114-110, as Ace Bailey scored a season-high 26 and Golden State made 2 of 23 threes after halftime, ending its nine-game home win streak. The Bulls came back from 17 down to beat the Knicks 123-117 behind 26 each from Matas Buzelis and Jalen Smith. Giannis Antetokounmpo scored 27, including the go-ahead layup, as the Heat ended Atlanta's six-game win streak 105-100, and Klay Thompson's seven threes left him one shy of Ray Allen for third all-time. Pascal Siakam scored a season-high 38 in Tyrese Haliburton's return, Scottie Barnes scored 39 but the Rockets won their fifth straight, the 76ers closed on a 15-2 run to beat Memphis, the Clippers got their first road win in Phoenix, and the Timberwolves won in Portland.",
+  "hashtags": "#nba #nbarecap #warriors #jazz #knicks"
+ },
+ "fact_check": [
+  {
+   "claim": "Jazz 114, Warriors 110 at Golden State; Warriors led by 21 (52-31, 2nd quarter); Utah outscored GSW 62-28 over next 22 minutes; GSW 2 of 23 second-half threes; Ace Bailey season-high 26; GSW nine-game home win streak ended; Jazz 5-17",
+   "sources": [
+    "AP via ABC News (21-point rally, Bailey season-best 26, 9-game home streak, 5-17)",
+    "Yardbarker (52-31, 62-28 over 22 min, 2 of 23 2nd-half threes)",
+    "Field Level Media roundup via LV Fox Sports (62-28, 2 of 23, home streak)"
+   ]
+  },
+  {
+   "claim": "Ace Bailey #19, skin dark",
+   "sources": [
+    "Bleacher Report (No. 19 with Jazz)",
+    "RealGM (SF #19)"
+   ]
+  },
+  {
+   "claim": "Bulls 123, Knicks 117; Knicks led 88-71 (17); Buzelis 26, Jalen Smith 26; Bulls 4th straight; 7 of last 10 after 1-9 start",
+   "sources": [
+    "AP via theScore",
+    "ESPN story (17 in 3rd, 4 straight, 7 of 10, 1-9)",
+    "NBA.com Fantastic Finish (17-point comeback, 26 each, 7 of last 10)",
+    "FLM roundup"
+   ]
+  },
+  {
+   "claim": "Heat 105, Hawks 100; Giannis 27 incl. go-ahead layup with 54 s left; Hawks' six-game win streak ended",
+   "sources": [
+    "AP via WSVN",
+    "FLM roundup via LV Fox Sports",
+    "HoopsNightly (27 pts)"
+   ]
+  },
+  {
+   "claim": "Giannis wears #7 for Miami",
+   "sources": [
+    "Hypebeast",
+    "Eurohoops"
+   ]
+  },
+  {
+   "claim": "Klay Thompson 27 pts, 7 threes; 2,972 career threes, one behind Ray Allen for third all-time",
+   "sources": [
+    "AP via WSVN",
+    "FLM roundup (7 of 16, 2,972, one behind Allen for third)"
+   ]
+  },
+  {
+   "claim": "Pacers 124, Cavaliers 107 at Cleveland; Siakam season-high 38 on 17-of-23; Haliburton back after 16 games, 12 pts in ~15 minutes",
+   "sources": [
+    "AP via ESPN recap (season-high 38, Haliburton 12 & 6 in 15 first-half min)",
+    "SI Pacers On SI (17-of-23, 16 games, 12 pts)",
+    "ByteWire (season-high, 16-game absence, 15 min)"
+   ]
+  },
+  {
+   "claim": "Siakam #43",
+   "sources": [
+    "RealGM (F #43)",
+    "NBA.com bio / Sportskeeda 'why Siakam wears 43'"
+   ]
+  },
+  {
+   "claim": "Rockets 119, Raptors 114; Barnes 39 after matching career-high 41 Sunday; Durant 23; Houston 5th straight",
+   "sources": [
+    "AP via Medicine Hat News",
+    "FLM roundup via LV Fox Sports"
+   ]
+  },
+  {
+   "claim": "76ers 103, Grizzlies 97; closed on 15-2 run; Maxey 29, LeBron 20; tied for NBA's best record",
+   "sources": [
+    "AP via ESPN recap (15-2, Maxey 29, James 20, PHI 17-5)",
+    "FLM roundup (tie with Spurs and Rockets for best record)",
+    "AP Rockets recap (HOU 17-5, tied SAS)"
+   ]
+  },
+  {
+   "claim": "Clippers 104, Suns 94 at Phoenix; first road win after 0-10; snapped 7-game losing streak; Garland 28",
+   "sources": [
+    "AP via La Nacion",
+    "FLM roundup",
+    "Yardbarker (Garland 28)",
+    "ESPN game page (LAC 1-10 road, W1)"
+   ]
+  },
+  {
+   "claim": "Timberwolves 113, Trail Blazers 104 in Portland; short-handed Minnesota; Kuminga 20",
+   "sources": [
+    "AP via ABC News headline",
+    "FLM roundup",
+    "Yardbarker headline"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Knicks' and Warriors' exact go-ahead moments differ slightly between sources; not used.",
+  "Giannis play card skipped: exact score before the go-ahead layup not confirmed by two sources, so used a scoring montage.",
+  "Wolves '12 of last 15' only in one source; dropped.",
+  "Buzelis jersey number: a report says he switched numbers; no number shown (team celebration scene used).",
+  "Towns '20 straight double-doubles to open the season' only in AP; not used."
+ ]
+}
