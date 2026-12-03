@@ -130,7 +130,7 @@
      "do": "stats"
     },
     {
-     "say": "Spurs win. Wait till you see number one.",
+     "say": "Spurs win. And wait for number one.",
      "do": "badge"
     }
    ]
@@ -215,7 +215,7 @@
    },
    "lines": [
     {
-     "say": "Number two. Luka in New Orleans:",
+     "say": "Number two. Luka, in New Orleans.",
      "do": "jersey"
     },
     {
