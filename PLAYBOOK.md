@@ -32,7 +32,7 @@ Hashtags are just supporting keywords: niche and specific, max 5, never #fyp / #
 - Follows come from a clear promise. The ending line rotation should keep restating what the account is for.
 
 ## 6. Instagram first comment (engagement seed)
-- When the ending is a comment question, also set Buffer `metadata.instagram.firstComment` to that same question (short, one line), so the comment section starts with a prompt. Skip it on other days. TikTok has no first comment through Buffer.
+- When the ending is a comment question, also set Buffer `metadata.instagram.firstComment` to that same question (short, one line), so the comment section starts with a prompt. Skip it on other days. TikTok has no first comment through Buffer. NOTE (Dec 3, 2026): Buffer rejects `firstComment` on the current free plan ("First comment requires a paid plan"), so leave it off until the plan changes.
 
 ## 7. Judge by patterns, not single videos
 - One flop is noise. Only the weekly results check (LEARNINGS.md) changes direction, and only when a pattern repeats.
