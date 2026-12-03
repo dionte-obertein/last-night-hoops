@@ -249,9 +249,12 @@ export function makeArena(W, H, TEAMS, badgeCanvas) {
     // camera: broadcast wide -> track the shooter -> low push-in on the rim
     const midx = (sx + HX) / 2, midz = (sz + HZ) / 2; const sd = sx >= 0 ? 1 : -1;
     let cp, ct, fov = 38;
+    // shot camera end point: for jump shots sit behind the shooter on the shot line so shooter, ball and rim stay in frame
+    let se = [sx * 0.4 - sd * 9, 7.5, sz + 13], stg = [midx, 8, midz];
+    if (!drive) { let lx = HX - sx, lz = HZ - sz; const ll = Math.hypot(lx, lz) || 1; lx /= ll; lz /= ll; const back = 14; se = [sx - lx * back - lz * 2.5 * sd, 10.5, sz - lz * back + lx * 2.5 * sd]; stg = [lerp(sx, HX, 0.55), 7.5, lerp(sz, HZ, 0.55)]; }
     if (st < 0) { const k2 = clamp(t / Math.max(0.6, P.shot)); cp = [sd * lerp(-34, -28, k2) + midx * 0.3, lerp(19, 15, k2), midz + 26]; ct = [midx * 0.7, 5.5, midz + 2]; }
-    else if (rs < 0) { const k2 = smooth(0, 2.0, st); cp = [lerp(sd * -28 + midx * 0.3, sx * 0.4 - sd * 9, k2), lerp(15, 7.5, k2), lerp(midz + 26, sz + 13, k2)]; ct = [lerp(midx * 0.7, midx, k2), lerp(5.5, 8, k2), lerp(midz + 2, midz, k2)]; }
-    else { const k2 = smooth(0, 1.6, rs); cp = [lerp(sx * 0.4 - sd * 9, -sd * 7, k2), lerp(7.5, 6.5, k2), lerp(sz + 13, HZ + 14, k2)]; ct = [lerp(midx, 0, k2), lerp(8, 8.5, k2), lerp(midz, HZ + 2, k2)]; fov = lerp(38, 46, k2); }
+    else if (rs < 0) { const k2 = smooth(0, drive ? 2.0 : 1.2, st); cp = [lerp(sd * -28 + midx * 0.3, se[0], k2), lerp(15, se[1], k2), lerp(midz + 26, se[2], k2)]; ct = [lerp(midx * 0.7, stg[0], k2), lerp(5.5, stg[1], k2), lerp(midz + 2, stg[2], k2)]; }
+    else { const k2 = smooth(0, 1.6, rs); cp = [lerp(se[0], -sd * 7, k2), lerp(se[1], 6.5, k2), lerp(se[2], HZ + 14, k2)]; ct = [lerp(stg[0], 0, k2), lerp(stg[1], 8.5, k2), lerp(stg[2], HZ + 2, k2)]; fov = lerp(38, 46, k2); }
     const shake = rs > 0 ? Math.exp(-rs * 5) * 0.25 : 0;
     cam([cp[0] + Math.sin(fno * 1.7) * shake, cp[1] + Math.cos(fno * 2.3) * shake, cp[2]], ct, fov);
     composer.render(); return canvas;
@@ -321,7 +324,7 @@ export function makeArena(W, H, TEAMS, badgeCanvas) {
     const mx2 = (ox + HX) / 2, mz2 = (oz + HZ) / 2;
     if (A === 0) { const [cx, cz] = rot(0.32 * sd, lerp(19, 17, k)); cam([cx, lerp(7.5, 7, k), cz], [lerp(ox, HX, 0.45), 6.5, lerp(oz, HZ, 0.45)], 42); }       // over the shoulder, a bit to the side
     else if (A === 1) cam([HX - sd * lerp(10, 9, k), lerp(4.6, 5.2, k), HZ + 2.2], [mx2 * 0.8, 7.2, mz2], 58);                                                  // under the rim, looking back up
-    else if (A === 2) { const [cx, cz] = rot(0, lerp(10, 8.5, k)); cam([cx, lerp(8.5, 7.8, k), cz], [HX * 0.6 + ox * 0.4, 6.5, HZ * 0.6 + oz * 0.4], 46); } // straight behind the player
+    else if (A === 2) { const [cx, cz] = rot(0.12 * sd, lerp(13.5, 12, k)); cam([cx, lerp(10, 9.2, k), cz], [HX * 0.6 + ox * 0.4, 6.5, HZ * 0.6 + oz * 0.4], 46); } // straight behind the player
     else { const [cx, cz] = rot(0.25 * sd, 15); cam([cx, lerp(23, 20, k), cz], [mx2, 2, mz2], 46); }                                                         // high, behind the play
     composer.render(); return canvas;
   }

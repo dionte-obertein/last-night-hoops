@@ -272,7 +272,7 @@
     },
     {
      "say": "Good! Wolves win. Thirty-two for Bones.",
-     "cap": "*GAME WINNER*",
+     "cap": "*32* FOR BONES",
      "do": "result"
     }
    ]
@@ -319,7 +319,7 @@
      "MIL": 114,
      "NYK": 103
     },
-    "label": "IN MILWAUKEE",
+    "label": "ROAD LOSS",
     "note": "KUZMA 23",
     "scene": {
      "mode": "walkoff",
