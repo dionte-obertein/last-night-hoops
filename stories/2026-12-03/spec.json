@@ -130,7 +130,7 @@
      "do": "stats"
     },
     {
-     "say": "Spurs win. And wait till you see number one.",
+     "say": "Spurs win. Wait till you see number one.",
      "do": "badge"
     }
    ]
@@ -301,7 +301,7 @@
    },
    "lines": [
     {
-     "say": "Also last night: no LeBron, no Embiid. Philly still blew out Denver.",
+     "say": "Also last night: no LeBron, no Embiid, and Philly blew out Denver.",
      "do": "score"
     },
     {
@@ -336,10 +336,6 @@
     {
      "say": "The Knicks lost in Milwaukee. Four straight.",
      "do": "score"
-    },
-    {
-     "say": "Kuzma, twenty-three.",
-     "do": "note"
     }
    ]
   },
