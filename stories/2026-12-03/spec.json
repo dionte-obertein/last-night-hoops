@@ -34,10 +34,10 @@
    },
    "lines": [
     {
-     "say": "NBA recap: Luka had a forty-five point triple-double last night."
+     "say": "Luka: forty-five points and a triple-double."
     },
     {
-     "say": "It's not even number one.",
+     "say": "And it's not even number one.",
      "do": "punch"
     }
    ]
@@ -84,7 +84,7 @@
      "do": "stats"
     },
     {
-     "say": "A Magic record, and a comeback win in Dallas.",
+     "say": "Magic record. Comeback win in Dallas.",
      "do": "badge"
     }
    ]
@@ -301,7 +301,7 @@
    },
    "lines": [
     {
-     "say": "Also last night: no LeBron, no Embiid, and Philly still blew out Denver.",
+     "say": "Also last night: no LeBron, no Embiid. Philly still blew out Denver.",
      "do": "score"
     },
     {
