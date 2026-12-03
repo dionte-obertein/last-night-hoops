@@ -25,14 +25,21 @@
      "player": "DONCIC",
      "skin": "light",
      "mode": "score",
-     "spots": ["paint"],
+     "spots": [
+      "paint"
+     ],
      "freeze": 1.0,
      "freeze_cam": 0
     }
    },
    "lines": [
-    {"say": "NBA recap: Luka dropped a forty-five point triple-double last night."},
-    {"say": "And it's not even number one.", "do": "punch"}
+    {
+     "say": "NBA recap: Luka had a forty-five point triple-double last night."
+    },
+    {
+     "say": "It's not even number one.",
+     "do": "punch"
+    }
    ]
   },
   {
@@ -48,14 +55,38 @@
      "opp": "DAL",
      "home": "DAL",
      "skin": "medium",
-     "final": {"ORL": 104, "DAL": 96},
-     "spots": ["left-corner", "right-wing", "top", "left-wing", "right-corner", "top", "left-wing"],
-     "beats": [{"line": 0, "mode": "score", "value": 7, "label": "FOR 7 FROM THREE"}]
+     "final": {
+      "ORL": 104,
+      "DAL": 96
+     },
+     "spots": [
+      "left-corner",
+      "right-wing",
+      "top",
+      "left-wing",
+      "right-corner",
+      "top",
+      "left-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 7,
+       "label": "FOR 7 FROM THREE"
+      }
+     ]
     }
    },
    "lines": [
-    {"say": "Number five. Orlando, down seventeen in Dallas. Then Tristan da Silva went seven for seven from three.", "do": "stats"},
-    {"say": "No misses. A Magic record. Franz Wagner added twenty-six, and Orlando won.", "do": "badge"}
+    {
+     "say": "Number five. Down seventeen in Dallas, Tristan da Silva went seven for seven from three.",
+     "do": "stats"
+    },
+    {
+     "say": "A Magic record. Orlando wins.",
+     "do": "badge"
+    }
    ]
   },
   {
@@ -72,14 +103,36 @@
      "home": "SAS",
      "number": 1,
      "skin": "dark",
-     "final": {"SAS": 120, "TOR": 109},
-     "spots": ["paint", "left-elbow", "top", "paint", "right-block"],
-     "beats": [{"line": 0, "mode": "score", "value": 34, "label": "POINTS"}]
+     "final": {
+      "SAS": 120,
+      "TOR": 109
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "top",
+      "paint",
+      "right-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 34,
+       "label": "POINTS"
+      }
+     ]
     }
    },
    "lines": [
-    {"say": "Number four. Wemby, thirty-four. Rookie Dylan Harper, thirty-one.", "do": "stats"},
-    {"say": "Spurs beat Toronto. And wait until you see number one.", "do": "badge"}
+    {
+     "say": "Number four. Wemby thirty-four, rookie Dylan Harper thirty-one.",
+     "do": "stats"
+    },
+    {
+     "say": "Spurs win. And wait till you see number one.",
+     "do": "badge"
+    }
    ]
   },
   {
@@ -95,14 +148,37 @@
      "opp": "OKC",
      "home": "OKC",
      "skin": "light",
-     "final": {"BKN": 119, "OKC": 111},
-     "spots": ["right-corner", "top", "left-wing", "right-elbow", "left-corner", "top"],
-     "beats": [{"line": 0, "mode": "score", "value": 35, "label": "POINTS"}]
+     "final": {
+      "BKN": 119,
+      "OKC": 111
+     },
+     "spots": [
+      "right-corner",
+      "top",
+      "left-wing",
+      "right-elbow",
+      "left-corner",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
     }
    },
    "lines": [
-    {"say": "Number three. Michael Porter Jr., thirty-five points and six threes in OKC.", "do": "stats"},
-    {"say": "SGA had thirty-three. Brooklyn still won it.", "do": "badge"}
+    {
+     "say": "Number three. Michael Porter Jr., thirty-five in OKC.",
+     "do": "stats"
+    },
+    {
+     "say": "The Nets beat SGA's Thunder.",
+     "do": "badge"
+    }
    ]
   },
   {
@@ -116,13 +192,41 @@
     "number": 77,
     "team": "LAL",
     "skin": "light",
-    "stats": [{"v": 45, "k": "PTS", "hi": true}, {"v": 12, "k": "REB"}, {"v": 11, "k": "AST"}, {"v": 5, "k": "STL"}],
+    "stats": [
+     {
+      "v": 45,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 12,
+      "k": "REB"
+     },
+     {
+      "v": 11,
+      "k": "AST"
+     },
+     {
+      "v": 5,
+      "k": "STL"
+     }
+    ],
     "badge": "FIRST OF THE SEASON"
    },
    "lines": [
-    {"say": "Number two. Luka, down six in New Orleans going into the fourth.", "do": "jersey"},
-    {"say": "Forty-five points, twelve rebounds, eleven assists, five steals.", "do": "stats"},
-    {"say": "His first triple-double this season. Lakers win, one-twenty-nine, one-twenty-three.", "cap": "*129-123*", "do": "badge"}
+    {
+     "say": "Number two. Luka in New Orleans:",
+     "do": "jersey"
+    },
+    {
+     "say": "forty-five points, twelve rebounds, eleven assists, five steals.",
+     "do": "stats"
+    },
+    {
+     "say": "First triple-double this season. Lakers win.",
+     "cap": "*129-123*",
+     "do": "badge"
+    }
    ]
   },
   {
@@ -141,16 +245,36 @@
     "clock_label": "SECONDS LEFT",
     "spot": "right-baseline",
     "player": "BONES HYLAND",
-    "before": {"MIN": 122, "LAC": 122},
-    "after": {"MIN": 124, "LAC": 122},
+    "before": {
+     "MIN": 122,
+     "LAC": 122
+    },
+    "after": {
+     "MIN": 124,
+     "LAC": 122
+    },
     "label": "GAME WINNER",
     "sub": "WOLVES WERE DOWN 24"
    },
    "lines": [
-    {"say": "Number one. The Wolves were down twenty-four to the Clippers.", "cap": "DOWN *24*", "do": "setup"},
-    {"say": "Tied at one-twenty-two. Point-six seconds left.", "cap": "*0.6* SECONDS"},
-    {"say": "Bones Hyland, fallaway jumper off the baseline,", "do": "shot"},
-    {"say": "Good! Wolves win. Thirty-two for Bones.", "cap": "*GAME WINNER*", "do": "result"}
+    {
+     "say": "Number one. The Wolves were down twenty-four to the Clippers.",
+     "cap": "DOWN *24*",
+     "do": "setup"
+    },
+    {
+     "say": "Tied. Point-six seconds left.",
+     "cap": "*0.6* SECONDS"
+    },
+    {
+     "say": "Bones Hyland, fallaway off the baseline,",
+     "do": "shot"
+    },
+    {
+     "say": "Good! Wolves win. Thirty-two for Bones.",
+     "cap": "*GAME WINNER*",
+     "do": "result"
+    }
    ]
   },
   {
@@ -158,14 +282,32 @@
    "team": "PHI",
    "card": {
     "title": "NO LEBRON. NO EMBIID.",
-    "final": {"PHI": 119, "DEN": 103},
+    "final": {
+     "PHI": 119,
+     "DEN": 103
+    },
     "label": "IN PHILLY",
     "note": "MAXEY + VJ: 26 EACH",
-    "scene": {"mode": "celebrate", "team": "PHI", "opp": "DEN", "home": "PHI", "final": {"PHI": 119, "DEN": 103}}
+    "scene": {
+     "mode": "celebrate",
+     "team": "PHI",
+     "opp": "DEN",
+     "home": "PHI",
+     "final": {
+      "PHI": 119,
+      "DEN": 103
+     }
+    }
    },
    "lines": [
-    {"say": "Also last night: Philly had no LeBron, no Embiid, no Jaylen Brown.", "do": "score"},
-    {"say": "Still blew out Denver. Maxey and VJ Edgecombe, twenty-six each.", "do": "note"}
+    {
+     "say": "Also last night: Philly, no LeBron, no Embiid, blew out Denver.",
+     "do": "score"
+    },
+    {
+     "say": "Maxey and VJ Edgecombe, twenty-six each.",
+     "do": "note"
+    }
    ]
   },
   {
@@ -173,14 +315,32 @@
    "team": "NYK",
    "card": {
     "title": "KNICKS: 4 STRAIGHT L",
-    "final": {"MIL": 114, "NYK": 103},
+    "final": {
+     "MIL": 114,
+     "NYK": 103
+    },
     "label": "IN MILWAUKEE",
     "note": "KUZMA 23",
-    "scene": {"mode": "walkoff", "team": "NYK", "opp": "MIL", "home": "MIL", "final": {"MIL": 114, "NYK": 103}}
+    "scene": {
+     "mode": "walkoff",
+     "team": "NYK",
+     "opp": "MIL",
+     "home": "MIL",
+     "final": {
+      "MIL": 114,
+      "NYK": 103
+     }
+    }
    },
    "lines": [
-    {"say": "The Knicks, without Towns, lost in Milwaukee. Four straight losses.", "do": "score"},
-    {"say": "Kuzma had twenty-three.", "do": "note"}
+    {
+     "say": "The Knicks lost in Milwaukee. Four straight.",
+     "do": "score"
+    },
+    {
+     "say": "Kuzma, twenty-three.",
+     "do": "note"
+    }
    ]
   },
   {
@@ -195,14 +355,36 @@
      "opp": "SAC",
      "home": "PHX",
      "skin": "medium",
-     "final": {"PHX": 116, "SAC": 101},
-     "spots": ["right-elbow", "left-wing", "ft-line", "paint", "top"],
-     "beats": [{"line": 0, "mode": "score", "value": 31, "label": "POINTS"}]
+     "final": {
+      "PHX": 116,
+      "SAC": 101
+     },
+     "spots": [
+      "right-elbow",
+      "left-wing",
+      "ft-line",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ]
     }
    },
    "lines": [
-    {"say": "Booker, thirty-one.", "do": "stats"},
-    {"say": "Phoenix beats Sacramento and snaps a four-game skid.", "do": "badge"}
+    {
+     "say": "Booker, thirty-one.",
+     "do": "stats"
+    },
+    {
+     "say": "Phoenix snaps a four-game skid.",
+     "do": "badge"
+    }
    ]
   },
   {
@@ -210,24 +392,55 @@
    "team": "IND",
    "card": {
     "title": "PACERS WIN",
-    "final": {"IND": 127, "ATL": 119},
+    "final": {
+     "IND": 127,
+     "ATL": 119
+    },
     "label": "SIAKAM 24",
     "note": "PISTONS + CELTICS WIN",
-    "scene": {"mode": "celebrate", "team": "IND", "opp": "ATL", "home": "IND", "final": {"IND": 127, "ATL": 119}}
+    "scene": {
+     "mode": "celebrate",
+     "team": "IND",
+     "opp": "ATL",
+     "home": "IND",
+     "final": {
+      "IND": 127,
+      "ATL": 119
+     }
+    }
    },
    "lines": [
-    {"say": "Siakam scored twenty-four as Indiana beat Atlanta.", "do": "score"},
-    {"say": "Detroit beat Memphis, and Boston held off Charlotte.", "do": "note"}
+    {
+     "say": "Siakam's Pacers beat Atlanta.",
+     "do": "score"
+    },
+    {
+     "say": "Detroit and Boston won too.",
+     "do": "note"
+    }
    ]
   },
   {
    "type": "cta",
    "accent": "#3a3a10",
    "nocap": true,
-   "card": {"ask": ["BIGGER MOMENT:", "LUKA'S 45", "OR BONES?"], "line": "TELL US IN THE COMMENTS"},
+   "card": {
+    "ask": [
+     "BIGGER MOMENT:",
+     "LUKA'S 45",
+     "OR BONES?"
+    ],
+    "line": "TELL US IN THE COMMENTS"
+   },
    "lines": [
-    {"say": "So, bigger moment: Luka's forty-five, or Bones at point-six?", "do": "ask"},
-    {"say": "Tell us in the comments, and follow Last Night Hoops.", "do": "follow"}
+    {
+     "say": "So, bigger moment: Luka's forty-five, or Bones at point-six?",
+     "do": "ask"
+    },
+    {
+     "say": "Tell us in the comments, and follow Last Night Hoops.",
+     "do": "follow"
+    }
    ]
   }
  ],
@@ -236,16 +449,82 @@
   "hashtags": "#nba #nbarecap #timberwolves #lakers #lukadoncic"
  },
  "fact_check": [
-  {"claim": "Timberwolves 124, Clippers 122 at LA; MIN trailed by 24 (FLM: 46-22, 73-50 at half); Hyland game-winning jumper (baseline / fallaway midrange) with 0.6 s left from a 122-122 tie; Hyland 32 points", "sources": ["Field Level Media recap", "Yahoo Sports (Timberwolves' Bones Hyland sinks Clippers)", "EssentiallySports Dec 2 results"]},
-  {"claim": "Lakers 129, Pelicans 123 at New Orleans; Luka 45 pts, 12 reb, 11 ast, 5 stl; first triple-double of the season; NOP led 98-92 after three", "sources": ["AP via KSL / News4Jax", "beIN Sports recap", "ESPN linescore", "Yahoo headline 'first triple-double of the season'"]},
-  {"claim": "Nets 119, Thunder 111 at OKC; MPJ 35 points, 6 threes (12-23, 6-12); SGA 33", "sources": ["Yahoo Sports (Nets snap lengthy Thunder streak)", "ByteWire recap", "ESPN game page (home/away records)"]},
-  {"claim": "Spurs 120, Raptors 109; Wembanyama 34; Dylan Harper 31", "sources": ["HoopsNightly box/story", "Fox Sports game page (Wembanyama 34)", "Yahoo Sports recap (Harper 31)", "ESPN recap title"]},
-  {"claim": "Magic 104, Mavericks 96 at Dallas; Orlando rallied from 17 down; da Silva 7-of-7 from three, franchise record for most threes without a miss; Wagner 26", "sources": ["CBS Texas recap", "EssentiallySports Dec 2 results", "ByteWire headline (record 7-for-7)"]},
-  {"claim": "76ers 119, Nuggets 103; without LeBron James, Joel Embiid, Jaylen Brown; Maxey 26 and Edgecombe 26", "sources": ["Bleacher Report box-score article", "ESPN story (Maxey/Gordon)", "Northeast Times headline"]},
-  {"claim": "Bucks 114, Knicks 103 in Milwaukee; Knicks without Towns; Knicks lost 4 straight; Kuzma 23", "sources": ["AP via WMTV15", "NerdSports recap"]},
-  {"claim": "Suns 116, Kings 101; Booker 31; snapped 4-game losing streak", "sources": ["AP via Washington Post", "TalkBasket / GSM Global headlines"]},
-  {"claim": "Pacers 127, Hawks 119, Siakam 24; Pistons 97, Grizzlies 89; Celtics 105, Hornets 99", "sources": ["AP via Medicine Hat News / CT Post", "NBA.com game recap video titles", "EssentiallySports Dec 2 results"]},
-  {"claim": "Jersey numbers: Luka 77, Wembanyama 1 (verified in earlier episodes). Hyland, Porter Jr., da Silva, Booker numbers left off (not double-verified).", "sources": []}
+  {
+   "claim": "Timberwolves 124, Clippers 122 at LA; MIN trailed by 24 (FLM: 46-22, 73-50 at half); Hyland game-winning jumper (baseline / fallaway midrange) with 0.6 s left from a 122-122 tie; Hyland 32 points",
+   "sources": [
+    "Field Level Media recap",
+    "Yahoo Sports (Timberwolves' Bones Hyland sinks Clippers)",
+    "EssentiallySports Dec 2 results"
+   ]
+  },
+  {
+   "claim": "Lakers 129, Pelicans 123 at New Orleans; Luka 45 pts, 12 reb, 11 ast, 5 stl; first triple-double of the season; NOP led 98-92 after three",
+   "sources": [
+    "AP via KSL / News4Jax",
+    "beIN Sports recap",
+    "ESPN linescore",
+    "Yahoo headline 'first triple-double of the season'"
+   ]
+  },
+  {
+   "claim": "Nets 119, Thunder 111 at OKC; MPJ 35 points, 6 threes (12-23, 6-12); SGA 33",
+   "sources": [
+    "Yahoo Sports (Nets snap lengthy Thunder streak)",
+    "ByteWire recap",
+    "ESPN game page (home/away records)"
+   ]
+  },
+  {
+   "claim": "Spurs 120, Raptors 109; Wembanyama 34; Dylan Harper 31",
+   "sources": [
+    "HoopsNightly box/story",
+    "Fox Sports game page (Wembanyama 34)",
+    "Yahoo Sports recap (Harper 31)",
+    "ESPN recap title"
+   ]
+  },
+  {
+   "claim": "Magic 104, Mavericks 96 at Dallas; Orlando rallied from 17 down; da Silva 7-of-7 from three, franchise record for most threes without a miss; Wagner 26",
+   "sources": [
+    "CBS Texas recap",
+    "EssentiallySports Dec 2 results",
+    "ByteWire headline (record 7-for-7)"
+   ]
+  },
+  {
+   "claim": "76ers 119, Nuggets 103; without LeBron James, Joel Embiid, Jaylen Brown; Maxey 26 and Edgecombe 26",
+   "sources": [
+    "Bleacher Report box-score article",
+    "ESPN story (Maxey/Gordon)",
+    "Northeast Times headline"
+   ]
+  },
+  {
+   "claim": "Bucks 114, Knicks 103 in Milwaukee; Knicks without Towns; Knicks lost 4 straight; Kuzma 23",
+   "sources": [
+    "AP via WMTV15",
+    "NerdSports recap"
+   ]
+  },
+  {
+   "claim": "Suns 116, Kings 101; Booker 31; snapped 4-game losing streak",
+   "sources": [
+    "AP via Washington Post",
+    "TalkBasket / GSM Global headlines"
+   ]
+  },
+  {
+   "claim": "Pacers 127, Hawks 119, Siakam 24; Pistons 97, Grizzlies 89; Celtics 105, Hornets 99",
+   "sources": [
+    "AP via Medicine Hat News / CT Post",
+    "NBA.com game recap video titles",
+    "EssentiallySports Dec 2 results"
+   ]
+  },
+  {
+   "claim": "Jersey numbers: Luka 77, Wembanyama 1 (verified in earlier episodes). Hyland, Porter Jr., da Silva, Booker numbers left off (not double-verified).",
+   "sources": []
+  }
  ],
  "cut_or_softened": [
   "Hyland's 'career-best eight threes' and 'season high' (one source only) dropped",
