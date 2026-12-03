@@ -1,0 +1,455 @@
+{
+ "slug": "2026-12-03-game-of-the-night",
+ "games_date": "2026-12-02",
+ "date_label": "WED DEC 2",
+ "theme": "Game of the Night: Timberwolves 124, Clippers 122. Down 24, shorthanded, Bones Hyland's 3 straight threes and 0.6-second fallaway winner",
+ "structure": "game_of_the_night",
+ "hook_type": "contradiction",
+ "ending": "strong final stat + follow line",
+ "primary_keyword": "Timberwolves vs Clippers",
+ "post": {
+  "caption": "Game of the Night: Timberwolves vs Clippers. Down 24 on the road and without Anthony Edwards and Rudy Gobert, Minnesota won 124-122. Clippers led 73-50 at halftime, then the Wolves won the second half 74-49. Bones Hyland hit three straight threes in the final minutes, then a fallaway baseline jumper with 0.6 seconds left, finishing with a season-high 32 and a career-best eight threes off the bench. It's the biggest halftime lead the Clippers have ever blown.",
+  "hashtags": "#nba #timberwolves #clippers #boneshyland #gameofthenight"
+ },
+ "segments": [
+  {
+   "type": "hook",
+   "team": "MIN",
+   "home": "LAC",
+   "card": {
+    "big": "24",
+    "kicker": "POINTS DOWN",
+    "punch": "THEY WON",
+    "big_y": 640,
+    "scene": {
+     "team": "MIN",
+     "opp": "LAC",
+     "home": "LAC",
+     "player": "HYLAND",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Down twenty-four. On the road. No Ant. No Gobert."
+    },
+    {
+     "say": "They still won. And the last ten seconds were insane.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAC",
+   "card": {
+    "top": "HALFTIME",
+    "value": "73-50",
+    "label": "",
+    "sub": "CLIPPERS UP 23",
+    "team": "LAC",
+    "scene": {
+     "mode": "score",
+     "team": "LAC",
+     "opp": "MIN",
+     "home": "LAC",
+     "player": "WAGLER",
+     "skin": "light",
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-corner"
+     ],
+     "final": {
+      "LAC": 73,
+      "MIN": 50
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Game of the Night: Wolves at Clippers."
+    },
+    {
+     "say": "Rookie Keaton Wagler is cooking, and L.A. leads seventy-three to fifty at the half.",
+     "do": "number"
+    },
+    {
+     "say": "Up twenty-three.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "lead",
+   "team": "LAC",
+   "card": {
+    "team": "LAC",
+    "opp": "MIN",
+    "lead": 24,
+    "final": {
+     "MIN": 124,
+     "LAC": 122
+    },
+    "stat": {
+     "v": "74-49",
+     "k": "WOLVES, 2ND HALF"
+    },
+    "tag": "LEAD GONE"
+   },
+   "lines": [
+    {
+     "say": "The lead hit twenty-four.",
+     "do": "up"
+    },
+    {
+     "say": "Then Minnesota opens the third on an eighteen-to-five run.",
+     "do": "collapse"
+    },
+    {
+     "say": "Second half: Wolves seventy-four, Clippers forty-nine.",
+     "do": "final"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIN",
+   "card": {
+    "first": "BONES",
+    "last": "HYLAND",
+    "team": "MIN",
+    "badge": "WOLVES 120, CLIPPERS 117",
+    "scene": {
+     "opp": "LAC",
+     "home": "LAC",
+     "skin": "dark",
+     "final": {
+      "MIN": 120,
+      "LAC": 117
+     },
+     "spots": [
+      "left-wing",
+      "top",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 3,
+       "label": "STRAIGHT THREES"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Under three minutes left. Clippers up six."
+    },
+    {
+     "say": "Bones Hyland, off the bench. Three. Three. Tie game.",
+     "do": "stats"
+    },
+    {
+     "say": "Another three. Wolves lead, under a minute to go.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "LAC",
+   "card": {
+    "title": "LOPEZ FROM DEEP",
+    "final": {
+     "LAC": 122,
+     "MIN": 122
+    },
+    "label": "TIED AGAIN",
+    "note": "19.7 LEFT",
+    "scene": {
+     "mode": "celebrate",
+     "team": "LAC",
+     "opp": "MIN",
+     "home": "LAC",
+     "final": {
+      "LAC": 122,
+      "MIN": 122
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "But Brook Lopez answers. Three. Tied at one twenty-two.",
+     "do": "score"
+    },
+    {
+     "say": "Nineteen point seven seconds left.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "MIN",
+   "home": "LAC",
+   "card": {
+    "team": "MIN",
+    "opp": "LAC",
+    "home": "LAC",
+    "shot": "jumper",
+    "skin": "dark",
+    "period": "4TH",
+    "clock": "0.6",
+    "clock_label": "SECONDS LEFT",
+    "spot": "right-baseline",
+    "player": "BONES HYLAND",
+    "before": {
+     "MIN": 122,
+     "LAC": 122
+    },
+    "after": {
+     "MIN": 124,
+     "LAC": 122
+    },
+    "label": "GAME WINNER",
+    "sub": "FALLAWAY"
+   },
+   "lines": [
+    {
+     "say": "Tied. Wolves ball. Clock running down.",
+     "cap": "*122-122*",
+     "do": "setup"
+    },
+    {
+     "say": "Bones, on the baseline, fallaway...",
+     "do": "shot"
+    },
+    {
+     "say": "Good! Point-six seconds left.",
+     "cap": "*0.6* LEFT",
+     "do": "result"
+    },
+    {
+     "say": "Wolves win, one twenty-four, one twenty-two."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIN",
+   "same_story": true,
+   "card": {
+    "first": "BONES",
+    "last": "HYLAND",
+    "team": "MIN",
+    "badge": "SEASON HIGH",
+    "scene": {
+     "opp": "LAC",
+     "home": "LAC",
+     "skin": "dark",
+     "final": {
+      "MIN": 124,
+      "LAC": 122
+     },
+     "spots": [
+      "top",
+      "left-corner",
+      "right-wing",
+      "paint",
+      "left-wing",
+      "right-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 32,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 8,
+       "label": "THREES, CAREER BEST"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Bones: thirty-two points in twenty-five minutes.",
+     "do": "stats"
+    },
+    {
+     "say": "Eight threes. A career best."
+    },
+    {
+     "say": "Against his old team.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAC",
+   "card": {
+    "top": "CLIPPERS HISTORY",
+    "value": "23",
+    "label": "PT HALFTIME LEAD BLOWN",
+    "sub": "BIGGEST EVER",
+    "color": "red",
+    "team": "LAC",
+    "scene": {
+     "mode": "walkoff",
+     "team": "LAC",
+     "opp": "MIN",
+     "home": "LAC",
+     "final": {
+      "MIN": 124,
+      "LAC": 122
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "For the Clippers, the biggest halftime lead they've ever blown.",
+     "do": "number"
+    },
+    {
+     "say": "Wasted: a career-high twenty-nine from Wagler.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {},
+   "lines": [
+    {
+     "say": "Tired of keeping up with the NBA?",
+     "do": "ask"
+    },
+    {
+     "say": "We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "fact_check": [
+  {
+   "claim": "Timberwolves 124, Clippers 122 at Intuit Dome, Dec 2",
+   "sources": [
+    "Sportradar box score",
+    "AP via Yahoo",
+    "Field Level Media via WBBW/Yardbarker"
+   ]
+  },
+  {
+   "claim": "Clippers led by as many as 24; 73-50 at halftime (23)",
+   "sources": [
+    "Sportradar box (biggest_lead 24; 36-19, 37-31)",
+    "AP via Yahoo (23-point halftime deficit)",
+    "Yahoo (down 73-50 at half)",
+    "Star Tribune (as many as 24)"
+   ]
+  },
+  {
+   "claim": "Without Anthony Edwards and Rudy Gobert",
+   "sources": [
+    "Yahoo (Edwards, Ball, DiVincenzo, Clark, Gobert out)",
+    "Newsy Today (without Gobert)",
+    "Star Tribune headline URL (Edwards injury)"
+   ]
+  },
+  {
+   "claim": "18-5 run to open the third",
+   "sources": [
+    "Yahoo",
+    "Rolling Out"
+   ]
+  },
+  {
+   "claim": "Second half MIN 74, LAC 49",
+   "sources": [
+    "Sportradar box (42+32, 26+23)",
+    "Newsy Today"
+   ]
+  },
+  {
+   "claim": "LAC up 117-111 with 2:58 left; Hyland back-to-back threes tie 117 (1:38), third three 120-117 under a minute",
+   "sources": [
+    "AP via Yahoo",
+    "TalkBasket",
+    "Yardbarker (117-111 at 2:58)",
+    "Yahoo"
+   ]
+  },
+  {
+   "claim": "Lopez three ties it 122 with 19.7 left",
+   "sources": [
+    "TalkBasket",
+    "Yardbarker",
+    "Geo TV",
+    "Archysport"
+   ]
+  },
+  {
+   "claim": "Hyland fallaway baseline jumper with 0.6 left for 124-122",
+   "sources": [
+    "AP via Yahoo (fallaway, 0.6)",
+    "FLM via WBBW (baseline jumper, 0.6)"
+   ]
+  },
+  {
+   "claim": "Hyland 32 points (season high), 25 minutes, off the bench, 8 threes (career best)",
+   "sources": [
+    "Sportradar box (32, 8-11 3PT)",
+    "FLM via Yardbarker (season-high 32, career-best eight)",
+    "Newsy Today (25 minutes)",
+    "Daily Scout/ESPN (25 minutes)",
+    "Archysport (career-high eight)"
+   ]
+  },
+  {
+   "claim": "Hyland is a former Clipper",
+   "sources": [
+    "ClutchPoints",
+    "Yahoo (revenge game)"
+   ]
+  },
+  {
+   "claim": "Biggest halftime lead ever blown in Clippers franchise history",
+   "sources": [
+    "TalkBasket",
+    "Archysport",
+    "Newsy Today"
+   ]
+  },
+  {
+   "claim": "Rookie Keaton Wagler career-high 29 off the bench",
+   "sources": [
+    "Sportradar box (29)",
+    "Geo TV (rookie, career-high 29 off the bench)",
+    "Yahoo headline (Wagler)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Clock on Hyland's go-ahead three: AP 48.9 vs Yardbarker 47.9, said 'under a minute'",
+  "Beringer screen and Baba Miller as the defender on the winner (one source) dropped",
+  "'First lead since the first quarter' (one source) dropped",
+  "Clippers led for 42:47 (one source) dropped; Wolves record 17-6 (one source) dropped",
+  "Hyland jersey number not used (one source); shot side is illustrative (sources say baseline)"
+ ]
+}

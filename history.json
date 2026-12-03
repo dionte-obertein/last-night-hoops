@@ -92,5 +92,28 @@
    "Booker 31, Suns end 4-game skid vs Kings",
    "Pacers 127-119 over Hawks (Siakam 24), Pistons 97-89 Grizzlies, Celtics 105-99 Hornets"
   ]
+ },
+ {
+  "slug": "2026-12-03-game-of-the-night",
+  "games_date": "2026-12-02",
+  "status": "made manually in chat (Clutch's run stalled again); posted with shareNow",
+  "structure": "game_of_the_night",
+  "game": "Timberwolves 124, Clippers 122",
+  "why": "Closest finish of the night (2 pts), 24-point comeback, 0.6-second game-winner, biggest halftime lead ever blown by the Clippers",
+  "hook_type": "contradiction",
+  "ending": "strong final stat + follow line",
+  "cover": "24 / POINTS DOWN (hook, 1.3 s)",
+  "thumbnailOffset": 1300,
+  "length_s": 78.7,
+  "stories": [
+   "Down 24, no Ant, no Gobert",
+   "Clippers 73-50 at half, Wagler cooking",
+   "18-5 third-quarter run, 74-49 second half",
+   "Hyland 3 straight threes to take a 120-117 lead",
+   "Lopez three ties it 122 with 19.7 left",
+   "Hyland fallaway baseline jumper, 0.6 left",
+   "Hyland 32 pts, 8 threes (career best), 25 min",
+   "Biggest halftime lead the Clippers have ever blown"
+  ]
  }
 ]
