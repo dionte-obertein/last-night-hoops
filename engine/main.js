@@ -179,7 +179,9 @@ function topBar(s, t) {
   const a = clamp((t - (s.type === 'hook' ? 0.5 : 0)) / 0.25); if (a <= 0) return; g.save(); g.globalAlpha = a;
   g.font = F(54); const bw = g.measureText(BRAND).width + 50; para(70, 150, bw, 70); g.fillStyle = VOLT; g.fill(); text(BRAND, 70 + bw / 2, 205, 54, { color: INK });
   text(spec.date_label || '', 70 + bw + 34, 205, 50, { align: 'left', color: WHITE, font: s => F(s, 800) });
-  if (s.storyN) { const lbl = `${String(s.storyN).padStart(2, '0')}/${String(STORIES).padStart(2, '0')}`; text(lbl, W - 90, 205, 56, { align: 'right', color: GREY }); }
+  if (s.rank) { // countdown badge (Mon/Thu "Top 5"): volt "#3" in the counter slot
+    g.font = F(84); const rl = '#' + s.rank, rw = g.measureText(rl).width + 50; para(W - 70 - rw, 140, rw, 96); g.fillStyle = VOLT; g.fill(); text(rl, W - 70 - rw / 2, 220, 84, { color: INK });
+  } else if (s.storyN && !SEGS.some(x => x.rank)) { const lbl = `${String(s.storyN).padStart(2, '0')}/${String(STORIES).padStart(2, '0')}`; text(lbl, W - 90, 205, 56, { align: 'right', color: GREY }); }
   g.restore();
 }
 
@@ -473,6 +475,15 @@ function drawScore3D(s, t) {
 
 const DRAW = { hook: drawHook, lead: drawLead, stat: drawStat, quarter: drawQuarter, score: drawScore, number: drawNumber, cta: drawCta, play: drawPlay, jersey: drawJersey, trade: drawTrade, leaders: drawLeaders };
 
+// ---------- countdown rank reveal: giant "#N" over a dark scrim for the first ~0.8 s of a ranked segment ----------
+function rankIntro(s, t) {
+  if (!s.rank || s.same_story || t > 0.85) return; const fade = clamp((0.85 - t) / 0.2), u = t - 0.12; if (u <= 0) return;
+  g.save(); g.globalAlpha = 0.78 * fade; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); g.restore();
+  const k = eBack(clamp(u / 0.28)), sc = lerp(2.2, 1, k); g.save(); g.globalAlpha = clamp(u / 0.08) * fade; g.translate(W / 2, 980); g.scale(sc, sc);
+  text('#' + s.rank, 0, 0, 520, { color: VOLT, block: '#000', maxW: 980 }); g.restore();
+  if (s.rank_label) { g.save(); g.globalAlpha = clamp((u - 0.15) / 0.12) * fade; text(s.rank_label, W / 2, 1130, 84, { color: WHITE, maxW: 940 }); g.restore(); }
+}
+
 // ---------- frame ----------
 function wipe(t) { // volt slab sweeping off screen at the start of each segment
   if (t > 0.3) return; const k = eIO(t / 0.3); const x = lerp(-200, W + 1400, k);
@@ -485,7 +496,7 @@ function frame(si, t, fno) {
   const sh = shakeOf(s, t); const bx = (HR(fno, 1) - 0.5) * sh, by = (HR(fno, 2) - 0.5) * sh; const br = 1 + 0.008 * Math.sin(T * 2.1);
   g.save(); g.translate(W / 2 + bx, H / 2 + by); g.scale(br, br); g.translate(-W / 2, -H / 2);
   (s.card?.scene ? ({ hook: drawHook3D, stat: drawStat3D, number: drawNumber3D, score: drawScore3D })[s.type] || DRAW[s.type] : DRAW[s.type])?.(s, t); g.restore();
-  topBar(s, t); captions(s, t);
+  topBar(s, t); captions(s, t); rankIntro(s, t);
   if (si > 0) wipe(t);
   // progress bar
   g.fillStyle = '#ffffff22'; g.fillRect(0, H - 8, W, 8); g.fillStyle = VOLT; g.fillRect(0, H - 8, W * (T / TOTAL), 8);
