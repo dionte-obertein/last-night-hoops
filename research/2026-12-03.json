@@ -1,0 +1,70 @@
+{
+  "games_date": "2026-12-03",
+  "made_at": "2026-12-04T04:56:35-06:00",
+  "slate": "light",
+  "games": [
+    {
+      "away": "WAS", "home": "MIA",
+      "final": {"WAS": 121, "MIA": 125},
+      "quarters": {"WAS": [25, 37, 26, 33], "MIA": [28, 23, 32, 42], "sources": ["ESPN box score (single source, quarters not 2-source checked)"]},
+      "headline": "Heat hold off the Wizards 125-121 as Klay Thompson passes Ray Allen for No. 3 all-time in threes",
+      "facts": [
+        {"claim": "Heat beat the Wizards 125-121 in Miami.", "sources": ["ESPN game recap (gameId 401910086)", "NBA.com Game Recap: Heat 125, Wizards 121 (Dec. 3)", "Legion Report recap headline"]},
+        {"claim": "Klay Thompson hit a 3-pointer that moved him past Ray Allen into No. 3 on the NBA's career 3-pointers list.", "sources": ["ESPN game recap (AP)", "Yahoo Sports: Klay Thompson passes Ray Allen, sits in third on NBA's all-time 3-pointers list in game vs. Wizards"]},
+        {"claim": "Giannis Antetokounmpo had 29 points and 13 rebounds for Miami.", "sources": ["ESPN box score", "Legion Report recap headline: Giannis Antetokounmpo Has 29 and 13 Rebounds"]},
+        {"claim": "Miami has won 14 of its last 17 games.", "sources": ["ESPN game recap (AP)", "CBS Sports / Field Level Media preview: Heat had won 13 of 16 entering the game"]}
+      ],
+      "top_lines": ["Antetokounmpo 29 pts, 13 reb (2 sources)"],
+      "notes": "Single-source (ESPN only) lines, use only after your own 2nd source: Adebayo 23 pts 13 reb 9 ast; Davion Mitchell 16 pts 12 ast; Klay Thompson 18 pts; Kyshawn George 28 pts; AJ Dybantsa 25 pts 14 reb; Tre Johnson 22 pts; Anthony Davis 19 pts 14 reb; Trae Young 12 pts 10 ast. Closest game of the night (4 points)."
+    },
+    {
+      "away": "CLE", "home": "CHI",
+      "final": {"CLE": 116, "CHI": 104},
+      "quarters": {},
+      "headline": "Cavaliers win 116-104 in Chicago",
+      "facts": [
+        {"claim": "Cavaliers beat the Bulls 116-104 in Chicago.", "sources": ["NBA.com Game Recap: Cavaliers 116, Bulls 104 (Dec. 3)", "Legion Report recap headline", "ESPN scoreboard strip on Heat-Wizards recap"]}
+      ],
+      "top_lines": [],
+      "notes": "Thin: recap pages could not be fetched (NBA.com renders no data, Legion Report blocks fetch). Single-source leads in cut. Quarter scores not found."
+    },
+    {
+      "away": "UTA", "home": "POR",
+      "final": {"UTA": 109, "POR": 118},
+      "quarters": {},
+      "headline": "Trail Blazers beat the Jazz 118-109 in Portland",
+      "facts": [
+        {"claim": "Trail Blazers beat the Jazz 118-109 in Portland.", "sources": ["NBA.com Game Recap: Trail Blazers 118, Jazz 109 (Dec. 3)", "Legion Report recap headline: Trail Blazers 118, Jazz 109 (Dec 3)"]}
+      ],
+      "top_lines": [],
+      "notes": "Thin: no stat lines or story verified within the research cap. Quarter scores not found."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Klay Thompson passes Ray Allen for No. 3 on the NBA's career 3-pointers list in the Heat's 125-121 win over Washington (ESPN/AP + Yahoo Sports)."
+  ],
+  "game_of_the_night": {
+    "game": "WAS @ MIA",
+    "why": "Only one-possession-range finish of the night (125-121, the other games were decided by 12 and 9), a 4th quarter with three ties, Miami outscoring Washington 42-33 in the 4th, plus Klay Thompson's milestone. Miami also came back from a 16-point third-quarter deficit (single source, see cut).",
+    "final_minutes": [
+      {"clock": "8:18 Q4", "score": "tied (exact score not found)", "play": "A 3-pointer tied the game.", "sources": ["ESPN game recap (AP)"], "single_source": true},
+      {"clock": "about 6:48 Q4", "score": "tied (exact score not found)", "play": "A four-point play tied the game again.", "sources": ["ESPN game recap (AP)"], "single_source": true},
+      {"clock": "4:11 Q4", "score": "tied (exact score not found)", "play": "Another 3-pointer tied the game for the last time; Miami pulled away from there to win 125-121.", "sources": ["ESPN game recap (AP)"], "single_source": true}
+    ],
+    "final_minutes_note": "The last 2 to 3 minutes play-by-play could not be retrieved (NBA.com play-by-play rendered empty, CBS recap page was still the preview). Clutch needs its own sources for any late play."
+  },
+  "cut": [
+    "Heat erased a 16-point deficit; Wizards led 67-51 early in the third after a 38-12 burst (ESPN/AP only)",
+    "Miami's 27-9 run turned an early 8-point deficit into a 10-point lead (ESPN/AP only)",
+    "Ryan Conwell scored all 12 of his points in the 4th quarter (ESPN/AP only)",
+    "Heat missed 16 of 35 free throws (ESPN/AP only)",
+    "Pelle Larsson left early in the second half with a sprained right ankle and was ruled out (ESPN/AP only)",
+    "Heat have won 4 straight (NBA.com image caption only)",
+    "Wizards fell to 7-15 (ESPN only)",
+    "Heat-Wizards secondary stat lines: Adebayo 23-13-9, Mitchell 16 pts 12 ast, Thompson 18, George 28, Dybantsa 25-14, Tre Johnson 22, Davis 19-14, Young 12 pts 10 ast (ESPN box only)",
+    "Jarrett Allen 22 points, 12 rebounds for Cleveland (Legion Report headline only)",
+    "Cavaliers snapped a four-game losing streak (ESPN scoreboard note only)",
+    "Possible 4th game (NBA.com id 0022600339) on Dec 3 could not be confirmed or ruled out within the research cap"
+  ]
+}
