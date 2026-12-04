@@ -1,0 +1,446 @@
+{
+ "slug": "2026-12-04",
+ "games_date": "2026-12-03",
+ "date_label": "THU DEC 3",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "MIA",
+   "home": "MIA",
+   "card": {
+    "big": "#3",
+    "kicker": "ALL-TIME IN THREES",
+    "punch": "STARTED 0 FOR 7",
+    "big_y": 640,
+    "scene": {
+     "team": "MIA",
+     "opp": "WAS",
+     "home": "MIA",
+     "number": 11,
+     "player": "THOMPSON",
+     "skin": "tan",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    },
+    "skin": "tan"
+   },
+   "lines": [
+    {
+     "say": "Only two players in NBA history have made more threes than Klay Thompson."
+    },
+    {
+     "say": "As of last night. And he started the game oh-for-seven.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIA",
+   "card": {
+    "first": "KLAY",
+    "last": "THOMPSON",
+    "team": "MIA",
+    "badge": "NO. 3 ALL-TIME",
+    "scene": {
+     "opp": "WAS",
+     "home": "MIA",
+     "number": 11,
+     "skin": "tan",
+     "final": {
+      "MIA": 125,
+      "WAS": 121
+     },
+     "spots": [
+      "right-wing",
+      "left-corner",
+      "top",
+      "right-corner",
+      "left-wing",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": "2,974",
+       "label": "PAST RAY ALLEN"
+      }
+     ]
+    },
+    "skin": "tan"
+   },
+   "lines": [
+    {
+     "say": "Third quarter, Klay finally hits one.",
+     "cap": "*THIRD QUARTER*",
+     "do": "stats"
+    },
+    {
+     "say": "Minutes later, number two. Right past Ray Allen."
+    },
+    {
+     "say": "Third on the all-time list.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "MIA",
+   "same_story": true,
+   "card": {
+    "first": "KLAY",
+    "last": "THOMPSON",
+    "number": 11,
+    "team": "MIA",
+    "skin": "tan",
+    "stats": [
+     {
+      "v": 18,
+      "k": "PTS"
+     },
+     {
+      "v": 3,
+      "k": "3PM"
+     },
+     {
+      "v": "2,975",
+      "k": "CAREER 3S",
+      "hi": true
+     }
+    ],
+    "badge": "ONLY STEPH + HARDEN AHEAD"
+   },
+   "lines": [
+    {
+     "say": "Final line: eighteen points, three threes.",
+     "do": "stats"
+    },
+    {
+     "say": "Two thousand nine hundred seventy-five for his career."
+    },
+    {
+     "say": "Only Steph and Harden have more.",
+     "do": "badge"
+    },
+    {
+     "say": "And Harden had a milestone of his own. Stick around."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIA",
+   "same_story": true,
+   "card": {
+    "first": "",
+    "last": "GIANNIS",
+    "team": "MIA",
+    "badge": "HEAT 125, WIZARDS 121",
+    "scene": {
+     "opp": "WAS",
+     "home": "MIA",
+     "number": 7,
+     "skin": "dark",
+     "final": {
+      "MIA": 125,
+      "WAS": 121
+     },
+     "spots": [
+      "left-elbow",
+      "paint",
+      "right-wing",
+      "top",
+      "left-block"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 29,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "And Miami was down sixteen in the third.",
+     "cap": "DOWN *16*",
+     "do": "stats"
+    },
+    {
+     "say": "Giannis, twenty-nine and thirteen. Bam, twenty-three and thirteen."
+    },
+    {
+     "say": "Heat win, one twenty-five, one twenty-one.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "WAS",
+   "same_story": true,
+   "card": {
+    "top": "WIZARDS HAVE LOST",
+    "value": "4",
+    "label": "STRAIGHT",
+    "color": "red",
+    "team": "WAS",
+    "scene": {
+     "mode": "walkoff",
+     "team": "WAS",
+     "opp": "MIA",
+     "home": "MIA",
+     "final": {
+      "MIA": 125,
+      "WAS": 121
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Miami's fourth straight win. Washington's fourth straight loss.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "CLE",
+   "card": {
+    "top": "JAMES HARDEN",
+    "value": "9,000",
+    "label": "CAREER ASSISTS",
+    "sub": "CAVS 116, BULLS 104",
+    "team": "CLE",
+    "scene": {
+     "mode": "celebrate",
+     "team": "CLE",
+     "opp": "CHI",
+     "home": "CHI",
+     "final": {
+      "CLE": 116,
+      "CHI": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "That milestone? Harden, number two on the threes list,"
+    },
+    {
+     "say": "just passed nine thousand career assists.",
+     "do": "number"
+    },
+    {
+     "say": "Cavs win in Chicago, one sixteen, one-oh-four.",
+     "do": "sub"
+    },
+    {
+     "say": "Jarrett Allen, twenty-two and twelve. Four-game skid, over."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "POR",
+   "card": {
+    "first": "DENI",
+    "last": "AVDIJA",
+    "team": "POR",
+    "badge": "BLAZERS 118, JAZZ 109",
+    "scene": {
+     "opp": "UTA",
+     "home": "POR",
+     "skin": "light",
+     "final": {
+      "POR": 118,
+      "UTA": 109
+     },
+     "spots": [
+      "right-elbow",
+      "paint",
+      "left-wing",
+      "ft-line",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "light"
+   },
+   "lines": [
+    {
+     "say": "In Portland, Deni Avdija: twenty-seven points,",
+     "do": "stats"
+    },
+    {
+     "say": "ten assists, eight boards."
+    },
+    {
+     "say": "Blazers beat the Jazz, one eighteen, one-oh-nine.",
+     "cap": "*118-109*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "KLAY:",
+     "25 FROM",
+     "3,000"
+    ],
+    "line": "WE'LL TRACK EVERY ONE."
+   },
+   "lines": [
+    {
+     "say": "Klay is now twenty-five threes from three thousand.",
+     "do": "ask"
+    },
+    {
+     "say": "Follow, we'll track every one. Because right now,",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: Klay Thompson passed Ray Allen for third all-time in made threes. He missed his first seven threes, then hit three in the second half and finished with 18 points as the Heat came back from 16 down to beat the Wizards 125-121, Miami's fourth straight win. Giannis had 29 and 13, Bam had 23 and 13. James Harden passed 9,000 career assists as the Cavaliers won 116-104 in Chicago to end a four-game skid, and Deni Avdija had 27 points, 10 assists and 8 rebounds as the Blazers beat the Jazz 118-109.",
+  "hashtags": "#nba #nbarecap #klaythompson #heat #nbahistory"
+ },
+ "fact_check": [
+  {
+   "claim": "Heat 125, Wizards 121 in Miami",
+   "sources": [
+    "Tipoff research (ESPN/AP, NBA.com)",
+    "Yahoo Sports",
+    "The Sports Leader roundup"
+   ]
+  },
+  {
+   "claim": "Klay passed Ray Allen for No. 3 all-time in made threes; only Curry and Harden ahead",
+   "sources": [
+    "Newser (AP)",
+    "Yahoo Sports (trails Curry and Harden)",
+    "Tipoff research"
+   ]
+  },
+  {
+   "claim": "Klay missed his first seven threes; first make in the 3rd quarter",
+   "sources": [
+    "Newser (AP)",
+    "HotHotHoops (first three at 10:15 of 3rd)"
+   ]
+  },
+  {
+   "claim": "Record (second) three came later in the 3rd quarter; 2,974 after it",
+   "sources": [
+    "Newser (AP): 7:16 3rd, 2,974",
+    "Yahoo Sports: second three, third quarter, passed 2,973",
+    "HotHotHoops: 2,974"
+   ]
+  },
+  {
+   "claim": "Klay 18 points, 3 threes; 2,975 career threes after the game",
+   "sources": [
+    "Newser (AP): 18 pts, three 3s",
+    "Yahoo: 18 pts, 3-of-11",
+    "The Sports Leader: 2,975th career three"
+   ]
+  },
+  {
+   "claim": "Klay wears #11 for Miami",
+   "sources": [
+    "Roundtable: Heat reveal Klay's number (11)",
+    "ClutchPoints: story behind jersey No. 11"
+   ]
+  },
+  {
+   "claim": "Giannis 29 pts 13 reb; wears #7",
+   "sources": [
+    "Tipoff research (ESPN box, Legion Report)",
+    "Yahoo",
+    "Sports Leader",
+    "#7: Hypebeast, Eurohoops (Dec 2 spec)"
+   ]
+  },
+  {
+   "claim": "Bam Adebayo 23 pts 13 reb",
+   "sources": [
+    "Yahoo Sports",
+    "The Sports Leader"
+   ]
+  },
+  {
+   "claim": "Heat trailed by 16 in the third",
+   "sources": [
+    "Newser (AP)",
+    "The Sports Leader"
+   ]
+  },
+  {
+   "claim": "Heat 4 straight wins, Wizards 4 straight losses",
+   "sources": [
+    "Yahoo Sports",
+    "The Sports Leader"
+   ]
+  },
+  {
+   "claim": "Harden passed 9,000 career assists; is No. 2 on threes list",
+   "sources": [
+    "ESPN recap (9,001 career assists)",
+    "The Sports Leader (11th with 9,000)",
+    "Newser/Yahoo (Klay behind Curry and Harden)"
+   ]
+  },
+  {
+   "claim": "Cavaliers 116, Bulls 104 in Chicago; Jarrett Allen 22 pts 12 reb; Cavs snapped 4-game losing streak",
+   "sources": [
+    "ESPN recap",
+    "The Sports Leader",
+    "NBA.com recap title",
+    "Legion Report headline"
+   ]
+  },
+  {
+   "claim": "Trail Blazers 118, Jazz 109; Avdija 27 pts 10 ast 8 reb",
+   "sources": [
+    "The Sports Leader",
+    "NBA.com game page caption 'Avdija delivers 27-8-10'",
+    "Tipoff research (score)"
+   ]
+  },
+  {
+   "claim": "Skin tones: Klay tan, Giannis dark, Avdija light",
+   "sources": [
+    "public player photos"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Blazers rallied from 18 down: one source only (Sports Leader), cut.",
+  "Klay's record three from the right wing off a Bam handoff at 7:16: AP only, said only 'minutes later' (the 3D spot is illustrative).",
+  "Crowd ovation at the next timeout: AP only, cut.",
+  "Harden '11th player ever' with 9,000 assists: one source, said only 'passed nine thousand'.",
+  "Bam's 9 assists, Scoot Henderson 26, Bulls' 4-game win streak ending, Heat 14-7 tied 2nd in East: one source each, cut.",
+  "Klay on pace for 3,000 this month: AP only; said '25 from 3,000' (arithmetic from 2,975)."
+ ]
+}
