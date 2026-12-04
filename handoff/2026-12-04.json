@@ -12,11 +12,12 @@
   "mode": "customScheduled",
   "due": "2026-12-04T09:00:00-06:00"
  },
- "status": "approved",
+ "status": "posted",
  "history": [
   "2026-12-04T07:46:56-06:00 buzzer: built recap (Klay spotlight, 76.3 s, Winward voice), fact_check in stories/2026-12-04/spec.json; ready for Whistle",
   "2026-12-04T08:14:12-06:00 whistle: checking",
-  "2026-12-04T08:15:52-06:00 whistle: approved (facts spot-checked, 76.3 s, frames clean)"
+  "2026-12-04T08:15:52-06:00 whistle: approved (facts spot-checked, 76.3 s, frames clean)",
+  "2026-12-04T08:44:10-06:00 coach: scheduled on Instagram (6b12d1b9e4daf1cde2d5816e) and TikTok (6b12d1ba27b613328e98fd2b) for 9:00 AM"
  ],
  "check": {
   "by": "whistle",
@@ -35,5 +36,17 @@
    "Minor, not blocking: 'THIRD QUARTER' cap reveals word by word (one frame reads THIRDQUARTER); Blazers segment shows 118-109 twice (badge + cap)."
   ],
   "fixed": []
+ },
+ "posted": {
+  "instagram": {
+   "id": "6b12d1b9e4daf1cde2d5816e",
+   "due": "2026-12-04T09:00:00-06:00",
+   "scheduled_at": "2026-12-04T08:44:09-06:00"
+  },
+  "tiktok": {
+   "id": "6b12d1ba27b613328e98fd2b",
+   "due": "2026-12-04T09:00:00-06:00",
+   "scheduled_at": "2026-12-04T08:44:10-06:00"
+  }
  }
 }
