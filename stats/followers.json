@@ -1,1 +1,32 @@
-{"updatedAt": null, "accounts": {}, "history": []}
+{
+  "updatedAt": "2026-12-04T03:52:17.876Z",
+  "accounts": {
+    "lnh-ig": {
+      "followers": 1,
+      "following": 0,
+      "posts": 7,
+      "shown": "1 follower, 0 following, 7 posts"
+    },
+    "lnh-tt": {
+      "followers": 1,
+      "following": 0,
+      "likes": 137,
+      "shown": "1 Followers, 0 Following, 137 Likes"
+    },
+    "disaster-rewind-ig": {
+      "followers": 0,
+      "following": 0,
+      "posts": 6,
+      "shown": "0 followers, 0 following, 6 posts"
+    }
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "lnh-ig": 1,
+      "lnh-tt": 1,
+      "lnh-tt-likes": 137,
+      "disaster-rewind-ig": 0
+    }
+  ]
+}
