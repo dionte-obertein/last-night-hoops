@@ -12,7 +12,7 @@
   "mode": "shareNow",
   "after": "2026-12-04T12:00:00-06:00"
  },
- "status": "approved",
+ "status": "posted",
  "check": {
   "by": "claude",
   "started": "2026-12-04T15:38:33-06:00",
@@ -30,6 +30,17 @@
   ]
  },
  "history": [
-  "2026-12-04T15:38:33-06:00 claude: built and checked Game of the Night (Clutch run died); approved for Coach to post"
- ]
+  "2026-12-04T15:38:33-06:00 claude: built and checked Game of the Night (Clutch run died); approved for Coach to post",
+  "2026-12-04T15:39:09-06:00 claude: shared now on Instagram and TikTok"
+ ],
+ "posted": {
+  "instagram": {
+   "id": "6b1332f28375ebce2d873f72",
+   "at": "2026-12-04T15:38:58-06:00"
+  },
+  "tiktok": {
+   "id": "6b1332fc6a4ff8487fbc61fc",
+   "at": "2026-12-04T15:39:09-06:00"
+  }
+ }
 }
