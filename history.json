@@ -134,5 +134,23 @@
    "Avdija 27-10-8, Blazers beat Jazz 118-109",
    "Loop ending: Klay 25 threes from 3,000"
   ]
+ },
+ {
+  "slug": "2026-12-04-game-of-the-night",
+  "games_date": "2026-12-03",
+  "structure": "game_of_the_night",
+  "hook_type": "contradiction",
+  "ending": "binary comment question",
+  "cover": "16 POINTS DOWN",
+  "game": "WAS @ MIA",
+  "why": "Closest game of the night, 16-point comeback, 42-point fourth",
+  "stories": [
+   "Heat erase 16-point deficit",
+   "Conwell's three tying threes in the 4th",
+   "Mitchell + Conwell 25 in the 4th",
+   "Giannis 29-13, Bam 23-13-9",
+   "Kyshawn George 28 in a loss"
+  ],
+  "made_by": "claude (manual, Clutch run died)"
  }
 ]

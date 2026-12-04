@@ -1,0 +1,35 @@
+{
+ "slug": "2026-12-04-game-of-the-night",
+ "type": "game_of_the_night",
+ "made_by": "claude",
+ "made_at": "2026-12-04T15:38:33-06:00",
+ "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-04-game-of-the-night.mp4",
+ "length_s": 77.8,
+ "thumbnailOffset": 1500,
+ "cover": "16 POINTS DOWN",
+ "caption": "Game of the Night: Heat vs Wizards. Miami trailed by 16 in the third and missed 16 of 35 free throws, then scored 42 in the fourth to win 125-121. Rookie Ryan Conwell scored every one of his points in the fourth, including a three that tied it at 92 and a four-point play, and he and Davion Mitchell combined for 25 fourth-quarter points. Giannis had 29 and 13, Bam had 23, 13 and 9, and Klay passed Ray Allen for third all-time in threes. Miami has won 14 of its last 17.\n\n#nba #heat #wizards #gameofthenight #nbahighlights",
+ "post": {
+  "mode": "shareNow",
+  "after": "2026-12-04T12:00:00-06:00"
+ },
+ "status": "approved",
+ "check": {
+  "by": "claude",
+  "started": "2026-12-04T15:38:33-06:00",
+  "at": "2026-12-04T15:38:33-06:00",
+  "verdict": "approved",
+  "notes": [
+   "Clutch's 8:23 AM run died with no output; built manually by Claude in chat after Dionte asked.",
+   "Every spoken line and on-screen number is in spec fact_check with 2+ sources; Conwell's point total left out (sources say 12 vs 13).",
+   "Video 77.8 s, audio mean -18.1 dB, max -0.9 dB, Winward voice.",
+   "Frames every 3 s: 3D arena style throughout (1 flat card: lead tracker), no floating players, no text overlaps, numbers match facts. Cover at 1.5 s: 16 POINTS DOWN.",
+   "Whistle's last run (3:13 PM) was before the video finished, so checked here instead."
+  ],
+  "fixed": [
+   "Removed a 92-92 caption that overlapped the THREES IN THE 4TH label"
+  ]
+ },
+ "history": [
+  "2026-12-04T15:38:33-06:00 claude: built and checked Game of the Night (Clutch run died); approved for Coach to post"
+ ]
+}
