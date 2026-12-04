@@ -12,13 +12,28 @@
   "mode": "customScheduled",
   "due": "2026-12-04T09:00:00-06:00"
  },
- "status": "checking",
+ "status": "approved",
  "history": [
   "2026-12-04T07:46:56-06:00 buzzer: built recap (Klay spotlight, 76.3 s, Winward voice), fact_check in stories/2026-12-04/spec.json; ready for Whistle",
-  "2026-12-04T08:14:12-06:00 whistle: checking"
+  "2026-12-04T08:14:12-06:00 whistle: checking",
+  "2026-12-04T08:15:52-06:00 whistle: approved (facts spot-checked, 76.3 s, frames clean)"
  ],
  "check": {
   "by": "whistle",
-  "started": "2026-12-04T08:14:12-06:00"
+  "started": "2026-12-04T08:14:12-06:00",
+  "at": "2026-12-04T08:15:52-06:00",
+  "verdict": "approved",
+  "notes": [
+   "Every spoken line, on-screen number and caption claim is in research/2026-12-03.json facts or spec fact_check with 2+ sources.",
+   "Spot-checked myself: Heat 125-121 Wizards; Klay 18 pts, 3-of-11 from three, missed first 7, 2,975 career, passed Ray Allen for 3rd behind Harden and Curry; Heat down 16 in 3rd; Giannis 29/13, Bam 23/13 (Yahoo Sports, CBS Miami, ESPN headlines).",
+   "Spot-checked: Harden reached 9,000 assists, Cavs beat Bulls 116-104 to snap a 4-game skid (theScore, GMA, Yahoo). Avdija 27 pts 10 ast 8 reb, Blazers 118-109 (KPTV, ESPN headline).",
+   "'Fourth straight win' / Wizards 4 straight losses rely on Buzzer's 2 sources (Yahoo, Sports Leader); not contradicted (Heat 11 of last 12).",
+   "Names and pronunciations fine (Giannis, Avdija in pronunciations.json). Made-up badges only, no logos or likenesses. Nothing disrespectful.",
+   "Video: HTTP 200, 76.3 s, 1080x1920, audio mean -18.5 dB / max -1.1 dB.",
+   "Frames every 2 s + fine sheets around shots: 3D arena style throughout (1 flat card: cta), feet on floor except jumps, made shots drop through the rim, no text overlaps or cut-offs, all on-screen numbers match facts.",
+   "Cover at 1.3 s: '#3 ALL-TIME IN THREES' big, centered, readable over a layup. Strong.",
+   "Minor, not blocking: 'THIRD QUARTER' cap reveals word by word (one frame reads THIRDQUARTER); Blazers segment shows 118-109 twice (badge + cap)."
+  ],
+  "fixed": []
  }
 }
