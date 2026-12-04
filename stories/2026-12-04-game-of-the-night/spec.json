@@ -1,0 +1,488 @@
+{
+ "slug": "2026-12-04-game-of-the-night",
+ "games_date": "2026-12-03",
+ "date_label": "THU DEC 3",
+ "theme": "Game of the Night: Heat 125, Wizards 121. Down 16, 16 missed free throws, 42-point fourth led by rookie Ryan Conwell's three tying threes and Davion Mitchell",
+ "structure": "game_of_the_night",
+ "hook_type": "contradiction",
+ "ending": "binary comment question",
+ "primary_keyword": "Heat vs Wizards",
+ "post": {
+  "caption": "Game of the Night: Heat vs Wizards. Miami trailed by 16 in the third and missed 16 of 35 free throws, then scored 42 in the fourth to win 125-121. Rookie Ryan Conwell scored every one of his points in the fourth, including a three that tied it at 92 and a four-point play, and he and Davion Mitchell combined for 25 fourth-quarter points. Giannis had 29 and 13, Bam had 23, 13 and 9, and Klay passed Ray Allen for third all-time in threes. Miami has won 14 of its last 17.",
+  "hashtags": "#nba #heat #wizards #gameofthenight #nbahighlights"
+ },
+ "segments": [
+  {
+   "type": "hook",
+   "team": "MIA",
+   "home": "MIA",
+   "card": {
+    "big": "16",
+    "kicker": "POINTS DOWN",
+    "punch": "16 FTS MISSED. WON.",
+    "big_y": 640,
+    "scene": {
+     "team": "MIA",
+     "opp": "WAS",
+     "home": "MIA",
+     "player": "CONWELL",
+     "skin": "medium",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.8,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Down sixteen. Sixteen missed free throws."
+    },
+    {
+     "say": "They still won. And wait till you see the fourth quarter.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "WAS",
+   "card": {
+    "top": "HALFTIME",
+    "value": "62-51",
+    "label": "",
+    "sub": "WIZARDS UP 11",
+    "team": "WAS",
+    "scene": {
+     "mode": "score",
+     "team": "WAS",
+     "opp": "MIA",
+     "home": "MIA",
+     "skin": "dark",
+     "spots": [
+      "right-wing",
+      "left-corner",
+      "top"
+     ],
+     "final": {
+      "WAS": 62,
+      "MIA": 51
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Game of the Night: Wizards at Heat."
+    },
+    {
+     "say": "Washington had lost three straight, but leads sixty-two to fifty-one at the half.",
+     "do": "number"
+    },
+    {
+     "say": "Up eleven.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "lead",
+   "team": "WAS",
+   "card": {
+    "team": "WAS",
+    "opp": "MIA",
+    "lead": 16,
+    "final": {
+     "MIA": 125,
+     "WAS": 121
+    },
+    "stat": {
+     "v": "42",
+     "k": "HEAT, 4TH QUARTER"
+    },
+    "tag": "LEAD GONE"
+   },
+   "lines": [
+    {
+     "say": "In the third, the Wizards push it to sixteen.",
+     "do": "up"
+    },
+    {
+     "say": "Then Miami flips it.",
+     "do": "collapse"
+    },
+    {
+     "say": "Forty-two points in the fourth quarter alone.",
+     "do": "final"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIA",
+   "card": {
+    "first": "RYAN",
+    "last": "CONWELL",
+    "team": "MIA",
+    "badge": "EVERY POINT IN THE 4TH",
+    "scene": {
+     "opp": "WAS",
+     "home": "MIA",
+     "skin": "medium",
+     "final": {
+      "MIA": 92,
+      "WAS": 92
+     },
+     "spots": [
+      "left-wing",
+      "left-corner",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 3,
+       "label": "THREES IN THE 4TH"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Enter Ryan Conwell. A rookie with zero points all night."
+    },
+    {
+     "say": "Eight eighteen left: three. Tied at ninety-two.",
+     "cap": "*92-92*",
+     "do": "stats"
+    },
+    {
+     "say": "Then a corner three, plus the foul. Four-point play. Tied again."
+    },
+    {
+     "say": "Four minutes left, his third three. Tied again.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "MIA",
+   "card": {
+    "top": "MITCHELL + CONWELL",
+    "value": "25",
+    "label": "4TH QUARTER POINTS",
+    "sub": "5 FOR 5 FROM THREE",
+    "team": "MIA",
+    "scene": {
+     "mode": "score",
+     "team": "MIA",
+     "opp": "WAS",
+     "home": "MIA",
+     "player": "MITCHELL",
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "top",
+      "right-wing",
+      "left-elbow"
+     ],
+     "final": {
+      "MIA": 125,
+      "WAS": 121
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "That's the last tie. Davion Mitchell takes over from there."
+    },
+    {
+     "say": "Mitchell and Conwell: twenty-five points in the fourth.",
+     "do": "number"
+    },
+    {
+     "say": "Five for five from three.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "MIA",
+   "card": {
+    "title": "HEAT COMEBACK",
+    "final": {
+     "MIA": 125,
+     "WAS": 121
+    },
+    "label": "FINAL",
+    "note": "14 WINS IN LAST 17",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MIA",
+     "opp": "WAS",
+     "home": "MIA",
+     "final": {
+      "MIA": 125,
+      "WAS": 121
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Washington hits some late threes, but it's over.",
+     "do": "score"
+    },
+    {
+     "say": "Heat win, one twenty-five, one twenty-one."
+    },
+    {
+     "say": "Fourteen wins in their last seventeen.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "MIA",
+   "card": {
+    "first": "GIANNIS",
+    "last": "ANTETOKOUNMPO",
+    "number": 7,
+    "team": "MIA",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": 29,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 13,
+      "k": "REB"
+     }
+    ],
+    "badge": "BAM: 23-13-9"
+   },
+   "lines": [
+    {
+     "say": "Giannis: twenty-nine and thirteen.",
+     "do": "stats"
+    },
+    {
+     "say": "Bam, one assist from a triple-double.",
+     "do": "badge"
+    },
+    {
+     "say": "And Klay passed Ray Allen for third all-time in threes."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "WAS",
+   "card": {
+    "top": "KYSHAWN GEORGE",
+    "value": "28",
+    "label": "POINTS",
+    "sub": "WIZARDS: 4 STRAIGHT LOSSES",
+    "color": "red",
+    "team": "WAS",
+    "scene": {
+     "mode": "walkoff",
+     "team": "WAS",
+     "opp": "MIA",
+     "home": "MIA",
+     "final": {
+      "MIA": 125,
+      "WAS": 121
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Kyshawn George had twenty-eight for Washington.",
+     "do": "number"
+    },
+    {
+     "say": "Still, a fourth straight loss.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BIGGER HERO:",
+     "CONWELL",
+     "OR MITCHELL?"
+    ],
+    "line": "TELL US IN THE COMMENTS"
+   },
+   "lines": [
+    {
+     "say": "Bigger hero: Conwell or Mitchell?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "fact_check": [
+  {
+   "claim": "Heat 125, Wizards 121 in Miami (Kaseya Center), Dec 3",
+   "sources": [
+    "Tipoff research (ESPN/AP, NBA.com)",
+    "CBS Miami (AP)",
+    "Yardbarker",
+    "HotHotHoops"
+   ]
+  },
+  {
+   "claim": "Heat trailed by 16 in the third quarter",
+   "sources": [
+    "CBS Miami (AP): erased a 16-point deficit",
+    "Bullets Forever: 16-point lead in the third",
+    "NBA.com Heat takeaways: down 16",
+    "Yardbarker"
+   ]
+  },
+  {
+   "claim": "Heat missed 16 of 35 free throws",
+   "sources": [
+    "ESPN/AP recap (Tipoff cut list)",
+    "Sportingpedia: missing 16 of their 35"
+   ]
+  },
+  {
+   "claim": "Wizards led 62-51 at halftime",
+   "sources": [
+    "ESPN box quarters (WAS 25+37, MIA 28+23)",
+    "NBA.com Heat takeaways: 62-51 at halftime"
+   ]
+  },
+  {
+   "claim": "Wizards had lost three straight entering; this was their fourth straight loss",
+   "sources": [
+    "Bullets Forever: fourth straight defeat",
+    "Yahoo Sports / The Sports Leader (Buzzer's 2026-12-04 spec)"
+   ]
+  },
+  {
+   "claim": "Heat scored 42 in the fourth (outscored WAS 42-33)",
+   "sources": [
+    "HotHotHoops",
+    "Yardbarker",
+    "News USA Today",
+    "ESPN box quarters"
+   ]
+  },
+  {
+   "claim": "Ryan Conwell is a rookie and scored all of his points in the fourth, off the bench",
+   "sources": [
+    "CBS Miami (AP) headline",
+    "Yardbarker",
+    "HotHotHoops (rookie guard)",
+    "Archysport snippet"
+   ]
+  },
+  {
+   "claim": "Conwell's three tied it at 92 with 8:18 left",
+   "sources": [
+    "Sportingpedia: three-pointer with 8:18 remaining tied the scores",
+    "News USA Today: tied the game at 92 with 8:18 left",
+    "NBA.com Heat takeaways: Conwell triple to tie it"
+   ]
+  },
+  {
+   "claim": "Conwell corner three with a foul (four-point play) tied it again",
+   "sources": [
+    "NBA.com Heat takeaways: corner three with a foul, tying and-one",
+    "ESPN/AP via Tipoff: a four-point play tied it again (~6:48)"
+   ]
+  },
+  {
+   "claim": "Conwell's third three of the quarter tied it again at 4:11, the last tie; Miami pulled away",
+   "sources": [
+    "NBA.com Heat takeaways: his third three of the quarter tied it again, then Mitchell took over",
+    "ESPN/AP via Tipoff: another three tied it for the last time at 4:11",
+    "HotHotHoops: Conwell 3-of-3 from three"
+   ]
+  },
+  {
+   "claim": "Mitchell and Conwell combined for 25 fourth-quarter points and 5-of-5 from three",
+   "sources": [
+    "Yardbarker: combined for 25 fourth-quarter points",
+    "NBA.com Heat takeaways: 25 fourth-quarter points, 5-of-5 from three"
+   ]
+  },
+  {
+   "claim": "Washington hit late threes in the final minute",
+   "sources": [
+    "NBA.com Heat takeaways",
+    "Tipoff note: final margin 4 after late Wizards threes"
+   ]
+  },
+  {
+   "claim": "Heat have won 14 of their last 17",
+   "sources": [
+    "CBS Miami (AP) headline",
+    "Sportingpedia",
+    "Tipoff research"
+   ]
+  },
+  {
+   "claim": "Giannis 29 pts 13 reb; wears #7",
+   "sources": [
+    "CBS Miami (AP)",
+    "Yardbarker",
+    "#7: Buzzer 2026-12-04 spec (Hypebeast, Eurohoops)"
+   ]
+  },
+  {
+   "claim": "Bam 23 pts 13 reb 9 ast, one assist shy of a triple-double",
+   "sources": [
+    "CBS Miami (AP)",
+    "Yardbarker"
+   ]
+  },
+  {
+   "claim": "Klay passed Ray Allen for third all-time in made threes",
+   "sources": [
+    "Tipoff research (ESPN/AP, Yahoo)",
+    "Sportingpedia",
+    "Yardbarker"
+   ]
+  },
+  {
+   "claim": "Kyshawn George 28 points for Washington",
+   "sources": [
+    "Yardbarker",
+    "ESPN box (Tipoff notes)"
+   ]
+  },
+  {
+   "claim": "Skin tones: Conwell medium, Mitchell dark, Giannis dark",
+   "sources": [
+    "public player photos"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Conwell's point total: AP says 12, Yardbarker/HotHotHoops say 13. Sources disagree, so no number is said; only 'every point in the fourth'.",
+  "Mitchell's go-ahead stepback three and 6-of-6 in the fourth: one source each; said only 'takes over from there'.",
+  "Wizards 38-12 burst and 67-51 early third: AP only, cut.",
+  "Miami zone defense turning the game: NBA.com only, cut.",
+  "Giannis scoring all 29 before the fourth: Yardbarker only, cut.",
+  "Klay's free throws to seal it: one source, cut.",
+  "George's 16 fourth-quarter points: one source, cut."
+ ]
+}
