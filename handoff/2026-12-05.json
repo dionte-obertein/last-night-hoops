@@ -1,0 +1,19 @@
+{
+ "slug": "2026-12-05",
+ "type": "recap",
+ "made_by": "buzzer",
+ "made_at": "2026-12-05T07:33:09-06:00",
+ "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-05.mp4",
+ "length_s": 75.5,
+ "thumbnailOffset": 1300,
+ "cover": "40 / WEMBY VS FLAGG 38",
+ "caption": "NBA recap last night: Wemby vs Cooper Flagg, who had the better night? Victor Wembanyama scored 40 and the Spurs beat the Mavericks 129-122 to reach the NBA Cup semifinals, closing on a 17-4 run after Dallas tied it at 108. Flagg had 38 points, 8 assists and 7 rebounds and joined LeBron James as the only players with 2,000 career points as a teenager. In the other quarterfinal, the Hawks erased a 13-point deficit to beat LeBron and the 76ers 107-98. Better night: Wemby or Flagg?\n\n#nba #nbacup #wembanyama #cooperflagg #nbarecap",
+ "post": {
+  "mode": "customScheduled",
+  "due": "2026-12-05T09:00:00-06:00"
+ },
+ "status": "ready",
+ "history": [
+  "2026-12-05T07:33:09-06:00 buzzer: built recap (head-to-head Wemby vs Flagg, light night, 75.5 s, Winward voice), fact-checked, reality-checked; ready for Whistle"
+ ]
+}
