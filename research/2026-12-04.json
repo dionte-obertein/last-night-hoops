@@ -1,0 +1,92 @@
+{
+  "games_date": "2026-12-04",
+  "made_at": "2026-12-05T04:55:55-06:00",
+  "slate": "light",
+  "games": [
+    {
+      "away": "SAS",
+      "home": "DAL",
+      "final": {"SAS": 129, "DAL": 122},
+      "quarters": {
+        "SAS": [34, 29, 37, 29],
+        "DAL": [33, 15, 38, 36],
+        "sources": ["ESPN game page (Q1 34-33, halftime 63-48)", "Mavs.com recap (34-33 after Q1, 100-86 after Q3)"],
+        "note": "Q1 and end of Q3 confirmed by 2 sources; Q2 split from ESPN halftime only; Q3/Q4 splits derived from the 100-86 and 129-122 checkpoints."
+      },
+      "headline": "Wembanyama scores 40 and the Spurs survive Cooper Flagg's 38 to beat Dallas 129-122 and reach the NBA Cup semifinals",
+      "facts": [
+        {"claim": "Spurs beat the Mavericks 129-122 in Dallas in an NBA Cup quarterfinal.", "sources": ["AP recap (WRAL / Yahoo / theScore)", "Mavs.com recap", "Yahoo Sports breaking news: Spurs hold off Mavericks"]},
+        {"claim": "Victor Wembanyama had 40 points, 6 rebounds and 2 blocks.", "sources": ["AP recap", "Mavs.com recap"]},
+        {"claim": "Cooper Flagg had 38 points, 8 assists and 7 rebounds in the loss.", "sources": ["AP recap", "Mavs.com recap"]},
+        {"claim": "Flagg joined LeBron James as the only players with 2,000 career points before turning 20 (as a teenager).", "sources": ["AP recap", "Mavs.com recap"]},
+        {"claim": "Dylan Harper scored 31 points for San Antonio.", "sources": ["AP recap", "Mavs.com recap"]},
+        {"claim": "Daniel Gafford had 32 points and 11 rebounds for Dallas.", "sources": ["AP recap", "Mavs.com recap"]},
+        {"claim": "San Antonio led by as many as 17, Dallas came all the way back to tie it in the fourth quarter (108-108 with 4:46 left per Mavs.com).", "sources": ["AP recap (led by 17, Dallas tied it midway through the 4th)", "Mavs.com recap (up 17, tied at 108 with 4:46 left)"]},
+        {"claim": "From the tie, the Spurs closed on a 17-4 run capped by a Wembanyama 3-pointer (125-112 with 2:08 left).", "sources": ["AP recap (17-4 run capped by Wembanyama 3)", "Mavs.com recap (108-108 at 4:46 to 125-112 at 2:08 after Wembanyama's 3)"]},
+        {"claim": "Dallas has lost three straight; the Spurs improved to 19-5.", "sources": ["AP recap (third straight loss)", "Mavs.com recap (third straight loss, Spurs 19-5)", "ESPN game page (Spurs 18-5 entering)"]},
+        {"claim": "Wembanyama scored 52 against Dallas in the teams' Nov. 4 meeting, a one-point Spurs win.", "sources": ["Mavs.com recap", "CBS Sports / Al Jazeera Nov. 4 recaps (52 points, 112-111)"]}
+      ],
+      "top_lines": [
+        "Wembanyama 40 pts, 6 reb, 2 blk",
+        "Flagg 38 pts, 8 ast, 7 reb",
+        "Gafford 32 pts, 11 reb",
+        "Harper 31 pts"
+      ],
+      "notes": "Single-source, do not use without your own 2nd source: Fox 19 pts/13 ast (2 sources) but 10 reb triple-double is AP only; Castle 14 pts 9 reb (both) is fine to use. Wembanyama 11-of-13 FT, Flagg 13-of-25 FG, Mavs out-rebounded Spurs 50-39 (Mavs.com only). Sellout 20,077 (Mavs.com only)."
+    },
+    {
+      "away": "PHI",
+      "home": "ATL",
+      "final": {"PHI": 98, "ATL": 107},
+      "quarters": {
+        "PHI": [28, 31, 23, 16],
+        "ATL": [28, 23, 26, 30],
+        "sources": ["StatMuse box score", "Yahoo Sports recap (tied 28-28 after Q1)"],
+        "note": "Only the 28-28 first quarter is 2-source; the rest is StatMuse only."
+      },
+      "headline": "Hawks erase a 13-point deficit and knock LeBron and the 76ers out of the NBA Cup, 107-98",
+      "facts": [
+        {"claim": "Hawks beat the 76ers 107-98 in Atlanta in an NBA Cup quarterfinal.", "sources": ["StatMuse box score", "Yahoo Sports recap (Ian Casselberry)", "NBA.com Game Recap video: Hawks 107, 76ers 98 (Dec. 4)", "Bleacher Report"]},
+        {"claim": "Atlanta came back from 13 points down; Philadelphia led by 13 midway through the third quarter.", "sources": ["Yahoo Sports recap headline and text", "Yahoo Sports: Hawks upset 76ers to advance in NBA Cup"]},
+        {"claim": "LeBron James scored 28 points in the loss.", "sources": ["StatMuse box score", "Inquirer: Hawks spoil LeBron's 28, beat 76ers"]},
+        {"claim": "Jalen Johnson led Atlanta with 23 points.", "sources": ["StatMuse box score", "Legion Report recap headline", "GSM Global News headline"]},
+        {"claim": "Aaron Wiggins carried the Hawks' fourth-quarter surge.", "sources": ["Yahoo Sports recap", "Inquirer headline", "Yahoo Sports: How Aaron Wiggins willed Hawks to NBA Cup win"]},
+        {"claim": "The Hawks advance to the NBA Cup semifinals; the 76ers are eliminated.", "sources": ["Yahoo Sports recap", "Bleacher Report: LeBron, 76ers eliminated by Hawks", "GSM Global News headline"]}
+      ],
+      "top_lines": [
+        "LeBron James 28 pts",
+        "Jalen Johnson 23 pts"
+      ],
+      "notes": "Single-source, use only with your own 2nd source: Wiggins 18 pts, 7 reb, 14 in the 4th (Yahoo); LeBron 5-of-7 from three, Embiid 7 reb 9 ast, Dyson Daniels 10 reb, Kingston Flemings 9 ast, Alexander-Walker 3 threes, Hawks outscored PHI 30-16 in the 4th (all StatMuse). Pregame injury list (Jaylen Brown, CJ McCollum out) was from ESPN preview only, not confirmed as game-day absences."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Victor Wembanyama's 40 points, including the 3 that capped a 17-4 closing run, send the Spurs past Dallas 129-122 into the NBA Cup semifinals (AP + Mavs.com).",
+    "Cooper Flagg, 38 points in the loss, joins LeBron James as the only players with 2,000 career points as teenagers (AP + Mavs.com).",
+    "Hawks erase a 13-point deficit to eliminate LeBron and the 76ers from the NBA Cup, 107-98 (Yahoo Sports + Inquirer/B/R)."
+  ],
+  "game_of_the_night": {
+    "game": "SAS @ DAL",
+    "why": "Knockout game with a semifinal spot on the line, two stars over 38 (Wembanyama 40, Flagg 38 plus a LeBron-only milestone), a 17-point Spurs lead erased to 108-108 in the fourth, then a 17-4 Spurs closing run. Closer (7) than Hawks-76ers (9), which was the runner-up for its 13-point comeback.",
+    "final_minutes": [
+      {"clock": "4:46", "score": "108-108", "play": "P.J. Washington hits his third 3 of the quarter to tie it.", "sources": ["Mavs.com recap"], "single_source": true},
+      {"clock": "4:46 to 2:08", "score": "SAS 125-112", "play": "Spurs answer with a 17-4 run: Castle threes, a Harper three plus points off two Dallas turnovers, capped by a Wembanyama 3.", "sources": ["AP recap", "Mavs.com recap"]},
+      {"clock": "3:13", "score": "SAS 117-110", "play": "Back-to-back 3s from Stephon Castle and Dylan Harper.", "sources": ["AP recap"], "single_source": true},
+      {"clock": "2:08", "score": "SAS 125-112", "play": "Wembanyama 3-pointer caps the run and puts it away.", "sources": ["AP recap", "Mavs.com recap"]},
+      {"clock": "0:00", "score": "SAS 129-122", "play": "Final. Spurs into the NBA Cup semifinals.", "sources": ["AP recap", "Mavs.com recap"]}
+    ]
+  },
+  "cut": [
+    "Fox's 19-13-10 triple-double, his first since 2018 (AP only; Mavs.com lists no rebounds).",
+    "Harper's 31 matched his career high (AP only).",
+    "Spurs reach the Cup semifinals for the second straight year (AP only).",
+    "Kyrie Irving missed most of the 4th with a back contusion (Mavs.com only).",
+    "Gafford's 32 was a season high / only two career 3s before this game (Mavs.com only).",
+    "Spurs largest lead timing: AP says late first half, Mavs.com says third quarter (conflict; only 'as many as 17' kept).",
+    "Hawks' semifinal opponent is the Celtics-Pistons winner (Yahoo only).",
+    "Spurs face the Portland-Memphis winner Tuesday (AP only).",
+    "Hawks' first-ever Cup semifinal (Archysport only).",
+    "Wiggins 18 pts, 14 in the 4th (Yahoo only)."
+  ]
+}
