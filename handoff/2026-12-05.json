@@ -12,11 +12,12 @@
   "mode": "customScheduled",
   "due": "2026-12-05T09:00:00-06:00"
  },
- "status": "approved",
+ "status": "posted",
  "history": [
   "2026-12-05T07:33:09-06:00 buzzer: built recap (head-to-head Wemby vs Flagg, light night, 75.5 s, Winward voice), fact-checked, reality-checked; ready for Whistle",
   "2026-12-05T08:15:00-06:00 whistle: checking",
-  "2026-12-05T08:15:16-06:00 whistle: approved (facts verified, 75.5 s, 3D style, audio ok)"
+  "2026-12-05T08:15:16-06:00 whistle: approved (facts verified, 75.5 s, 3D style, audio ok)",
+  "2026-12-05T08:44:10-06:00 coach: scheduled on Instagram (6b142339d6128a66acb2555b) and TikTok (6b14233ab72dcf877c3e099e) for 9:00 AM"
  ],
  "check": {
   "by": "whistle",
@@ -33,5 +34,17 @@
    "Minor, not blocking: LeBron segment shows the 'UP 13 IN THE THIRD' badge and the 'UP 13' cap at the same time (stacked, not overlapping)."
   ],
   "fixed": []
+ },
+ "posted": {
+  "instagram": {
+   "id": "6b142339d6128a66acb2555b",
+   "due": "2026-12-05T09:00:00-06:00",
+   "scheduled_at": "2026-12-05T08:44:09-06:00"
+  },
+  "tiktok": {
+   "id": "6b14233ab72dcf877c3e099e",
+   "due": "2026-12-05T09:00:00-06:00",
+   "scheduled_at": "2026-12-05T08:44:10-06:00"
+  }
  }
 }
