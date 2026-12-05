@@ -12,13 +12,26 @@
   "mode": "customScheduled",
   "due": "2026-12-05T09:00:00-06:00"
  },
- "status": "checking",
+ "status": "approved",
  "history": [
   "2026-12-05T07:33:09-06:00 buzzer: built recap (head-to-head Wemby vs Flagg, light night, 75.5 s, Winward voice), fact-checked, reality-checked; ready for Whistle",
-  "2026-12-05T08:15:00-06:00 whistle: checking"
+  "2026-12-05T08:15:00-06:00 whistle: checking",
+  "2026-12-05T08:15:16-06:00 whistle: approved (facts verified, 75.5 s, 3D style, audio ok)"
  ],
  "check": {
   "by": "whistle",
-  "started": "2026-12-05T08:15:00-06:00"
+  "started": "2026-12-05T08:15:00-06:00",
+  "at": "2026-12-05T08:15:16-06:00",
+  "verdict": "approved",
+  "notes": [
+   "Every spoken line, on-screen number and caption claim is in research/2026-12-04.json facts or spec fact_check with 2+ sources.",
+   "Spot-checked myself: Spurs 129-122 Mavs, Wembanyama 40 (ESPN recap, KSAT/AP, Al Jazeera); Hawks 107-98 76ers, LeBron 28, Wiggins 18 in the 4th (WaPo/AP, Inquirer, B/R, ESPN). Flagg 2,000-as-a-teen relies on Tipoff's AP + Mavs.com.",
+   "Names and pronunciations covered in pipeline/pronunciations.json; made-up badges only; nothing disrespectful.",
+   "Video: HTTP 200, 75.5 s, 1080x1920, audio mean -18.0 dB / max -1.1 dB.",
+   "Frames every 2 s plus dense sheets on hook, Wemby 3, Harper and LeBron montages: 3D arena style throughout, feet on floor except jumps/celebrations, Wemby 3 drops through the net and score flips 122 to 125, on-screen numbers match facts, no text collisions or cut-off text.",
+   "Cover at 1.3 s: Wemby layup with 40 / WEMBY VS FLAGG 38, strong and readable.",
+   "Minor, not blocking: LeBron segment shows the 'UP 13 IN THE THIRD' badge and the 'UP 13' cap at the same time (stacked, not overlapping)."
+  ],
+  "fixed": []
  }
 }
