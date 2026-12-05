@@ -1,0 +1,507 @@
+{
+ "slug": "2026-12-05",
+ "games_date": "2026-12-04",
+ "date_label": "FRI DEC 4",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "SAS",
+   "home": "DAL",
+   "card": {
+    "big": "40",
+    "kicker": "WEMBY VS FLAGG 38",
+    "punch": "WHO WAS BETTER?",
+    "big_y": 640,
+    "scene": {
+     "team": "SAS",
+     "opp": "DAL",
+     "home": "DAL",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Forty points. Thirty-eight points. One knockout game."
+    },
+    {
+     "say": "Wemby versus Cooper Flagg. Who had the better night?",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "SAS",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "number": 1,
+    "team": "SAS",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": 40,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 6,
+      "k": "REB"
+     },
+     {
+      "v": 2,
+      "k": "BLK"
+     }
+    ],
+    "badge": "SPURS WIN"
+   },
+   "lines": [
+    {
+     "say": "Wemby: forty points, six boards, two blocks.",
+     "do": "stats"
+    },
+    {
+     "say": "A month after he dropped fifty-two on these same Mavs."
+    },
+    {
+     "say": "And his team won.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "DAL",
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "number": 32,
+    "team": "DAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": 38,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 8,
+      "k": "AST"
+     },
+     {
+      "v": 7,
+      "k": "REB"
+     }
+    ],
+    "badge": "ONLY LEBRON DID THIS"
+   },
+   "lines": [
+    {
+     "say": "Flagg: thirty-eight points, eight assists, seven boards.",
+     "do": "stats"
+    },
+    {
+     "say": "Only he and LeBron reached two thousand career points as teenagers.",
+     "cap": "*2,000* AS A TEEN",
+     "do": "badge"
+    },
+    {
+     "say": "And LeBron's own night? Stick around."
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "SAS",
+   "home": "DAL",
+   "same_story": true,
+   "card": {
+    "team": "SAS",
+    "opp": "DAL",
+    "home": "DAL",
+    "shot": "three",
+    "number": 1,
+    "skin": "dark",
+    "period": "4TH",
+    "clock": "2:08",
+    "clock_label": "LEFT",
+    "spot": "top",
+    "player": "WEMBANYAMA",
+    "before": {
+     "SAS": 122,
+     "DAL": 112
+    },
+    "after": {
+     "SAS": 125,
+     "DAL": 112
+    },
+    "label": "17-4 RUN",
+    "sub": "TIED AT 108 BEFORE IT"
+   },
+   "lines": [
+    {
+     "say": "The Spurs led by seventeen. Dallas tied it in the fourth.",
+     "cap": "TIED *108*",
+     "do": "setup"
+    },
+    {
+     "say": "Then a seventeen-four Spurs run,",
+     "do": "shot"
+    },
+    {
+     "say": "capped by a Wemby three.",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "same_story": true,
+   "card": {
+    "first": "DYLAN",
+    "last": "HARPER",
+    "team": "SAS",
+    "badge": "GAFFORD: 32 + 11",
+    "scene": {
+     "opp": "DAL",
+     "home": "DAL",
+     "skin": "medium",
+     "final": {
+      "SAS": 129,
+      "DAL": 122
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "paint",
+      "right-elbow",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "medium"
+   },
+   "lines": [
+    {
+     "say": "Dylan Harper added thirty-one.",
+     "do": "stats"
+    },
+    {
+     "say": "Daniel Gafford had thirty-two and eleven for Dallas.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "SAS",
+   "same_story": true,
+   "card": {
+    "top": "SPURS 129, MAVS 122",
+    "value": "19-5",
+    "label": "TO THE CUP SEMIS",
+    "sub": "MAVS: 3 STRAIGHT L",
+    "team": "SAS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "DAL",
+     "home": "DAL",
+     "final": {
+      "SAS": 129,
+      "DAL": 122
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Spurs win, one twenty-nine, one twenty-two, into the Cup semis.",
+     "do": "number"
+    },
+    {
+     "say": "Dallas: three straight losses.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHI",
+   "card": {
+    "first": "LEBRON",
+    "last": "JAMES",
+    "team": "PHI",
+    "badge": "UP 13 IN THE THIRD",
+    "scene": {
+     "opp": "ATL",
+     "home": "ATL",
+     "skin": "dark",
+     "final": {
+      "ATL": 107,
+      "PHI": 98
+     },
+     "spots": [
+      "left-wing",
+      "paint",
+      "right-corner",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 28,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Other quarterfinal: LeBron scored twenty-eight in Atlanta.",
+     "do": "stats"
+    },
+    {
+     "say": "Philly led by thirteen in the third.",
+     "cap": "UP *13*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "ATL",
+   "same_story": true,
+   "card": {
+    "top": "HAWKS ERASED",
+    "value": "13",
+    "label": "POINTS DOWN",
+    "sub": "HAWKS 107, SIXERS 98",
+    "team": "ATL",
+    "scene": {
+     "mode": "celebrate",
+     "team": "ATL",
+     "opp": "PHI",
+     "home": "ATL",
+     "final": {
+      "ATL": 107,
+      "PHI": 98
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The Hawks erased all of it.",
+     "do": "number"
+    },
+    {
+     "say": "Aaron Wiggins took over the fourth. Jalen Johnson had twenty-three."
+    },
+    {
+     "say": "One-oh-seven, ninety-eight.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "PHI",
+   "same_story": true,
+   "card": {
+    "top": "LEBRON + SIXERS",
+    "value": "OUT",
+    "label": "OF THE NBA CUP",
+    "color": "red",
+    "team": "PHI",
+    "scene": {
+     "mode": "walkoff",
+     "team": "PHI",
+     "opp": "ATL",
+     "home": "ATL",
+     "final": {
+      "ATL": 107,
+      "PHI": 98
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "LeBron and the Sixers are out of the Cup.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BETTER NIGHT:",
+     "WEMBY 40",
+     "OR FLAGG 38?"
+    ],
+    "line": "TELL US IN THE COMMENTS"
+   },
+   "lines": [
+    {
+     "say": "Better night: Wemby or Flagg?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: Wemby vs Cooper Flagg, who had the better night? Victor Wembanyama scored 40 and the Spurs beat the Mavericks 129-122 to reach the NBA Cup semifinals, closing on a 17-4 run after Dallas tied it at 108. Flagg had 38 points, 8 assists and 7 rebounds and joined LeBron James as the only players with 2,000 career points as a teenager. In the other quarterfinal, the Hawks erased a 13-point deficit to beat LeBron and the 76ers 107-98. Better night: Wemby or Flagg?",
+  "hashtags": "#nba #nbacup #wembanyama #cooperflagg #nbarecap"
+ },
+ "fact_check": [
+  {
+   "claim": "Spurs 129, Mavericks 122 in Dallas, NBA Cup quarterfinal; Spurs to semifinals, 19-5",
+   "sources": [
+    "Tipoff research: AP recap (WRAL/Yahoo/theScore)",
+    "Mavs.com recap"
+   ]
+  },
+  {
+   "claim": "Wembanyama 40 pts, 6 reb, 2 blk",
+   "sources": [
+    "AP recap",
+    "Mavs.com recap"
+   ]
+  },
+  {
+   "claim": "Wembanyama wears #1",
+   "sources": [
+    "SI (explains choice of No. 1)",
+    "RealGM bio #1",
+    "Bleacher Report (to wear No. 1)"
+   ]
+  },
+  {
+   "claim": "Wembanyama scored 52 vs Dallas on Nov. 4",
+   "sources": [
+    "Mavs.com recap",
+    "CBS Sports / Al Jazeera Nov. 4 recaps"
+   ]
+  },
+  {
+   "claim": "Flagg 38 pts, 8 ast, 7 reb",
+   "sources": [
+    "AP recap",
+    "Mavs.com recap"
+   ]
+  },
+  {
+   "claim": "Flagg joined LeBron as only players with 2,000 career points as teenagers",
+   "sources": [
+    "AP recap",
+    "Mavs.com recap"
+   ]
+  },
+  {
+   "claim": "Flagg wears #32",
+   "sources": [
+    "SI (Flagg jersey number 32)",
+    "Bleacher Report (wear No. 32)",
+    "CBS Sports"
+   ]
+  },
+  {
+   "claim": "Spurs led by as many as 17; Dallas tied it 108-108 in the 4th; Spurs closed 17-4 capped by Wembanyama 3 (125-112, 2:08)",
+   "sources": [
+    "AP recap",
+    "Mavs.com recap"
+   ]
+  },
+  {
+   "claim": "Dylan Harper 31 pts; Gafford 32 pts 11 reb",
+   "sources": [
+    "AP recap",
+    "Mavs.com recap"
+   ]
+  },
+  {
+   "claim": "Mavericks have lost three straight",
+   "sources": [
+    "AP recap",
+    "Mavs.com recap"
+   ]
+  },
+  {
+   "claim": "Hawks 107, 76ers 98 in Atlanta, Cup quarterfinal; Hawks advance, 76ers eliminated",
+   "sources": [
+    "StatMuse box",
+    "Yahoo Sports recap",
+    "Fox Sports (AP)",
+    "Bleacher Report"
+   ]
+  },
+  {
+   "claim": "76ers led by 13 in the third; Hawks erased it",
+   "sources": [
+    "Yahoo Sports recap",
+    "Yahoo: Hawks upset 76ers"
+   ]
+  },
+  {
+   "claim": "LeBron 28 pts",
+   "sources": [
+    "StatMuse box",
+    "Inquirer",
+    "Fox Sports/AP headline"
+   ]
+  },
+  {
+   "claim": "Jalen Johnson led Atlanta with 23",
+   "sources": [
+    "StatMuse box",
+    "Legion Report",
+    "GSM Global News"
+   ]
+  },
+  {
+   "claim": "Aaron Wiggins carried the fourth quarter",
+   "sources": [
+    "Yahoo Sports recap",
+    "Fox Sports/theScore AP headline (Wiggins scores 18 in fourth quarter)",
+    "ClutchPoints"
+   ]
+  },
+  {
+   "claim": "Skin tones: Wemby dark, Flagg light, Harper medium, LeBron dark",
+   "sources": [
+    "public player photos"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Wiggins point totals: AP says 18 in the fourth, Yahoo per Tipoff says 18 total / 14 in the 4th (conflict) - said only 'took over the fourth'.",
+  "Fox triple-double, Harper matching career high, Kyrie back contusion, Gafford season high, Hawks' first Cup semifinal, semifinal opponents: single source, cut.",
+  "Wemby's 3 at 2:08 shown from the top of the key: the spot is illustrative (not sourced).",
+  "76ers 30-16 fourth quarter: StatMuse only, cut."
+ ]
+}

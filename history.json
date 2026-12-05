@@ -152,5 +152,23 @@
    "Kyshawn George 28 in a loss"
   ],
   "made_by": "claude (manual, Clutch run died)"
+ },
+ {
+  "slug": "2026-12-05",
+  "games_date": "2026-12-04",
+  "status": "made by Buzzer (6:13 AM run); handoff ready for Whistle",
+  "structure": "Head-to-head opener (Wemby 40 vs Flagg 38: who had the better night?), then quick-hit recap (light night, 2 Cup quarterfinals)",
+  "hook_type": "shocking number",
+  "ending": "binary comment question",
+  "cover": "40 / WEMBY VS FLAGG 38 (hook, 1.3 s)",
+  "thumbnailOffset": 1300,
+  "length_s": 75.5,
+  "experiments": "#1 name + number cover headline (WEMBY VS FLAGG 38, names spoken in first 5 s, caption opens with them); #2 send line not used (binary question day)",
+  "stories": [
+   "Head-to-head: Wemby 40-6-2blk (52 on DAL a month ago) vs Flagg 38-8-7, joins LeBron as only teens with 2,000 career points",
+   "Spurs led by 17, Dallas tied it at 108, Spurs 17-4 run capped by Wemby three; Harper 31, Gafford 32-11",
+   "Spurs 129-122, 19-5, into NBA Cup semis; Mavs 3 straight losses",
+   "LeBron 28, Sixers up 13 in 3rd; Hawks erase it, Wiggins takes over the 4th, Jalen Johnson 23, Hawks 107-98; Sixers out of the Cup"
+  ]
  }
 ]
