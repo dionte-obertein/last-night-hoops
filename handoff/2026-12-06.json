@@ -12,8 +12,13 @@
   "mode": "customScheduled",
   "due": "2026-12-06T09:00:00-06:00"
  },
- "status": "ready",
+ "status": "checking",
  "history": [
-  "2026-12-06T07:40:40-06:00 buzzer: built recap (classic, light night, contradiction hook, send-line ending, Winward voice), fact-checked, reality-checked; ready for Whistle (75.1 s)"
- ]
+  "2026-12-06T07:40:40-06:00 buzzer: built recap (classic, light night, contradiction hook, send-line ending, Winward voice), fact-checked, reality-checked; ready for Whistle (75.1 s)",
+  "2026-12-06T08:14:12-06:00 whistle: checking"
+ ],
+ "check": {
+  "by": "whistle",
+  "started": "2026-12-06T08:14:12-06:00"
+ }
 }
