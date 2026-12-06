@@ -188,5 +188,23 @@
    "2 send line ending"
   ],
   "voice": "Winward (ElevenLabs)"
+ },
+ {
+  "slug": "2026-12-06-power-ranking",
+  "games_date": "2026-11-30 to 2026-12-05",
+  "stories": [
+   "#5 Giannis 27 (go-ahead layup) + 29/13",
+   "#4 SGA 31 + 33",
+   "#3 Siakam 38 on 17-23 + 24/8",
+   "#2 Luka 45-12-11, 5 stl",
+   "#1 Wemby 34/11 + 40, 2-0, Cup semis",
+   "Just missed: Flagg 38, Celtics 3-0"
+  ],
+  "structure": "power_ranking",
+  "hook_type": "open loop",
+  "ending": "seamless loop",
+  "cover": "74 / POINTS IN 2 GAMES (hook, 1.3 s)",
+  "experiments": [],
+  "voice": "Winward (ElevenLabs)"
  }
 ]

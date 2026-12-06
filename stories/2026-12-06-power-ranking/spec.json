@@ -1,0 +1,484 @@
+{
+ "slug": "2026-12-06-power-ranking",
+ "games_date": "2026-11-30 to 2026-12-05",
+ "date_label": "WEEK OF NOV 30",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "SAS",
+   "home": "DAL",
+   "card": {
+    "big": "74",
+    "kicker": "POINTS IN 2 GAMES",
+    "punch": "TOP 5 THIS WEEK",
+    "big_y": 640,
+    "scene": {
+     "team": "SAS",
+     "opp": "DAL",
+     "home": "DAL",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Seventy-four points in two games. And a forty-five-point triple-double."
+    },
+    {
+     "say": "Only one is number one. Top five players this week.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIA",
+   "rank": 5,
+   "card": {
+    "first": "GIANNIS",
+    "last": "ANTETOKOUNMPO",
+    "team": "MIA",
+    "badge": "29 PTS + 13 REB",
+    "scene": {
+     "opp": "ATL",
+     "home": "MIA",
+     "number": 7,
+     "skin": "dark",
+     "final": {
+      "MIA": 105,
+      "ATL": 100
+     },
+     "spots": [
+      "paint",
+      "left-block",
+      "paint",
+      "right-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Number five: Giannis. Twenty-seven on the Hawks,",
+     "do": "stats"
+    },
+    {
+     "say": "including the go-ahead layup with fifty-four seconds left."
+    },
+    {
+     "say": "Then twenty-nine and thirteen against Washington.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "OKC",
+   "rank": 4,
+   "card": {
+    "first": "SHAI",
+    "last": "GILGEOUS-ALEXANDER",
+    "team": "OKC",
+    "badge": "32 PER GAME",
+    "scene": {
+     "opp": "BKN",
+     "home": "BKN",
+     "number": 2,
+     "skin": "dark",
+     "final": {
+      "OKC": 109,
+      "BKN": 101
+     },
+     "spots": [
+      "right-elbow",
+      "paint",
+      "left-midrange",
+      "ft-line",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Number four: SGA. Thirty-one in Brooklyn,",
+     "do": "stats"
+    },
+    {
+     "say": "after the Thunder fell behind by twenty."
+    },
+    {
+     "say": "Then thirty-three in the rematch.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "IND",
+   "rank": 3,
+   "card": {
+    "first": "PASCAL",
+    "last": "SIAKAM",
+    "team": "IND",
+    "badge": "17 OF 23",
+    "scene": {
+     "opp": "CLE",
+     "home": "CLE",
+     "number": 43,
+     "skin": "dark",
+     "final": {
+      "IND": 124,
+      "CLE": 107
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "right-block",
+      "paint",
+      "right-midrange"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 38,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Number three: Pascal Siakam. A season-high thirty-eight in Cleveland,",
+     "do": "stats"
+    },
+    {
+     "say": "on seventeen-of-twenty-three.",
+     "do": "badge"
+    },
+    {
+     "say": "Next night, twenty-four and eight in Atlanta. Two wins."
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "LAL",
+   "rank": 2,
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "number": 77,
+    "team": "LAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": 45,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 12,
+      "k": "REB"
+     },
+     {
+      "v": 11,
+      "k": "AST"
+     },
+     {
+      "v": 5,
+      "k": "STL"
+     }
+    ],
+    "badge": "1ST TRIPLE-DOUBLE THIS SEASON"
+   },
+   "lines": [
+    {
+     "say": "Number two: Luka. In New Orleans,",
+     "do": "jersey"
+    },
+    {
+     "say": "forty-five points, twelve boards, eleven assists, five steals.",
+     "do": "stats"
+    },
+    {
+     "say": "His first triple-double of the season.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "rank": 1,
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "CUP SEMIS",
+    "scene": {
+     "opp": "TOR",
+     "home": "SAS",
+     "number": 1,
+     "skin": "dark",
+     "final": {
+      "SAS": 120,
+      "TOR": 109
+     },
+     "spots": [
+      "paint",
+      "top",
+      "left-elbow",
+      "paint",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 34,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 40,
+       "label": "AT DALLAS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Number one: Wemby. Thirty-four and eleven against Toronto.",
+     "do": "stats"
+    },
+    {
+     "say": "Then forty in Dallas, in a knockout game."
+    },
+    {
+     "say": "Spurs into the Cup semis.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "SAS",
+   "same_story": true,
+   "card": {
+    "top": "WEMBY THIS WEEK",
+    "value": "2-0",
+    "label": "37 PER GAME",
+    "sub": "74 POINTS",
+    "team": "SAS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "DAL",
+     "home": "DAL",
+     "final": {
+      "SAS": 129,
+      "DAL": 122
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Two games, two wins, thirty-seven a night.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DAL",
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "team": "DAL",
+    "badge": "CELTICS: 3-0 WEEK",
+    "scene": {
+     "opp": "SAS",
+     "home": "DAL",
+     "number": 32,
+     "skin": "light",
+     "final": {
+      "SAS": 129,
+      "DAL": 122
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 38,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "light"
+   },
+   "lines": [
+    {
+     "say": "Just missed: Cooper Flagg's thirty-eight on the Spurs,",
+     "do": "stats"
+    },
+    {
+     "say": "and a Celtics team that went three and oh.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "NEW TOP 5",
+     "NEXT",
+     "SUNDAY"
+    ],
+    "line": "WHO'S TOO LOW?"
+   },
+   "lines": [
+    {
+     "say": "New top five next Sunday.",
+     "do": "ask"
+    },
+    {
+     "say": "Follow, because this week, one guy dropped",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA power rankings this week: Wemby is No. 1 after 74 points in two games (34 and 11 vs Toronto, then 40 at Dallas to send the Spurs to the NBA Cup semifinals). Luka is No. 2 with a 45-point, 12-rebound, 11-assist, 5-steal triple-double in New Orleans. Pascal Siakam (season-high 38 on 17-of-23), SGA (31 and 33) and Giannis (27 with the go-ahead layup, then 29 and 13) round out the top 5. Just missed: Cooper Flagg's 38 and the 3-0 Celtics. Who's too low?",
+  "hashtags": "#nba #nbapowerrankings #wembanyama #lukadoncic #nbacup"
+ },
+ "fact_check": [
+  {
+   "claim": "Wembanyama 34 pts 11 reb vs TOR Dec 2 (W 120-109)",
+   "sources": [
+    "ESPN game log",
+    "AP recap (lanacion)",
+    "Spurs 120-109 + Wemby 34 in our 12-03 spec"
+   ]
+  },
+  {
+   "claim": "Wembanyama 40 at DAL Dec 4, Spurs 129-122 into Cup semis; DNP Nov 30",
+   "sources": [
+    "AP recap",
+    "Mavs.com",
+    "CBS box",
+    "NBA.com"
+   ]
+  },
+  {
+   "claim": "Wemby week: 2 games, 2-0, 74 pts, 37 ppg",
+   "sources": [
+    "derived from the two verified games",
+    "ESPN game log"
+   ]
+  },
+  {
+   "claim": "Wemby #1, Luka #77, Giannis #7, SGA #2, Siakam #43, Flagg #32",
+   "sources": [
+    "verified in 12-01 to 12-05 specs (2 sources each)"
+   ]
+  },
+  {
+   "claim": "Luka 45 pts 12 reb 11 ast 5 stl at NOP Dec 2, first triple-double of the season",
+   "sources": [
+    "AP recap",
+    "ESPN game log / Lakers recap (12-03 spec)"
+   ]
+  },
+  {
+   "claim": "Giannis 27 incl. go-ahead layup with 54 s left vs ATL Dec 1 (W 105-100); 29 pts 13 reb vs WAS Dec 3",
+   "sources": [
+    "AP recap",
+    "Heat/ESPN (12-02, 12-04 specs)",
+    "Eurohoops"
+   ]
+  },
+  {
+   "claim": "SGA 31 at BKN Nov 30 (OKC trailed by 20, won 109-101); 33 vs BKN Dec 2 (L); 32 ppg",
+   "sources": [
+    "AP recap",
+    "NBA.com/ESPN (12-01, 12-03 specs)",
+    "ESPN game log"
+   ]
+  },
+  {
+   "claim": "Siakam season-high 38 on 17-of-23 at CLE Dec 1 (W 124-107); 24 pts 8 reb at ATL Dec 2 (W 127-119)",
+   "sources": [
+    "AP recap",
+    "ESPN (12-02 spec)",
+    "TSN/AP + ESPN game log"
+   ]
+  },
+  {
+   "claim": "Flagg 38 vs SAS Dec 4",
+   "sources": [
+    "AP recap",
+    "Mavs.com"
+   ]
+  },
+  {
+   "claim": "Celtics 3-0 this week: W 125-101 at DAL Nov 30, W 105-99 vs CHA Dec 2, W 117-103 at DET Dec 5",
+   "sources": [
+    "AP recaps",
+    "NBA.com / ESPN (12-01, 12-03 specs, research 12-05)"
+   ]
+  },
+  {
+   "claim": "Skin tones: Wemby dark, Giannis dark, SGA dark, Siakam dark, Luka light, Flagg light",
+   "sources": [
+    "public player photos"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Siakam 'Pacers-Hawks at home' corrected to Atlanta (subagent check).",
+  "Giannis: couldn't confirm whether Miami played Nov 30 or Dec 5, so no weekly record or averages said for him.",
+  "Single-source secondary stats (Wemby assists/steals, Siakam rebounds Dec 1, SGA Dec 2 rebounds/assists, Tatum Dec 2 line) left out.",
+  "Barnes 39 left out of the top 5: missed Dec 2 (elbow) and later games unconfirmed.",
+  "Ranking itself is our opinion, based on the verified lines above."
+ ]
+}
