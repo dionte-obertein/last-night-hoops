@@ -1,0 +1,19 @@
+{
+ "slug": "2026-12-06-power-ranking",
+ "type": "power_ranking",
+ "made_by": "buzzer",
+ "made_at": "2026-12-06T08:59:45-06:00",
+ "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-06-power-ranking.mp4",
+ "length_s": 77.2,
+ "thumbnailOffset": 1300,
+ "cover": "74 / POINTS IN 2 GAMES",
+ "caption": "NBA power rankings this week: Wemby is No. 1 after 74 points in two games (34 and 11 vs Toronto, then 40 at Dallas to send the Spurs to the NBA Cup semifinals). Luka is No. 2 with a 45-point, 12-rebound, 11-assist, 5-steal triple-double in New Orleans. Pascal Siakam (season-high 38 on 17-of-23), SGA (31 and 33) and Giannis (27 with the go-ahead layup, then 29 and 13) round out the top 5. Just missed: Cooper Flagg's 38 and the 3-0 Celtics. Who's too low?\n\n#nba #nbapowerrankings #wembanyama #lukadoncic #nbacup",
+ "post": {
+  "mode": "customScheduled",
+  "due": "2026-12-06T16:00:00-06:00"
+ },
+ "status": "ready",
+ "history": [
+  "2026-12-06T08:59:45-06:00 buzzer: built Sunday power ranking (countdown #5-#1, open-loop hook, seamless loop ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.2 s)"
+ ]
+}
