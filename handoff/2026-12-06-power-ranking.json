@@ -12,8 +12,13 @@
   "mode": "customScheduled",
   "due": "2026-12-06T16:00:00-06:00"
  },
- "status": "ready",
+ "status": "checking",
  "history": [
-  "2026-12-06T08:59:45-06:00 buzzer: built Sunday power ranking (countdown #5-#1, open-loop hook, seamless loop ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.2 s)"
- ]
+  "2026-12-06T08:59:45-06:00 buzzer: built Sunday power ranking (countdown #5-#1, open-loop hook, seamless loop ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.2 s)",
+  "2026-12-06T09:14:00-06:00 whistle: claimed for checking"
+ ],
+ "check": {
+  "by": "whistle",
+  "started": "2026-12-06T09:14:00-06:00"
+ }
 }
