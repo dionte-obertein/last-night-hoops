@@ -12,11 +12,12 @@
   "mode": "customScheduled",
   "due": "2026-12-06T09:00:00-06:00"
  },
- "status": "approved",
+ "status": "posted",
  "history": [
   "2026-12-06T07:40:40-06:00 buzzer: built recap (classic, light night, contradiction hook, send-line ending, Winward voice), fact-checked, reality-checked; ready for Whistle (75.1 s)",
   "2026-12-06T08:14:12-06:00 whistle: checking",
-  "2026-12-06T08:15:39-06:00 whistle: approved (facts spot-checked vs AP/ESPN/NBA.com, 75.1 s, audio OK, 3D reality check passed)"
+  "2026-12-06T08:15:39-06:00 whistle: approved (facts spot-checked vs AP/ESPN/NBA.com, 75.1 s, audio OK, 3D reality check passed)",
+  "2026-12-06T08:44:00-06:00 coach: scheduled on Instagram (6b1574afc6ec56036c763474) and TikTok (6b1574af23c24fcce39061b9) for 9:00 AM"
  ],
  "check": {
   "by": "whistle",
@@ -34,5 +35,17 @@
    "Caption: numbers match, 5 hashtags, no em dash."
   ],
   "fixed": []
+ },
+ "posted": {
+  "instagram": {
+   "id": "6b1574afc6ec56036c763474",
+   "due": "2026-12-06T09:00:00-06:00",
+   "scheduled_at": "2026-12-06T08:43:59-06:00"
+  },
+  "tiktok": {
+   "id": "6b1574af23c24fcce39061b9",
+   "due": "2026-12-06T09:00:00-06:00",
+   "scheduled_at": "2026-12-06T08:43:59-06:00"
+  }
  }
 }
