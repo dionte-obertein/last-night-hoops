@@ -1,37 +1,50 @@
 {
- "slug": "2026-12-06-power-ranking",
- "type": "power_ranking",
- "made_by": "buzzer",
- "made_at": "2026-12-06T08:59:45-06:00",
- "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-06-power-ranking.mp4",
- "length_s": 77.2,
- "thumbnailOffset": 1300,
- "cover": "74 / POINTS IN 2 GAMES",
- "caption": "NBA power rankings this week: Wemby is No. 1 after 74 points in two games (34 and 11 vs Toronto, then 40 at Dallas to send the Spurs to the NBA Cup semifinals). Luka is No. 2 with a 45-point, 12-rebound, 11-assist, 5-steal triple-double in New Orleans. Pascal Siakam (season-high 38 on 17-of-23), SGA (31 and 33) and Giannis (27 with the go-ahead layup, then 29 and 13) round out the top 5. Just missed: Cooper Flagg's 38 and the 3-0 Celtics. Who's too low?\n\n#nba #nbapowerrankings #wembanyama #lukadoncic #nbacup",
- "post": {
-  "mode": "customScheduled",
-  "due": "2026-12-06T16:00:00-06:00"
- },
- "status": "approved",
- "history": [
-  "2026-12-06T08:59:45-06:00 buzzer: built Sunday power ranking (countdown #5-#1, open-loop hook, seamless loop ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.2 s)",
-  "2026-12-06T09:14:00-06:00 whistle: claimed for checking",
-  "2026-12-06T09:31:00-06:00 whistle: approved (facts spot-checked, 77.2 s, frames and audio clean)"
- ],
- "check": {
-  "by": "whistle",
-  "started": "2026-12-06T09:14:00-06:00",
-  "at": "2026-12-06T09:31:00-06:00",
-  "verdict": "approved",
-  "notes": [
-   "Facts: every spoken line, on-screen number and caption claim traced to research/2026-12-03..05 facts or 2-source entries in earlier specs and this spec fact_check.",
-   "Spot-checked on the web: Wemby 34 pts 11 reb vs TOR 120-109 Dec 2 (TSN/AP, CBS); Luka 45-point triple-double, first of the season, LAL 129-123 at NOP (AP via ABC7/theScore); OKC played only Nov 30 and Dec 2 (CBS schedule), so SGA 32 per game holds.",
-   "Wemby 2 games/74 pts/37 ppg consistent (DNP Nov 30, Spurs off Dec 3 and Dec 5); Celtics 3-0 consistent with Tipoff slates (no BOS game Dec 3 or 4).",
-   "Names and pronunciations all in pipeline/pronunciations.json; jersey numbers 1/77/7/2/43/32 previously 2-source verified; made-up badges only; nothing disrespectful.",
-   "Video: HTTP 200, 77.2 s, 1080x1920, audio mean -18.1 dB / max -0.8 dB.",
-   "Frames every 2 s + cover: 3D arena style throughout (only flat card is the CTA), feet on floor, countdown #5 to #1 badges correct, on-screen numbers match spec, no text on text. Cover at 1.3 s: 74 / POINTS IN 2 GAMES, big and readable.",
-   "Minor, not blocking: Luka spotlight is a mostly static shot for about 7 s; red 1ST TRIPLE-DOUBLE banner runs to the right edge but text is fully visible."
+  "slug": "2026-12-06-power-ranking",
+  "type": "power_ranking",
+  "made_by": "buzzer",
+  "made_at": "2026-12-06T08:59:45-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-06-power-ranking.mp4",
+  "length_s": 77.2,
+  "thumbnailOffset": 1300,
+  "cover": "74 / POINTS IN 2 GAMES",
+  "caption": "NBA power rankings this week: Wemby is No. 1 after 74 points in two games (34 and 11 vs Toronto, then 40 at Dallas to send the Spurs to the NBA Cup semifinals). Luka is No. 2 with a 45-point, 12-rebound, 11-assist, 5-steal triple-double in New Orleans. Pascal Siakam (season-high 38 on 17-of-23), SGA (31 and 33) and Giannis (27 with the go-ahead layup, then 29 and 13) round out the top 5. Just missed: Cooper Flagg's 38 and the 3-0 Celtics. Who's too low?\n\n#nba #nbapowerrankings #wembanyama #lukadoncic #nbacup",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-06T16:00:00-06:00"
+  },
+  "status": "posted",
+  "history": [
+    "2026-12-06T08:59:45-06:00 buzzer: built Sunday power ranking (countdown #5-#1, open-loop hook, seamless loop ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.2 s)",
+    "2026-12-06T09:14:00-06:00 whistle: claimed for checking",
+    "2026-12-06T09:31:00-06:00 whistle: approved (facts spot-checked, 77.2 s, frames and audio clean)",
+    "2026-12-06T09:44:00-06:00 coach: scheduled on Instagram and TikTok for 4:00 PM Central (Buffer 6b1582bf1c3199c0f2a8557a, 6b1582c00b3f568c37b437e5)"
   ],
-  "fixed": []
- }
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-06T09:14:00-06:00",
+    "at": "2026-12-06T09:31:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line, on-screen number and caption claim traced to research/2026-12-03..05 facts or 2-source entries in earlier specs and this spec fact_check.",
+      "Spot-checked on the web: Wemby 34 pts 11 reb vs TOR 120-109 Dec 2 (TSN/AP, CBS); Luka 45-point triple-double, first of the season, LAL 129-123 at NOP (AP via ABC7/theScore); OKC played only Nov 30 and Dec 2 (CBS schedule), so SGA 32 per game holds.",
+      "Wemby 2 games/74 pts/37 ppg consistent (DNP Nov 30, Spurs off Dec 3 and Dec 5); Celtics 3-0 consistent with Tipoff slates (no BOS game Dec 3 or 4).",
+      "Names and pronunciations all in pipeline/pronunciations.json; jersey numbers 1/77/7/2/43/32 previously 2-source verified; made-up badges only; nothing disrespectful.",
+      "Video: HTTP 200, 77.2 s, 1080x1920, audio mean -18.1 dB / max -0.8 dB.",
+      "Frames every 2 s + cover: 3D arena style throughout (only flat card is the CTA), feet on floor, countdown #5 to #1 badges correct, on-screen numbers match spec, no text on text. Cover at 1.3 s: 74 / POINTS IN 2 GAMES, big and readable.",
+      "Minor, not blocking: Luka spotlight is a mostly static shot for about 7 s; red 1ST TRIPLE-DOUBLE banner runs to the right edge but text is fully visible."
+    ],
+    "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b1582bf1c3199c0f2a8557a",
+      "due": "2026-12-06T16:00:00-06:00",
+      "scheduled_at": "2026-12-06T09:43:59-06:00"
+    },
+    "tiktok": {
+      "id": "6b1582c00b3f568c37b437e5",
+      "due": "2026-12-06T16:00:00-06:00",
+      "scheduled_at": "2026-12-06T09:44:00-06:00"
+    }
+  }
 }
