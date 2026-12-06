@@ -170,5 +170,23 @@
    "Spurs 129-122, 19-5, into NBA Cup semis; Mavs 3 straight losses",
    "LeBron 28, Sixers up 13 in 3rd; Hawks erase it, Wiggins takes over the 4th, Jalen Johnson 23, Hawks 107-98; Sixers out of the Cup"
   ]
+ },
+ {
+  "slug": "2026-12-06",
+  "games_date": "2026-12-05",
+  "stories": [
+   "Celtics 117-103 at Pistons (Cup QF): Tatum 27 + Pritchard 23, 38-23 third, Ausar Thompson triple-double",
+   "Grizzlies 102-88 at Blazers (Cup QF): Spencer 24 off bench, Stewart 3 blk, Morant 26 vs old team",
+   "Semis Tuesday: Spurs at Memphis, Celtics at Atlanta"
+  ],
+  "structure": "Classic recap (Sunday, light night: 2 Cup quarterfinals)",
+  "hook_type": "contradiction",
+  "ending": "final stat + send line",
+  "cover": "50 / TATUM + PRITCHARD (hook, 1.3 s)",
+  "experiments": [
+   "1 name + number cover",
+   "2 send line ending"
+  ],
+  "voice": "Winward (ElevenLabs)"
  }
 ]

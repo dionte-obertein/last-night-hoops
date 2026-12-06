@@ -1,0 +1,556 @@
+{
+ "slug": "2026-12-06",
+ "games_date": "2026-12-05",
+ "date_label": "SAT DEC 5",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "BOS",
+   "home": "DET",
+   "card": {
+    "big": "50",
+    "kicker": "TATUM + PRITCHARD",
+    "punch": "WON BY 14",
+    "big_y": 640,
+    "scene": {
+     "team": "BOS",
+     "opp": "DET",
+     "home": "DET",
+     "player": "TATUM",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Down eight at halftime. Tatum and Pritchard said no."
+    },
+    {
+     "say": "Fifty combined, and Boston won by fourteen.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "team": "BOS",
+    "badge": "NBA CUP QUARTERFINAL",
+    "scene": {
+     "opp": "DET",
+     "home": "DET",
+     "skin": "dark",
+     "final": {
+      "BOS": 117,
+      "DET": 103
+     },
+     "spots": [
+      "left-wing",
+      "paint",
+      "right-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "No Cade, no Duren, and Detroit still led fifty-nine, fifty-one at the break.",
+     "cap": "NO CADE. NO DUREN."
+    },
+    {
+     "say": "Tatum finished with twenty-seven.",
+     "do": "stats"
+    },
+    {
+     "say": "On the road.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "first": "PAYTON",
+    "last": "PRITCHARD",
+    "team": "BOS",
+    "badge": "11 OF 18",
+    "scene": {
+     "opp": "DET",
+     "home": "DET",
+     "skin": "light",
+     "final": {
+      "BOS": 117,
+      "DET": 103
+     },
+     "spots": [
+      "right-wing",
+      "left-elbow",
+      "paint",
+      "left-corner",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 23,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "light"
+   },
+   "lines": [
+    {
+     "say": "Payton Pritchard added twenty-three,",
+     "do": "stats"
+    },
+    {
+     "say": "on eleven-of-eighteen shooting.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "top": "THIRD QUARTER",
+    "value": "38-23",
+    "label": "BOSTON",
+    "sub": "UP 14 IN THE 4TH",
+    "team": "BOS",
+    "scene": {
+     "mode": "score",
+     "team": "BOS",
+     "opp": "DET",
+     "home": "DET",
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "right-wing",
+      "paint"
+     ],
+     "final": {
+      "BOS": 117,
+      "DET": 103
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The swing? Boston won the third quarter thirty-eight to twenty-three.",
+     "do": "number"
+    },
+    {
+     "say": "Up fourteen early in the fourth.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "DET",
+   "same_story": true,
+   "card": {
+    "top": "AUSAR THOMPSON",
+    "value": "TRIPLE",
+    "label": "DOUBLE IN THE LOSS",
+    "color": "red",
+    "team": "DET",
+    "scene": {
+     "mode": "walkoff",
+     "team": "DET",
+     "opp": "BOS",
+     "home": "DET",
+     "final": {
+      "BOS": 117,
+      "DET": 103
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Ausar Thompson put up a triple-double for Detroit.",
+     "do": "number"
+    },
+    {
+     "say": "Pistons are out of the Cup."
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "title": "CUP SEMIFINALS",
+    "final": {
+     "BOS": 117,
+     "DET": 103
+    },
+    "label": "IN DETROIT",
+    "note": "NEXT: AT ATLANTA",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "DET",
+     "home": "DET",
+     "final": {
+      "BOS": 117,
+      "DET": 103
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Celtics win, one-seventeen, one-oh-three.",
+     "do": "score"
+    },
+    {
+     "say": "Next: at Atlanta, Tuesday.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MEM",
+   "card": {
+    "first": "CAM",
+    "last": "SPENCER",
+    "team": "MEM",
+    "badge": "OFF THE BENCH",
+    "scene": {
+     "opp": "POR",
+     "home": "POR",
+     "skin": "light",
+     "final": {
+      "MEM": 102,
+      "POR": 88
+     },
+     "spots": [
+      "left-corner",
+      "right-wing",
+      "top",
+      "left-wing",
+      "right-corner"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 24,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "light"
+   },
+   "lines": [
+    {
+     "say": "The other quarterfinal, in Portland. Cam Spencer off the Memphis bench:",
+     "cap": "*MEM* AT *POR*"
+    },
+    {
+     "say": "five threes, twenty-four points.",
+     "do": "stats"
+    },
+    {
+     "say": "Ty Jerome added fifteen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MEM",
+   "same_story": true,
+   "card": {
+    "first": "ISAIAH",
+    "last": "STEWART",
+    "team": "MEM",
+    "badge": "13 PTS, 7 REB",
+    "scene": {
+     "opp": "POR",
+     "home": "POR",
+     "skin": "dark",
+     "final": {
+      "MEM": 102,
+      "POR": 88
+     },
+     "spots": [
+      "paint",
+      "left-block",
+      "right-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "blocks",
+       "value": 3,
+       "label": "BLOCKS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Isaiah Stewart sent three shots back,",
+     "do": "stats"
+    },
+    {
+     "say": "with thirteen points and seven boards.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "POR",
+   "same_story": true,
+   "card": {
+    "first": "JA",
+    "last": "MORANT",
+    "team": "POR",
+    "badge": "VS HIS OLD TEAM",
+    "scene": {
+     "opp": "MEM",
+     "home": "POR",
+     "skin": "dark",
+     "final": {
+      "MEM": 102,
+      "POR": 88
+     },
+     "spots": [
+      "paint",
+      "right-elbow",
+      "paint",
+      "left-wing",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 26,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Ja Morant dropped twenty-six on his former team.",
+     "do": "stats"
+    },
+    {
+     "say": "Not enough. Portland falls to fifteen and eight.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "MEM",
+   "same_story": true,
+   "card": {
+    "title": "CUP SEMIFINALS",
+    "final": {
+     "MEM": 102,
+     "POR": 88
+    },
+    "label": "IN PORTLAND",
+    "note": "SPURS AT MEMPHIS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MEM",
+     "opp": "POR",
+     "home": "POR",
+     "final": {
+      "MEM": 102,
+      "POR": 88
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Grizzlies win, one-oh-two, eighty-eight.",
+     "do": "score"
+    },
+    {
+     "say": "Tuesday's final four: Spurs at Memphis, Celtics at Atlanta.",
+     "cap": "*FINAL FOUR* TUESDAY",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "TATUM 27",
+     "PRITCHARD 23",
+     "CUP SEMIS"
+    ],
+    "line": "SEND THIS TO A CELTICS FAN"
+   },
+   "lines": [
+    {
+     "say": "Fifty from two guys, and a ticket to the final four.",
+     "do": "ask"
+    },
+    {
+     "say": "Send this to the Celtics fan in your group chat.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: Tatum and Pritchard combine for 50 as the Celtics erase an 8-point halftime deficit and beat the Pistons 117-103 in the NBA Cup quarterfinals. Jayson Tatum scored 27 and Payton Pritchard 23, Boston won the third quarter 38-23, and Ausar Thompson's triple-double wasn't enough for a Detroit team missing Cade Cunningham and Jalen Duren. In Portland, Cam Spencer hit five threes for 24 off the bench as the Grizzlies beat Ja Morant (26 vs his former team) and the Blazers 102-88. Semifinals Tuesday: Spurs at Grizzlies, Celtics at Hawks.",
+  "hashtags": "#nba #nbacup #celtics #jaysontatum #nbarecap"
+ },
+ "fact_check": [
+  {
+   "claim": "Celtics 117, Pistons 103 in Detroit, NBA Cup quarterfinal",
+   "sources": [
+    "AP recap (ABC News/Yahoo/theScore)",
+    "NBA.com Cup live updates",
+    "ESPN recap"
+   ]
+  },
+  {
+   "claim": "Tatum 27, Pritchard 23 (50 combined), Pritchard 11-of-18",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates",
+    "ESPN story"
+   ]
+  },
+  {
+   "claim": "Detroit led 59-51 at halftime",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates"
+   ]
+  },
+  {
+   "claim": "Boston won the third quarter 38-23, 89-82 after three",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates"
+   ]
+  },
+  {
+   "claim": "Boston led by 14 early in the fourth and was never seriously threatened",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates"
+   ]
+  },
+  {
+   "claim": "Detroit without Cunningham and Duren",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates"
+   ]
+  },
+  {
+   "claim": "Ausar Thompson triple-double in the loss",
+   "sources": [
+    "AP recap",
+    "ClutchPoints/Yahoo"
+   ]
+  },
+  {
+   "claim": "Boston plays at Atlanta Tuesday in the semifinals",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates",
+    "Yardbarker"
+   ]
+  },
+  {
+   "claim": "Grizzlies 102, Trail Blazers 88 in Portland, Cup quarterfinal",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates",
+    "ESPN game page"
+   ]
+  },
+  {
+   "claim": "Cam Spencer 24 pts, five 3s, off the bench",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates"
+   ]
+  },
+  {
+   "claim": "Ty Jerome 15 pts",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates"
+   ]
+  },
+  {
+   "claim": "Isaiah Stewart 13 pts, 7 reb, 3 blk",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates"
+   ]
+  },
+  {
+   "claim": "Ja Morant 26 pts vs his former team",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates"
+   ]
+  },
+  {
+   "claim": "Memphis (16-8) hosts San Antonio Tuesday; Portland 15-8",
+   "sources": [
+    "AP recap",
+    "NBA.com live updates",
+    "ESPN game page"
+   ]
+  },
+  {
+   "claim": "Skin tones: Tatum dark, Pritchard light, Spencer light, Stewart dark, Morant dark (Thompson not shown as featured figure)",
+   "sources": [
+    "public player photos"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Tipoff cut list left out: Celtics' first Cup semifinal, Tatum's full line, Thompson's exact line and 'second career' wording, Jenkins 22, Isaiah Joe 21, Walsh 17, George 16-10, Avdija 23, Henderson 15, runs, rebounding edges (all single source).",
+  "No jersey numbers shown (not verified this run); scoring spots are illustrative.",
+  "Did not say Tatum 'took over' after halftime (quarter-by-quarter player points single source)."
+ ]
+}
