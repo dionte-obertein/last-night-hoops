@@ -1,0 +1,79 @@
+{
+  "games_date": "2026-12-05",
+  "made_at": "2026-12-06T04:55:57-06:00",
+  "slate": "light",
+  "games": [
+    {
+      "away": "BOS", "home": "DET",
+      "final": {"BOS": 117, "DET": 103},
+      "quarters": {"BOS": [25, 26, 38, 28], "DET": [28, 31, 23, 21],
+        "sources": ["NBA.com Cup live updates (DET 28-25 after Q1, DET 59-51 half, BOS 89-82 after Q3)", "AP recap (ABC News): DET 59-51 half, BOS outscored DET 38-23 in Q3, 89-82 entering the 4th"],
+        "note": "Halftime, Q3 (38-23) and end of Q3 confirmed by 2 sources. Q1/Q2 split from NBA.com only. Q4 derived from 89-82 and the 117-103 final."},
+      "headline": "Tatum and Pritchard rally Boston from 8 down at half past a Cunningham-less Detroit 117-103 and into the NBA Cup semifinals",
+      "facts": [
+        {"claim": "The Celtics beat the Pistons 117-103 in Detroit in an NBA Cup quarterfinal.", "sources": ["AP recap (ABC News / Yahoo / theScore)", "NBA.com Cup quarterfinal live updates", "ESPN recap page title"]},
+        {"claim": "Jayson Tatum scored 27 points and Payton Pritchard scored 23 (50 combined).", "sources": ["AP recap", "NBA.com live updates (Tatum 27, Pritchard 23 on 11-of-18)", "ESPN story: Tatum, Pritchard combine for 50"]},
+        {"claim": "Detroit led 59-51 at halftime.", "sources": ["AP recap", "NBA.com live updates"]},
+        {"claim": "Boston outscored Detroit 38-23 in the third quarter to take an 89-82 lead into the fourth.", "sources": ["AP recap (38-23 third, 89-82)", "NBA.com live updates (59-51 half to 89-82 after three)"]},
+        {"claim": "Boston pushed its lead to 14 early in the fourth quarter (about 9 minutes left) and was never seriously threatened after.", "sources": ["AP recap (14-point lead with 9:24 left)", "NBA.com live updates (100-86 with about 9 minutes left, 115-103 at 1:24)"]},
+        {"claim": "Detroit played without Cade Cunningham (knee) and Jalen Duren (hamstring/ankle).", "sources": ["AP recap", "NBA.com live updates (Cunningham right knee tendinopathy, Duren right hamstring strain and left ankle sprain)"]},
+        {"claim": "Ausar Thompson had a triple-double in the loss.", "sources": ["AP recap", "ClutchPoints / Yahoo: Ausar Thompson records 2nd career triple-double in NBA Cup loss to Celtics"]},
+        {"claim": "Boston plays at Atlanta on Tuesday in the NBA Cup semifinals.", "sources": ["AP recap", "NBA.com live updates", "Yardbarker: Celtics book NBA Cup semifinal vs. Hawks"]}
+      ],
+      "top_lines": ["Tatum 27 pts", "Pritchard 23 pts (11-18 FG)", "Ausar Thompson triple-double (line single-sourced, see cut)"],
+      "notes": "Many box-score lines are AP-only this morning (see cut). Detroit pregame record 14-7 and Boston 14-8 per ESPN game page (pregame, one source)."
+    },
+    {
+      "away": "MEM", "home": "POR",
+      "final": {"MEM": 102, "POR": 88},
+      "quarters": {"MEM": [19, 32, 23, 28], "POR": [23, 19, 18, 28],
+        "sources": ["NBA.com Cup live updates (POR 23-19 after Q1, MEM 51-42 half, MEM 74-60 after Q3)"],
+        "note": "Single source for all splits (NBA.com). Q4 derived from 74-60 and the 102-88 final. Final confirmed by AP, NBA.com, ESPN."},
+      "headline": "Cam Spencer hits five threes for 24 off the bench as Memphis beats Ja Morant and Portland 102-88 to set up a home Cup semifinal with the Spurs",
+      "facts": [
+        {"claim": "The Grizzlies beat the Trail Blazers 102-88 in Portland in an NBA Cup quarterfinal.", "sources": ["AP recap (ABC News / WSLS)", "NBA.com Cup live updates", "ESPN game page (Memphis @ Portland, NBA Cup quarterfinal)"]},
+        {"claim": "Cam Spencer scored 24 points with five 3-pointers off the bench.", "sources": ["AP recap (24 points, five 3s; Ty Jerome the only Memphis starter in double figures)", "NBA.com live updates (24 off the bench, 5 threes)"]},
+        {"claim": "Ty Jerome scored 15 points.", "sources": ["AP recap", "NBA.com live updates"]},
+        {"claim": "Isaiah Stewart had 13 points, 7 rebounds and 3 blocks for Memphis.", "sources": ["AP recap", "NBA.com live updates"]},
+        {"claim": "Ja Morant scored 26 points for Portland against his former team.", "sources": ["AP recap", "NBA.com live updates"]},
+        {"claim": "Memphis (16-8) hosts San Antonio on Tuesday in the NBA Cup semifinals; Portland fell to 15-8.", "sources": ["AP recap", "NBA.com live updates (Memphis hosts San Antonio Tuesday)", "ESPN game page (MEM 15-8, POR 15-7 entering)"]}
+      ],
+      "top_lines": ["Spencer 24 pts, 5 threes (bench)", "Morant 26 pts", "Stewart 13 pts, 7 reb, 3 blk", "Jerome 15 pts"],
+      "notes": "Venue: AP and ESPN both put the game in Portland. Ignore any line saying Morant 'returned to Memphis'. The championship game is Friday in Indianapolis (AP)."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Celtics erase an 8-point halftime deficit with a 38-23 third quarter and win 117-103 in Detroit to reach the NBA Cup semifinals (Tatum 27, Pritchard 23).",
+    "Cam Spencer drops 24 with five threes off the bench as Memphis knocks out Ja Morant (26 vs his former team) and Portland, setting up a home semifinal vs the Spurs."
+  ],
+  "game_of_the_night": {
+    "game": "BOS @ DET",
+    "why": "Both games ended 14-point margins with no OT or game-winner, so this is a thin pick. Boston-Detroit wins on story: an 8-point halftime comeback flipped by a 38-23 third quarter, a 50-point Tatum/Pritchard duo, a short-handed Pistons team (no Cunningham, no Duren) getting a Thompson triple-double, and a semifinal trip to Atlanta at stake. Memphis-Portland has the Morant-vs-former-team angle but Memphis led by 14 after three.",
+    "final_minutes": [
+      {"clock": "3:33", "score": "BOS 109-100", "play": "Boston holds a 9-point lead after Detroit's last push (score check only, no play detail).", "sources": ["NBA.com Cup live updates"], "single_source": true},
+      {"clock": "1:24", "score": "BOS 115-103", "play": "Boston's lead back to 12, game effectively over (score check only).", "sources": ["NBA.com Cup live updates"], "single_source": true},
+      {"clock": "0:00", "score": "BOS 117-103", "play": "Final. Celtics advance to the NBA Cup semifinals at Atlanta on Tuesday.", "sources": ["AP recap", "NBA.com live updates"]}
+    ],
+    "final_minutes_note": "No play-by-play of the last 3 minutes was available within the research cap. Clutch should not invent plays; the comeback story is the third quarter, not the closing minutes."
+  },
+  "cut": [
+    "Celtics reached the Cup semifinals for the first time in franchise history (NBA.com only)",
+    "Tatum 6 reb, 6 ast, 3 blk, 4 threes (NBA.com only)",
+    "Jordan Walsh 17 points (AP only)",
+    "Paul George 16 points, 10 rebounds (AP only)",
+    "Ausar Thompson 18 pts, 13 reb, 10 ast; AP calls it his second triple-double of the season, ClutchPoints/Yahoo say second career (wording conflict, line AP only)",
+    "Daniss Jenkins 22 points; 16 first-half points on 6-of-6 (split sources, one each)",
+    "Isaiah Joe 21 points (AP only)",
+    "Tatum (11) and Derrick White (12) combined for 23 third-quarter points, matching Detroit's team total (AP only)",
+    "Boston opened the fourth on a 10-2 run (AP only; NBA.com checkpoints suggest a different run)",
+    "Boston 13-3 rebounding edge in the third quarter (AP only)",
+    "Tatum broke a tie with Paul Pierce and Bob Cousy (Yahoo headline only, record not specified)",
+    "Memphis 17-0 second-quarter run, Portland 8-0 answer to 37-36 (NBA.com only)",
+    "Portland had won five of six entering (NBA.com only)",
+    "Deni Avdija 23 points, 9 rebounds, 5 assists (AP only)",
+    "Scoot Henderson 15 points (AP only)",
+    "Memphis outrebounded Portland 59-48; Portland shot 36.2% (AP only)",
+    "Memphis-Portland quarter splits (NBA.com only)"
+  ]
+}
