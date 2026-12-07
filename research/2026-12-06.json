@@ -1,0 +1,127 @@
+{
+  "games_date": "2026-12-06",
+  "made_at": "2026-12-07T05:20:00-06:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "LAC", "home": "MIN",
+      "final": {"LAC": 104, "MIN": 105},
+      "quarters": {"LAC": [21, 23, 33, 27], "MIN": [25, 25, 30, 25], "sources": ["ESPN recap page line score"], "note": "Line score from ESPN only (sums match the 2-source final). Writers: fine for on-screen box, not as a spoken claim."},
+      "headline": "Jonathan Kuminga's driving dunk in the final seconds lifts a short-handed Minnesota past the Clippers 105-104",
+      "facts": [
+        {"claim": "The Timberwolves beat the Clippers 105-104 in Minnesota.", "sources": ["ESPN recap (AP)", "Yahoo Sports (AP): Kuminga's dunk with 6.4 seconds left lifts Timberwolves to 105-104 win", "Canis Hoopus recap: Wolves 105, Clippers 104", "ByteWire: Short-handed Timberwolves edge Clippers 105-104"]},
+        {"claim": "Jonathan Kuminga won it with a driving dunk with 6.4 seconds left.", "sources": ["ESPN recap (AP)", "Yahoo Sports (AP) headline", "TalkBasket: Kuminga's late dunk lifts Timberwolves past Clippers", "Inquirer: Timberwolves escape Clippers thanks to Kuminga's late dunk"], "note": "6.4 seconds is from the AP story (carried by ESPN and Yahoo). The 'late dunk' itself is confirmed by independent outlets."},
+        {"claim": "Minnesota was short-handed for the win.", "sources": ["ByteWire headline (Short-Handed Timberwolves)", "Sportingpedia headline (Shorthanded Timberwolves)", "ESPN recap (AP) injury list"]},
+        {"claim": "LaMelo Ball missed the game for Minnesota with an injury (ankle sprain per AP).", "sources": ["ESPN recap (AP)", "Star Tribune: LaMelo Ball injury update"]},
+        {"claim": "Brook Lopez missed a 3-pointer at the buzzer that would have won it for the Clippers.", "sources": ["ESPN recap (AP)", "Yardbarker: Timberwolves score in final seconds, edge Clippers"], "note": "Yardbarker confirms the late finish; the Lopez miss detail is AP. Treat as AP-led."}
+      ],
+      "top_lines": ["Kuminga 21 pts + game-winning dunk (AP)", "Brandon Ingram 35 pts, 12 in the 4th (AP only, see cut)", "Terrence Shannon Jr. 18 pts (AP)", "Bones Hyland 17 pts (AP)"],
+      "notes": "Stat lines are from the AP recap only; no box score feed was available this run. top_lines are for on-screen graphics, do not speak Ingram's 35 as a verified fact."
+    },
+    {
+      "away": "WAS", "home": "NYK",
+      "final": {"WAS": 115, "NYK": 112},
+      "quarters": {"WAS": [29, 26, 32, 28], "NYK": [25, 31, 27, 29], "sources": ["ESPN recap page line score"], "note": "ESPN only; sums match the final."},
+      "headline": "Anthony Davis scores 37 as the Wizards win at MSG for Adam Caporn's first win and hand the Knicks a fifth straight loss",
+      "facts": [
+        {"claim": "The Wizards beat the Knicks 115-112 at Madison Square Garden.", "sources": ["ESPN recap (AP)", "Yahoo Sports: Recap: Wizards beat Knicks, 115-112", "GlobeTV: Wizards beat Knicks 115-112"]},
+        {"claim": "Anthony Davis scored 37 points.", "sources": ["ESPN recap (AP)", "WJLA: Davis has 37 points as Wizards win", "The Banner: Anthony Davis scores 37 points"]},
+        {"claim": "It was Washington's first win under interim coach Adam Caporn.", "sources": ["ESPN recap (AP)", "WJLA headline", "The Banner headline"]},
+        {"claim": "The Knicks have lost five straight.", "sources": ["ESPN recap (AP)", "WJLA headline (extend Knicks' skid to 5)", "GlobeTV headline (New York loses fifth straight)"]},
+        {"claim": "Washington snapped a 12-game losing streak against New York.", "sources": ["ESPN recap (AP)", "News USA Today headline (End 12-Game Skid vs New York)"]},
+        {"claim": "Washington led 87-83 after three quarters.", "sources": ["ESPN recap (AP)", "ESPN line score"], "note": "Same outlet; AP text and line score agree. Use with care."}
+      ],
+      "top_lines": ["Anthony Davis 37 pts, 16 reb (reb AP only)", "Jalen Brunson 37 pts (AP only)", "AJ Dybantsa 22 pts, 8 reb (AP only)", "Trae Young 15 pts, 12 ast (AP only)"],
+      "notes": "OG Anunoby sat with hamstring tightness (AP only, in cut). Knicks start a six-game road trip next (AP only)."
+    },
+    {
+      "away": "LAL", "home": "OKC",
+      "final": {"LAL": 117, "OKC": 113},
+      "quarters": null,
+      "headline": "Lakers slip past the Thunder 117-113 in Oklahoma City",
+      "facts": [
+        {"claim": "The Lakers beat the Thunder 117-113.", "sources": ["ESPN recap page title: Lakers 117-113 Thunder (Dec 6, 2026)", "NBA.com video: Game Recap: Lakers 117, Thunder 113 (Dec. 6)"]},
+        {"claim": "The game was in Oklahoma City.", "sources": ["ESPN game header (OKC home)", "NBA.com game URL lal-vs-okc (away-vs-home)"]}
+      ],
+      "top_lines": [],
+      "notes": "Recap text and box score could not be retrieved within the research cap. ESPN only had a live in-game snapshot (OKC 107-106 with 4:42 left in the 4th), so Lakers closed roughly 11-6. No verified stat lines. Eurohoops headline says 'Luka beats Shai' (in cut)."
+    },
+    {
+      "away": "PHX", "home": "HOU",
+      "final": {"PHX": 110, "HOU": 121},
+      "quarters": null,
+      "headline": "Rockets beat the Suns 121-110",
+      "facts": [
+        {"claim": "The Rockets beat the Suns 121-110.", "sources": ["ESPN recap/final score page title", "NBA.com video: Game Recap: Rockets 121, Suns 110 (Dec. 6)"]}
+      ],
+      "top_lines": [],
+      "notes": "Home team inferred from ESPN game URL (suns-rockets, away-home). Eurohoops headline says Sengun erupted for 35 (in cut)."
+    },
+    {
+      "away": "ORL", "home": "CLE",
+      "final": {"ORL": 118, "CLE": 105},
+      "quarters": null,
+      "headline": "Magic win 118-105 in Cleveland",
+      "facts": [
+        {"claim": "The Magic beat the Cavaliers 118-105.", "sources": ["ESPN final score page title: Magic 118-105 Cavaliers", "NBA.com video title: Game Recap: Magic 118, Cavaliers 105 (Dec. 6)"], "note": "The NBA.com video URL slug reads 116 but its title reads 118; ESPN says 118."},
+        {"claim": "The game was in Cleveland.", "sources": ["NBA.com game URL orl-vs-cle", "NBA.com Dec 6 game page title (Orlando Magic vs Cleveland Cavaliers, Cleveland OH)"]}
+      ],
+      "top_lines": [],
+      "notes": "No recap text retrieved within the cap."
+    },
+    {
+      "away": "SAC", "home": "DEN",
+      "final": {"SAC": 102, "DEN": 115},
+      "quarters": null,
+      "headline": "Nuggets beat the Kings 115-102",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Final score from ESPN recap page title only (1 source), so it is not in facts. Home team from NBA.com URL sac-vs-den. Eurohoops headline mentions a Jokic triple-double (in cut). Writers: get a 2nd source before using the score on air."
+    },
+    {
+      "away": "MIL", "home": "UTA",
+      "final": null,
+      "quarters": null,
+      "headline": "Bucks at Jazz: final score not retrieved",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Game confirmed played (NBA.com game summary + box score pages, BallExclusives score page) but no source in the research cap showed the final. Writers must look it up before mentioning this game."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Jonathan Kuminga's driving dunk with 6.4 seconds left beat the Clippers 105-104 (ESPN/AP, Yahoo/AP, TalkBasket, Inquirer)",
+    "Anthony Davis scored 37 as Washington won at MSG for Adam Caporn's first win and the Knicks' fifth straight loss (ESPN/AP, WJLA, The Banner)"
+  ],
+  "game_of_the_night": {
+    "game": "LAC @ MIN",
+    "why": "Closest game of the night (1 point), Minnesota trailed 104-101 in the last minute and won on a go-ahead dunk with 6.4 seconds left, then survived a buzzer 3. Short-handed home team. Runner-up: WAS @ NYK (3 points, Davis 37, Knicks lose 5th straight). LAL @ OKC (4 points) had no retrievable recap.",
+    "final_minutes": [
+      {"clock": "0:45", "score": "LAC 104-101", "play": "Brandon Ingram is called for an offensive foul, giving Minnesota the ball down 3.", "sources": ["ESPN recap (AP)"], "single_source": true},
+      {"clock": "under 0:45", "score": "LAC 104-103", "play": "Rudy Gobert dunks to cut it to one.", "sources": ["ESPN recap (AP)"], "single_source": true},
+      {"clock": "0:17.1", "score": "LAC 104-103", "play": "The Clippers commit their 24th turnover and Minnesota calls timeout.", "sources": ["ESPN recap (AP)"], "single_source": true},
+      {"clock": "0:06.4", "score": "MIN 105-104", "play": "Bones Hyland passes to Gobert, who feeds Jonathan Kuminga for a driving dunk and the lead.", "sources": ["ESPN recap (AP)", "Yahoo Sports (AP) headline", "TalkBasket", "Inquirer"], "note": "The dunk and time are 2+ sources; the Hyland-to-Gobert assist chain is AP only."},
+      {"clock": "0:00", "score": "MIN 105-104 (final)", "play": "Brook Lopez misses a 3-pointer at the buzzer.", "sources": ["ESPN recap (AP)"], "single_source": true}
+    ]
+  },
+  "cut": [
+    "Brandon Ingram 35 points, 12 in the fourth (AP only)",
+    "Ingram was playing his 6th game back after missing the first 15 recovering from May Achilles surgery (AP only)",
+    "Minnesota also beat the Clippers 124-122 on Wednesday on a Bones Hyland jumper with 0.6 seconds left (AP only)",
+    "Minnesota 18-6, four-game win streak, 7 of last 8; Clippers 5-17, lost 9 of 10, 1-11 on the road (AP only)",
+    "Anthony Edwards (knee surgery), Donte DiVincenzo (Achilles) and Jaden McDaniels (illness) missed the game for Minnesota (AP only)",
+    "Clippers had 24 turnovers (AP only)",
+    "Anthony Davis 16 rebounds, 25 first-half points, 15 in the first quarter (AP only); Yardbarker headline says 7 offensive rebounds (1 source)",
+    "Yahoo headline about a 'historic Anthony Davis milestone' (milestone not identified)",
+    "Jalen Brunson 37 points, 8 straight late Knicks points (AP only)",
+    "OG Anunoby missed the game with hamstring tightness (AP only)",
+    "Knicks 1-for-10 from three in the first quarter; Knicks led 56-55 at half; Washington's first double-digit lead (12) early in the 4th (AP only)",
+    "Knicks described as reigning champions (one headline, The Sports Leader)",
+    "Wizards fired Brian Keefe on Nov 28 (AP only)",
+    "Luka Doncic outplayed Shai Gilgeous-Alexander in LAL-OKC (Eurohoops headline only)",
+    "Alperen Sengun scored 35 for Houston (Eurohoops headline only)",
+    "Nikola Jokic triple-double vs Sacramento (Eurohoops headline only)",
+    "Nuggets 115-102 final (ESPN title only)",
+    "Lakers-Thunder in-game snapshot OKC 107-106 with 4:42 left (ESPN live page only)"
+  ]
+}
