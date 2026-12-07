@@ -1,39 +1,52 @@
 {
- "slug": "2026-12-07",
- "type": "recap",
- "made_by": "buzzer",
- "made_at": "2026-12-07T07:37:42-06:00",
- "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-07.mp4",
- "length_s": 78.4,
- "thumbnailOffset": 1300,
- "cover": "6.4 / KUMINGA'S DUNK",
- "caption": "NBA recap last night: Kuminga's driving dunk with 6.4 seconds left lifts the short-handed Timberwolves past the Clippers 105-104, and Brook Lopez's buzzer three misses. Anthony Davis scores 37 as the Wizards win 115-112 at MSG, handing the Knicks a fifth straight loss. Alperen Sengun goes for 35, 13 and 8 for a sixth straight Rockets win, Jokic posts a 30-point triple-double (career No. 204), and Franz Wagner drops 37 as the Magic sweep their road trip in Cleveland. Plus Luka's 27 and 10 in a Lakers win at OKC and a 136-109 Jazz rout of the Bucks. Better night: Sengun or Jokic?\n\n#nba #nbarecap #timberwolves #jonathankuminga #basketball",
- "post": {
-  "mode": "customScheduled",
-  "due": "2026-12-07T09:00:00-06:00"
- },
- "status": "approved",
- "history": [
-  "2026-12-07T07:37:42-06:00 buzzer: built recap (Monday countdown, shocking-number hook, comment-question ending, Winward voice), fact-checked, reality-checked; ready for Whistle (78.4 s)",
-  "2026-12-07T08:14:40-06:00 whistle: checking",
-  "2026-12-07T08:26:00-06:00 whistle: approved (facts spot-checked, 78.4 s, 3D style, audio ok)"
- ],
- "check": {
-  "by": "whistle",
-  "started": "2026-12-07T08:14:40-06:00",
-  "at": "2026-12-07T08:26:00-06:00",
-  "verdict": "approved",
-  "notes": [
-   "Facts: every spoken line, on-screen number and caption claim is in research/2026-12-06.json facts or spec fact_check with 2+ sources.",
-   "Spot-checked myself: MIN 105-104 LAC on Kuminga dunk with 6.4 s left, trailing by one, LaMelo Ball out, Lopez buzzer 3 missed (Yahoo/AP, WaPo, KIMT, TalkBasket); Jokic 30-13-10, 204th triple-double, five behind Westbrook, DEN 115-102 SAC (ABC/AP, TalkBasket).",
-   "Sengun 35-13-8 / 6 straight and Wagner 37 / road-trip sweep: my searches returned nothing new, accepted on the spec fact_check (3 sources each).",
-   "Names match pronunciations.json (Kuminga, Sengun, Jokic, Doncic, Luka, LaMelo, Gobert); made-up badges only; nothing disrespectful.",
-   "Video: HTTP 200, 78.4 s, 1080x1920, audio mean -18.1 dB / max -0.5 dB. 3D arena style throughout, no flat jersey cards; only flat card is the CTA.",
-   "Frames every 2 s plus 49.0-50.8 s at 0.2 s: dunk visibly goes through the rim, feet on floor, on-screen scores match facts (103-104 to 105-104, 118-105, 115-102, 121-110, 115-112, 117-113, 136-109), no text overlap or cut-off.",
-   "Minor, not blocking: scorebug flips to 105 a beat before the ball goes through; around 49.0 s the drive briefly stacks Kuminga in front of his defender (occlusion, not clipping).",
-   "Cover at 1.3 s: big 6.4 / KUMINGA'S DUNK over the contested dunk, readable.",
-   "Caption: 5 hashtags, no em dashes, numbers match. No changes needed."
+  "slug": "2026-12-07",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-07T07:37:42-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-07.mp4",
+  "length_s": 78.4,
+  "thumbnailOffset": 1300,
+  "cover": "6.4 / KUMINGA'S DUNK",
+  "caption": "NBA recap last night: Kuminga's driving dunk with 6.4 seconds left lifts the short-handed Timberwolves past the Clippers 105-104, and Brook Lopez's buzzer three misses. Anthony Davis scores 37 as the Wizards win 115-112 at MSG, handing the Knicks a fifth straight loss. Alperen Sengun goes for 35, 13 and 8 for a sixth straight Rockets win, Jokic posts a 30-point triple-double (career No. 204), and Franz Wagner drops 37 as the Magic sweep their road trip in Cleveland. Plus Luka's 27 and 10 in a Lakers win at OKC and a 136-109 Jazz rout of the Bucks. Better night: Sengun or Jokic?\n\n#nba #nbarecap #timberwolves #jonathankuminga #basketball",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-07T09:00:00-06:00"
+  },
+  "status": "posted",
+  "history": [
+    "2026-12-07T07:37:42-06:00 buzzer: built recap (Monday countdown, shocking-number hook, comment-question ending, Winward voice), fact-checked, reality-checked; ready for Whistle (78.4 s)",
+    "2026-12-07T08:14:40-06:00 whistle: checking",
+    "2026-12-07T08:26:00-06:00 whistle: approved (facts spot-checked, 78.4 s, 3D style, audio ok)",
+    "2026-12-07T08:44:32-06:00 coach: scheduled on Instagram and TikTok for 9:00 AM"
   ],
-  "fixed": []
- }
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-07T08:14:40-06:00",
+    "at": "2026-12-07T08:26:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line, on-screen number and caption claim is in research/2026-12-06.json facts or spec fact_check with 2+ sources.",
+      "Spot-checked myself: MIN 105-104 LAC on Kuminga dunk with 6.4 s left, trailing by one, LaMelo Ball out, Lopez buzzer 3 missed (Yahoo/AP, WaPo, KIMT, TalkBasket); Jokic 30-13-10, 204th triple-double, five behind Westbrook, DEN 115-102 SAC (ABC/AP, TalkBasket).",
+      "Sengun 35-13-8 / 6 straight and Wagner 37 / road-trip sweep: my searches returned nothing new, accepted on the spec fact_check (3 sources each).",
+      "Names match pronunciations.json (Kuminga, Sengun, Jokic, Doncic, Luka, LaMelo, Gobert); made-up badges only; nothing disrespectful.",
+      "Video: HTTP 200, 78.4 s, 1080x1920, audio mean -18.1 dB / max -0.5 dB. 3D arena style throughout, no flat jersey cards; only flat card is the CTA.",
+      "Frames every 2 s plus 49.0-50.8 s at 0.2 s: dunk visibly goes through the rim, feet on floor, on-screen scores match facts (103-104 to 105-104, 118-105, 115-102, 121-110, 115-112, 117-113, 136-109), no text overlap or cut-off.",
+      "Minor, not blocking: scorebug flips to 105 a beat before the ball goes through; around 49.0 s the drive briefly stacks Kuminga in front of his defender (occlusion, not clipping).",
+      "Cover at 1.3 s: big 6.4 / KUMINGA'S DUNK over the contested dunk, readable.",
+      "Caption: 5 hashtags, no em dashes, numbers match. No changes needed."
+    ],
+    "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b16c64f35ee36147d123d58",
+      "due": "2026-12-07T09:00:00-06:00",
+      "scheduled_at": "2026-12-07T08:44:31-06:00"
+    },
+    "tiktok": {
+      "id": "6b16c65061e966098b017f01",
+      "due": "2026-12-07T09:00:00-06:00",
+      "scheduled_at": "2026-12-07T08:44:32-06:00"
+    }
+  }
 }
