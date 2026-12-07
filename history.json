@@ -206,5 +206,26 @@
   "cover": "74 / POINTS IN 2 GAMES (hook, 1.3 s)",
   "experiments": [],
   "voice": "Winward (ElevenLabs)"
+ },
+ {
+  "slug": "2026-12-07",
+  "games_date": "2026-12-06",
+  "stories": [
+   "#5 Franz Wagner 37, Magic 118-105 at CLE, 4-0 road trip",
+   "#4 Jokic 30-13-10, 204th triple-double, DEN 115-102 SAC",
+   "#3 Sengun 35-13-8, HOU 121-110 PHX, 6 straight (Booker+Brooks 63)",
+   "#2 Anthony Davis 37, WAS 115-112 at NYK; Knicks lose 5 straight",
+   "#1 Kuminga game-winning dunk 6.4 s left, MIN 105-104 LAC (no LaMelo), Lopez buzzer 3 misses",
+   "Also: Luka 27+10, LAL 117-113 at OKC; Jazz 136-109 Bucks, Ace Bailey 23"
+  ],
+  "structure": "Countdown: Top 5 from last night, then 'also last night' quick hits",
+  "hook_type": "shocking number",
+  "ending": "binary comment question",
+  "cover": "6.4 / KUMINGA'S DUNK (hook, 1.3 s)",
+  "experiments": [
+   "1 name + number cover (6.4 / KUMINGA'S DUNK, name spoken in first 5 s, caption opens with Kuminga)",
+   "2 send line not used (comment question day)"
+  ],
+  "voice": "Winward (ElevenLabs)"
  }
 ]

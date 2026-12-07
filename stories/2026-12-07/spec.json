@@ -1,0 +1,499 @@
+{
+ "slug": "2026-12-07",
+ "games_date": "2026-12-06",
+ "date_label": "SUN DEC 6",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "MIN",
+   "home": "MIN",
+   "card": {
+    "big": "6.4",
+    "kicker": "KUMINGA'S DUNK",
+    "punch": "THAT'S #1",
+    "big_y": 640,
+    "scene": {
+     "team": "MIN",
+     "opp": "LAC",
+     "home": "MIN",
+     "player": "KUMINGA",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Six point four seconds left. Down one. Short-handed."
+    },
+    {
+     "say": "Kuminga had one shot to steal it."
+    },
+    {
+     "say": "That's your number one.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ORL",
+   "rank": 5,
+   "card": {
+    "first": "FRANZ",
+    "last": "WAGNER",
+    "team": "ORL",
+    "badge": "MAGIC 118, CAVS 105",
+    "scene": {
+     "opp": "CLE",
+     "home": "CLE",
+     "skin": "light",
+     "final": {
+      "ORL": 118,
+      "CLE": 105
+     },
+     "spots": [
+      "left-wing",
+      "paint",
+      "right-elbow",
+      "top",
+      "paint",
+      "left-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 37,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five. Franz Wagner, thirty-seven in Cleveland.",
+     "do": "stats"
+    },
+    {
+     "say": "Magic sweep the road trip.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DEN",
+   "rank": 4,
+   "card": {
+    "first": "NIKOLA",
+    "last": "JOKIC",
+    "team": "DEN",
+    "badge": "204TH TRIPLE-DOUBLE",
+    "scene": {
+     "opp": "SAC",
+     "home": "DEN",
+     "skin": "light",
+     "final": {
+      "DEN": 115,
+      "SAC": 102
+     },
+     "spots": [
+      "paint",
+      "right-block",
+      "ft-line",
+      "left-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 30,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four. Jokic: thirty, thirteen and ten.",
+     "do": "stats"
+    },
+    {
+     "say": "Triple-double two-oh-four. Five behind Westbrook.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "HOU",
+   "rank": 3,
+   "card": {
+    "first": "ALPEREN",
+    "last": "SENGUN",
+    "team": "HOU",
+    "badge": "6 STRAIGHT WINS",
+    "scene": {
+     "opp": "PHX",
+     "home": "HOU",
+     "skin": "light",
+     "final": {
+      "HOU": 121,
+      "PHX": 110
+     },
+     "spots": [
+      "paint",
+      "left-block",
+      "right-elbow",
+      "paint",
+      "ft-line",
+      "right-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three. Sengun: thirty-five, thirteen and eight.",
+     "do": "stats"
+    },
+    {
+     "say": "Booker and Brooks scored sixty-three. Rockets won anyway. Six straight.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "WAS",
+   "rank": 2,
+   "card": {
+    "first": "ANTHONY",
+    "last": "DAVIS",
+    "team": "WAS",
+    "badge": "WIZARDS 115, KNICKS 112",
+    "scene": {
+     "opp": "NYK",
+     "home": "NYK",
+     "skin": "dark",
+     "final": {
+      "WAS": 115,
+      "NYK": 112
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "right-block",
+      "paint",
+      "top",
+      "left-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 37,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number two. Anthony Davis, thirty-seven at the Garden.",
+     "do": "stats"
+    },
+    {
+     "say": "Wizards win, one-fifteen, one-twelve.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "NYK",
+   "same_story": true,
+   "rank": 2,
+   "card": {
+    "top": "KNICKS HAVE LOST",
+    "value": "5",
+    "label": "STRAIGHT",
+    "color": "red",
+    "team": "NYK",
+    "scene": {
+     "mode": "walkoff",
+     "team": "NYK",
+     "opp": "WAS",
+     "home": "NYK",
+     "final": {
+      "WAS": 115,
+      "NYK": 112
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Knicks? Five straight losses.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "MIN",
+   "home": "MIN",
+   "rank": 1,
+   "card": {
+    "team": "MIN",
+    "opp": "LAC",
+    "home": "MIN",
+    "shot": "dunk",
+    "skin": "dark",
+    "period": "4TH",
+    "clock": "6.4",
+    "clock_label": "SECONDS LEFT",
+    "spot": "paint",
+    "player": "KUMINGA",
+    "before": {
+     "MIN": 103,
+     "LAC": 104
+    },
+    "after": {
+     "MIN": 105,
+     "LAC": 104
+    },
+    "label": "GAME WINNER",
+    "sub": "NO LAMELO"
+   },
+   "lines": [
+    {
+     "say": "Number one. Wolves down one, no LaMelo.",
+     "cap": "DOWN *1*",
+     "do": "setup"
+    },
+    {
+     "say": "Six point four left.",
+     "cap": "*6.4* SECONDS"
+    },
+    {
+     "say": "Kuminga drives,",
+     "do": "shot"
+    },
+    {
+     "say": "and throws it down! One-oh-five, one-oh-four.",
+     "cap": "*105-104*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "MIN",
+   "same_story": true,
+   "rank": 1,
+   "card": {
+    "title": "WOLVES SURVIVE",
+    "final": {
+     "MIN": 105,
+     "LAC": 104
+    },
+    "label": "IN MINNESOTA",
+    "note": "BUZZER THREE: NO GOOD",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MIN",
+     "opp": "LAC",
+     "home": "MIN",
+     "final": {
+      "MIN": 105,
+      "LAC": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Lopez gets a three at the buzzer.",
+     "do": "score"
+    },
+    {
+     "say": "No good. Wolves celebrate.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "team": "LAL",
+    "badge": "LAKERS 117, THUNDER 113",
+    "scene": {
+     "opp": "OKC",
+     "home": "OKC",
+     "number": 77,
+     "skin": "light",
+     "final": {
+      "LAL": 117,
+      "OKC": 113
+     },
+     "spots": [
+      "top",
+      "right-elbow",
+      "paint",
+      "left-wing",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Also last night: Luka, twenty-seven and ten,",
+     "do": "stats"
+    },
+    {
+     "say": "Lakers win in OKC, one-seventeen, one-thirteen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "UTA",
+   "card": {
+    "title": "JAZZ BY 27",
+    "final": {
+     "UTA": 136,
+     "MIL": 109
+    },
+    "label": "IN UTAH",
+    "note": "ACE BAILEY 23",
+    "scene": {
+     "mode": "celebrate",
+     "team": "UTA",
+     "opp": "MIL",
+     "home": "UTA",
+     "final": {
+      "UTA": 136,
+      "MIL": 109
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "And the Jazz beat Milwaukee by twenty-seven.",
+     "do": "score"
+    },
+    {
+     "say": "Ace Bailey, twenty-three.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BETTER NIGHT:",
+     "SENGUN",
+     "OR JOKIC?"
+    ],
+    "line": "TELL US IN THE COMMENTS"
+   },
+   "lines": [
+    {
+     "say": "Better night: Sengun or Jokic?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: Kuminga's driving dunk with 6.4 seconds left lifts the short-handed Timberwolves past the Clippers 105-104, and Brook Lopez's buzzer three misses. Anthony Davis scores 37 as the Wizards win 115-112 at MSG, handing the Knicks a fifth straight loss. Alperen Sengun goes for 35, 13 and 8 for a sixth straight Rockets win, Jokic posts a 30-point triple-double (career No. 204), and Franz Wagner drops 37 as the Magic sweep their road trip in Cleveland. Plus Luka's 27 and 10 in a Lakers win at OKC and a 136-109 Jazz rout of the Bucks. Better night: Sengun or Jokic?",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#timberwolves",
+   "#jonathankuminga",
+   "#basketball"
+  ]
+ },
+ "fact_check": {
+  "_note": "Tipoff facts (research/2026-12-06.json) used directly: MIN 105-104 LAC, Kuminga driving dunk 6.4 s left, Minnesota short-handed, LaMelo Ball out, Lopez missed buzzer 3; WAS 115-112 NYK at MSG, Davis 37, Knicks 5 straight losses, WAS snapped 12-game skid vs NYK; LAL 117-113 at OKC; HOU 121-110 PHX; ORL 118-105 at CLE.",
+  "wagner_37_and_4_0_trip": [
+   "AP via thebig1050.com (Wagner's 37 points drive Magic to 4th straight road win)",
+   "AP via gsmglobalnews (Wagner Scores 37 as Magic Beat Cavaliers 118-105 to Sweep Road Trip)",
+   "VAVEL USA: Magic 118-105, Franz Wagner fuels fourth-quarter surge"
+  ],
+  "jokic_30_13_10_204th_5_behind_westbrook": [
+   "ABC News (AP): 30 pts, 13 reb, 10 ast, 204th career, five behind Westbrook",
+   "TalkBasket headline: Jokic records 204th triple-double as Nuggets end losing streak",
+   "The Sports Encounter headline: Jokic 204th triple-double"
+  ],
+  "den_115_102_sac": [
+   "ESPN final score page",
+   "ABC News (AP)",
+   "Denver Gazette"
+  ],
+  "sengun_35_13_8_six_straight": [
+   "ESPN recap: 35 pts, 13 reb, 8 ast, W6",
+   "Houston Chronicle headline: Sengun ... Rockets beat Suns for 6th straight win",
+   "GSM Global News headline: Sengun's 35 points ... sixth straight win"
+  ],
+  "booker_brooks_63": [
+   "ESPN recap: Brooks 32, Booker 31",
+   "Bright Side of the Sun headline: despite 63 points from Booker and Brooks"
+  ],
+  "luka_27_10": [
+   "NerdSports recap: 27 pts, 10 reb, 8 ast",
+   "Legion Report headline: Luka Doncic Has 27 and 10 Rebounds",
+   "Pollar News: 27/10/8"
+  ],
+  "sga_thunder": [
+   "NerdSports: SGA 23 pts 13 ast",
+   "Pollar News: SGA 23 pts 13 ast (only said as 'SGA's Thunder')"
+  ],
+  "uta_136_109_mil_bailey_23": [
+   "ESPN final score + box score: Jazz 136-109, Ace Bailey 23",
+   "NerdSports: Jazz Defeat Bucks 136-109 Behind Ace Bailey's 23 Points",
+   "Hoops Nightly: Bucks 109, Jazz 136"
+  ],
+  "luka_77": "Verified in earlier episode specs (test-upgrade, 2026-12-03)."
+ },
+ "cut_or_softened": [
+  "Kuminga jersey number omitted (not verified); Ingram 35, Clippers 24 turnovers, Ant/DiVincenzo out: AP only, cut.",
+  "Luka calf knock and Kessler go-ahead basket with 29 s: one source each, cut.",
+  "Reaves 26, Mitchell 31, Wagner 21 in the 4th: not spoken.",
+  "Giannis status for MIL-UTA unknown: not mentioned.",
+  "Trimmed for length (first voice pass ran 92 s): WAS 12-game skid vs NYK line dropped.",
+  "Nuggets skid not mentioned on air."
+ ]
+}
