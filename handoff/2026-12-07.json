@@ -12,8 +12,13 @@
   "mode": "customScheduled",
   "due": "2026-12-07T09:00:00-06:00"
  },
- "status": "ready",
+ "status": "checking",
  "history": [
-  "2026-12-07T07:37:42-06:00 buzzer: built recap (Monday countdown, shocking-number hook, comment-question ending, Winward voice), fact-checked, reality-checked; ready for Whistle (78.4 s)"
- ]
+  "2026-12-07T07:37:42-06:00 buzzer: built recap (Monday countdown, shocking-number hook, comment-question ending, Winward voice), fact-checked, reality-checked; ready for Whistle (78.4 s)",
+  "2026-12-07T08:14:40-06:00 whistle: checking"
+ ],
+ "check": {
+  "by": "whistle",
+  "started": "2026-12-07T08:14:40-06:00"
+ }
 }
