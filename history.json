@@ -227,5 +227,25 @@
    "2 send line not used (comment question day)"
   ],
   "voice": "Winward (ElevenLabs)"
+ },
+ {
+  "slug": "2026-12-08",
+  "games_date": "2026-12-07",
+  "stories": [
+   "Scottie Barnes 54 (career high, ties Raptors record), 23-38 FG, 31 first half, 5 straight 30+; layup 19.2 s left; TOR 117-111 CHA",
+   "Steph 47 in return from 9-game absence, 9-12 3PT; assist to Bassey go-ahead layup in final minute; GSW 120-119 at NOP; Zion 29+9",
+   "Nets 118-91 at CHI, 35-14 third, Randle 24",
+   "Stat of the Night: Barnes 54 (NBA season high) with one three"
+  ],
+  "structure": "Classic recap closing on Stat of the Night (Tuesday, light night: 3 games; historic override: Barnes 54 leads)",
+  "hook_type": "superlative",
+  "ending": "final stat + send line",
+  "cover": "54 / SCOTTIE BARNES (hook, 1.3 s)",
+  "experiments": [
+   "1 name + number cover (54 / SCOTTIE BARNES, name spoken in first 5 s, caption opens with Scottie Barnes 54 points)",
+   "2 send line ending (Send this to the Raptors fan in your group chat)"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 79.2
  }
 ]
