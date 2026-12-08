@@ -1,0 +1,401 @@
+{
+ "slug": "2026-12-08",
+ "games_date": "2026-12-07",
+ "date_label": "MON DEC 7",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "TOR",
+   "home": "TOR",
+   "card": {
+    "big": "54",
+    "kicker": "SCOTTIE BARNES",
+    "punch": "STEPH WAS BACK TOO",
+    "big_y": 640,
+    "scene": {
+     "team": "TOR",
+     "opp": "CHA",
+     "home": "TOR",
+     "number": 4,
+     "player": "BARNES",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Fifty-four points. No Raptor has ever scored more."
+    },
+    {
+     "say": "Scottie Barnes just tied the franchise record.",
+     "cap": "TIES THE *RECORD*"
+    },
+    {
+     "say": "And Steph came back from injury and almost matched him.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "TOR",
+   "home": "TOR",
+   "card": {
+    "first": "SCOTTIE",
+    "last": "BARNES",
+    "number": 4,
+    "team": "TOR",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": "54",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "23-38",
+      "k": "FG"
+     },
+     {
+      "v": "7",
+      "k": "REB"
+     },
+     {
+      "v": "7",
+      "k": "AST"
+     }
+    ],
+    "badge": "CAREER HIGH"
+   },
+   "lines": [
+    {
+     "say": "Twenty-three of thirty-eight against Charlotte.",
+     "do": "jersey"
+    },
+    {
+     "say": "Thirty-one of them in the first half alone.",
+     "do": "stats"
+    },
+    {
+     "say": "A career high, and his fifth straight game with thirty-plus.",
+     "cap": "*5* STRAIGHT 30+",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "TOR",
+   "home": "TOR",
+   "same_story": true,
+   "card": {
+    "team": "TOR",
+    "opp": "CHA",
+    "home": "TOR",
+    "shot": "layup",
+    "number": 4,
+    "skin": "dark",
+    "period": "4TH",
+    "clock": "19.2",
+    "clock_label": "SECONDS LEFT",
+    "spot": "paint",
+    "player": "BARNES",
+    "before": {
+     "TOR": 112,
+     "CHA": 111
+    },
+    "after": {
+     "TOR": 114,
+     "CHA": 111
+    },
+    "label": "UP THREE",
+    "sub": "NUMBER 53"
+   },
+   "lines": [
+    {
+     "say": "Hornets within one, nineteen seconds left.",
+     "cap": "*19* SECONDS",
+     "do": "setup"
+    },
+    {
+     "say": "Barnes takes it himself. Fifty-three, up three.",
+     "do": "shot"
+    },
+    {
+     "say": "Free throw for fifty-four. The record-breaker rims out.",
+     "do": "result",
+     "cap": "*54*"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "card": {
+    "first": "STEPH",
+    "last": "CURRY",
+    "team": "GSW",
+    "badge": "WARRIORS 120, PELICANS 119",
+    "scene": {
+     "opp": "NOP",
+     "home": "NOP",
+     "number": 30,
+     "final": {
+      "GSW": 120,
+      "NOP": 119
+     },
+     "skin": "tan",
+     "spots": [
+      "deep",
+      "left-wing",
+      "top",
+      "right-corner",
+      "deep",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 47,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 9,
+       "label": "THREES"
+      }
+     ]
+    },
+    "skin": "tan"
+   },
+   "lines": [
+    {
+     "say": "Steph missed nine games. First night back, in New Orleans? Forty-seven.",
+     "do": "stats"
+    },
+    {
+     "say": "Nine of twelve from deep. Twenty-one by halftime.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "GSW",
+   "home": "NOP",
+   "same_story": true,
+   "card": {
+    "team": "GSW",
+    "opp": "NOP",
+    "home": "NOP",
+    "shot": "layup",
+    "skin": "deep",
+    "period": "4TH",
+    "clock": "<1:00",
+    "clock_label": "FINAL MINUTE",
+    "spot": "paint",
+    "player": "BASSEY",
+    "before": {
+     "GSW": 118,
+     "NOP": 119
+    },
+    "after": {
+     "GSW": 120,
+     "NOP": 119
+    },
+    "label": "GO-AHEAD",
+    "sub": "STEPH WITH THE PASS"
+   },
+   "lines": [
+    {
+     "say": "Zion's and-one put the Pelicans up one.",
+     "cap": "DOWN *1*",
+     "do": "setup"
+    },
+    {
+     "say": "Steph draws two defenders, finds Charles Bassey cutting,",
+     "do": "shot"
+    },
+    {
+     "say": "layup. Warriors win by one.",
+     "cap": "*120-119*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "NOP",
+   "same_story": true,
+   "card": {
+    "top": "ZION IN THE LOSS",
+    "value": "29",
+    "label": "POINTS",
+    "sub": "9 REBOUNDS",
+    "team": "NOP",
+    "scene": {
+     "mode": "walkoff",
+     "team": "NOP",
+     "opp": "GSW",
+     "home": "NOP",
+     "final": {
+      "GSW": 120,
+      "NOP": 119
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Zion had twenty-nine and nine in the loss.",
+     "do": "number"
+    },
+    {
+     "say": "Bassey? Fourteen and eleven off the bench.",
+     "cap": "BASSEY *14* & *11*",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BKN",
+   "card": {
+    "title": "NETS BY 27",
+    "final": {
+     "BKN": 118,
+     "CHI": 91
+    },
+    "label": "IN CHICAGO",
+    "note": "RANDLE 24",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BKN",
+     "opp": "CHI",
+     "home": "CHI",
+     "final": {
+      "BKN": 118,
+      "CHI": 91
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "In Chicago, the Nets won the third quarter thirty-five to fourteen.",
+     "cap": "*35-14* THIRD",
+     "do": "score"
+    },
+    {
+     "say": "Julius Randle had twenty-four. Nets roll, one-eighteen, ninety-one.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "TOR",
+   "card": {
+    "top": "STAT OF THE NIGHT",
+    "value": "1",
+    "label": "THREE IN 54 POINTS",
+    "sub": "54 = NBA SEASON HIGH",
+    "team": "TOR",
+    "scene": {
+     "mode": "celebrate",
+     "team": "TOR",
+     "opp": "CHA",
+     "home": "TOR",
+     "final": {
+      "TOR": 117,
+      "CHA": 111
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Stat of the night. Barnes scored the most points of anyone this season,",
+     "do": "number"
+    },
+    {
+     "say": "and made exactly one three.",
+     "cap": "JUST *1* THREE",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BARNES 54",
+     "1 THREE",
+     "RAPTORS RECORD"
+    ],
+    "line": "SEND THIS TO A RAPTORS FAN"
+   },
+   "lines": [
+    {
+     "say": "Fifty-four points, one three, and a piece of Raptors history.",
+     "do": "ask"
+    },
+    {
+     "say": "Send this to the Raptors fan in your group chat.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Scottie Barnes 54 points: Barnes tied the Raptors franchise record with a career-high 54 in a 117-111 win over Charlotte, going 23-of-38 with just one three. Steph Curry came back from a nine-game absence and dropped 47 in New Orleans, 9-of-12 from deep, then found Charles Bassey for the go-ahead layup in a 120-119 Warriors win. The Nets won the third quarter 35-14 and beat the Bulls 118-91 behind Julius Randle's 24.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#raptors",
+   "#scottiebarnes",
+   "#stephcurry"
+  ]
+ },
+ "fact_check": {
+  "_note": "Tipoff facts (research/2026-12-07.json) used directly where marked. New claims checked by Buzzer.",
+  "TOR 117 CHA 111; Barnes 54 ties Raptors record (VanVleet)": "Tipoff facts (NBA.com recap, AP via Canadian Press, SI); also NBA.com news + Yahoo Sports",
+  "Barnes 54 is a career high (previous 41)": "NBA.com news (prev high 41, twice this season), NBC Sports player news, AP headline (Newser)",
+  "Barnes 23-of-38 FG, 7 reb, 7 ast": "NBA.com news, Yahoo Sports, AP (Tipoff top_lines)",
+  "Barnes 31 first-half points": "NBA.com news, AP (Tipoff cut list, AP only -> now 2 sources)",
+  "Barnes 5 straight 30+ games": "NBA.com news, Yahoo Sports, AP",
+  "Barnes 1 three-pointer (1-of-3)": "NBA.com news, Yahoo Sports headline + body",
+  "54 is most points by any NBA player this season": "NBA.com news, Yahoo Sports",
+  "Barnes driving layup with 19(.2) s left, put TOR up 3 (114-111), him at 53": "NBA.com news (19 s, 3-point edge), Yahoo Sports (19.2 s, 114-111, at 53)",
+  "Barnes made 1st FT for 54, missed 2nd with chance at outright record": "NBA.com news, Yahoo Sports",
+  "Barnes #4": "Canadian Press caption, AP/Getty caption (fact_check of test-upgrade)",
+  "GSW 120 NOP 119": "Tipoff facts (ESPN, NBA.com, Yahoo, NBC)",
+  "Curry 47 in return; missed nine games": "Tipoff facts; ESPN story (nine-game absence), theScore, NBC Sports Bay Area (Tipoff cut: nine games)",
+  "Curry 9-of-12 from three": "theScore, ESPN story, NBC Sports Bay Area",
+  "Curry 21 at halftime": "Tipoff facts (Warriors Wire, NBC) + ESPN story",
+  "Zion three-point play put NOP up 119-118 in final minute": "ESPN story (and-one, 119-118, final minute), theScore (NOP led by one with 39 s left)",
+  "Curry drew a double-team and passed to Bassey for the go-ahead basket (layup/finger roll in the lane)": "Tipoff facts (Warriors Wire, NBC); ESPN (cutting layup), theScore (finger roll)",
+  "Zion 29 pts, 9 reb": "ESPN story, theScore (29), Warriors Wire (29, 9)",
+  "Bassey 14 pts, 11 reb off the bench": "Tipoff facts (Warriors Wire, NBC); ESPN (14)",
+  "Curry #30": "NBA.com Warriors roster, ESPN player page",
+  "BKN 118 CHI 91; 35-14 third quarter; Randle 24": "Tipoff facts (AP/Washington Post, Bleacher Nation, Hoops Nightly, OnTap, Legion Report, NerdSports)",
+  "Barnes 7-of-10 FT": "NBA.com news, Yahoo Sports"
+ },
+ "cut_or_softened": [
+  "Bassey go-ahead clock: 30.1 s (Warriors Wire) vs 39 s (theScore) disagree -> shown as 'final minute', not a clock.",
+  "Bassey shot type: floater / finger roll / cutting layup across sources -> 'layup' (finger roll = layup).",
+  "Curry: 4th player 38+ with 47+, passed Oscar Robertson with 78th 40-point game, first seven threes in a row: single source each, cut.",
+  "Curry injury type (torn oblique vs abdominal) -> just 'injury'.",
+  "Barnes 23 FGs as a Raptors record: NBA.com only, cut.",
+  "Charlotte nine straight road losses: NBA.com + AP (same AP text), not used for length.",
+  "Bassey jersey number not verified -> omitted from play card. Randle shown without number (celebrate scene).",
+  "Barnes scoring split: 22 two-point FGs (23 FG minus 1 three) + 7-of-10 FT (NBA.com, Yahoo) = 54."
+ ]
+}
