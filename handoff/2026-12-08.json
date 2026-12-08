@@ -12,13 +12,27 @@
     "mode": "customScheduled",
     "due": "2026-12-08T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-08T07:34:49-06:00 buzzer: built recap (Tuesday classic + Stat of the Night, Barnes 54 historic lead, superlative hook, final stat + send line ending, Winward voice), fact-checked, reality-checked; ready for Whistle (79.2 s)",
-    "2026-12-08T08:13:45-06:00 whistle: checking"
+    "2026-12-08T08:13:45-06:00 whistle: checking",
+    "2026-12-08T08:15:02-06:00 whistle: approved (facts spot-checked, 79.2 s, frames and audio OK)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-08T08:13:45-06:00"
+    "started": "2026-12-08T08:13:45-06:00",
+    "at": "2026-12-08T08:15:02-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line, on-screen number and caption claim is in research/2026-12-07.json facts or spec fact_check with 2 sources.",
+      "Spot-checked myself: TOR 117-111 CHA, Barnes 54 ties Raptors record, career high, 23-38 FG, 1-3 3PT, 7-10 FT, 31 first half, 5 straight 30+, NBA season high, go-ahead drive with 19 s left (NBA.com, TSN, CP24, Yahoo).",
+      "Spot-checked: GSW 120-119 NOP, Curry 47 in return from 9-game absence (ESPN, NBA.com, AP via local10); BKN 118-91 CHI with Randle on Brooklyn (TSN).",
+      "Names/pronunciations OK (Steph, Zion in pronunciations.json); badges are made-up letter badges; nothing disrespectful.",
+      "Video: HTTP 200, 79.23 s, 1080x1920, audio mean -18.0 dB / max -0.8 dB.",
+      "Frames: 3D arena style throughout, one flat cta only; Barnes layup, Curry montage and Bassey layup visibly go through the rim; feet on floor except jumps/celebrations; scoreboards match facts (112-111 to 114-111, 118-119 to 120-119, 118-91); no overlapping or cut-off text.",
+      "Cover at 1.3 s: big 54 + SCOTTIE BARNES over the layup, readable and inside 3:4 area.",
+      "Caption: 5 hashtags, no em dashes, numbers match."
+    ],
+    "fixed": []
   }
 }
