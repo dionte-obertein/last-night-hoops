@@ -28,5 +28,19 @@ fact-check, safety, style guard, length or posting rules.
 - How Replay measures: shares/sends per 1,000 views on "send line" posts vs "follow line" and "comment question" posts in the same window; also follows on those posts.
 - Why: sends per reach is one of Instagram's confirmed main ranking signals for reaching non-followers (confirmed Jan 2025, still the main signal in SocialPilot's Sep 2026 guide), and TikTok reportedly weighs shares and saves more in 2026 (ttcalculator.net roundup). At 1 follower per account, non-follower reach is the only way to grow.
 
+## Queued (not live: writers ignore this list; Chalk starts one when a slot frees after 2026-12-18)
+
+### A. "You make the call" ending
+- What changes: in the comment-question ending slot, show the night's most debated verified moment (a late foul call, a reviewed shot, a block or charge that decided the game) as a frozen 3D play card and ask one binary question: "Foul or clean? You make the call." Only plays where the official result is public; never question a ref's integrity, never mock a player. Ending rotation rules stay.
+- Videos: Game of the Night first (one game, room for the replay), recap only when the moment decided a game.
+- Measure: comments per 1,000 views and average watch time vs "binary comment question" posts in the same window.
+- Why: a rules-debate prompt was one of the top basketball TikTok formats in October 2026 (fypnow.com top 20 basketball TikToks, published 2026-11-02, @espn steps debate).
+
+### B. First-second number hook
+- What changes: the first spoken words AND the first on-screen text are the night's single biggest verified number with the player name ("Fifty-four. Scottie Barnes."), with no setup line before it. Same fact-check, same cover rules.
+- Videos: both.
+- Measure: 3-second hold rate / average watch time vs the previous 14 days.
+- Why: Instagram and TikTok weigh retention past the first 3 seconds (Sprout Social Reels list 2026-01-28 and Hootsuite 2026-07-15, via SocialScaleHub guide updated 2026-09-14). Best started after "Name + number cover" so the two effects do not mix.
+
 ## Finished
 (none yet)
