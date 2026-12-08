@@ -1,0 +1,252 @@
+{
+ "games_date": "2026-12-07",
+ "made_at": "2026-12-08T05:20:00-06:00",
+ "slate": "light",
+ "games": [
+  {
+   "away": "GSW",
+   "home": "NOP",
+   "final": {
+    "GSW": 120,
+    "NOP": 119
+   },
+   "quarters": {
+    "GSW": [
+     23,
+     33,
+     35,
+     29
+    ],
+    "NOP": [
+     20,
+     34,
+     33,
+     32
+    ],
+    "sources": [
+     "ESPN game page 401937106 (line score)"
+    ],
+    "note": "Line score from ESPN only (sums match the multi-source final). Fine for an on-screen box, not as a spoken claim."
+   },
+   "headline": "Steph Curry drops 47 in his return from an oblique injury and sets up Charles Bassey's go-ahead bucket as Golden State edges New Orleans 120-119",
+   "facts": [
+    {
+     "claim": "The Warriors beat the Pelicans 120-119 in New Orleans.",
+     "sources": [
+      "ESPN game page 401937106 (line score)",
+      "NBA.com: Game Recap: Warriors 120, Pelicans 119 (Dec. 7)",
+      "Warriors Wire via Yahoo Sports: Steph Curry erupts for 47 points in return, carries Warriors tightly past Pelicans, 120-119",
+      "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans"
+     ]
+    },
+    {
+     "claim": "Stephen Curry scored 47 points in his return from an oblique injury.",
+     "sources": [
+      "Warriors Wire via Yahoo Sports: Steph Curry erupts for 47 points in return, carries Warriors tightly past Pelicans, 120-119",
+      "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans",
+      "Archysport: Stephen Curry Scores 47 in Return, Warriors Beat Pelicans 120-119"
+     ]
+    },
+    {
+     "claim": "Curry had not played since Nov. 11 before this game.",
+     "sources": [
+      "Warriors Wire via Yahoo Sports: Steph Curry erupts for 47 points in return, carries Warriors tightly past Pelicans, 120-119",
+      "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans"
+     ]
+    },
+    {
+     "claim": "Curry had 21 points at halftime.",
+     "sources": [
+      "Warriors Wire via Yahoo Sports: Steph Curry erupts for 47 points in return, carries Warriors tightly past Pelicans, 120-119",
+      "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans"
+     ]
+    },
+    {
+     "claim": "Curry passed to Charles Bassey for the go-ahead basket in the final minute, and it held up as the winner.",
+     "sources": [
+      "Warriors Wire via Yahoo Sports: Steph Curry erupts for 47 points in return, carries Warriors tightly past Pelicans, 120-119",
+      "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans"
+     ]
+    },
+    {
+     "claim": "Charles Bassey had a double-double off the bench: 14 points and 11 rebounds.",
+     "sources": [
+      "Warriors Wire via Yahoo Sports: Steph Curry erupts for 47 points in return, carries Warriors tightly past Pelicans, 120-119",
+      "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Curry 47 pts in return from injury (14-21 FG, 9-12 3PT per NBC only)",
+    "Zion Williamson 29 pts, 9 reb (Warriors Wire only, see cut)",
+    "Jalen Green 19 pts off the bench (Warriors Wire only)",
+    "Bassey 14 pts, 11 reb + go-ahead bucket"
+   ],
+   "notes": "One-point game, Curry back after missing time. No AP recap found (ESPN page had no story). Warriors 12-10, Pelicans 7-17 per ESPN page only."
+  },
+  {
+   "away": "CHA",
+   "home": "TOR",
+   "final": {
+    "CHA": 111,
+    "TOR": 117
+   },
+   "quarters": {
+    "note": "Not found within the research cap."
+   },
+   "headline": "Scottie Barnes scores 54 to tie the Raptors franchise record as Toronto holds off Charlotte 117-111",
+   "facts": [
+    {
+     "claim": "The Raptors beat the Hornets 117-111 in Toronto.",
+     "sources": [
+      "NBA.com: Game Recap: Raptors 117, Hornets 111 (Dec. 7)",
+      "AP (Ian Harrison) via Lethbridge Herald/Canadian Press: Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets",
+      "NerdSports: Raptors Beat Hornets 117-111 Behind Barnes' 54 Points",
+      "wire.report: Barnes Scores 54 as Raptors Hold Off Hornets 117-111"
+     ]
+    },
+    {
+     "claim": "Scottie Barnes scored 54 points.",
+     "sources": [
+      "AP (Ian Harrison) via Lethbridge Herald/Canadian Press: Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets",
+      "NerdSports: Raptors Beat Hornets 117-111 Behind Barnes' 54 Points",
+      "wire.report: Barnes Scores 54 as Raptors Hold Off Hornets 117-111"
+     ]
+    },
+    {
+     "claim": "Barnes' 54 ties Fred VanVleet's Raptors single-game scoring record (VanVleet scored 54 vs Orlando in 2020).",
+     "sources": [
+      "AP (Ian Harrison) via Lethbridge Herald/Canadian Press: Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets",
+      "SI: Toronto Raptors Fred VanVleet scoring record vs Orlando Magic"
+     ],
+     "note": "AP states the tie; SI confirms the existing record is VanVleet's. Barnes' 54 itself has 3 sources."
+    }
+   ],
+   "top_lines": [
+    "Barnes 54 pts, 23-38 FG, 7 reb, 7 ast (AP)",
+    "Jakob Poeltl 18 pts (AP)",
+    "Naz Reid 24 pts for CHA (AP)",
+    "Coby White 20 pts for CHA (AP)"
+   ],
+   "notes": "Barnes also had a late free throw chance at the outright record and made 1 of 2 (AP only, see cut). Hornets are the ones in a slide per AP; single source."
+  },
+  {
+   "away": "BKN",
+   "home": "CHI",
+   "final": {
+    "BKN": 118,
+    "CHI": 91
+   },
+   "quarters": {
+    "BKN": [
+     38,
+     25,
+     35,
+     20
+    ],
+    "CHI": [
+     27,
+     26,
+     14,
+     24
+    ],
+    "sources": [
+     "Hoops Nightly: Nets bury Bulls with a 35-point third quarter in 118-91 win"
+    ],
+    "note": "From Hoops Nightly (Q1/Q4 derived from cumulative totals there). 35-14 third quarter has 2 sources; the rest is on-screen only."
+   },
+   "headline": "Brooklyn blows open Chicago with a 35-14 third quarter and routs the Bulls 118-91",
+   "facts": [
+    {
+     "claim": "The Nets beat the Bulls 118-91 in Chicago.",
+     "sources": [
+      "Washington Post (AP): Nets win consecutive games for first time this season with 118-91 victory over Bulls",
+      "Bleacher Nation: Nets Get Their Revenge, Hold Bulls to Season-Low 91 Points",
+      "Hoops Nightly: Nets bury Bulls with a 35-point third quarter in 118-91 win",
+      "Legion Report: Nets 118, Bulls 91"
+     ]
+    },
+    {
+     "claim": "Brooklyn outscored Chicago 35-14 in the third quarter.",
+     "sources": [
+      "OnTap Sports Net: Nets Rout Giddey-less Bulls 118-91 After 35-14 Third",
+      "Hoops Nightly: Nets bury Bulls with a 35-point third quarter in 118-91 win"
+     ]
+    },
+    {
+     "claim": "Julius Randle led Brooklyn with 24 points.",
+     "sources": [
+      "Legion Report: Julius Randle Scores 24 as the Nets Rout the Bulls",
+      "NerdSports: Randle Leads Brooklyn to 118-91 Win",
+      "Hoops Nightly: Nets bury Bulls with a 35-point third quarter in 118-91 win"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Randle 24 pts, 8 reb, 10-10 FT",
+    "Danny Wolf 22 pts, 10 reb, 6-8 3PT (Hoops Nightly only)",
+    "Michael Porter Jr. 21 pts (Hoops Nightly only)"
+   ],
+   "notes": "Nets 7-15 per Hoops Nightly. Blowout, lowest stakes of the night."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Scottie Barnes scores 54, tying Fred VanVleet's Raptors franchise record, in a 117-111 win over Charlotte.",
+  "Stephen Curry scores 47 in his return from an oblique injury and sets up Charles Bassey's go-ahead basket in a 120-119 win at New Orleans."
+ ],
+ "game_of_the_night": {
+  "game": "GSW @ NOP",
+  "why": "Closest game of the night (1 point), lead changed hands in the final minute, Golden State came back late (down 7 with 5:01 left per NBC), and Curry put up 47 in his first game back from injury with the winning assist. Barnes' 54 was the best single performance but that game ended 6 points apart; it leads the recap instead.",
+  "final_minutes": [
+   {
+    "clock": "5:01",
+    "score": "GSW 105, NOP 112",
+    "play": "Curry checks back in with Golden State down 7. He scores 7 points the rest of the way.",
+    "sources": [
+     "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:30.1",
+    "score": "GSW 120, NOP 119",
+    "play": "Curry draws a double-team and passes to Charles Bassey, who scores the go-ahead basket (a floater per the team's post). Last points of the game.",
+    "sources": [
+     "Warriors Wire via Yahoo Sports: Steph Curry erupts for 47 points in return, carries Warriors tightly past Pelicans, 120-119",
+     "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans"
+    ],
+    "note": "The pass and go-ahead basket have 2 sources; the 30.1 clock is Warriors Wire only."
+   },
+   {
+    "clock": "0:00",
+    "score": "GSW 120, NOP 119",
+    "play": "New Orleans does not score again; Warriors win 120-119. Details of the Pelicans' final possession not found.",
+    "sources": [
+     "Warriors Wire via Yahoo Sports: Steph Curry erupts for 47 points in return, carries Warriors tightly past Pelicans, 120-119",
+     "ESPN game page 401937106 (line score)",
+     "NBC Sports Bay Area: Steph Curry returns with vengeance, but it's barely enough in Warriors' one-point win vs. Pelicans"
+    ]
+   }
+  ]
+ },
+ "cut": [
+  "Curry's 47 was a season high, on 14-of-21 FG and 9-of-12 from three (NBC Sports Bay Area only).",
+  "Curry missed nine games / 26 days (NBC only).",
+  "Warriors trailed 112-105 with 5:01 left (NBC only).",
+  "Zion Williamson 29 points, 10-of-17, 9 rebounds; Jalen Green 19; Jordan Poole 13 vs his old team; six Pelicans in double figures (Warriors Wire only).",
+  "Warriors grabbed a season-high 63 rebounds (NBC only).",
+  "Moses Moody and Jimmy Butler III not yet cleared to return (NBC only).",
+  "Records: Warriors 12-10, Pelicans 7-17, Pelicans on 2-game losing streak (ESPN page only).",
+  "Barnes' 54 is a career high (AP headline only).",
+  "Barnes shot 23-of-38 with 7 rebounds and 7 assists (AP only).",
+  "Barnes scored 31 in the first half, tying Chris Bosh and DeMar DeRozan for the Raptors first-half record (AP only).",
+  "Barnes' driving basket with 19 seconds left put Toronto up 3; he made 1 of 2 free throws late with a shot at the outright record (AP only).",
+  "Barnes has scored 30+ in five straight games (AP only).",
+  "Charlotte's ninth straight road loss; 15 losses in last 17 games (AP only).",
+  "Nets won consecutive games for the first time this season (AP only, carried by both Washington Post and CBS Chicago).",
+  "Bulls were without Josh Giddey (OnTap Sports Net headline only).",
+  "Bulls held to a season-low 91 points (Bleacher Nation only).",
+  "Danny Wolf 22 pts, 10 reb, 6-of-8 from three; Michael Porter Jr. 21 (Hoops Nightly only)."
+ ]
+}
