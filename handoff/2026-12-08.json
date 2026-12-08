@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-08T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-08T07:34:49-06:00 buzzer: built recap (Tuesday classic + Stat of the Night, Barnes 54 historic lead, superlative hook, final stat + send line ending, Winward voice), fact-checked, reality-checked; ready for Whistle (79.2 s)",
     "2026-12-08T08:13:45-06:00 whistle: checking",
-    "2026-12-08T08:15:02-06:00 whistle: approved (facts spot-checked, 79.2 s, frames and audio OK)"
+    "2026-12-08T08:15:02-06:00 whistle: approved (facts spot-checked, 79.2 s, frames and audio OK)",
+    "2026-12-08T08:44:07-06:00 coach: scheduled on Instagram and TikTok for 9:00 AM"
   ],
   "check": {
     "by": "whistle",
@@ -34,5 +35,17 @@
       "Caption: 5 hashtags, no em dashes, numbers match."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b1817b6d6ac31bb0f400f3f",
+      "due": "2026-12-08T09:00:00-06:00",
+      "scheduled_at": "2026-12-08T08:44:06-06:00"
+    },
+    "tiktok": {
+      "id": "6b1817b7e5a89d35f55433be",
+      "due": "2026-12-08T09:00:00-06:00",
+      "scheduled_at": "2026-12-08T08:44:07-06:00"
+    }
   }
 }
