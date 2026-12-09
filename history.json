@@ -247,5 +247,26 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 79.2
+ },
+ {
+  "slug": "2026-12-09",
+  "games_date": "2026-12-08",
+  "stories": [
+   "Collapse of the Night (almost): BOS led ATL by 22, Hawks 38-27 third to 89-83, then 14 in the 4th; BOS 111-97, to Cup final",
+   "Tatum 33 on 10-17, season-high 7 threes (#0); payback for ATL's 87-86 win; Alexander-Walker 20, Hawks' Cup run over",
+   "Wemby 35 (24 first half), 14 reb; SAS 109-91 at MEM, 20-5, return trip to Cup final",
+   "Cup final set: Celtics vs Spurs"
+  ],
+  "structure": "Collapse of the Night opener (Hawks 38 then 14 / Boston's 22-point lead down to 6), then quick-hit recap (light night: 2 Cup semifinals)",
+  "hook_type": "contradiction",
+  "hook": "Thirty-eight points in one quarter. Then the Hawks scored fourteen in the next one.",
+  "ending": "binary comment question",
+  "cover": "38 / HAWKS... THEN 14 (hook, 1.5 s)",
+  "experiments": [
+   "1 name + number cover (team story: 38 / HAWKS... THEN 14; Hawks named in first 3 s; caption opens with 'NBA Cup final set: Celtics vs Spurs')",
+   "2 send line not used (comment question day)"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 77.7
  }
 ]
