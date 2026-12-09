@@ -12,13 +12,25 @@
     "mode": "customScheduled",
     "due": "2026-12-09T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-09T07:31:06-06:00 buzzer: built recap (Wednesday Collapse of the Night opener, contradiction hook, binary question ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.7 s)",
-    "2026-12-09T08:14:00-06:00 whistle: checking"
+    "2026-12-09T08:14:00-06:00 whistle: checking",
+    "2026-12-09T08:24:00-06:00 whistle: approved (facts verified, 77.7 s, 3D style, audio ok)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-09T08:14:00-06:00"
+    "started": "2026-12-09T08:14:00-06:00",
+    "at": "2026-12-09T08:24:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line, on-screen number and caption claim is in research/2026-12-08.json facts or the spec fact_check with 2 sources (Cup semifinal, Tatum season-high 7 threes, Wemby 14 reb, Spurs return to Cup final).",
+      "Spot-checked myself: BOS 111-97 ATL and Tatum season-high 7 threes to reach the Cup final (Yahoo/AP, WCVB, NBC Sports Boston); SAS 109-91 MEM with Wembanyama 35, Spurs vs Celtics final, return trip (ESPN, NBA.com, Yahoo); Spurs were in the 2025 Cup final (NBC News).",
+      "Names fine (Tatum, Wembanyama/Wemby, Alexander-Walker); made-up badges only; nothing disrespectful (NAW 5-of-16 left out).",
+      "Video: HTTP 200, 77.7 s, audio mean -18.2 dB / max -1.2 dB. 3D arena style throughout, one flat card (lead tracker) plus cta. Feet on floor, celebrations are jumps, no floating seen. Scores on screen match facts (UP 22 / UP 6 / UP 14, 111-97, 109-91, 20-5, 33 / 10-17 / 7).",
+      "Cover at 1.5 s: big 38 + HAWKS... THEN 14 over a rim play, readable.",
+      "Minor, not blocking: \"20-5\" shows twice on the Spurs score card (note tag plus the line cap, stacked, not overlapping); a foreground player head sits low in frame on some Hawks/Wemby montage shots. Buzzer could drop the cap on note lines next time."
+    ],
+    "fixed": []
   }
 }
