@@ -47,5 +47,5 @@ Both experiments started 2026-12-05, so they have run 5 days as of today. The ru
 - Views per post are down about a third on both platforms; watch time is up about 2 to 3 s. Confounders: Dec 6 to Dec 8 were light slates (2 to 3 games), and the newest posts have had less time to collect views. Profile visits and TikTok search share are not available in Buffer. Re-judge on Dec 16 with 11+ days.
 
 ### 2. "Send this" ending: too early (no sign yet)
-- 2 posts (Dec 6, Dec 8). Shares: 0 on both platforms (0 per 1,000 views). Follow-line and comment-question posts in the 28 days: 4 shares on 2,895 TT views from 7 posts (about 1.4 per 1,000). Follows per post: 0 everywhere in Buffer.
+- 2 posts (Dec 6, Dec 8). Shares: 0 on both platforms (0 per 1,000 views). Follow-line and comment-question posts in the 28 days: 3 shares on 3,723 TikTok views from 7 posts (about 0.8 per 1,000). Follows per post: 0 everywhere in Buffer.
 - At 0 to 1 shares per post on every ending, the account is too small for shares to separate. Keep running to Dec 18 and look again.
