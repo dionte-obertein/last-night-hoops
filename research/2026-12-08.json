@@ -1,0 +1,82 @@
+{
+ "games_date": "2026-12-08",
+ "made_at": "2026-12-09T05:20:00-06:00",
+ "slate": "light",
+ "games": [
+  {
+   "away": "BOS",
+   "home": "ATL",
+   "final": {"BOS": 111, "ATL": 97},
+   "quarters": {
+    "BOS": [32, 30, 27, 22],
+    "ATL": [23, 22, 38, 14],
+    "sources": ["ESPN game page 401937079 (line score)", "Hoops Nightly: Tatum's 7 threes and Boston's 12 steals carry Celtics past Hawks 111-97 (Q1, Q2, halftime 62-45 and 89-83 after three)"],
+    "note": "Q1-Q3 confirmed by both sources; Q4 22-14 is from ESPN and matches the final."
+   },
+   "headline": "Jayson Tatum scores 33 and Boston holds off an Atlanta third-quarter surge to win 111-97 in an NBA Cup game in Atlanta",
+   "facts": [
+    {"claim": "The Celtics beat the Hawks 111-97 in Atlanta in an Emirates NBA Cup game.", "sources": ["ESPN game page 401937079", "Hoops Nightly game story", "NerdSports: Celtics Beat Hawks 111-97 Behind Tatum's 33 Points", "VAVEL USA: Boston Celtics 111-97 Atlanta Hawks, Jayson Tatum leads NBA Cup road victory"]},
+    {"claim": "Jayson Tatum scored 33 points on 10-of-17 shooting.", "sources": ["ESPN game page 401937079", "Hoops Nightly game story", "NerdSports headline (33 points)", "World Today Journal headline (33 points)"]},
+    {"claim": "Boston led 62-45 at halftime after winning the first quarter 32-23 and the second 30-22.", "sources": ["ESPN game page 401937079 (line score)", "Hoops Nightly game story"]},
+    {"claim": "Boston led by as many as 22 points.", "sources": ["ESPN game page 401937079", "Hoops Nightly game story"]},
+    {"claim": "Atlanta won the third quarter 38-27 and cut the gap to 89-83 going into the fourth.", "sources": ["ESPN game page 401937079 (line score)", "Hoops Nightly game story"]},
+    {"claim": "Boston then outscored Atlanta 22-14 in the fourth quarter.", "sources": ["ESPN game page 401937079 (line score)", "Hoops Nightly game story (derived from its 89-83 and 111-97 totals)"]},
+    {"claim": "Nickeil Alexander-Walker led Atlanta with 20 points on 5-of-16 shooting.", "sources": ["ESPN game page 401937079", "Hoops Nightly game story"]},
+    {"claim": "Payton Pritchard had 5 assists for Boston.", "sources": ["ESPN game page 401937079", "Hoops Nightly game story"]},
+    {"claim": "Atlanta had beaten Boston 87-86 earlier this season, so this was a payback win.", "sources": ["ESPN game page 401937079 (season series)", "Hoops Nightly game story"]}
+   ],
+   "top_lines": ["Tatum 33 pts, 10-17 FG", "Alexander-Walker 20 pts (ATL)", "Pritchard 5 ast"],
+   "notes": "No AP/NBA.com recap text was reachable; story built from ESPN game page plus Hoops Nightly. Do not name the Cup round for this game (only ESPN labels it a semifinal). Tatum's 7 threes, 10 rebounds, Pritchard's 20 points and Boston's 12 steals are single-source (cut)."
+  },
+  {
+   "away": "SAS",
+   "home": "MEM",
+   "final": {"SAS": 109, "MEM": 91},
+   "quarters": {
+    "SAS": [28, 34, 26, 21],
+    "MEM": [19, 30, 21, 21],
+    "sources": ["ESPN recap page 401937080 (Q1-Q3 line score, in-game copy)", "Hoops Nightly: Wembanyama's 35 and a hot three-point line carry Spurs past Grizzlies (Q1, Q2, halftime 62-49)", "VAVEL USA live blog (halftime 62-49)"],
+    "note": "Q1-Q2 confirmed by multiple sources. Q3 is ESPN only; Q4 21-21 is derived from the final. Fine for an on-screen box, not as a spoken claim."
+   },
+   "headline": "Victor Wembanyama drops 35 as San Antonio rolls past Memphis 109-91 in the NBA Cup semifinals",
+   "facts": [
+    {"claim": "The Spurs beat the Grizzlies 109-91 in Memphis.", "sources": ["ESPN: Spurs 109-91 Grizzlies (Dec 8, 2026) Game Recap", "Hoops Nightly game story", "NerdSports: Spurs Beat Grizzlies 109-91 Behind Wembanyama's 35", "Legion Report: Spurs 109, Grizzlies 91"]},
+    {"claim": "The game was an NBA Cup semifinal.", "sources": ["ESPN game page 401937080 (NBA Cup - Semifinals)", "VAVEL USA live blog (semifinal)"]},
+    {"claim": "Victor Wembanyama scored 35 points.", "sources": ["Hoops Nightly game story", "NerdSports headline", "Legion Report headline: Victor Wembanyama Scores 35 as the Spurs Beat the Grizzlies"]},
+    {"claim": "Wembanyama had 24 points at halftime.", "sources": ["VAVEL USA live blog", "Hoops Nightly game story (35 total, consistent)"]},
+    {"claim": "San Antonio led 62-49 at halftime after winning the first quarter 28-19.", "sources": ["ESPN recap page 401937080 (line score)", "Hoops Nightly game story", "VAVEL USA live blog"]},
+    {"claim": "The win moved San Antonio to 20-5.", "sources": ["Hoops Nightly game story (improve to 20-5)", "ESPN and VAVEL list the Spurs at 19-5 entering the game"]}
+   ],
+   "top_lines": ["Wembanyama 35 pts (24 in the first half)"],
+   "notes": "Wembanyama's 14 reb, 3 blk, 4 threes, Castle 20 pts, Coward 17 pts are single-source (Hoops Nightly), cut. Memphis absences (Jerome, Grant, Pippen Jr., Boozer out) are VAVEL only, cut."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Victor Wembanyama scores 35 (24 by halftime) as the Spurs beat Memphis 109-91 in an NBA Cup semifinal.",
+  "Jayson Tatum scores 33 on 10-of-17 shooting as Boston answers an 87-86 loss to Atlanta earlier this season with a 111-97 win in Atlanta."
+ ],
+ "game_of_the_night": {
+  "game": "BOS @ ATL",
+  "why": "Neither game was close (14 and 18 point margins), so this pick rests on drama: Boston built a 22-point lead, Atlanta answered with a 38-point third quarter to get within 89-83, and Boston closed it out 22-14 behind Tatum's 33. It is also a payback win after Atlanta's 87-86 win over Boston earlier this season. Spurs-Grizzlies had the bigger star line (Wembanyama 35) but San Antonio led big early and it never got tight. Clutch could also treat Wembanyama's 35 as the angle if he prefers a star game.",
+  "final_minutes": [],
+  "final_minutes_note": "No play-by-play or late-game recap text was reachable within the research cap, and the game was decided by double digits. The turning stretch is the fourth quarter (Boston 22-14 from 89-83). No individual late plays verified."
+ },
+ "cut": [
+  "Tatum made 7 threes (7 of 11) and had 10 rebounds: Hoops Nightly only.",
+  "Boston had 12 steals: Hoops Nightly only.",
+  "Payton Pritchard scored 20 points; Derrick White 16 points, 5 assists: Hoops Nightly only.",
+  "Atlanta never led by more than 2 and there was one lead change: Hoops Nightly only.",
+  "Mitchell Robinson and Onyeka Okongwu 14 rebounds each, Okongwu 8 assists: ESPN only.",
+  "BOS-ATL was an NBA Cup semifinal: ESPN only.",
+  "Date of Atlanta's earlier 87-86 win: ESPN says Nov. 28, Hoops Nightly says Nov. 27 (sources disagree).",
+  "Celtics 16-8 and Hawks 14-9 records: ESPN only and unclear if pre- or post-game.",
+  "Wembanyama 14 rebounds, 3 blocks, 4 of 9 threes, 4 turnovers: Hoops Nightly only.",
+  "Stephon Castle 20 points; Cedric Coward 17 points, 8 rebounds: Hoops Nightly only.",
+  "Spurs led wire to wire with no lead changes: Hoops Nightly only.",
+  "Spurs lead reached 16 in the second quarter: VAVEL only.",
+  "Spurs-Grizzlies winner advances to the NBA Cup final (and a BOS-SAS final): VAVEL only / inference, not verified.",
+  "Memphis without Ty Jerome, Jerami Grant, Scotty Pippen Jr., Cameron Boozer; Spurs without Kornet, Harris, Quaintance: VAVEL only.",
+  "Spurs third quarter 26-21: ESPN only (kept only in the quarters box)."
+ ]
+}
