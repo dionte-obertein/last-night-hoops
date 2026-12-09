@@ -1,0 +1,387 @@
+{
+ "slug": "2026-12-09",
+ "games_date": "2026-12-08",
+ "date_label": "TUE DEC 8",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "ATL",
+   "home": "ATL",
+   "card": {
+    "big": "38",
+    "kicker": "HAWKS... THEN 14",
+    "punch": "CUP FINAL IS SET",
+    "big_y": 640,
+    "scene": {
+     "team": "ATL",
+     "opp": "BOS",
+     "home": "ATL",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Thirty-eight points in one quarter."
+    },
+    {
+     "say": "Then the Hawks scored fourteen in the next one."
+    },
+    {
+     "say": "Wait till you see who's in the Cup final.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ATL",
+   "home": "ATL",
+   "card": {
+    "first": "ATLANTA",
+    "last": "HAWKS",
+    "team": "ATL",
+    "scene": {
+     "opp": "BOS",
+     "home": "ATL",
+     "skin": "dark",
+     "final": {
+      "BOS": 89,
+      "ATL": 83
+     },
+     "spots": [
+      "paint",
+      "left-wing",
+      "right-corner",
+      "paint",
+      "top",
+      "left-block"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 38,
+       "label": "THIRD QUARTER"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Collapse of the night. Cup semis. Boston led Atlanta by twenty-two."
+    },
+    {
+     "say": "Then the Hawks caught fire. Thirty-eight in the third.",
+     "do": "stats"
+    },
+    {
+     "say": "Suddenly, Atlanta was right back in it.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "lead",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "team": "BOS",
+    "opp": "ATL",
+    "lead": 22,
+    "dip": 6,
+    "final": {
+     "BOS": 111,
+     "ATL": 97
+    },
+    "stat": {
+     "v": "38-27",
+     "k": "3RD QTR"
+    },
+    "tag": "CELTICS TO THE FINAL"
+   },
+   "lines": [
+    {
+     "say": "Boston's lead went from twenty-two,",
+     "do": "up"
+    },
+    {
+     "say": "down to six after three quarters.",
+     "do": "collapse"
+    },
+    {
+     "say": "Then Atlanta scored fourteen in the whole fourth. Celtics win, one-eleven, ninety-seven.",
+     "do": "final"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "BOS",
+   "home": "ATL",
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "number": 0,
+    "team": "BOS",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": "33",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "10-17",
+      "k": "FG"
+     },
+     {
+      "v": "7",
+      "k": "3PM"
+     }
+    ],
+    "badge": "SEASON-HIGH 7 THREES"
+   },
+   "lines": [
+    {
+     "say": "The man who shut the door? Tatum.",
+     "do": "jersey"
+    },
+    {
+     "say": "Thirty-three points on ten-of-seventeen shooting.",
+     "do": "stats"
+    },
+    {
+     "say": "Seven threes, his most this season.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "ATL",
+   "same_story": true,
+   "card": {
+    "top": "HAWKS' CUP RUN",
+    "value": "20",
+    "label": "ALEXANDER-WALKER",
+    "sub": "CUP RUN OVER",
+    "team": "ATL",
+    "scene": {
+     "mode": "walkoff",
+     "team": "ATL",
+     "opp": "BOS",
+     "home": "ATL",
+     "final": {
+      "BOS": 111,
+      "ATL": 97
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Atlanta beat Boston by one earlier this season. Not this time.",
+     "do": "number"
+    },
+    {
+     "say": "Nickeil Alexander-Walker led the Hawks with twenty. Their Cup run ends here.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "home": "MEM",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBY",
+    "team": "SAS",
+    "scene": {
+     "opp": "MEM",
+     "home": "MEM",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "final": {
+      "SAS": 109,
+      "MEM": 91
+     },
+     "spots": [
+      "paint",
+      "top",
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "right-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 24,
+       "label": "FIRST HALF"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "The other semi, in Memphis. Wemby had twenty-four by halftime.",
+     "do": "stats"
+    },
+    {
+     "say": "Thirty-five by the end."
+    },
+    {
+     "say": "Fourteen rebounds, too.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "SAS",
+   "same_story": true,
+   "card": {
+    "title": "SPURS BY 18",
+    "final": {
+     "SAS": 109,
+     "MEM": 91
+    },
+    "label": "IN MEMPHIS",
+    "note": "20-5",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "MEM",
+     "home": "MEM",
+     "final": {
+      "SAS": 109,
+      "MEM": 91
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Up thirteen at the half, eighteen at the end.",
+     "do": "score"
+    },
+    {
+     "say": "San Antonio moves to twenty and five,",
+     "cap": "*20-5*",
+     "do": "note"
+    },
+    {
+     "say": "and books a return trip to the Cup final."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "card": {
+    "top": "NBA CUP FINAL",
+    "value": "2",
+    "label": "TEAMS LEFT",
+    "sub": "CELTICS VS SPURS",
+    "team": "BOS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "ATL",
+     "home": "ATL",
+     "final": {
+      "BOS": 111,
+      "ATL": 97
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "So that's your NBA Cup final. Two teams left.",
+     "do": "number"
+    },
+    {
+     "say": "Celtics against Spurs. Tatum against Wemby.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BETTER NIGHT:",
+     "TATUM",
+     "OR WEMBY?"
+    ],
+    "line": "TELL US IN THE COMMENTS"
+   },
+   "lines": [
+    {
+     "say": "Better night: Tatum or Wemby?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA Cup final set: Celtics vs Spurs. Boston led Atlanta by 22, watched the Hawks score 38 in the third to get within 89-83, then held Atlanta to 14 in the fourth and won 111-97. Jayson Tatum had 33 on 10-of-17 with a season-high 7 threes. Victor Wembanyama scored 35 (24 by halftime) with 14 rebounds as San Antonio beat Memphis 109-91 and moved to 20-5.",
+  "hashtags": [
+   "#nba",
+   "#nbacup",
+   "#celtics",
+   "#spurs",
+   "#wembanyama"
+  ]
+ },
+ "fact_check": {
+  "_note": "Tipoff facts (research/2026-12-08.json) used directly where marked. New claims checked by Buzzer.",
+  "BOS 111 ATL 97 in Atlanta": "Tipoff facts (ESPN, Hoops Nightly, NerdSports, VAVEL)",
+  "BOS-ATL was an NBA Cup semifinal; Celtics advance to the Cup final": "ESPN story 'Celtics beat Hawks to reach NBA Cup final', Yahoo Sports live (semifinals), CelticsBlog, NBC Sports Boston, AP via Newser",
+  "SAS-MEM NBA Cup semifinal; Spurs reach (return to) Cup final": "Tipoff facts (ESPN, VAVEL) + NBC Sports player news 'Spurs return to Cup final', Yahoo Sports 'return trip to championship game', TalkBasket",
+  "Cup final = Celtics vs Spurs": "derived: both semifinal winners reach the final (ESPN/CelticsBlog for BOS; NBC Sports/TalkBasket for SAS)",
+  "Boston led by as many as 22; 62-45 at half": "Tipoff facts (ESPN, Hoops Nightly)",
+  "ATL won Q3 38-27, 89-83 after three; BOS 22-14 in Q4 (ATL 14 in Q4)": "Tipoff facts (ESPN line score, Hoops Nightly)",
+  "Tatum 33 pts on 10-of-17": "Tipoff facts (ESPN, Hoops Nightly, NerdSports, World Today Journal)",
+  "Tatum 7 threes, a season high": "AP via Newser headline 'Tatum makes season-high 7 3s...', Hoops Nightly (7 threes)",
+  "Tatum #0": "RealGM bio (SF #0), Sportskeeda jersey number article",
+  "Atlanta beat Boston 87-86 earlier this season": "Tipoff facts (ESPN, Hoops Nightly)",
+  "Alexander-Walker led ATL with 20": "Tipoff facts (ESPN, Hoops Nightly)",
+  "SAS 109 MEM 91 in Memphis": "Tipoff facts (ESPN, Hoops Nightly, NerdSports, Legion Report)",
+  "Wembanyama 35 pts, 24 at halftime": "Tipoff facts (Hoops Nightly, NerdSports, Legion Report; VAVEL + Hoops Nightly for 24)",
+  "Wembanyama 14 rebounds": "Hoops Nightly, World Today News headline 'Wembanyama's 35 Points, 14 Rebounds'",
+  "SAS 62-49 at half (up 13)": "Tipoff facts (ESPN, Hoops Nightly, VAVEL)",
+  "Spurs 20-5": "Tipoff facts (Hoops Nightly 20-5; ESPN, VAVEL 19-5 entering)",
+  "Wemby #1, skin dark; Tatum skin dark": "stories/test-upgrade + 2026-12-06 spec (checked earlier)"
+ },
+ "cut_or_softened": [
+  "Hawks' smallest deficit in the 4th not verified -> said 'down to six' at the end of the third (89-83), shown as UP 6 on the lead meter.",
+  "Date of Atlanta's earlier 87-86 win disputed (Nov 27 vs 28) -> 'earlier this season'.",
+  "Spurs 'back-to-back Cup finals' not stated as such -> 'return trip to the Cup final' (NBC Sports, Yahoo wording).",
+  "Wemby blocks, Castle 20, Pritchard 20, Boston 12 steals, Tatum rebounds: single source, cut.",
+  "Cup final date/venue not verified -> not mentioned.",
+  "Alexander-Walker 5-of-16 shooting left out (no need to roast a player).",
+  "Cup final shown as a '2 TEAMS LEFT / CELTICS VS SPURS' number card over the Celtics celebrating (no invented matchup score)."
+ ]
+}
