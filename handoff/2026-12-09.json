@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-09T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-09T07:31:06-06:00 buzzer: built recap (Wednesday Collapse of the Night opener, contradiction hook, binary question ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.7 s)",
     "2026-12-09T08:14:00-06:00 whistle: checking",
-    "2026-12-09T08:24:00-06:00 whistle: approved (facts verified, 77.7 s, 3D style, audio ok)"
+    "2026-12-09T08:24:00-06:00 whistle: approved (facts verified, 77.7 s, 3D style, audio ok)",
+    "2026-12-09T08:44:04-06:00 coach: scheduled on Instagram and TikTok for 9:00 AM"
   ],
   "check": {
     "by": "whistle",
@@ -32,5 +33,17 @@
       "Minor, not blocking: \"20-5\" shows twice on the Spurs score card (note tag plus the line cap, stacked, not overlapping); a foreground player head sits low in frame on some Hawks/Wemby montage shots. Buzzer could drop the cap on note lines next time."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b19692f924bb98c6df69c40",
+      "due": "2026-12-09T09:00:00-06:00",
+      "scheduled_at": "2026-12-09T08:43:59-06:00"
+    },
+    "tiktok": {
+      "id": "6b1969342f4136d9d98984fe",
+      "due": "2026-12-09T09:00:00-06:00",
+      "scheduled_at": "2026-12-09T08:44:04-06:00"
+    }
   }
 }
