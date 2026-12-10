@@ -12,13 +12,24 @@
     "mode": "customScheduled",
     "due": "2026-12-10T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-10T07:25:03-06:00 buzzer: built recap (off night: Thursday Countdown adapted to 'Top 5 things before Friday's Cup final', shocking-number hook, seamless loop ending, Winward voice), fact-checked, reality-checked; ready for Whistle (76.8 s)",
-    "2026-12-10T08:14:00-06:00 whistle: checking"
+    "2026-12-10T08:14:00-06:00 whistle: checking",
+    "2026-12-10T08:22:00-06:00 whistle: approved (facts verified, 76.8 s, 3D style and frames clean)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-10T08:14:00-06:00"
+    "started": "2026-12-10T08:14:00-06:00",
+    "at": "2026-12-10T08:22:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line, on-screen number and caption claim is in research/2026-12-09.json facts/news or the spec fact_check with 2 sources.",
+      "Spot-checked myself: SAS 126-105 BOS on Nov 29 with Wembanyama 40 pts, 10 reb, 7 blk (AP via TSN, turnto10, theScore); Spurs lost last year's Cup final to the Knicks (CBS, SI); final BOS vs SAS Friday at Hinkle Fieldhouse (Tipoff facts). My Tatum 33/7 threes search returned only old games; it stands on the spec's 2 sources (AP via Newser, ESPN) checked in yesterday's approval.",
+      "Names and numbers fine (Wemby #1 dark, Tatum #0 dark), made-up badges, nothing disrespectful. Caption: 5 hashtags, no em dash.",
+      "Video: HTTP 200, 76.8 s, audio mean -18.4 dB / max -0.6 dB. 3D arena style throughout (only flat card is the CTA). Feet on the floor, celebrations and walkoff look natural, on-screen scores match facts (126-105, 111-97, 33/7/10-17, 35, 40, 7). The #4 rank slam briefly sits over 'LOSSES IN 7' by design, clears after 0.8 s.",
+      "Cover at 1.3 s: '21 / WEMBY VS TATUM' over Wemby finishing at the rim, strong and readable."
+    ],
+    "fixed": []
   }
 }
