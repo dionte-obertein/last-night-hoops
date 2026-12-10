@@ -1,0 +1,510 @@
+{
+ "slug": "2026-12-10",
+ "games_date": "2026-12-09",
+ "date_label": "WED DEC 9",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "SAS",
+   "home": "SAS",
+   "card": {
+    "big": "21",
+    "kicker": "WEMBY VS TATUM",
+    "punch": "ROUND 2: FRIDAY",
+    "big_y": 640,
+    "scene": {
+     "team": "SAS",
+     "opp": "BOS",
+     "home": "SAS",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Twenty-one."
+    },
+    {
+     "say": "That's how much Wemby and the Spurs beat Boston by. Eleven days ago."
+    },
+    {
+     "say": "Friday, they meet again. For the NBA Cup.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "SAS",
+   "rank": 5,
+   "rank_label": "HARPER'S ANKLE",
+   "card": {
+    "top": "DYLAN HARPER",
+    "value": "?",
+    "label": "FOR FRIDAY",
+    "sub": "X-RAYS NEGATIVE",
+    "team": "SAS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "MEM",
+     "home": "MEM",
+     "final": {
+      "SAS": 109,
+      "MEM": 91
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "No games last night. Countdown to Friday. Wait for number one."
+    },
+    {
+     "say": "Number five. Spurs guard Dylan Harper hurt his ankle in the semi.",
+     "do": "number"
+    },
+    {
+     "say": "Status for Friday? Not announced.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "rank": 4,
+   "rank_label": "BOSTON'S TURNAROUND",
+   "card": {
+    "top": "AFTER NOV 29",
+    "value": "6",
+    "label": "LOSSES IN 7",
+    "sub": "SPURS 126, CELTICS 105",
+    "color": "red",
+    "team": "BOS",
+    "scene": {
+     "mode": "walkoff",
+     "team": "BOS",
+     "opp": "SAS",
+     "home": "SAS",
+     "final": {
+      "SAS": 126,
+      "BOS": 105
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four. Boston's turnaround.",
+     "do": "number"
+    },
+    {
+     "say": "That loss was Boston's sixth in seven games.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BOS",
+   "rank": 4,
+   "same_story": true,
+   "card": {
+    "title": "CELTICS IN THE FINAL",
+    "final": {
+     "BOS": 111,
+     "ATL": 97
+    },
+    "label": "IN ATLANTA",
+    "note": "BY 14. TWICE.",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "ATL",
+     "home": "ATL",
+     "final": {
+      "BOS": 111,
+      "ATL": 97
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Then in the Cup: Detroit, by fourteen.",
+     "do": "score"
+    },
+    {
+     "say": "In Atlanta, by fourteen again.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "BOS",
+   "rank": 3,
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "number": 0,
+    "team": "BOS",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": "33",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "7",
+      "k": "3PM"
+     },
+     {
+      "v": "10-17",
+      "k": "FG"
+     }
+    ],
+    "badge": "SEASON-HIGH 7 THREES"
+   },
+   "lines": [
+    {
+     "say": "Number three. Tatum, heating up.",
+     "do": "jersey"
+    },
+    {
+     "say": "Thirty-three in the semi.",
+     "do": "stats"
+    },
+    {
+     "say": "A season-high seven threes.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "SAS",
+   "rank": 2,
+   "rank_label": "SPURS: BACK AGAIN",
+   "card": {
+    "top": "NBA CUP FINALS",
+    "value": "2",
+    "label": "FIRST TEAM EVER",
+    "sub": "LOST TO KNICKS LAST YEAR",
+    "team": "SAS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "MEM",
+     "home": "MEM",
+     "final": {
+      "SAS": 109,
+      "MEM": 91
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number two. San Antonio, the first team ever with two Cup finals.",
+     "do": "number"
+    },
+    {
+     "say": "Last year, they lost it to the Knicks.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "rank": 2,
+   "same_story": true,
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "20-5: BEST IN NBA",
+    "scene": {
+     "opp": "MEM",
+     "home": "MEM",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "final": {
+      "SAS": 109,
+      "MEM": 91
+     },
+     "spots": [
+      "paint",
+      "top",
+      "right-elbow",
+      "paint",
+      "left-block",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Wemby just put up thirty-five and fourteen in Memphis.",
+     "do": "stats"
+    },
+    {
+     "say": "Twenty and five. Best in the league.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "rank": 1,
+   "rank_label": "THE REMATCH",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "SPURS 126, CELTICS 105",
+    "scene": {
+     "opp": "BOS",
+     "home": "SAS",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "final": {
+      "SAS": 126,
+      "BOS": 105
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "top",
+      "paint",
+      "right-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 40,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "blocks",
+       "value": 7,
+       "label": "BLOCKS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number one. The rematch. Last time, Wemby scored forty,",
+     "do": "stats"
+    },
+    {
+     "say": "ten boards, seven blocks."
+    },
+    {
+     "say": "Spurs by twenty-one.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "rank": 1,
+   "same_story": true,
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "team": "BOS",
+    "badge": "FRIDAY 8 ET, INDY",
+    "scene": {
+     "opp": "SAS",
+     "home": "BOS",
+     "number": 0,
+     "player": "TATUM",
+     "skin": "dark",
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Friday, eight Eastern, in Indianapolis.",
+     "do": "stats"
+    },
+    {
+     "say": "Tatum wants payback. Wemby wants the Cup.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "13 GAMES",
+     "TONIGHT.",
+     "WE'VE GOT YOU."
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Thirteen games tonight. Follow, we'll recap them all.",
+     "do": "ask"
+    },
+    {
+     "say": "And Friday, Boston tries to flip this number:",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA Cup final preview: Wemby and the Spurs vs Tatum and the Celtics on Friday at Hinkle Fieldhouse in Indianapolis (8 p.m. ET). Eleven days ago San Antonio beat Boston 126-105 as Victor Wembanyama had 40 points, 10 rebounds and 7 blocks. That loss was Boston's sixth in seven games; since then the Celtics won their Cup quarterfinal and semifinal by 14 each, with Jayson Tatum scoring 33 with a season-high 7 threes against Atlanta. The 20-5 Spurs are the first team to reach two NBA Cup finals after losing to the Knicks last year, and Dylan Harper's status is still unannounced after he hurt his right ankle in the semifinal. No games last night, 13 tonight.",
+  "hashtags": [
+   "#nba",
+   "#nbacup",
+   "#spurs",
+   "#celtics",
+   "#wembanyama"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "No NBA games on Wed Dec 9; 13 games Thu Dec 10",
+   "sources": [
+    "Tipoff facts (Yahoo Sports, Sport News Africa, CBNC, Split Angle)"
+   ]
+  },
+  {
+   "claim": "Cup final Celtics vs Spurs, Friday Dec 11, Hinkle Fieldhouse, Indianapolis",
+   "sources": [
+    "Tipoff facts (Yahoo Sports, SI, ESPN game page)",
+    "wire.report 2026-12-09"
+   ]
+  },
+  {
+   "claim": "Final tips 8 p.m. ET",
+   "sources": [
+    "Yahoo Sports (via Tipoff cut note)",
+    "wire.report 2026-12-09 (8:00 p.m. ET, Prime Video)"
+   ]
+  },
+  {
+   "claim": "Spurs 126, Celtics 105 on Nov 29 in San Antonio (21 points); Wembanyama 40 pts, 10 reb, 7 blk",
+   "sources": [
+    "stories/2026-11-30 fact_check (checked that day)",
+    "Yardbarker 'How they got here'",
+    "Yahoo/SB Nation preview ('21-point loss on November 29')"
+   ]
+  },
+  {
+   "claim": "Nov 29 loss was Boston's sixth in seven games",
+   "sources": [
+    "stories/2026-11-30 fact_check",
+    "Yardbarker 'How they got here'"
+   ]
+  },
+  {
+   "claim": "Boston beat Detroit 117-103 (QF) and Atlanta 111-97 (SF), 14 each",
+   "sources": [
+    "stories/2026-12-06 fact_check (AP, NBA.com, ESPN)",
+    "stories/2026-12-09 fact_check (Tipoff: ESPN, Hoops Nightly)",
+    "Yardbarker"
+   ]
+  },
+  {
+   "claim": "Tatum 33 pts on 10-of-17, 7 threes (season high) vs ATL; #0; skin dark",
+   "sources": [
+    "stories/2026-12-09 fact_check (AP via Newser, Hoops Nightly, ESPN)",
+    "wire.report (33 pts)"
+   ]
+  },
+  {
+   "claim": "Spurs first team to reach the NBA Cup final twice",
+   "sources": [
+    "Yahoo Sports 'Spurs aim to take care of unfinished business' ('first team in the four-year history of the NBA Cup to make multiple title appearances')",
+    "wire.report ('the first team to reach the NBA Cup final twice')"
+   ]
+  },
+  {
+   "claim": "Spurs lost last year's Cup final to the Knicks",
+   "sources": [
+    "Yahoo Sports 'unfinished business'",
+    "Yardbarker (Knicks 124-113 in Las Vegas)"
+   ]
+  },
+  {
+   "claim": "Wembanyama 35 pts, 14 reb in SF at Memphis; SAS 109-91",
+   "sources": [
+    "stories/2026-12-09 fact_check (Hoops Nightly, World Today News, ESPN, VAVEL)",
+    "wire.report"
+   ]
+  },
+  {
+   "claim": "Spurs 20-5, best record in NBA",
+   "sources": [
+    "Yardbarker",
+    "Yahoo 'unfinished business'",
+    "wire.report"
+   ]
+  },
+  {
+   "claim": "Dylan Harper hurt right ankle in SF, did not return; X-rays negative; no status for Friday announced",
+   "sources": [
+    "Tipoff facts (Yahoo Week 8 injury report, Hoops Rumors)",
+    "Yardbarker (citing NBA.com: negative X-rays)",
+    "Yahoo 'unfinished business' (negative X-rays)",
+    "wire.report (right ankle)"
+   ]
+  },
+  {
+   "claim": "Wemby #1, skin dark",
+   "sources": [
+    "earlier specs (test-upgrade, 2026-12-09)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Celtics record and winning streak: wire.report says 22-8 and 7 straight, Yardbarker/Yahoo say 16-8 and 4 straight: sources disagree, left out.",
+  "Harper played 8 minutes: Yardbarker only.",
+  "Boston's first Cup final appearance: Yardbarker only.",
+  "Knicks 124-113 final score last year: Yardbarker only (said 'lost to the Knicks' without score).",
+  "Doncic, Reaves, LaMelo, Murray injury notes: one source each (Tipoff cut).",
+  "Anthony Davis trade talk: rumor, left out by rule.",
+  "Betting odds in previews: no betting talk."
+ ]
+}
