@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-10T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-10T07:25:03-06:00 buzzer: built recap (off night: Thursday Countdown adapted to 'Top 5 things before Friday's Cup final', shocking-number hook, seamless loop ending, Winward voice), fact-checked, reality-checked; ready for Whistle (76.8 s)"
-  ]
+    "2026-12-10T07:25:03-06:00 buzzer: built recap (off night: Thursday Countdown adapted to 'Top 5 things before Friday's Cup final', shocking-number hook, seamless loop ending, Winward voice), fact-checked, reality-checked; ready for Whistle (76.8 s)",
+    "2026-12-10T08:14:00-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-10T08:14:00-06:00"
+  }
 }
