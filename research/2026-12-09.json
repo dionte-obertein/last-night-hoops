@@ -1,0 +1,47 @@
+{
+  "games_date": "2026-12-09",
+  "made_at": "2026-12-10T04:55:08-06:00",
+  "slate": "off",
+  "games": [],
+  "news": [
+    {
+      "claim": "There were no NBA games on Wednesday, December 9: the league took a break between the Emirates NBA Cup semifinals (Dec 8) and the return of regular-season games. The schedule resumes Thursday, December 10, with 13 games.",
+      "sources": [
+        "Yahoo Sports: Why are there no NBA games today? (Dec 9, 2026)",
+        "Sport News Africa: NBA fixtures 8-9 December 2026 (no games on the US date of Dec 9)",
+        "CBNC: NBA Scores, Standings and Thursday Schedule: 13 Games After Wednesday Off Night",
+        "Split Angle: NBA Schedule Pauses for Break on Dec. 9, Resumes Dec. 10"
+      ]
+    },
+    {
+      "claim": "The 2026 Emirates NBA Cup championship is set: Boston Celtics vs San Antonio Spurs on Friday, December 11, at Hinkle Fieldhouse in Indianapolis.",
+      "sources": [
+        "Yahoo Sports: Why are there no NBA games today? (Dec 9, 2026)",
+        "SI: 2026 NBA Cup Bracket: Celtics, Spurs to Square Off in Championship at Hinkle Fieldhouse",
+        "ESPN game page 401909456: Spurs vs. Celtics (Dec 11, 2026)"
+      ]
+    },
+    {
+      "claim": "Spurs guard Dylan Harper left the Cup semifinal against Memphis early with an injury. There is no official ruling yet on his status for the Cup final.",
+      "sources": [
+        "Yahoo Sports: NBA Week 8 Injury Report: Dylan Harper exits early from NBA Cup against Grizzlies",
+        "Hoops Rumors: Injury Notes: Doncic, Reaves, Harper, Ball, Murray, Konan Niederhauser (Dec 9, 2026, citing San Antonio Express-News)"
+      ]
+    }
+  ],
+  "signature_moments": [
+    "Celtics vs Spurs for the Emirates NBA Cup on Friday at Hinkle Fieldhouse in Indianapolis, after a league-wide off night on Wednesday."
+  ],
+  "game_of_the_night": null,
+  "notes": "Off night: no games on Dec 9 (US date). Clutch has no Game of the Night today. Thursday Dec 10 has 13 games.",
+  "cut": [
+    "Cup final tips at 8 p.m. ET on Prime Video: Yahoo only.",
+    "Harper hurt his right ankle and limped off in the first quarter; Stephon Castle said 'I think he'll be all right': Hoops Rumors (via Express-News) only. Possible negative X-rays: only inferred from a URL, not confirmed.",
+    "Luka Doncic (right calf contusion) will miss Thursday vs Utah; Lakers next play Monday vs New Orleans: Hoops Rumors (via ESPN McMenamin) only, no second source found.",
+    "Austin Reaves (left heel soreness) cleared to play: Hoops Rumors (via OC Register) only.",
+    "LaMelo Ball (left ankle sprain) misses a sixth straight game Thursday at Sacramento: Hoops Rumors (via The Athletic) only.",
+    "Jamal Murray rolled his left ankle Sunday but is off the injury report; averaging a career-high 26.1 ppg: Hoops Rumors (via The Athletic) only.",
+    "Yanic Konan Niederhauser upgraded to questionable vs Houston: Hoops Rumors only.",
+    "Anthony Davis trade talk (Warriors, Hawks, Raptors) and other trade chatter: rumors, left out by rule."
+  ]
+}
