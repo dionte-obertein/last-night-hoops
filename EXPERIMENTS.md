@@ -42,5 +42,11 @@ fact-check, safety, style guard, length or posting rules.
 - Measure: 3-second hold rate / average watch time vs the previous 14 days.
 - Why: Instagram and TikTok weigh retention past the first 3 seconds (Sprout Social Reels list 2026-01-28 and Hootsuite 2026-07-15, via SocialScaleHub guide updated 2026-09-14). Best started after "Name + number cover" so the two effects do not mix.
 
+### C. Game of the Night: finish first
+- What changes: Game of the Night opens on the deciding moment (the last shot, the final stop or the run that ended it) as the 1.5 s hook, spoken and shown, then rewinds ("Here's how it got there.") and builds back to it. The finish is shown a second time at the end with the final score. Same facts, same length rules, same fact-check.
+- Videos: Game of the Night only.
+- Measure: Game of the Night average watch time and watch-through % vs the Game of the Night posts from the previous 14 days.
+- Why: SCORECARD 2026-12-09 has Game of the Night watch-through at 8 to 10% vs 15 to 18% for recaps, so viewers leave before the finish that the video is built around. TikTok gates wider distribution on completion from the first test audience (SocialPilot TikTok algorithm guide, 2026-09-21). Start this one first when a slot frees after 2026-12-18, unless Dionte approves the 50-second Game of the Night test, in which case wait until that test ends so the effects do not mix.
+
 ## Finished
 (none yet)
