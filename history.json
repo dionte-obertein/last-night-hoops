@@ -292,5 +292,34 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 76.8
+ },
+ {
+  "slug": "2026-12-11",
+  "games_date": "2026-12-10",
+  "stories": [
+   "Player Spotlight + historic override: Keyonte George (#3) 26 pts 13 ast, contested three with 0.2 s left, Jazz 120-119 at LAL after being down 18",
+   "Lakers no Luka, 7-of-35 from three, Reaves 34",
+   "Trae floater 9.1 s + AD block, Wizards 106-105 Pacers",
+   "Rockets 7 straight, KD season-high 33 + Sengun triple-double",
+   "Heat 139-89 Cavs (by 50)",
+   "Pistons 14 threes vs Sixers 3 (fewest this season)",
+   "Podziemski 9-of-9",
+   "Knicks snap 5, Towns 33",
+   "Kings snap 6, rookie Acuff 29",
+   "Mavs 129-95, Flagg 25",
+   "Nets beat Pelicans in OT; Murphy 22 then traded to BKN with Poole for MPJ + 2 firsts",
+   "Road wins: Raptors at MIL, Thunder at PHX, Bulls at ORL"
+  ],
+  "structure": "Player Spotlight opener (Friday; buzzer-beater override fits: Keyonte George), then quick-hit recap of all 13 games",
+  "hook_type": "open loop",
+  "hook": "The craziest shot last night? Point-two seconds left. Keyonte George. And Utah was down eighteen.",
+  "ending": "final stat + send line",
+  "cover": "0.2 / KEYONTE GEORGE (hook, 1.5 s)",
+  "experiments": [
+   "1 name + number cover (0.2 / KEYONTE GEORGE, name spoken in first 3 s, caption opens with Keyonte George)",
+   "2 send line ending (Send this to the Jazz fan in your group chat)"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 77.6
  }
 ]
