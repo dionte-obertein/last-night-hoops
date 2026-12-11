@@ -1,0 +1,727 @@
+{
+ "slug": "2026-12-11",
+ "games_date": "2026-12-10",
+ "date_label": "THU DEC 10",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "UTA",
+   "home": "LAL",
+   "card": {
+    "big": "0.2",
+    "kicker": "KEYONTE GEORGE",
+    "punch": "THEY WERE DOWN 18",
+    "big_y": 640,
+    "scene": {
+     "team": "UTA",
+     "opp": "LAL",
+     "home": "LAL",
+     "number": 3,
+     "player": "GEORGE",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "The craziest shot last night left point-two seconds on the clock."
+    },
+    {
+     "say": "Keyonte George. Down two. In LA."
+    },
+    {
+     "say": "And Utah was down eighteen before it.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "UTA",
+   "home": "LAL",
+   "card": {
+    "first": "KEYONTE",
+    "last": "GEORGE",
+    "number": 3,
+    "team": "UTA",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": "26",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "13",
+      "k": "AST"
+     },
+     {
+      "v": "0.2",
+      "k": "SEC LEFT"
+     }
+    ],
+    "badge": "PLAYER SPOTLIGHT"
+   },
+   "lines": [
+    {
+     "say": "Player spotlight. Jazz guard, number three.",
+     "do": "jersey"
+    },
+    {
+     "say": "Twenty-six points, thirteen assists.",
+     "cap": "*26* & *13*",
+     "do": "stats"
+    },
+    {
+     "say": "And the dagger.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "UTA",
+   "home": "LAL",
+   "same_story": true,
+   "card": {
+    "team": "UTA",
+    "opp": "LAL",
+    "home": "LAL",
+    "shot": "three",
+    "number": 3,
+    "skin": "dark",
+    "period": "4TH",
+    "clock": "0.2",
+    "clock_label": "SECONDS LEFT",
+    "spot": "top",
+    "player": "GEORGE",
+    "before": {
+     "UTA": 117,
+     "LAL": 119
+    },
+    "after": {
+     "UTA": 120,
+     "LAL": 119
+    },
+    "label": "GAME WINNER",
+    "sub": "WERE DOWN 18"
+   },
+   "lines": [
+    {
+     "say": "Nurkic steals the inbounds. Markkanen hits two. Reaves splits a pair.",
+     "do": "setup"
+    },
+    {
+     "say": "Lakers by two. George rises, contested three...",
+     "cap": "DOWN *2*",
+     "do": "shot"
+    },
+    {
+     "say": "Point-two left. Jazz win, one-twenty, one-nineteen.",
+     "cap": "*GAME WINNER*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAL",
+   "same_story": true,
+   "card": {
+    "top": "LAKERS FROM THREE",
+    "value": "7-35",
+    "label": "NO LUKA",
+    "sub": "REAVES 34",
+    "team": "LAL",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "LAL",
+     "opp": "UTA",
+     "home": "LAL",
+     "final": {
+      "UTA": 120,
+      "LAL": 119
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "No Luka. Lakers: seven of thirty-five from three.",
+     "do": "number"
+    },
+    {
+     "say": "Reaves, thirty-four in the loss.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "WAS",
+   "home": "WAS",
+   "card": {
+    "team": "WAS",
+    "opp": "IND",
+    "home": "WAS",
+    "shot": "floater",
+    "number": 3,
+    "skin": "medium",
+    "period": "4TH",
+    "clock": "9.1",
+    "clock_label": "SECONDS LEFT",
+    "spot": "paint",
+    "player": "TRAE YOUNG",
+    "before": {
+     "WAS": 104,
+     "IND": 105
+    },
+    "after": {
+     "WAS": 106,
+     "IND": 105
+    },
+    "label": "GO-AHEAD",
+    "sub": "DAVIS BLOCK SEALS IT"
+   },
+   "lines": [
+    {
+     "say": "In DC, nine seconds left.",
+     "do": "setup"
+    },
+    {
+     "say": "Trae, floater. Good.",
+     "cap": "*9.1* SECONDS",
+     "do": "shot"
+    },
+    {
+     "say": "AD blocks the last shot. Wizards by one.",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "HOU",
+   "home": "LAC",
+   "card": {
+    "first": "KEVIN",
+    "last": "DURANT",
+    "team": "HOU",
+    "badge": "7 STRAIGHT WINS",
+    "scene": {
+     "opp": "LAC",
+     "home": "LAC",
+     "skin": "dark",
+     "final": {
+      "HOU": 127,
+      "LAC": 113
+     },
+     "spots": [
+      "right-elbow",
+      "left-wing",
+      "top",
+      "right-midrange",
+      "left-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 33,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Houston, seven straight. KD with a season-high thirty-three,",
+     "do": "stats"
+    },
+    {
+     "say": "plus a Sengun triple-double.",
+     "cap": "*7* STRAIGHT",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "MIA",
+   "home": "MIA",
+   "card": {
+    "title": "HEAT BY 50",
+    "final": {
+     "MIA": 139,
+     "CLE": 89
+    },
+    "label": "IN MIAMI",
+    "note": "GIANNIS 21",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MIA",
+     "opp": "CLE",
+     "home": "MIA",
+     "final": {
+      "MIA": 139,
+      "CLE": 89
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Miami beat Cleveland by fifty.",
+     "cap": "BY *50*",
+     "do": "score"
+    },
+    {
+     "say": "Giannis back with twenty-one.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DET",
+   "home": "PHI",
+   "card": {
+    "first": "DETROIT",
+    "last": "PISTONS",
+    "team": "DET",
+    "badge": "PHILLY: 3 OF 20",
+    "scene": {
+     "opp": "PHI",
+     "home": "PHI",
+     "skin": "dark",
+     "final": {
+      "DET": 110,
+      "PHI": 93
+     },
+     "spots": [
+      "left-corner",
+      "right-wing",
+      "top",
+      "right-corner",
+      "left-wing",
+      "deep"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 14,
+       "label": "THREES"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Detroit hit fourteen threes in Philly.",
+     "do": "stats"
+    },
+    {
+     "say": "Philly hit three. Fewest by anyone this season.",
+     "cap": "JUST *3*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "home": "GSW",
+   "card": {
+    "first": "BRANDIN",
+    "last": "PODZIEMSKI",
+    "team": "GSW",
+    "badge": "WARRIORS 142, NUGGETS 117",
+    "scene": {
+     "opp": "DEN",
+     "home": "GSW",
+     "skin": "light",
+     "final": {
+      "GSW": 142,
+      "DEN": 117
+     },
+     "spots": [
+      "left-wing",
+      "paint",
+      "right-corner",
+      "top",
+      "left-elbow",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 9,
+       "label": "FOR 9"
+      }
+     ]
+    },
+    "skin": "light"
+   },
+   "lines": [
+    {
+     "say": "Podziemski, nine for nine. Twenty-three points.",
+     "do": "stats"
+    },
+    {
+     "say": "Warriors by twenty-five.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "NYK",
+   "home": "CHA",
+   "card": {
+    "title": "KNICKS SNAP 5",
+    "final": {
+     "NYK": 114,
+     "CHA": 103
+    },
+    "label": "IN CHARLOTTE",
+    "note": "TOWNS 33",
+    "scene": {
+     "mode": "celebrate",
+     "team": "NYK",
+     "opp": "CHA",
+     "home": "CHA",
+     "final": {
+      "NYK": 114,
+      "CHA": 103
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Knicks snap a five-game skid. Towns, thirty-three.",
+     "do": "score"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "SAC",
+   "home": "SAC",
+   "card": {
+    "title": "KINGS SNAP 6",
+    "final": {
+     "SAC": 109,
+     "MIN": 106
+    },
+    "label": "IN SACRAMENTO",
+    "note": "ACUFF 29",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAC",
+     "opp": "MIN",
+     "home": "SAC",
+     "final": {
+      "SAC": 109,
+      "MIN": 106
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Kings snap six straight losses. Rookie Darius Acuff, twenty-nine.",
+     "do": "score"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "DAL",
+   "home": "DAL",
+   "card": {
+    "title": "MAVS BY 34",
+    "final": {
+     "DAL": 129,
+     "POR": 95
+    },
+    "label": "IN DALLAS",
+    "note": "FLAGG 25-10-8",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DAL",
+     "opp": "POR",
+     "home": "DAL",
+     "final": {
+      "DAL": 129,
+      "POR": 95
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Mavs roll. Flagg, twenty-five and ten assists.",
+     "do": "score"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BKN",
+   "home": "BKN",
+   "card": {
+    "title": "NETS IN OT",
+    "final": {
+     "BKN": 121,
+     "NOP": 116
+    },
+    "label": "IN BROOKLYN",
+    "note": "RANDLE 32",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BKN",
+     "opp": "NOP",
+     "home": "BKN",
+     "final": {
+      "BKN": 121,
+      "NOP": 116
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Nets beat the Pelicans in overtime.",
+     "do": "score"
+    },
+    {
+     "say": "Trey Murphy scored twenty-two against Brooklyn...",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "trade",
+   "team": "BKN",
+   "same_story": true,
+   "card": {
+    "title": "TRADE",
+    "a": {
+     "t": "BKN",
+     "gets": [
+      "TREY MURPHY III",
+      "JORDAN POOLE"
+     ],
+     "verb": "GET"
+    },
+    "b": {
+     "t": "NOP",
+     "gets": [
+      "MICHAEL PORTER JR.",
+      "2 FIRSTS"
+     ]
+    },
+    "note": "AGREED AFTER THE GAME"
+   },
+   "lines": [
+    {
+     "say": "then got traded there, with Jordan Poole.",
+     "do": "a"
+    },
+    {
+     "say": "Michael Porter and two firsts to New Orleans.",
+     "cap": "*2* FIRSTS",
+     "do": "b"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "TOR",
+   "home": "MIL",
+   "card": {
+    "title": "RAPTORS WIN",
+    "final": {
+     "TOR": 130,
+     "MIL": 119
+    },
+    "label": "IN MILWAUKEE",
+    "note": "SGA 25, BULLS WIN",
+    "scene": {
+     "mode": "celebrate",
+     "team": "TOR",
+     "opp": "MIL",
+     "home": "MIL",
+     "final": {
+      "TOR": 130,
+      "MIL": 119
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Raptors win in Milwaukee. Barnes, twenty-seven and eleven.",
+     "do": "score"
+    },
+    {
+     "say": "SGA, twenty-five in a Thunder win. Bulls edge Orlando.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "0.2 SECONDS",
+     "DOWN 18",
+     "JAZZ WIN"
+    ],
+    "line": "SEND THIS TO A JAZZ FAN"
+   },
+   "lines": [
+    {
+     "say": "Down eighteen. Won with point-two left.",
+     "do": "ask"
+    },
+    {
+     "say": "Send this to the Jazz fan in your group chat.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: Keyonte George hit a contested three with 0.2 seconds left as the Jazz erased an 18-point deficit and beat the Lakers 120-119, finishing with 26 points and 13 assists. Trae Young's floater and an Anthony Davis block gave the Wizards a 106-105 win over Indiana. Houston won its seventh straight behind Kevin Durant's season-high 33, Miami beat Cleveland by 50, and Detroit made 14 threes to Philadelphia's 3. Then the Nets and Pelicans agreed to a trade sending Trey Murphy III and Jordan Poole to Brooklyn.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#jazz",
+   "#keyontegeorge",
+   "#lakers"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Jazz 120, Lakers 119 in LA; George contested three with 0.2 s left; Utah came back from 18 down",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)",
+    "ESPN game page",
+    "Field Level Media roundup",
+    "Rebanse",
+    "Basketball Sphere"
+   ]
+  },
+  {
+   "claim": "Nurkic steal on inbounds, Markkanen 2 FTs, Reaves split two FTs (so Lakers led 119-117 before the winner)",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)",
+    "FLM",
+    "Rebanse"
+   ]
+  },
+  {
+   "claim": "George 26 pts 13 ast; Reaves 34; Lakers 7-of-35 from three; Doncic out (calf)",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)",
+    "FLM",
+    "Rebanse",
+    "Basketball Sphere"
+   ]
+  },
+  {
+   "claim": "Keyonte George wears #3 for Utah",
+   "sources": [
+    "RealGM player page (G #3)",
+    "SI Inside The Jazz rookie jersey numbers"
+   ]
+  },
+  {
+   "claim": "Trae Young wears #3 for Washington",
+   "sources": [
+    "SI Inside The Wizards",
+    "ClutchPoints",
+    "Bleacher Report"
+   ]
+  },
+  {
+   "claim": "Wizards 106-105 Pacers; Young go-ahead floater with 9.1 s left; Davis blocked Haliburton's last attempt",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  },
+  {
+   "claim": "Rockets 127-113 Clippers, 7 straight; Durant season-high 33; Sengun triple-double",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  },
+  {
+   "claim": "Heat 139-89 Cavaliers (by 50); Giannis 21 in return",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  },
+  {
+   "claim": "Pistons 110-93 at PHI; DET 14 threes, PHI 3 (3-of-20), fewest by any team in a game this season",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  },
+  {
+   "claim": "Warriors 142-117 Nuggets; Podziemski 23 on 9-of-9",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  },
+  {
+   "claim": "Knicks 114-103 at CHA, snapped 5-game skid, Towns 33",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  },
+  {
+   "claim": "Kings 109-106 Wolves, snapped 6-game skid, rookie Acuff Jr. 29",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  },
+  {
+   "claim": "Mavs 129-95 Blazers; Flagg 25 pts 10 ast",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  },
+  {
+   "claim": "Nets 121-116 Pelicans in OT; Murphy 22 then traded; Nets get Murphy + Poole, Pelicans get Porter Jr. + 2 first-round picks (reported agreed)",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)",
+    "NBA.com",
+    "NBC Sports",
+    "theScore"
+   ]
+  },
+  {
+   "claim": "Raptors 130-119 at MIL, Barnes 27 & 11; Thunder 123-104 at PHX, SGA 25; Bulls 106-101 at ORL",
+   "sources": [
+    "research/2026-12-10.json (Tipoff, 2-source)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Lakers' lead in the final 10 s (3 vs 5, sources disagree): said only 'Lakers by two' (119-117 derived from final + FT sequence)",
+  "George's age and 'career-high assists' (one source) left out",
+  "Shot location of George's three not reported: play card uses generic top spot, not said aloud",
+  "Wizards' 20 blocks (one source) cut",
+  "Terance Mann in trade (one source) cut",
+  "Markkanen return mention cut for length"
+ ]
+}
