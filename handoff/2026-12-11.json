@@ -12,13 +12,27 @@
     "mode": "customScheduled",
     "due": "2026-12-11T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-11T07:31:11-06:00 buzzer: built recap (Friday Player Spotlight on Keyonte George's 0.2 s game-winner, then quick hits on all 13 games; open-loop hook, final stat + send line ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.6 s)",
-    "2026-12-11T08:22:00-06:00 whistle: on-screen 'FLAGG 25-10-8' reads as 10 reb 8 ast (he had 10 ast 8 reb); fixed note to 'FLAGG 25 & 10 AST', re-rendering (~1 h), still checking, do not post the old video"
+    "2026-12-11T08:22:00-06:00 whistle: on-screen 'FLAGG 25-10-8' reads as 10 reb 8 ast (he had 10 ast 8 reb); fixed note to 'FLAGG 25 & 10 AST', re-rendering (~1 h), still checking, do not post the old video",
+    "2026-12-11T09:35:00-06:00 whistle: approved after fixing Flagg stat note and re-rendering (77.6 s)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-11T08:14:00-06:00"
+    "started": "2026-12-11T08:14:00-06:00",
+    "at": "2026-12-11T09:35:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line, on-screen number and caption claim is in research/2026-12-10.json (2-source) or the spec fact_check.",
+      "Spot-checked myself: Jazz 120-119 Lakers on George's last-second three (ESPN, ABC4, SL Trib); Heat 139-89 Cavs with Giannis (ESPN, WSVN, NBA.com); Nets-Pelicans Murphy/Poole for Porter + 2 firsts (ESPN, NBC Sports; Mann also in deal, cut, fine). Durant 33 search inconclusive, stands on research's 2 sources.",
+      "First render REJECTED: Mavs card said 'FLAGG 25-10-8', which reads as 10 reb 8 ast; research says 10 ast 8 reb. Fixed note to 'FLAGG 25 & 10 AST' in spec, previewed, re-rendered (no line changes, voice cache reused).",
+      "New video: 77.6 s, audio mean -18.2 dB, 3D arena style throughout, feet on floor, makes go in, no overlapping or cut-off text, scores match facts. Cover (0.2 / KEYONTE GEORGE) strong and readable.",
+      "Names and pronunciations (George, Trae, Podziemski, Acuff, Flagg) match pronunciations.json; made-up badges only; nothing disrespectful. Caption: 5 hashtags, no em dash.",
+      "Video re-pushed at 09:34 CT, so the 9:00 slot was missed: Coach should schedule 15 min from now per RUNBOOK."
+    ],
+    "fixed": [
+      "stories/2026-12-11/spec.json Mavs note 'FLAGG 25-10-8' -> 'FLAGG 25 & 10 AST' and video re-rendered"
+    ]
   }
 }
