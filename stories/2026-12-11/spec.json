@@ -155,10 +155,6 @@
     {
      "say": "No Luka. Seven of thirty-five from three.",
      "do": "number"
-    },
-    {
-     "say": "Reaves, thirty-four in a loss.",
-     "do": "sub"
     }
    ]
   },
@@ -200,7 +196,7 @@
      "do": "shot"
     },
     {
-     "say": "AD blocks the last shot. Wizards by one.",
+     "say": "AD blocks the last shot.",
      "do": "result"
     }
    ]
@@ -276,10 +272,6 @@
      "say": "Miami beat Cleveland by fifty.",
      "cap": "BY *50*",
      "do": "score"
-    },
-    {
-     "say": "Giannis is back.",
-     "do": "note"
     }
    ]
   },
@@ -324,7 +316,7 @@
      "do": "stats"
     },
     {
-     "say": "Philly hit three. Fewest this season.",
+     "say": "Philly hit three.",
      "cap": "JUST *3*",
      "do": "badge"
     }
