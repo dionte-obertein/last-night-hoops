@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-11T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-11T07:31:11-06:00 buzzer: built recap (Friday Player Spotlight on Keyonte George's 0.2 s game-winner, then quick hits on all 13 games; open-loop hook, final stat + send line ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.6 s)",
     "2026-12-11T08:22:00-06:00 whistle: on-screen 'FLAGG 25-10-8' reads as 10 reb 8 ast (he had 10 ast 8 reb); fixed note to 'FLAGG 25 & 10 AST', re-rendering (~1 h), still checking, do not post the old video",
-    "2026-12-11T09:35:00-06:00 whistle: approved after fixing Flagg stat note and re-rendering (77.6 s)"
+    "2026-12-11T09:35:00-06:00 whistle: approved after fixing Flagg stat note and re-rendering (77.6 s)",
+    "2026-12-11T09:45:23-06:00 coach: scheduled on Instagram and TikTok for 10:00 AM (9:00 slot missed after re-render)"
   ],
   "check": {
     "by": "whistle",
@@ -34,5 +35,17 @@
     "fixed": [
       "stories/2026-12-11/spec.json Mavs note 'FLAGG 25-10-8' -> 'FLAGG 25 & 10 AST' and video re-rendered"
     ]
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b1c1a92412261e96065b58b",
+      "due": "2026-12-11T10:00:00-06:00",
+      "scheduled_at": "2026-12-11T09:45:22-06:00"
+    },
+    "tiktok": {
+      "id": "6b1c1a93412261e96065b58e",
+      "due": "2026-12-11T10:00:00-06:00",
+      "scheduled_at": "2026-12-11T09:45:23-06:00"
+    }
   }
 }
