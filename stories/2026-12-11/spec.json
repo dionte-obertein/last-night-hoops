@@ -30,13 +30,13 @@
    },
    "lines": [
     {
-     "say": "The craziest shot last night left point-two seconds on the clock."
+     "say": "The craziest shot last night? Point-two seconds left."
     },
     {
-     "say": "Keyonte George. Down two. In LA."
+     "say": "Keyonte George."
     },
     {
-     "say": "And Utah was down eighteen before it.",
+     "say": "And Utah was down eighteen.",
      "do": "punch"
     }
    ]
@@ -70,7 +70,7 @@
    },
    "lines": [
     {
-     "say": "Player spotlight. Jazz guard, number three.",
+     "say": "Player spotlight.",
      "do": "jersey"
     },
     {
@@ -114,16 +114,16 @@
    },
    "lines": [
     {
-     "say": "Nurkic steals the inbounds. Markkanen hits two. Reaves splits a pair.",
+     "say": "Lakers by two, final seconds.",
+     "cap": "DOWN *2*",
      "do": "setup"
     },
     {
-     "say": "Lakers by two. George rises, contested three...",
-     "cap": "DOWN *2*",
+     "say": "George, contested three...",
      "do": "shot"
     },
     {
-     "say": "Point-two left. Jazz win, one-twenty, one-nineteen.",
+     "say": "Good. Jazz win by one.",
      "cap": "*GAME WINNER*",
      "do": "result"
     }
@@ -153,11 +153,11 @@
    },
    "lines": [
     {
-     "say": "No Luka. Lakers: seven of thirty-five from three.",
+     "say": "No Luka. Seven of thirty-five from three.",
      "do": "number"
     },
     {
-     "say": "Reaves, thirty-four in the loss.",
+     "say": "Reaves, thirty-four in a loss.",
      "do": "sub"
     }
    ]
@@ -195,7 +195,7 @@
      "do": "setup"
     },
     {
-     "say": "Trae, floater. Good.",
+     "say": "Trae, floater.",
      "cap": "*9.1* SECONDS",
      "do": "shot"
     },
@@ -243,13 +243,8 @@
    },
    "lines": [
     {
-     "say": "Houston, seven straight. KD with a season-high thirty-three,",
+     "say": "Houston, seven straight. KD, season-high thirty-three.",
      "do": "stats"
-    },
-    {
-     "say": "plus a Sengun triple-double.",
-     "cap": "*7* STRAIGHT",
-     "do": "badge"
     }
    ]
   },
@@ -264,7 +259,7 @@
      "CLE": 89
     },
     "label": "IN MIAMI",
-    "note": "GIANNIS 21",
+    "note": "GIANNIS BACK",
     "scene": {
      "mode": "celebrate",
      "team": "MIA",
@@ -283,7 +278,7 @@
      "do": "score"
     },
     {
-     "say": "Giannis back with twenty-one.",
+     "say": "Giannis is back.",
      "do": "note"
     }
    ]
@@ -329,7 +324,7 @@
      "do": "stats"
     },
     {
-     "say": "Philly hit three. Fewest by anyone this season.",
+     "say": "Philly hit three. Fewest this season.",
      "cap": "JUST *3*",
      "do": "badge"
     }
@@ -343,7 +338,7 @@
     "first": "BRANDIN",
     "last": "PODZIEMSKI",
     "team": "GSW",
-    "badge": "WARRIORS 142, NUGGETS 117",
+    "badge": "23 POINTS",
     "scene": {
      "opp": "DEN",
      "home": "GSW",
@@ -373,12 +368,8 @@
    },
    "lines": [
     {
-     "say": "Podziemski, nine for nine. Twenty-three points.",
+     "say": "Podziemski, nine for nine.",
      "do": "stats"
-    },
-    {
-     "say": "Warriors by twenty-five.",
-     "do": "badge"
     }
    ]
   },
@@ -407,7 +398,7 @@
    },
    "lines": [
     {
-     "say": "Knicks snap a five-game skid. Towns, thirty-three.",
+     "say": "Knicks snap a five-game skid.",
      "do": "score"
     }
    ]
@@ -437,7 +428,7 @@
    },
    "lines": [
     {
-     "say": "Kings snap six straight losses. Rookie Darius Acuff, twenty-nine.",
+     "say": "Kings snap six. Rookie Darius Acuff, twenty-nine.",
      "do": "score"
     }
    ]
@@ -467,7 +458,7 @@
    },
    "lines": [
     {
-     "say": "Mavs roll. Flagg, twenty-five and ten assists.",
+     "say": "Mavs roll. Flagg, twenty-five.",
      "do": "score"
     }
    ]
@@ -483,7 +474,7 @@
      "NOP": 116
     },
     "label": "IN BROOKLYN",
-    "note": "RANDLE 32",
+    "note": "MURPHY 22",
     "scene": {
      "mode": "celebrate",
      "team": "BKN",
@@ -497,12 +488,8 @@
    },
    "lines": [
     {
-     "say": "Nets beat the Pelicans in overtime.",
+     "say": "Trey Murphy dropped twenty-two on Brooklyn in an overtime loss...",
      "do": "score"
-    },
-    {
-     "say": "Trey Murphy scored twenty-two against Brooklyn...",
-     "do": "note"
     }
    ]
   },
@@ -531,11 +518,11 @@
    },
    "lines": [
     {
-     "say": "then got traded there, with Jordan Poole.",
+     "say": "then got traded there.",
      "do": "a"
     },
     {
-     "say": "Michael Porter and two firsts to New Orleans.",
+     "say": "Porter and two firsts go to New Orleans.",
      "cap": "*2* FIRSTS",
      "do": "b"
     }
@@ -546,13 +533,12 @@
    "team": "TOR",
    "home": "MIL",
    "card": {
-    "title": "RAPTORS WIN",
+    "title": "ROAD WINS",
     "final": {
      "TOR": 130,
      "MIL": 119
     },
     "label": "IN MILWAUKEE",
-    "note": "SGA 25, BULLS WIN",
     "scene": {
      "mode": "celebrate",
      "team": "TOR",
@@ -566,12 +552,8 @@
    },
    "lines": [
     {
-     "say": "Raptors win in Milwaukee. Barnes, twenty-seven and eleven.",
+     "say": "Raptors, Thunder and Bulls all win on the road.",
      "do": "score"
-    },
-    {
-     "say": "SGA, twenty-five in a Thunder win. Bulls edge Orlando.",
-     "do": "note"
     }
    ]
   },
