@@ -1,0 +1,883 @@
+{
+  "games_date": "2026-12-10",
+  "made_at": "2026-12-11T04:58:08-06:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "UTA",
+      "home": "LAL",
+      "final": {
+        "UTA": 120,
+        "LAL": 119
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Keyonte George drills a contested three with 0.2 seconds left and Utah erases an 18-point deficit to stun the Lakers 120-119",
+      "facts": [
+        {
+          "claim": "The Jazz beat the Lakers 120-119 in Los Angeles.",
+          "sources": [
+            "ESPN game page: Jazz 120-119 Lakers (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Keyonte George hit a contested 3-pointer with 0.2 seconds left for the win.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Utah came back from an 18-point deficit in the third quarter.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "The winner was set up by a Jusuf Nurkic steal on the Lakers' inbounds pass and two Lauri Markkanen free throws, then Austin Reaves split two free throws.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        },
+        {
+          "claim": "George finished with 26 points and 13 assists.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Markkanen scored 24 in his return after missing 15 games with a fractured right hand.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Austin Reaves scored 34 with 7 assists and 4 steals in the loss.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Quentin Grimes added 24 for the Lakers.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Luka Doncic missed the game with a right calf injury.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "The Lakers shot 7-of-35 from three.",
+          "sources": [
+            "Yardbarker (Field Level Media game story): Keyonte George hits game-winner, Jazz complete comeback over Lakers",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Utah has won 4 of its last 5.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Reaves 34 pts, 7 ast, 4 stl (loss)",
+        "George 26 pts, 13 ast, game-winning three",
+        "Markkanen 24 pts in return from 15-game absence",
+        "Jaxson Hayes 19 pts off the bench"
+      ],
+      "notes": "Game of the Night. Sources disagree on the Lakers' lead in the final ~10 seconds (3 vs 5), so that is cut; use the final_minutes sequence instead."
+    },
+    {
+      "away": "IND",
+      "home": "WAS",
+      "final": {
+        "IND": 105,
+        "WAS": 106
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Trae Young's floater with 9.1 seconds left and an Anthony Davis block at the buzzer give Washington a 106-105 win over Indiana",
+      "facts": [
+        {
+          "claim": "The Wizards beat the Pacers 106-105 in Washington.",
+          "sources": [
+            "ESPN game page: Wizards 106-105 Pacers (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Trae Young hit the go-ahead floater with 9.1 seconds left.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Anthony Davis blocked Tyrese Haliburton's last attempt to seal it.",
+          "sources": [
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Young had 26 points and 12 assists.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Kyshawn George scored 17 for Washington; AJ Dybantsa added 16.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Washington has won two straight.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Pascal Siakam led Indiana with 20.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Young 26 pts, 12 ast, go-ahead floater",
+        "Siakam 20 pts",
+        "K. George 17 pts",
+        "Dybantsa 16 pts"
+      ],
+      "notes": "Runner-up for Game of the Night. Great single-source nuggets in cut (20 team blocks, Siakam go-ahead three)."
+    },
+    {
+      "away": "MIN",
+      "home": "SAC",
+      "final": {
+        "MIN": 106,
+        "SAC": 109
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Rookie Darius Acuff Jr. scores 29 and Sacramento snaps a six-game skid, edging Minnesota 109-106",
+      "facts": [
+        {
+          "claim": "The Kings beat the Timberwolves 109-106 in Sacramento.",
+          "sources": [
+            "ESPN game page: Kings 109-106 Timberwolves (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Rookie Darius Acuff Jr. had 29 points, 8 rebounds and 7 assists.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Sacramento snapped a six-game losing streak.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "De'Andre Hunter added 25 for the Kings.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Bones Hyland and Ayo Dosunmu each scored 21 for Minnesota.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Acuff Jr. 29 pts, 8 reb, 7 ast",
+        "Hunter 25 pts",
+        "Hyland 21 pts",
+        "Dosunmu 21 pts"
+      ],
+      "notes": ""
+    },
+    {
+      "away": "NO",
+      "home": "BKN",
+      "final": {
+        "NO": 116,
+        "BKN": 121
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Julius Randle takes over in overtime and Brooklyn beats New Orleans 121-116, hours before the teams agreed to a trade",
+      "facts": [
+        {
+          "claim": "The Nets beat the Pelicans 121-116 in overtime.",
+          "sources": [
+            "ESPN game page: Nets 121-116 Pelicans (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Julius Randle scored 32, including clutch baskets late in overtime.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Rookie Mikel Brown Jr. scored a career-high 29.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Zion Williamson scored 31 for New Orleans.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Trey Murphy III scored 22 for New Orleans, then was reported traded to Brooklyn after the game.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)",
+            "NBA.com: Reports: Nets deal Michael Porter Jr. to Pelicans in 4-player swap"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Randle 32 pts",
+        "Williamson 31 pts",
+        "Brown Jr. 29 pts (career high)",
+        "Murphy III 22 pts"
+      ],
+      "notes": "Great angle: Murphy dropped 22 on the team that traded for him that night. See news."
+    },
+    {
+      "away": "CHI",
+      "home": "ORL",
+      "final": {
+        "CHI": 106,
+        "ORL": 101
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Josh Giddey's late basket helps Chicago hold off Orlando 106-101 in Orlando",
+      "facts": [
+        {
+          "claim": "The Bulls beat the Magic 106-101 in Orlando.",
+          "sources": [
+            "ESPN game page: Bulls 106-101 Magic (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Josh Giddey scored 18 for Chicago.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Kevin Porter Jr. had a game-high 24 for Orlando.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Porter Jr. 24 pts (game high)",
+        "Giddey 18 pts"
+      ],
+      "notes": "Home team from NBA.com and ESPN game URLs (CHI at ORL)."
+    },
+    {
+      "away": "NYK",
+      "home": "CHA",
+      "final": {
+        "NYK": 114,
+        "CHA": 103
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Karl-Anthony Towns scores 33 and the Knicks win the fourth quarter 36-17 to snap a five-game skid",
+      "facts": [
+        {
+          "claim": "The Knicks beat the Hornets 114-103 in Charlotte.",
+          "sources": [
+            "ESPN game page: Knicks 114-103 Hornets (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)",
+            "NBA.com: Game Recap: Knicks 114, Hornets 103"
+          ]
+        },
+        {
+          "claim": "Karl-Anthony Towns scored 33.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "New York outscored Charlotte 36-17 in the fourth quarter.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "The Knicks snapped a five-game losing streak.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Jalen Brunson scored 22 and Mikal Bridges 20.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Naz Reid scored 22 and Coby White 21 for Charlotte.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Towns 33 pts",
+        "Brunson 22 pts",
+        "Reid 22 pts",
+        "White 21 pts"
+      ],
+      "notes": ""
+    },
+    {
+      "away": "DET",
+      "home": "PHI",
+      "final": {
+        "DET": 110,
+        "PHI": 93
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Detroit hits 14 threes to Philadelphia's 3 and cruises 110-93 in Philly",
+      "facts": [
+        {
+          "claim": "The Pistons beat the 76ers 110-93 in Philadelphia.",
+          "sources": [
+            "ESPN game page: Pistons 110-93 76ers (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Philadelphia made only 3 threes (3-of-20), the fewest by any NBA team in a game this season.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Detroit made 14 threes to Philadelphia's 3 (a 42-9 edge from deep).",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Daniss Jenkins scored 20 and John Collins 18 for Detroit.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Duncan Robinson added 15 for Detroit.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Tyrese Maxey scored 19 and Joel Embiid 14 for Philadelphia.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Jenkins 20 pts",
+        "Maxey 19 pts",
+        "Collins 18 pts",
+        "Robinson 15 pts"
+      ],
+      "notes": ""
+    },
+    {
+      "away": "CLE",
+      "home": "MIA",
+      "final": {
+        "CLE": 89,
+        "MIA": 139
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Miami demolishes Cleveland by 50, 139-89, with Giannis Antetokounmpo back in the lineup",
+      "facts": [
+        {
+          "claim": "The Heat beat the Cavaliers 139-89, a 50-point margin.",
+          "sources": [
+            "ESPN game page: Heat 139-89 Cavaliers (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Giannis Antetokounmpo had 21 points and 7 assists after returning from an injury absence.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Bam Adebayo had 20 points and 11 rebounds.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+          ]
+        },
+        {
+          "claim": "James Harden scored 20 for Cleveland.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Antetokounmpo 21 pts, 7 ast",
+        "Adebayo 20 pts, 11 reb",
+        "Harden 20 pts"
+      ],
+      "notes": ""
+    },
+    {
+      "away": "TOR",
+      "home": "MIL",
+      "final": {
+        "TOR": 130,
+        "MIL": 119
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Scottie Barnes posts 27 and 11 as Toronto wins in Milwaukee for the fourth straight time",
+      "facts": [
+        {
+          "claim": "The Raptors beat the Bucks 130-119 in Milwaukee.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)",
+            "NBA.com: Game Recap: Raptors 130, Bucks 119"
+          ]
+        },
+        {
+          "claim": "Scottie Barnes had 27 points and 11 assists.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Jamison Battle scored a season-high 23, all in the first half.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Toronto has won four straight games in Milwaukee.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Tyler Herro scored 25 for Milwaukee.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Barnes 27 pts, 11 ast",
+        "Herro 25 pts",
+        "Battle 23 pts (season high, all in 1st half)"
+      ],
+      "notes": ""
+    },
+    {
+      "away": "OKC",
+      "home": "PHX",
+      "final": {
+        "OKC": 123,
+        "PHX": 104
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Shai Gilgeous-Alexander and Ajay Mitchell score 25 each as OKC pulls away from Phoenix 123-104",
+      "facts": [
+        {
+          "claim": "The Thunder beat the Suns 123-104 in Phoenix.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)",
+            "NBA.com: Game Recap: Thunder 123, Suns 104",
+            "NerdSports: Thunder vs. Suns Recap: Oklahoma City Wins 123-104"
+          ]
+        },
+        {
+          "claim": "Shai Gilgeous-Alexander and Ajay Mitchell each scored 25.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Dillon Brooks scored 33 for Phoenix.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Brooks 33 pts (loss)",
+        "Gilgeous-Alexander 25 pts",
+        "A. Mitchell 25 pts"
+      ],
+      "notes": ""
+    },
+    {
+      "away": "DEN",
+      "home": "GSW",
+      "final": {
+        "DEN": 117,
+        "GSW": 142
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Brandin Podziemski doesn't miss and Golden State routs Denver 142-117",
+      "facts": [
+        {
+          "claim": "The Warriors beat the Nuggets 142-117 in San Francisco.",
+          "sources": [
+            "ESPN game page: Warriors 142-117 Nuggets (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Yaxel Lendeborg scored 25.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Brandin Podziemski scored 23 without missing a shot (9-of-9).",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Nikola Jokic scored 18 for Denver.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Lendeborg 25 pts",
+        "Podziemski 23 pts on 9-of-9",
+        "Jokic 18 pts"
+      ],
+      "notes": ""
+    },
+    {
+      "away": "HOU",
+      "home": "LAC",
+      "final": {
+        "HOU": 127,
+        "LAC": 113
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Kevin Durant scores a season-high 33, Alperen Sengun records a triple-double and Houston wins its seventh straight",
+      "facts": [
+        {
+          "claim": "The Rockets beat the Clippers 127-113 in Inglewood.",
+          "sources": [
+            "ESPN game page: Rockets 127-113 Clippers (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Houston has won seven straight.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)",
+            "ABC News (AP): Durant, Sengun carry Rockets past Clippers for 7th consecutive win"
+          ]
+        },
+        {
+          "claim": "Kevin Durant scored a season-high 33.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Alperen Sengun had 21 points, 10 rebounds and 11 assists, his fourth triple-double of the season.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "The Clippers have lost 10 of their last 11.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Darius Garland scored 22 for the Clippers.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Durant 33 pts (season high)",
+        "Sengun 21 pts, 10 reb, 11 ast",
+        "Garland 22 pts"
+      ],
+      "notes": "Home team per FLM (Inglewood)."
+    },
+    {
+      "away": "POR",
+      "home": "DAL",
+      "final": {
+        "POR": 95,
+        "DAL": 129
+      },
+      "quarters": {
+        "note": "Quarter scores not verified by 2 sources within the research cap; left out."
+      },
+      "headline": "Cooper Flagg nearly triple-doubles and Dallas snaps a three-game skid by routing Portland 129-95",
+      "facts": [
+        {
+          "claim": "The Mavericks beat the Trail Blazers 129-95 in Dallas.",
+          "sources": [
+            "ESPN game page: Mavericks 129-95 Trail Blazers (Dec 10, 2026)",
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Cooper Flagg had 25 points, 10 assists and 8 rebounds.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Dallas snapped a three-game losing streak.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Daniel Gafford had 22 points and 9 rebounds.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        },
+        {
+          "claim": "Deni Avdija scored 27 for Portland but committed 11 turnovers.",
+          "sources": [
+            "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+            "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Flagg 25 pts, 10 ast, 8 reb",
+        "Avdija 27 pts, 11 TO",
+        "Gafford 22 pts, 9 reb"
+      ],
+      "notes": ""
+    }
+  ],
+  "news": [
+    {
+      "claim": "Reported trade: the Nets and Pelicans agreed to a four-player deal after their game. Brooklyn gets Trey Murphy III and Jordan Poole; New Orleans gets Michael Porter Jr. and draft capital including two first-round picks.",
+      "sources": [
+        "NBA.com: Reports: Nets deal Michael Porter Jr. to Pelicans in 4-player swap",
+        "NBC Sports: Blockbuster trade sends Nets' Porter Jr., first-round picks to Pelicans for Murphy, Poole",
+        "theScore: Report: Pels trade Murphy to Nets for MPJ, pair of 1st-round picks",
+        "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+      ]
+    }
+  ],
+  "signature_moments": [
+    "Keyonte George's contested three with 0.2 seconds left caps Utah's comeback from 18 down to beat the Lakers 120-119 (ESPN, FLM, Rebanse, Basketball Sphere)",
+    "Miami beats Cleveland by 50, 139-89 (ESPN, FLM, Rebanse, Basketball Sphere)",
+    "Houston wins its seventh straight behind Durant's season-high 33 and Sengun's triple-double (FLM, Basketball Sphere, AP via ABC News)"
+  ],
+  "game_of_the_night": {
+    "game": "UTA @ LAL",
+    "why": "Best game by a distance: a 1-point final decided by a contested three with 0.2 seconds left, a comeback from 18 down in the third quarter, a steal on the inbounds to set it up, Reaves' 34 in a loss, Markkanen back from 15 games out, and the Lakers without Doncic. Runner-up: IND @ WAS (1 point, Young floater at 9.1 seconds, Davis block on the last play). Nets-Pelicans went to OT but with a 5-point final.",
+    "final_minutes": [
+      {
+        "clock": "0:06.8",
+        "score": "LAL 118, UTA 115",
+        "play": "Jusuf Nurkic steals the Lakers' inbounds pass (Matisse Thybulle was inbounding) with LA up three.",
+        "sources": [
+          "Yardbarker (Field Level Media game story): Keyonte George hits game-winner, Jazz complete comeback over Lakers",
+          "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+          "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+        ],
+        "note": "Clock and score from Field Level Media only; the steal itself is in all three."
+      },
+      {
+        "clock": "0:04.6",
+        "score": "LAL 118, UTA 117",
+        "play": "Lauri Markkanen is fouled and makes both free throws.",
+        "sources": [
+          "Yardbarker (Field Level Media game story): Keyonte George hits game-winner, Jazz complete comeback over Lakers",
+          "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+          "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)"
+        ],
+        "note": "Clock from FLM only."
+      },
+      {
+        "clock": "0:04.2",
+        "score": "LAL 119, UTA 117",
+        "play": "Austin Reaves splits two free throws.",
+        "sources": [
+          "Yardbarker (Field Level Media game story): Keyonte George hits game-winner, Jazz complete comeback over Lakers",
+          "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)"
+        ],
+        "note": "Clock from FLM only."
+      },
+      {
+        "clock": "0:00.2",
+        "score": "UTA 120, LAL 119",
+        "play": "Keyonte George hits a contested three to win it.",
+        "sources": [
+          "Field Level Media: NBA roundup: Keyonte George, Jazz sink Lakers in final second (Dec 11, 2026)",
+          "Rebanse: NBA Notables: Jazz's Keyonte George Stuns Lakers... (Dec 11, 2026)",
+          "Basketball Sphere: NBA Morning Brief (Dec. 11, 2026)",
+          "ESPN game page: Jazz 120-119 Lakers (Dec 10, 2026)"
+        ]
+      },
+      {
+        "clock": "5:05",
+        "score": "Utah down 3",
+        "play": "Jazz trail by three with 5:05 left (context for the closing stretch).",
+        "sources": [
+          "Yardbarker (Field Level Media game story): Keyonte George hits game-winner, Jazz complete comeback over Lakers"
+        ],
+        "single_source": true
+      }
+    ],
+    "final_minutes_note": "No full play-by-play fetched within the research cap. The steal, the two Markkanen free throws, Reaves' split and George's three are 2-source; exact clocks come from the FLM game story."
+  },
+  "cut": [
+    "UTA-LAL: Lakers led by 5 in the final 10 seconds (Rebanse, Basketball Sphere) vs led by 3 with the ball at 8 seconds (FLM): sources disagree, dropped",
+    "UTA-LAL: halftime Jazz 64-62, LAL 101-87 after three, 15-0 and 20-3 third-quarter runs (FLM only); 22-4 run (Basketball Sphere only)",
+    "UTA-LAL: George's 13 assists a career high, three was over Jake LaRavia (Basketball Sphere only); second Jazz win over LA this season (Rebanse only); Ace Bailey 14 (FLM only)",
+    "IND-WAS: Wizards' 20 blocks, most in the NBA since 2020 and most for Washington in nearly 40 years (Rebanse only)",
+    "IND-WAS: Siakam three for a 1-point Pacers lead with 13.3 seconds left (Rebanse only); Davis block at 0.1 seconds clock (Basketball Sphere only); Kyshawn George 6 blocks (Basketball Sphere only); interim coach Adam Caporn's second straight win (FLM only); Pacers' 3-game win streak ended (FLM only)",
+    "MIN-SAC: Kings rallied from 13 down with a 20-2 fourth-quarter run (Basketball Sphere only); Wolves' 4-game win streak ended (FLM only)",
+    "NO-BKN: Brown Jr. three for 111-110 with 3:06 left in OT and Zion's answer (FLM only); Nets' third straight win and Porter Jr. 21-13 (Basketball Sphere only); Pelicans 3-8 in last 11 (FLM only)",
+    "CHI-ORL: 14 ties and 17 lead changes, Giddey floater for a 4-point lead with 45 seconds left (FLM only); Orlando no field goal over final 5:35 (Basketball Sphere only)",
+    "NYK-CHA: Towns double-double streak (Basketball Sphere, internally inconsistent numbers); Knicks trailed by 13 (Basketball Sphere only); 23-5 closing run, Hornets lost 10 of 11, Knicks 13-11 (FLM only)",
+    "DET-PHI: halftime 65-43, 29-point lead, Pistons without Cunningham and Duren, LeBron James 12 for PHI (Rebanse only)",
+    "CLE-MIA: 39-15 after one, 69-42 at half, ties Cleveland's 4th-biggest loss, Mobley out, records 15-8 / 10-14 (Rebanse only); wire-to-wire, Heat 12 of 14, Cavs 6 of 7, Mitchell 20 (FLM only)",
+    "TOR-MIL: Barnes' career-best 54 vs Charlotte on Monday; Nate Ament career-best 19 on his 20th birthday (FLM only)",
+    "OKC-PHX: Brooks' 33 a season high, OKC had lost 10 of 13, Dejounte Murray Suns debut (FLM only)",
+    "DEN-GSW: Curry 23 with 14 in the first six minutes of the fourth, Warriors 10-2 at home, Nuggets 4th straight road loss (FLM only); 21 threes (Basketball Sphere only)",
+    "HOU-LAC: Rockets within a half-game of the Spurs for the West lead (FLM only)",
+    "POR-DAL: Avdija's 11 turnovers a career worst; Flagg 3 steals; Gafford 9-of-11, 4 blocks, 4 steals (FLM only)",
+    "News: Terance Mann included in the Nets-Pelicans trade (Basketball Sphere only)"
+  ]
+}
