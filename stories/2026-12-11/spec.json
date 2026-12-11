@@ -124,7 +124,6 @@
     },
     {
      "say": "Good. Jazz win by one.",
-     "cap": "*GAME WINNER*",
      "do": "result"
     }
    ]
@@ -134,9 +133,9 @@
    "team": "LAL",
    "same_story": true,
    "card": {
-    "top": "LAKERS FROM THREE",
+    "top": "LAKERS, NO LUKA",
     "value": "7-35",
-    "label": "NO LUKA",
+    "label": "FROM THREE",
     "sub": "REAVES 34",
     "team": "LAL",
     "color": "red",
@@ -466,7 +465,7 @@
      "NOP": 116
     },
     "label": "IN BROOKLYN",
-    "note": "MURPHY 22",
+    "note": "RANDLE 32",
     "scene": {
      "mode": "celebrate",
      "team": "BKN",
@@ -515,7 +514,6 @@
     },
     {
      "say": "Porter and two firsts go to New Orleans.",
-     "cap": "*2* FIRSTS",
      "do": "b"
     }
    ]
