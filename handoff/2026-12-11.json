@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-11",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-11T07:31:11-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-11.mp4",
+  "length_s": 77.6,
+  "thumbnailOffset": 1500,
+  "cover": "0.2 / KEYONTE GEORGE",
+  "caption": "NBA recap last night: Keyonte George hit a contested three with 0.2 seconds left as the Jazz erased an 18-point deficit and beat the Lakers 120-119, finishing with 26 points and 13 assists. Trae Young's floater and an Anthony Davis block gave the Wizards a 106-105 win over Indiana. Houston won its seventh straight behind Kevin Durant's season-high 33, Miami beat Cleveland by 50, and Detroit made 14 threes to Philadelphia's 3. Then the Nets and Pelicans agreed to a trade sending Trey Murphy III and Jordan Poole to Brooklyn.\n\n#nba #nbarecap #jazz #keyontegeorge #lakers",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-11T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-11T07:31:11-06:00 buzzer: built recap (Friday Player Spotlight on Keyonte George's 0.2 s game-winner, then quick hits on all 13 games; open-loop hook, final stat + send line ending, Winward voice), fact-checked, reality-checked; ready for Whistle (77.6 s)"
+  ]
+}
