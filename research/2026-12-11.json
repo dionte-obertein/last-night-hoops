@@ -1,0 +1,52 @@
+{
+  "games_date": "2026-12-11",
+  "made_at": "2026-12-12T04:56:09-06:00",
+  "slate": "light",
+  "games": [
+    {
+      "away": "SAS",
+      "home": "BOS",
+      "final": {"SAS": 84, "BOS": 94},
+      "quarters": {"SAS": [21, 19, 19, 25], "BOS": [28, 25, 18, 23], "half": {"SAS": 40, "BOS": 53}, "after_q3": {"SAS": 59, "BOS": 71}},
+      "headline": "Celtics grind out a 94-84 win over the Spurs to win the NBA Cup at Hinkle Fieldhouse; Jayson Tatum named MVP",
+      "facts": [
+        {"claim": "The Boston Celtics beat the San Antonio Spurs 94-84 in the NBA Cup final on Friday, Dec. 11, 2026.", "sources": ["AP via ABC News: Boston Celtics win the NBA Cup, beating the San Antonio Spurs 94-84", "ESPN recap: Celtics 94-84 Spurs (Dec 11, 2026)", "NBA.com: Emirates NBA Cup Championship recap: Celtics top Spurs to take title"]},
+        {"claim": "The final was played at Hinkle Fieldhouse, Butler University's arena in Indianapolis, the first NBA game there since 1953.", "sources": ["AP via ABC News (Hinkle hosted NBA games 1949 through 1953, none officially since)", "ESPN recap: first NBA game at Hinkle since 1953"]},
+        {"claim": "It is Boston's first NBA Cup title, making the Celtics the fourth different champion in the Cup's four years.", "sources": ["ESPN recap: 'the fourth champion in as many years'", "NBA.com recap: Boston's first Cup title, 'the 4th team to win the Cup'", "AP via ABC News: Boston's first Cup final"]},
+        {"claim": "Jayson Tatum was named NBA Cup MVP after a 14-point, 18-rebound night.", "sources": ["ESPN recap", "NBA.com recap"]},
+        {"claim": "Victor Wembanyama led all scorers with 30 points in the loss.", "sources": ["ESPN recap", "NBA.com recap (game high)"]},
+        {"claim": "Paul George led Boston with 22 points.", "sources": ["ESPN recap", "NBA.com recap (team high)"]},
+        {"claim": "Boston led 28-21 after one quarter, 53-40 at halftime and 71-59 after three.", "sources": ["ESPN recap (quarter scores)", "NBA.com recap (score after Q1, half, Q3)"]},
+        {"claim": "Boston won despite shooting about 35 percent from the field (34 of 98).", "sources": ["ESPN recap: Celtics 35% FG", "NBA.com recap: Boston 34-of-98 FG"]}
+      ],
+      "top_lines": ["Wembanyama (SAS) 30 pts (game high)", "Tatum (BOS) 14 pts, 18 reb, Cup MVP", "George (BOS) 22 pts", "Scheierman (BOS) 14 pts; Castle (SAS) 15 pts; Vassell (SAS) 13 pts"],
+      "notes": "Only NBA game on Dec 11 (Cup final night). Cup final does not count in standings per AP (single source, see cut). The Spurs cut a 12-point fourth-quarter deficit to single digits but sources disagree on the late clock/score details, so no final-minutes play-by-play is given."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Celtics win their first NBA Cup, 94-84 over the Spurs at historic Hinkle Fieldhouse (first NBA game there since 1953).",
+    "Jayson Tatum named Cup MVP with 14 points and 18 rebounds in the final.",
+    "Victor Wembanyama scores a game-high 30 in the loss."
+  ],
+  "game_of_the_night": null,
+  "cut": [
+    "Tatum had 7 assists (ESPN only).",
+    "Wembanyama had 14 rebounds (ESPN only).",
+    "Wembanyama set the record for most points in a single NBA Cup run, 216 (NBA.com only).",
+    "Derrick White scored 19 points (ESPN only).",
+    "Paul George scored 15 of his 22 in the fourth quarter (NBA.com only).",
+    "Baylor Scheierman had 10 rebounds and went 4 of 5 from three (NBA.com only; his 14 points are 2-source and kept in top_lines).",
+    "Dylan Harper scored 11 points (NBA.com only).",
+    "Spurs trailed by as many as 16 (ESPN only).",
+    "Late fourth-quarter Spurs run and Wembanyama jumper cutting it to three at 7:51 (ESPN and NBA.com give conflicting clock/score details).",
+    "Boston 11-0 run early in the second quarter (NBA.com only).",
+    "Spurs had 17 offensive rebounds to Boston's 5 (ESPN, quoting Wembanyama, only).",
+    "De'Aaron Fox left with a right hamstring injury after going 1 of 8 (NBA.com only).",
+    "Tatum averaged 27.9 points, 9.1 rebounds and 6.4 assists in Cup play (NBA.com only).",
+    "Winning players get just over $600,000 each, losers just over $240,000 (AP only).",
+    "The final does not count in standings or official stats (AP only).",
+    "Semifinal results: SAS beat MEM 109-91, BOS beat ATL 111-97 (NBA.com only)."
+  ],
+  "notes": "Light slate: the NBA Cup final was the only game. Game of the Night skipped (fewer than 2 games). The ESPN scoreboard page fetched this morning was a stale stored copy of the Dec 10 slate mislabeled as Dec 11; ignored."
+}
