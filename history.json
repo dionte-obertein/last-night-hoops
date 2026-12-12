@@ -321,5 +321,28 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 77.6
+ },
+ {
+  "slug": "2026-12-12",
+  "games_date": "2026-12-11",
+  "stories": [
+   "Head-to-head: Wemby 30 (game high, loss) vs Tatum 14 pts 18 reb, Cup MVP",
+   "Celtics 94-84 Spurs, NBA Cup final: Boston's first Cup, 4 champs in 4 years",
+   "Hinkle Fieldhouse, first NBA game there since 1953",
+   "Boston led 7/13/12 after Q1/half/Q3, won shooting 34 of 98 (35%)",
+   "Paul George 22 (team high), Scheierman 14",
+   "Spurs 0-2 in Cup finals (two straight); beat BOS by 21 eleven days earlier; Castle 15, Vassell 13"
+  ],
+  "structure": "Head-to-head opener 'Who had the better night?' Wemby vs Tatum (Saturday, light night: Cup final was the only game), then deeper game recap",
+  "hook_type": "contradiction",
+  "hook": "Wemby scored thirty in the NBA Cup final. Tatum scored fourteen. And Tatum's the one holding the MVP trophy.",
+  "ending": "binary comment question",
+  "cover": "30 / WEMBY · NO CUP (hook, 1.5 s)",
+  "experiments": [
+   "1 name + number cover (30 / WEMBY · NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
+   "2 send line not used (comment question day)"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 77.9
  }
 ]
