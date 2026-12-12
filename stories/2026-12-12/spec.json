@@ -83,7 +83,7 @@
      "do": "stats"
     },
     {
-     "say": "A game high. Nobody in the building scored more.",
+     "say": "A game high.",
      "do": "badge"
     }
    ]
@@ -229,7 +229,7 @@
      "do": "number"
     },
     {
-     "say": "Thirty-four of ninety-eight. Ugly. Didn't matter.",
+     "say": "Thirty-four of ninety-eight. Ugly.",
      "do": "sub"
     }
    ]
