@@ -60,12 +60,12 @@
       "SAS": 84
      },
      "spots": [
-      "paint",
-      "left-elbow",
       "top",
-      "paint",
-      "right-block",
-      "ft-line"
+      "right-elbow",
+      "left-block",
+      "ft-line",
+      "left-elbow",
+      "right-block"
      ],
      "beats": [
       {
