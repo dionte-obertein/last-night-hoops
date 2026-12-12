@@ -12,12 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-12T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-12T07:34:29-06:00 buzzer: built recap (Saturday head-to-head Wemby vs Tatum, light night: NBA Cup final Celtics 94-84 Spurs was the only game; contradiction hook, binary comment question ending, Winward voice), fact-checked from research/2026-12-11.json, reality-checked; ready for Whistle (77.9 s)",
     "2026-12-12T08:14:00-06:00 whistle: checking",
     "2026-12-12T08:30:00-06:00 whistle: rejected (wrong \"eleven days ago\" line); fixing spec and re-rendering",
-    "2026-12-12T09:24:00-06:00 whistle: approved after fixing the \"eleven days ago\" line and re-rendering (78.8 s)"
+    "2026-12-12T09:24:00-06:00 whistle: approved after fixing the \"eleven days ago\" line and re-rendering (78.8 s)",
+    "2026-12-12T09:45:03-06:00 coach: scheduled on Instagram and TikTok for 10:00 AM (9:00 slot missed after re-render)"
   ],
   "check": {
     "by": "whistle",
@@ -34,5 +35,17 @@
     "fixed": [
       "spec: Spurs segment line \"Eleven days ago\" -> \"Back on November twenty-ninth\" (re-voiced, re-rendered video)"
     ]
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b1d6bfef30f22d706d4a714",
+      "due": "2026-12-12T10:00:00-06:00",
+      "scheduled_at": "2026-12-12T09:45:02-06:00"
+    },
+    "tiktok": {
+      "id": "6b1d6bfff30f22d706d4a76b",
+      "due": "2026-12-12T10:00:00-06:00",
+      "scheduled_at": "2026-12-12T09:45:03-06:00"
+    }
   }
 }
