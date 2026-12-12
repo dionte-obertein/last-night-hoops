@@ -12,13 +12,21 @@
     "mode": "customScheduled",
     "due": "2026-12-12T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "rejected",
   "history": [
     "2026-12-12T07:34:29-06:00 buzzer: built recap (Saturday head-to-head Wemby vs Tatum, light night: NBA Cup final Celtics 94-84 Spurs was the only game; contradiction hook, binary comment question ending, Winward voice), fact-checked from research/2026-12-11.json, reality-checked; ready for Whistle (77.9 s)",
-    "2026-12-12T08:14:00-06:00 whistle: checking"
+    "2026-12-12T08:14:00-06:00 whistle: checking",
+    "2026-12-12T08:30:00-06:00 whistle: rejected (wrong \"eleven days ago\" line); fixing spec and re-rendering"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-12T08:14:00-06:00"
+    "started": "2026-12-12T08:14:00-06:00",
+    "at": "2026-12-12T08:30:00-06:00",
+    "verdict": "rejected",
+    "notes": [
+      "Spoken line in the Spurs segment says \"Eleven days ago, the Spurs beat Boston by twenty-one\": that game was Nov 29, 12 days before the final and 13 before this post (line was carried over from the Dec 10 preview). Wrong claim, so rejected.",
+      "Everything else checked out; Whistle is fixing the line and re-rendering now. Do not post this video."
+    ],
+    "fixed": []
   }
 }

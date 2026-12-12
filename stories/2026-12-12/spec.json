@@ -9,7 +9,7 @@
    "home": "BOS",
    "card": {
     "big": "30",
-    "kicker": "WEMBY \u00b7 NO CUP",
+    "kicker": "WEMBY · NO CUP",
     "punch": "TATUM: CUP MVP",
     "big_y": 640,
     "scene": {
@@ -288,7 +288,7 @@
     "top": "SPURS IN CUP FINALS",
     "value": "0-2",
     "label": "TWO STRAIGHT",
-    "sub": "CASTLE 15 \u00b7 VASSELL 13",
+    "sub": "CASTLE 15 · VASSELL 13",
     "color": "red",
     "team": "SAS",
     "scene": {
@@ -304,7 +304,7 @@
    },
    "lines": [
     {
-     "say": "Eleven days ago, the Spurs beat Boston by twenty-one. Not this time."
+     "say": "Back on November twenty-ninth, the Spurs beat Boston by twenty-one. Not this time."
     },
     {
      "say": "Castle fifteen, Vassell thirteen.",
@@ -417,9 +417,11 @@
    ]
   },
   {
-   "claim": "Spurs beat Boston by 21 (126-105) on Nov 29, eleven days before the final",
+   "claim": "Spurs beat Boston by 21 (126-105) on Nov 29 (said as \"Back on November twenty-ninth\"; Whistle fixed \"Eleven days ago\", which was 12 days before the final, 13 before posting)",
    "sources": [
-    "stories/2026-12-10 fact_check (Yardbarker, Yahoo/SB Nation, 2026-11-30 spec)"
+    "stories/2026-12-10 fact_check (Yardbarker, Yahoo/SB Nation, 2026-11-30 spec)",
+    "AP via turnto10.com (126-105)",
+    "fantasydata.com box score dated Nov 29, 2026"
    ]
   },
   {
