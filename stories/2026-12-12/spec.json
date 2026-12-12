@@ -1,0 +1,444 @@
+{
+ "slug": "2026-12-12",
+ "games_date": "2026-12-11",
+ "date_label": "FRI DEC 11",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "SAS",
+   "home": "BOS",
+   "card": {
+    "big": "30",
+    "kicker": "WEMBY \u00b7 NO CUP",
+    "punch": "TATUM: CUP MVP",
+    "big_y": 640,
+    "scene": {
+     "team": "SAS",
+     "opp": "BOS",
+     "home": "BOS",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Wemby scored thirty in the NBA Cup final."
+    },
+    {
+     "say": "Tatum scored fourteen."
+    },
+    {
+     "say": "And Tatum's the one holding the MVP trophy.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "GAME HIGH. IN A LOSS.",
+    "scene": {
+     "opp": "BOS",
+     "home": "BOS",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "final": {
+      "BOS": 94,
+      "SAS": 84
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "top",
+      "paint",
+      "right-block",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 30,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "So who had the better night? Wemby. Thirty points.",
+     "do": "stats"
+    },
+    {
+     "say": "A game high. Nobody in the building scored more.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "BOS",
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "number": 0,
+    "team": "BOS",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": "14",
+      "k": "PTS"
+     },
+     {
+      "v": "18",
+      "k": "REB",
+      "hi": true
+     }
+    ],
+    "badge": "NBA CUP MVP"
+   },
+   "lines": [
+    {
+     "say": "Tatum. Fourteen points.",
+     "do": "jersey"
+    },
+    {
+     "say": "But eighteen rebounds.",
+     "do": "stats",
+     "cap": "*18* BOARDS"
+    },
+    {
+     "say": "And the trophy that says Cup MVP. Wait till you hear where they played.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BOS",
+   "card": {
+    "title": "CELTICS WIN THE CUP",
+    "final": {
+     "BOS": 94,
+     "SAS": 84
+    },
+    "label": "NBA CUP FINAL",
+    "note": "BOSTON'S FIRST",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "SAS",
+     "home": "BOS",
+     "final": {
+      "BOS": 94,
+      "SAS": 84
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Only one game last night, and it was for a trophy."
+    },
+    {
+     "say": "Final: Celtics ninety-four, Spurs eighty-four.",
+     "do": "score"
+    },
+    {
+     "say": "Boston's first NBA Cup.",
+     "do": "note"
+    },
+    {
+     "say": "Four years of this Cup. Four different champions.",
+     "cap": "*4* YEARS, *4* CHAMPS"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "top": "HINKLE FIELDHOUSE",
+    "value": "1953",
+    "label": "LAST NBA GAME THERE",
+    "sub": "INDIANAPOLIS",
+    "team": "BOS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "SAS",
+     "home": "IND",
+     "final": {
+      "BOS": 94,
+      "SAS": 84
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The building? Hinkle Fieldhouse, in Indianapolis.",
+     "do": "number"
+    },
+    {
+     "say": "The first NBA game played there since nineteen fifty-three.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "top": "BOSTON SHOT",
+    "value": "35%",
+    "label": "AND STILL WON",
+    "sub": "34 OF 98",
+    "team": "BOS",
+    "scene": {
+     "mode": "walkoff",
+     "team": "SAS",
+     "opp": "BOS",
+     "home": "BOS",
+     "final": {
+      "BOS": 94,
+      "SAS": 84
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Boston led by seven after one, thirteen at the half, twelve after three,",
+     "cap": "UP *13* AT HALF"
+    },
+    {
+     "say": "and won it shooting thirty-five percent.",
+     "do": "number"
+    },
+    {
+     "say": "Thirty-four of ninety-eight. Ugly. Didn't matter.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "first": "PAUL",
+    "last": "GEORGE",
+    "team": "BOS",
+    "badge": "CELTICS TEAM HIGH",
+    "scene": {
+     "opp": "SAS",
+     "home": "BOS",
+     "player": "GEORGE",
+     "skin": "medium",
+     "final": {
+      "BOS": 94,
+      "SAS": 84
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 22,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Paul George led Boston with twenty-two.",
+     "do": "stats"
+    },
+    {
+     "say": "Baylor Scheierman added fourteen.",
+     "do": "badge",
+     "cap": "SCHEIERMAN *14*"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "SAS",
+   "card": {
+    "top": "SPURS IN CUP FINALS",
+    "value": "0-2",
+    "label": "TWO STRAIGHT",
+    "sub": "CASTLE 15 \u00b7 VASSELL 13",
+    "color": "red",
+    "team": "SAS",
+    "scene": {
+     "mode": "walkoff",
+     "team": "SAS",
+     "opp": "BOS",
+     "home": "BOS",
+     "final": {
+      "BOS": 94,
+      "SAS": 84
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Eleven days ago, the Spurs beat Boston by twenty-one. Not this time."
+    },
+    {
+     "say": "Castle fifteen, Vassell thirteen.",
+     "do": "sub"
+    },
+    {
+     "say": "That's two straight Cup finals for San Antonio. Two losses.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BETTER NIGHT:",
+     "WEMBY",
+     "OR TATUM?"
+    ],
+    "line": "TELL US IN THE COMMENTS"
+   },
+   "lines": [
+    {
+     "say": "So, better night: Wemby's thirty, or Tatum's eighteen boards and a trophy?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Wemby 30, Tatum Cup MVP: NBA Cup final recap. The Celtics beat the Spurs 94-84 at Hinkle Fieldhouse in Indianapolis, the first NBA game there since 1953, for Boston's first NBA Cup. Jayson Tatum was named Cup MVP with 14 points and 18 rebounds, Paul George led Boston with 22, and Victor Wembanyama scored a game-high 30 in the loss. Boston won shooting 34 of 98. Better night: Wemby or Tatum?",
+  "hashtags": [
+   "#nba",
+   "#nbacup",
+   "#celtics",
+   "#spurs",
+   "#wembanyama"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Celtics 94, Spurs 84 in the NBA Cup final, Fri Dec 11, 2026",
+   "sources": [
+    "Tipoff facts: AP via ABC News",
+    "ESPN recap",
+    "NBA.com recap"
+   ]
+  },
+  {
+   "claim": "Played at Hinkle Fieldhouse, Indianapolis; first NBA game there since 1953",
+   "sources": [
+    "Tipoff facts: AP via ABC News",
+    "ESPN recap"
+   ]
+  },
+  {
+   "claim": "Boston's first NBA Cup; fourth different champion in the Cup's four years",
+   "sources": [
+    "Tipoff facts: ESPN recap",
+    "NBA.com recap",
+    "AP"
+   ]
+  },
+  {
+   "claim": "Tatum Cup MVP, 14 pts, 18 reb",
+   "sources": [
+    "Tipoff facts: ESPN recap",
+    "NBA.com recap"
+   ]
+  },
+  {
+   "claim": "Wembanyama 30 pts, game high (so nobody in the building scored more)",
+   "sources": [
+    "Tipoff facts: ESPN recap",
+    "NBA.com recap"
+   ]
+  },
+  {
+   "claim": "Paul George 22, Boston team high",
+   "sources": [
+    "Tipoff facts: ESPN recap",
+    "NBA.com recap"
+   ]
+  },
+  {
+   "claim": "Scheierman 14; Castle 15; Vassell 13",
+   "sources": [
+    "Tipoff top_lines (2-source)",
+    "ESPN / NBA.com recaps"
+   ]
+  },
+  {
+   "claim": "BOS led 28-21 after Q1 (by 7), 53-40 at half (by 13), 71-59 after Q3 (by 12); only NBA game on Dec 11",
+   "sources": [
+    "Tipoff facts: ESPN quarter scores",
+    "NBA.com recap"
+   ]
+  },
+  {
+   "claim": "Boston shot about 35%, 34 of 98",
+   "sources": [
+    "Tipoff facts: ESPN recap (35%)",
+    "NBA.com recap (34-of-98)"
+   ]
+  },
+  {
+   "claim": "Spurs beat Boston by 21 (126-105) on Nov 29, eleven days before the final",
+   "sources": [
+    "stories/2026-12-10 fact_check (Yardbarker, Yahoo/SB Nation, 2026-11-30 spec)"
+   ]
+  },
+  {
+   "claim": "Spurs lost last year's Cup final (to the Knicks), so 0-2 in two straight Cup finals",
+   "sources": [
+    "stories/2026-12-10 fact_check: Yahoo Sports, Yardbarker",
+    "this final: AP, ESPN, NBA.com"
+   ]
+  },
+  {
+   "claim": "Jersey numbers: Wembanyama #1, Tatum #0 (George shown without a number); skin: Wemby dark, Tatum dark, George medium",
+   "sources": [
+    "earlier verified specs (test-upgrade, 2026-12-09, 2026-12-10)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "All single-source items in Tipoff's cut list left out (Wemby 14 reb, Cup scoring record 216, White 19, George 15 in 4th, Fox hamstring, offensive rebounds, late-run clock details, standings note, prize money)",
+  "No Game of the Night clock/play-by-play: sources disagree on late details",
+  "Paul George jersey number not shown (not verified)"
+ ]
+}
