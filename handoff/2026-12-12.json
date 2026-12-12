@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-12",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-12T07:34:29-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-12.mp4",
+  "length_s": 77.9,
+  "thumbnailOffset": 1500,
+  "cover": "30 / WEMBY · NO CUP",
+  "caption": "Wemby 30, Tatum Cup MVP: NBA Cup final recap. The Celtics beat the Spurs 94-84 at Hinkle Fieldhouse in Indianapolis, the first NBA game there since 1953, for Boston's first NBA Cup. Jayson Tatum was named Cup MVP with 14 points and 18 rebounds, Paul George led Boston with 22, and Victor Wembanyama scored a game-high 30 in the loss. Boston won shooting 34 of 98. Better night: Wemby or Tatum?\n\n#nba #nbacup #celtics #spurs #wembanyama",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-12T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-12T07:34:29-06:00 buzzer: built recap (Saturday head-to-head Wemby vs Tatum, light night: NBA Cup final Celtics 94-84 Spurs was the only game; contradiction hook, binary comment question ending, Winward voice), fact-checked from research/2026-12-11.json, reality-checked; ready for Whistle (77.9 s)"
+  ]
+}
