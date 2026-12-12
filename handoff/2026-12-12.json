@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-12T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-12T07:34:29-06:00 buzzer: built recap (Saturday head-to-head Wemby vs Tatum, light night: NBA Cup final Celtics 94-84 Spurs was the only game; contradiction hook, binary comment question ending, Winward voice), fact-checked from research/2026-12-11.json, reality-checked; ready for Whistle (77.9 s)"
-  ]
+    "2026-12-12T07:34:29-06:00 buzzer: built recap (Saturday head-to-head Wemby vs Tatum, light night: NBA Cup final Celtics 94-84 Spurs was the only game; contradiction hook, binary comment question ending, Winward voice), fact-checked from research/2026-12-11.json, reality-checked; ready for Whistle (77.9 s)",
+    "2026-12-12T08:14:00-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-12T08:14:00-06:00"
+  }
 }
