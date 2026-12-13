@@ -1,0 +1,493 @@
+{
+ "slug": "2026-12-13-power-ranking",
+ "games_date": "2026-12-12",
+ "date_label": "WEEK OF DEC 7",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "TOR",
+   "home": "TOR",
+   "card": {
+    "big": "54",
+    "kicker": "FRANCHISE RECORD",
+    "punch": "TOP 5 THIS WEEK",
+    "big_y": 640,
+    "skin": "dark",
+    "scene": {
+     "team": "TOR",
+     "opp": "CHA",
+     "home": "TOR",
+     "final": {
+      "TOR": 117,
+      "CHA": 111
+     },
+     "number": 4,
+     "player": "BARNES",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Nobody in Raptors history has scored more in a game than this week's number one."
+    },
+    {
+     "say": "Top five players this week.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "rank": 5,
+   "card": {
+    "first": "YAXEL",
+    "last": "LENDEBORG",
+    "team": "GSW",
+    "badge": "ROOKIE \u00b7 2 WINS",
+    "skin": "dark",
+    "scene": {
+     "team": "GSW",
+     "opp": "DEN",
+     "home": "GSW",
+     "final": {
+      "GSW": 142,
+      "DEN": 117
+     },
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "left-elbow",
+      "right-wing",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 25,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 27,
+       "label": "AT CLEVELAND"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five: rookie Lendeborg. Twenty-five on Denver,",
+     "do": "stats"
+    },
+    {
+     "say": "then twenty-seven and nine assists in Cleveland."
+    },
+    {
+     "say": "Two wins.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "rank": 4,
+   "card": {
+    "first": "STEPH",
+    "last": "CURRY",
+    "team": "GSW",
+    "badge": "WON BY 1",
+    "skin": "tan",
+    "scene": {
+     "team": "GSW",
+     "opp": "NOP",
+     "home": "NOP",
+     "final": {
+      "GSW": 120,
+      "NOP": 119
+     },
+     "number": 30,
+     "skin": "tan",
+     "spots": [
+      "left-wing",
+      "top",
+      "deep",
+      "right-corner",
+      "left-elbow",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 47,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four: Steph. Forty-seven in his return,",
+     "do": "stats"
+    },
+    {
+     "say": "plus the assist on the winner in New Orleans.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "rank": 3,
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "team": "BOS",
+    "badge": "CUP MVP",
+    "skin": "dark",
+    "scene": {
+     "team": "BOS",
+     "opp": "ATL",
+     "home": "ATL",
+     "final": {
+      "BOS": 111,
+      "ATL": 97
+     },
+     "number": 0,
+     "skin": "dark",
+     "spots": [
+      "right-elbow",
+      "left-wing",
+      "paint",
+      "top",
+      "right-midrange"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 33,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three: Tatum. Thirty-three in the Cup semis,",
+     "do": "stats"
+    },
+    {
+     "say": "then eighteen boards and Cup MVP in the final.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "title": "CUP CHAMPS",
+    "final": {
+     "BOS": 94,
+     "SAS": 84
+    },
+    "label": "NBA CUP FINAL",
+    "note": "FIRST CUP TITLE",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "SAS",
+     "home": "BOS",
+     "final": {
+      "BOS": 94,
+      "SAS": 84
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Boston's first Cup title.",
+     "do": "score"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "rank": 2,
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "65 IN 2 GAMES",
+    "skin": "dark",
+    "scene": {
+     "team": "SAS",
+     "opp": "MEM",
+     "home": "MEM",
+     "final": {
+      "SAS": 109,
+      "MEM": 91
+     },
+     "number": 1,
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "top",
+      "left-elbow",
+      "paint",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 30,
+       "label": "IN THE FINAL"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number two: Wemby. Thirty-five to reach the final,",
+     "do": "stats"
+    },
+    {
+     "say": "thirty more in it."
+    },
+    {
+     "say": "Sixty-five in two games.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "TOR",
+   "rank": 1,
+   "card": {
+    "first": "SCOTTIE",
+    "last": "BARNES",
+    "number": 4,
+    "team": "TOR",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": 54,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": 27,
+      "k": "PTS"
+     },
+     {
+      "v": 11,
+      "k": "AST"
+     }
+    ],
+    "badge": "TIED RAPTORS RECORD"
+   },
+   "lines": [
+    {
+     "say": "Number one: Scottie Barnes.",
+     "do": "jersey"
+    },
+    {
+     "say": "Fifty-four on Monday, tying the Raptors record.",
+     "do": "stats"
+    },
+    {
+     "say": "Then twenty-seven and eleven in Milwaukee.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "TOR",
+   "same_story": true,
+   "card": {
+    "top": "BARNES THIS WEEK",
+    "value": "81",
+    "label": "POINTS IN 2 GAMES",
+    "sub": "2-0 WEEK",
+    "team": "TOR",
+    "scene": {
+     "mode": "celebrate",
+     "team": "TOR",
+     "opp": "MIL",
+     "home": "MIL",
+     "final": {
+      "TOR": 130,
+      "MIL": 119
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Eighty-one points. Two games. Two wins.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BKN",
+   "card": {
+    "first": "JULIUS",
+    "last": "RANDLE",
+    "team": "BKN",
+    "badge": "JUST MISSED",
+    "skin": "dark",
+    "scene": {
+     "team": "BKN",
+     "opp": "NOP",
+     "home": "BKN",
+     "final": {
+      "BKN": 121,
+      "NOP": 116
+     },
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "right-elbow",
+      "left-block",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 32,
+       "label": "IN OT WIN"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Just missed: Randle's thirty-two in overtime, and Giannis.",
+     "do": "stats"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BARNES",
+     "OR",
+     "WEMBY?"
+    ],
+    "line": "WHO'S YOUR #1?"
+   },
+   "lines": [
+    {
+     "say": "Barnes or Wemby: who was the real number one?",
+     "do": "ask"
+    },
+    {
+     "say": "Tell us in the comments.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA power rankings this week: Scottie Barnes is No. 1 after 54 points against Charlotte, tying the Raptors' single-game record, then 27 and 11 in Milwaukee, 81 points in two wins. Wemby is No. 2 with 35 in the Cup semifinal and 30 in the final. Jayson Tatum (33 in the semis, then 18 rebounds and Cup MVP), Steph Curry (47 in his return) and rookie Yaxel Lendeborg (25, then 27 and 9 assists) round out the top 5. Just missed: Julius Randle and Giannis. Barnes or Wemby: who was the real No. 1?",
+  "hashtags": [
+   "#nba",
+   "#nbapowerrankings",
+   "#scottiebarnes",
+   "#wembanyama",
+   "#raptors"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Scottie Barnes scored 54 vs Charlotte (Mon Dec 7), tying Fred VanVleet's Raptors single-game record",
+   "sources": [
+    "research/2026-12-07.json facts (Tipoff, 2 sources: AP + others)"
+   ]
+  },
+  {
+   "claim": "Barnes 27 pts, 11 ast in Toronto's 130-119 win at Milwaukee (Thu Dec 10)",
+   "sources": [
+    "research/2026-12-10.json facts (2 sources)"
+   ]
+  },
+  {
+   "claim": "Barnes 81 points in Toronto's two games this week (54 + 27), both wins",
+   "sources": [
+    "derived from the two facts above; research files show no other Raptors game Dec 7-12 (cbnc Dec 12 slate also has none)"
+   ]
+  },
+  {
+   "claim": "Wembanyama 35 pts in Cup semifinal win at Memphis; 30 pts in Cup final loss; Spurs' only two games of the week",
+   "sources": [
+    "research/2026-12-08.json + 2026-12-11.json facts (2 sources each)",
+    "cbnc Dec 13: Spurs had Saturday off"
+   ]
+  },
+  {
+   "claim": "Tatum 33 pts in Cup semifinal win at Atlanta; 14 pts, 18 reb and Cup MVP in the final; Boston's first NBA Cup title, 94-84",
+   "sources": [
+    "research/2026-12-08.json + 2026-12-11.json facts (2 sources each)"
+   ]
+  },
+  {
+   "claim": "Curry 47 pts in his return, Warriors won 120-119 at New Orleans, Curry passed to Bassey for the go-ahead basket",
+   "sources": [
+    "research/2026-12-07.json facts (2 sources)"
+   ]
+  },
+  {
+   "claim": "Rookie Yaxel Lendeborg 25 pts in 142-117 win vs Denver; 27 pts, 9 ast in 116-106 win at Cleveland",
+   "sources": [
+    "research/2026-12-10.json facts",
+    "cbnc Dec 13 + TalkBasket ('rookie Yaxel Lendeborg')"
+   ]
+  },
+  {
+   "claim": "Julius Randle 32 pts in Nets' 121-116 overtime win over New Orleans",
+   "sources": [
+    "research/2026-12-10.json facts (2 sources)"
+   ]
+  },
+  {
+   "claim": "Giannis 21 pts/7 ast (Thu) and 23/16/7 (Sat), Heat won both",
+   "sources": [
+    "research/2026-12-10.json + 2026-12-12.json facts (2 sources each)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Curry's injury not named (research says oblique, TalkBasket says abdominal strain)",
+  "Barnes 23-of-38 FG (AP only) left out",
+  "Curry's Thursday line not found, not used; no weekly total for Curry"
+ ]
+}
