@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T21:24:08.973081Z",
+  "updatedAt": "2026-12-13T07:22:39.748933Z",
   "accounts": {
     "lnh-ig": {
       "followers": 1,
       "following": 0,
-      "posts": 18,
-      "shown": "1 follower, 0 following, 18 posts"
+      "posts": null,
+      "shown": "1 follower, 0 following (post count not shown on logged-out page)"
     },
     "lnh-tt": {
       "followers": 8,
@@ -16,8 +16,8 @@
     "disaster-rewind-ig": {
       "followers": 0,
       "following": 0,
-      "posts": 15,
-      "shown": "0 followers, 0 following, 15 posts"
+      "posts": null,
+      "shown": "0 followers, 0 following (post count not shown on logged-out page)"
     }
   },
   "history": [
@@ -72,6 +72,13 @@
     },
     {
       "date": "2026-12-12",
+      "lnh-ig": 1,
+      "lnh-tt": 8,
+      "lnh-tt-likes": 475,
+      "disaster-rewind-ig": 0
+    },
+    {
+      "date": "2026-12-13",
       "lnh-ig": 1,
       "lnh-tt": 8,
       "lnh-tt-likes": 475,
