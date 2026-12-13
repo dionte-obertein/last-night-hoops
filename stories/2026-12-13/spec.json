@@ -206,10 +206,6 @@
     {
      "say": "Rookie Lendeborg: twenty-seven, nine assists.",
      "do": "stats"
-    },
-    {
-     "say": "Warriors win in Cleveland.",
-     "do": "badge"
     }
    ]
   },
@@ -237,7 +233,7 @@
    },
    "lines": [
     {
-     "say": "Donovan Mitchell's thirty-eight wasn't enough. Seven losses in eight.",
+     "say": "Donovan Mitchell's thirty-eight wasn't enough.",
      "do": "number"
     }
    ]
@@ -395,10 +391,6 @@
     {
      "say": "Atlanta lost Jalen Johnson early, then erased sixteen.",
      "do": "score"
-    },
-    {
-     "say": "Kingston Flemings: seventeen assists.",
-     "do": "note"
     }
    ]
   },
