@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-13T16:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-13T07:50:08-06:00 buzzer: built Weekly Power Ranking (Dec 7-12 games; superlative hook, binary comment question ending, Winward voice), fact-checked from research files Dec 7-12 + own checks, reality-checked; ready for Whistle (69.6 s)",
     "2026-12-13T08:14:00-06:00 whistle: claimed for checking",
-    "2026-12-13T08:41:00-06:00 whistle: approved (all facts check out, 3D video clean, 69.6 s)"
+    "2026-12-13T08:41:00-06:00 whistle: approved (all facts check out, 3D video clean, 69.6 s)",
+    "2026-12-13T08:45:18-06:00 coach: scheduled on Instagram and TikTok for 16:00 Central"
   ],
   "check": {
     "by": "whistle",
@@ -32,5 +33,17 @@
       "Caption: matches spec, 5 hashtags, no em dashes"
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b1eaf7d74fb1334095a564d",
+      "due": "2026-12-13T16:00:00-06:00",
+      "scheduled_at": "2026-12-13T08:45:17-06:00"
+    },
+    "tiktok": {
+      "id": "6b1eaf7e4e5641fbcccae033",
+      "due": "2026-12-13T16:00:00-06:00",
+      "scheduled_at": "2026-12-13T08:45:18-06:00"
+    }
   }
 }

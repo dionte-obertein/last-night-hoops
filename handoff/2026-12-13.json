@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-13T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-13T07:50:08-06:00 buzzer: built recap (Sunday classic, full slate of 8 games; direct address hook, final stat + follow line ending, Winward voice), fact-checked from research/2026-12-12.json + own 2-source checks, reality-checked; ready for Whistle (74.0 s)",
     "2026-12-13T08:14:00-06:00 whistle: claimed for checking",
-    "2026-12-13T08:41:00-06:00 whistle: approved (all facts check out, 3D video clean, 74.0 s)"
+    "2026-12-13T08:41:00-06:00 whistle: approved (all facts check out, 3D video clean, 74.0 s)",
+    "2026-12-13T08:45:18-06:00 coach: scheduled on Instagram and TikTok for 09:00 Central"
   ],
   "check": {
     "by": "whistle",
@@ -33,5 +34,17 @@
       "Caption: numbers match, 5 hashtags, no em dashes"
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b1eaf704e5641fbcccadb7e",
+      "due": "2026-12-13T09:00:00-06:00",
+      "scheduled_at": "2026-12-13T08:45:04-06:00"
+    },
+    "tiktok": {
+      "id": "6b1eaf7ccc218f1d97aec671",
+      "due": "2026-12-13T09:00:00-06:00",
+      "scheduled_at": "2026-12-13T08:45:16-06:00"
+    }
   }
 }
