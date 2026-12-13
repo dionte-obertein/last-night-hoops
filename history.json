@@ -344,5 +344,51 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 77.9
+ },
+ {
+  "slug": "2026-12-13",
+  "games_date": "2026-12-12",
+  "stories": [
+   "Hornets erase 23-point deficit at WAS, 20-3 closing run, Miller game-tying three, Coby White go-ahead layup with 24 s left (96-90)",
+   "Murray 31 (5 threes) as DEN beats UTA 137-123 after coach Adelman ejected in 2nd Q; Sensabaugh 35 in loss",
+   "Rookie Lendeborg 27 & 9 ast, GSW wins at CLE 116-106; Mitchell 38, Cavs lost 7 of 8",
+   "Giannis 23-16-7, Heat hold off Knicks 104-98",
+   "Coward 25 + half-court shot, MEM beats MIL by 33",
+   "Magic wire to wire in Philly 118-100 (Maxey 29)",
+   "Hawks erase 16 at POR after losing Jalen Johnson (ankle), Flemings 17 ast",
+   "Hyland 28 & 7 threes, Wolves up 23 after one, beat PHX 131-119",
+   "Stat of the night: Miles Bridges 10-of-11 in a loss"
+  ],
+  "structure": "Classic recap (Sunday, full slate: 8 games), closing on Stat of the Night",
+  "hook_type": "direct address",
+  "hook": "If you went to bed early, you missed this. Charlotte, down twenty-three. And won.",
+  "ending": "strong final stat + follow line",
+  "cover": "23 / HORNETS WERE DOWN (hook, 1.3 s)",
+  "experiments": [
+   "1 name + number cover, team version (23 / HORNETS WERE DOWN; Hornets spoken in first 3 s; caption opens with the Hornets)",
+   "2 send line not used (follow-line day; send line already used twice this week, Dec 8 and Dec 11)"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 74.0
+ },
+ {
+  "slug": "2026-12-13-power-ranking",
+  "games_date": "2026-12-07 to 2026-12-12",
+  "stories": [
+   "#5 rookie Lendeborg 25 + 27/9 ast (2 wins)",
+   "#4 Steph 47 in return + assist on the winner at NOP",
+   "#3 Tatum 33 in Cup semis, 18 reb + Cup MVP in final, Boston's first Cup",
+   "#2 Wemby 35 + 30 (65 in 2 games)",
+   "#1 Scottie Barnes 54 (tied Raptors record) + 27/11, 81 pts, 2-0",
+   "Just missed: Randle 32 in OT, Giannis 23-16-7"
+  ],
+  "structure": "power_ranking",
+  "hook_type": "superlative",
+  "hook": "Nobody in Raptors history has scored more in a game than this week's number one.",
+  "ending": "binary comment question",
+  "cover": "54 / TIED RAPTORS RECORD (hook, 1.3 s)",
+  "experiments": [],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 69.6
  }
 ]

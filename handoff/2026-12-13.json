@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-13",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-13T07:50:08-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-13.mp4",
+  "length_s": 74.0,
+  "thumbnailOffset": 1300,
+  "cover": "23 / HORNETS WERE DOWN",
+  "caption": "NBA recap last night: the Hornets erased a 23-point deficit and beat the Wizards 96-90, closing on a 20-3 run with Brandon Miller's game-tying three and Coby White's go-ahead layup with 24 seconds left. Jamal Murray scored 31 as Denver beat Utah 137-123 after coach David Adelman was ejected, and rookie Yaxel Lendeborg had 27 and 9 assists in the Warriors' win at Cleveland. Giannis put up 23, 16 and 7 as Miami held off the Knicks, Memphis beat Milwaukee by 33, Orlando won wire to wire in Philly and Atlanta came back from 16 down in Portland. Stat of the night: Miles Bridges shot 10 of 11 and Phoenix still lost to Minnesota.\n\n#nba #nbarecap #hornets #brandonmiller #basketball",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-13T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-13T07:50:08-06:00 buzzer: built recap (Sunday classic, full slate of 8 games; direct address hook, final stat + follow line ending, Winward voice), fact-checked from research/2026-12-12.json + own 2-source checks, reality-checked; ready for Whistle (74.0 s)"
+  ]
+}

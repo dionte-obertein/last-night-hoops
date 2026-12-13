@@ -131,7 +131,6 @@
     },
     {
      "say": "Even after Denver's coach got ejected.",
-     "cap": "COACH *EJECTED*",
      "do": "badge"
     }
    ]
@@ -328,7 +327,6 @@
     },
     {
      "say": "Memphis by thirty-three.",
-     "cap": "BY *33*",
      "do": "badge"
     }
    ]
@@ -437,7 +435,6 @@
     },
     {
      "say": "Wolves were up twenty-three after one.",
-     "cap": "UP *23*",
      "do": "badge"
     }
    ]

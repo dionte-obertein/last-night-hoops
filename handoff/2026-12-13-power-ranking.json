@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-13-power-ranking",
+  "type": "power_ranking",
+  "made_by": "buzzer",
+  "made_at": "2026-12-13T07:50:08-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-13-power-ranking.mp4",
+  "length_s": 69.6,
+  "thumbnailOffset": 1300,
+  "cover": "54 / TIED RAPTORS RECORD",
+  "caption": "NBA power rankings this week: Scottie Barnes is No. 1 after 54 points against Charlotte, tying the Raptors' single-game record, then 27 and 11 in Milwaukee, 81 points in two wins. Wemby is No. 2 with 35 in the Cup semifinal and 30 in the final. Jayson Tatum (33 in the semis, then 18 rebounds and Cup MVP), Steph Curry (47 in his return) and rookie Yaxel Lendeborg (25, then 27 and 9 assists) round out the top 5. Just missed: Julius Randle and Giannis. Barnes or Wemby: who was the real No. 1?\n\n#nba #nbapowerrankings #scottiebarnes #wembanyama #raptors",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-13T16:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-13T07:50:08-06:00 buzzer: built Weekly Power Ranking (Dec 7-12 games; superlative hook, binary comment question ending, Winward voice), fact-checked from research files Dec 7-12 + own checks, reality-checked; ready for Whistle (69.6 s)"
+  ]
+}
