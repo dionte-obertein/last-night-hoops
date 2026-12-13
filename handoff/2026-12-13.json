@@ -12,13 +12,26 @@
     "mode": "customScheduled",
     "due": "2026-12-13T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-13T07:50:08-06:00 buzzer: built recap (Sunday classic, full slate of 8 games; direct address hook, final stat + follow line ending, Winward voice), fact-checked from research/2026-12-12.json + own 2-source checks, reality-checked; ready for Whistle (74.0 s)",
-    "2026-12-13T08:14:00-06:00 whistle: claimed for checking"
+    "2026-12-13T08:14:00-06:00 whistle: claimed for checking",
+    "2026-12-13T08:41:00-06:00 whistle: approved (all facts check out, 3D video clean, 74.0 s)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-13T08:14:00-06:00"
+    "started": "2026-12-13T08:14:00-06:00",
+    "at": "2026-12-13T08:41:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: all 19 spoken/on-screen claims in research/2026-12-12.json facts/top_lines or spec fact_check with 2+ sources",
+      "Web spot-checks: CHA 96-90 WAS after 23-pt deficit (ESPN, AP), 20-3 closing run, Kyshawn George 3 for 90-87 then Miller's tying 3, White go-ahead layup at 24 s (AP/Yahoo); MIN 131-119 PHX, Hyland 28 with 7 threes, MIN up 43-20 after one (AP, ESPN); Miles Bridges on PHX with 26 (AP)",
+      "Bridges 10-of-11 FG backed by research top_lines (ESPN leaders) + cbnc + Hoops Nightly; my own search didn't surface the FG line",
+      "Pronunciations: Giannis, Antetokounmpo, Lendeborg, Sensabaugh in pronunciations.json; badges are the made-up ones",
+      "Video: 74.0 s, HTTP 200, audio mean -18.2 dB / max -1.1 dB; 3D arena all the way, layup visibly drops through the rim, feet planted, no text collisions, scorebug 90-90 to 92-90 matches",
+      "Cover at 1.3 s: big 23 / HORNETS WERE DOWN with a dunk at the rim, readable",
+      "Caption: numbers match, 5 hashtags, no em dashes"
+    ],
+    "fixed": []
   }
 }
