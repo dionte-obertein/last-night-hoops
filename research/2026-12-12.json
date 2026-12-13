@@ -1,0 +1,324 @@
+{
+ "games_date": "2026-12-12",
+ "made_at": "2026-12-13T05:01:23-06:00",
+ "slate": "full",
+ "games": [
+  {
+   "away": "NYK",
+   "home": "MIA",
+   "final": {
+    "NYK": 98,
+    "MIA": 104
+   },
+   "quarters": null,
+   "headline": "Giannis posts 23 and 16 as the Heat hold off a late Knicks push, 104-98",
+   "facts": [
+    {
+     "claim": "The Miami Heat beat the New York Knicks 104-98 in Miami on Saturday, Dec. 12, 2026.",
+     "sources": [
+      "AP scores list via panow.com: Scores and sports schedule for Saturday, Dec. 12, 2026",
+      "ESPN: Heat 104-98 Knicks (Dec 12, 2026) Final Score",
+      "Posting and Toasting: Heat 104, Knicks 98"
+     ]
+    },
+    {
+     "claim": "Giannis Antetokounmpo had 23 points and 16 rebounds for Miami.",
+     "sources": [
+      "ESPN NBA Daily Leaders Dec 12, 2026 (box score feed): Antetokounmpo 23 pts, 16 reb, 7 ast, 10-18 FG",
+      "Yardbarker: Miami Heat Beat Knicks As Giannis Antetokounmpo Posts 23 And 16",
+      "NewsBreak/Fastbreak Journal: Giannis Antetokounmpo Scores 23 As Miami Heat Hold Off New York Knicks 104-98"
+     ]
+    },
+    {
+     "claim": "Miami held off a late Knicks push to close it out.",
+     "sources": [
+      "Fadeaway World: Heat Hold Off Knicks' Late Fightback",
+      "NewsBreak/Fastbreak Journal: Miami Heat Hold Off New York Knicks 104-98",
+      "NBA.com game page image: 'Heat hold off Knicks'"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Giannis Antetokounmpo (MIA) 23 pts, 16 reb, 7 ast, 10-18 FG",
+    "Mikal Bridges (NYK) 16 pts, 7 reb, 4 ast, 4-9 3PT"
+   ],
+   "notes": "Only the leaders feed was available for stat lines. Pre-game: Giannis 28.1 ppg, Brunson 25.7 ppg season averages (VAVEL, CBS previews). Quarter scores not available this run: no box score tool, and the box score pages fetched (CBS, NBA.com) served pre-game versions. Writers need 2 sources before using any quarter number."
+  },
+  {
+   "away": "ATL",
+   "home": "POR",
+   "final": {
+    "ATL": 121,
+    "POR": 114
+   },
+   "quarters": null,
+   "headline": "Hawks rally past the Trail Blazers 121-114 in Portland",
+   "facts": [
+    {
+     "claim": "The Atlanta Hawks beat the Portland Trail Blazers 121-114 in Portland.",
+     "sources": [
+      "AP scores list via panow.com: Scores and sports schedule for Saturday, Dec. 12, 2026",
+      "ESPN: Hawks 121-114 Trail Blazers (Dec 12, 2026) Game Recap",
+      "Yahoo Sports: 3 Takeaways From Hawks' 121-114 Win vs. Trail Blazers"
+     ]
+    },
+    {
+     "claim": "Atlanta came from behind to win (a rally).",
+     "sources": [
+      "Field Level Media NBA roundup: Hawks rally for first win in Portland since 2017",
+      "NerdSports: Hawks Rally Past Trail Blazers 121-114"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Deni Avdija (POR) 25 pts, 8 reb, 11 ast, 10-21 FG",
+    "Nickeil Alexander-Walker (ATL) 24 pts, 3 reb, 7-17 FG, 3-8 3PT"
+   ],
+   "notes": "Deficit size not found. Source for lines: ESPN daily leaders. Quarter scores not available this run: no box score tool, and the box score pages fetched (CBS, NBA.com) served pre-game versions. Writers need 2 sources before using any quarter number."
+  },
+  {
+   "away": "CHA",
+   "home": "WAS",
+   "final": {
+    "CHA": 96,
+    "WAS": 90
+   },
+   "quarters": null,
+   "headline": "Hornets outlast the Wizards 96-90 in Washington",
+   "facts": [
+    {
+     "claim": "The Charlotte Hornets beat the Washington Wizards 96-90 in Washington.",
+     "sources": [
+      "AP scores list via panow.com: Scores and sports schedule for Saturday, Dec. 12, 2026",
+      "Legion Report: Hornets vs Wizards Score: Hornets 96, Wizards 90 (Dec 12)",
+      "NBA.com game page: Hornets vs Wizards, Washington DC, 12-12-2026"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Brandon Miller (CHA) 25 pts, 9 reb, 9-17 FG, 4-10 3PT",
+    "Alex Sarr (WAS) 13 pts, 4 reb, 4 ast",
+    "Anthony Davis (WAS) 12 pts, 11 reb"
+   ],
+   "notes": "Lines from ESPN daily leaders only. Quarter scores not available this run: no box score tool, and the box score pages fetched (CBS, NBA.com) served pre-game versions. Writers need 2 sources before using any quarter number."
+  },
+  {
+   "away": "GSW",
+   "home": "CLE",
+   "final": {
+    "GSW": 116,
+    "CLE": 106
+   },
+   "quarters": null,
+   "headline": "Yaxel Lendeborg scores 27 as the Warriors beat the Cavaliers 116-106",
+   "facts": [
+    {
+     "claim": "The Golden State Warriors beat the Cleveland Cavaliers 116-106 in Cleveland.",
+     "sources": [
+      "AP scores list via panow.com: Scores and sports schedule for Saturday, Dec. 12, 2026",
+      "ESPN: Warriors 116-106 Cavaliers (Dec 12, 2026) Game Recap",
+      "Fox Sports: Warriors vs. Cavaliers Final Score, December 12, 2026"
+     ]
+    },
+    {
+     "claim": "Yaxel Lendeborg scored 27 points.",
+     "sources": [
+      "AP via ABC News: Yaxel Lendeborg scores 27, Stephen Curry 24 as Warriors roll to 116-106 win",
+      "ESPN NBA Daily Leaders Dec 12, 2026 (box score feed): Lendeborg 27 pts, 7 reb, 9 ast, 12-20 FG"
+     ]
+    },
+    {
+     "claim": "Lendeborg and Stephen Curry led Golden State.",
+     "sources": [
+      "AP via ABC News headline",
+      "TalkBasket: Curry, Lendeborg, Podziemski lead Warriors past Cavaliers"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Yaxel Lendeborg (GSW) 27 pts, 7 reb, 9 ast, 12-20 FG, 3-7 3PT"
+   ],
+   "notes": "Rookie status not verified: do not call him a rookie without 2 sources. Quarter scores not available this run: no box score tool, and the box score pages fetched (CBS, NBA.com) served pre-game versions. Writers need 2 sources before using any quarter number."
+  },
+  {
+   "away": "MIN",
+   "home": "PHX",
+   "final": {
+    "MIN": 131,
+    "PHX": 119
+   },
+   "quarters": null,
+   "headline": "Bones Hyland scores 28 as the Timberwolves beat the Suns 131-119 in Phoenix",
+   "facts": [
+    {
+     "claim": "The Minnesota Timberwolves beat the Phoenix Suns 131-119 in Phoenix.",
+     "sources": [
+      "AP scores list via panow.com: Scores and sports schedule for Saturday, Dec. 12, 2026",
+      "ESPN: Timberwolves 131-119 Suns (Dec 12, 2026) Game Recap",
+      "Legion Report: Timberwolves 131, Suns 119"
+     ]
+    },
+    {
+     "claim": "Bones Hyland scored 28 points to lead Minnesota.",
+     "sources": [
+      "AP via ABC News: Bones Hyland scores 28 points, leading the Timberwolves past the Suns 131-119",
+      "NerdSports: Timberwolves Beat Suns 131-119 Behind Hyland's 28"
+     ]
+    },
+    {
+     "claim": "Minnesota built a big early lead and held off a late Phoenix push.",
+     "sources": [
+      "Star Tribune: Timberwolves beat Suns in Phoenix in wire-to-wire blowout",
+      "Hoops Nightly: Timberwolves Bury Suns Early and Hold Off a Late Push, 131-119"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Bones Hyland (MIN) 28 pts",
+    "Miles Bridges (PHX) 26 pts, 6 reb, 10-11 FG",
+    "Rudy Gobert (MIN) 12 pts, 9 reb, 6 ast"
+   ],
+   "notes": "Hyland full line not found; Bridges and Gobert from ESPN daily leaders. Quarter scores not available this run: no box score tool, and the box score pages fetched (CBS, NBA.com) served pre-game versions. Writers need 2 sources before using any quarter number."
+  },
+  {
+   "away": "DEN",
+   "home": "UTA",
+   "final": {
+    "DEN": 137,
+    "UTA": 123
+   },
+   "quarters": null,
+   "headline": "Jamal Murray scores 31 as the Nuggets beat the Jazz 137-123",
+   "facts": [
+    {
+     "claim": "The Denver Nuggets beat the Utah Jazz 137-123 in Utah.",
+     "sources": [
+      "AP scores list via panow.com: Scores and sports schedule for Saturday, Dec. 12, 2026",
+      "Legion Report: Nuggets 137, Jazz 123 (Dec 12)",
+      "Fox Sports: Nuggets vs. Jazz Box Score, December 12, 2026"
+     ]
+    },
+    {
+     "claim": "Jamal Murray scored 31 points.",
+     "sources": [
+      "ESPN NBA Daily Leaders Dec 12, 2026 (box score feed): Murray 31 pts, 11-18 FG, 5-8 3PT",
+      "NerdSports: Nuggets vs Jazz Recap: Murray Leads Denver to 137-123 Win",
+      "JKN: Denver defeats Utah 137-123... Murray scores 31"
+     ]
+    },
+    {
+     "claim": "Murray and Nikola Jokic led Denver.",
+     "sources": [
+      "VAVEL: Nikola Jokic and Jamal Murray command NBA win",
+      "The Sports Encounter: Denver Nuggets Beat Utah Jazz as Murray and Jokic Pounce"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Jamal Murray (DEN) 31 pts, 5 reb, 4 ast, 11-18 FG, 5-8 3PT",
+    "Cameron Johnson (DEN) 13 pts, 5 reb, 8 ast"
+   ],
+   "notes": "Jokic full line not found. Quarter scores not available this run: no box score tool, and the box score pages fetched (CBS, NBA.com) served pre-game versions. Writers need 2 sources before using any quarter number."
+  },
+  {
+   "away": "ORL",
+   "home": "PHI",
+   "final": {
+    "ORL": 118,
+    "PHI": 100
+   },
+   "quarters": null,
+   "headline": "Magic beat the 76ers 118-100 in Philadelphia",
+   "facts": [
+    {
+     "claim": "The Orlando Magic beat the Philadelphia 76ers 118-100 in Philadelphia.",
+     "sources": [
+      "AP scores list via panow.com: Scores and sports schedule for Saturday, Dec. 12, 2026",
+      "Legion Report: Magic 118, 76ers 100 (Dec 12)",
+      "NBA.com: Orlando Magic vs Philadelphia 76ers Dec 12, 2026 Game Summary"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Tyrese Maxey (PHI) 29 pts, 7-15 FG",
+    "Goga Bitadze (ORL) 6 pts, 11 reb"
+   ],
+   "notes": "Orlando's top scorer not found. Lines from ESPN daily leaders. Quarter scores not available this run: no box score tool, and the box score pages fetched (CBS, NBA.com) served pre-game versions. Writers need 2 sources before using any quarter number."
+  },
+  {
+   "away": "MIL",
+   "home": "MEM",
+   "final": {
+    "MIL": 103,
+    "MEM": 136
+   },
+   "quarters": null,
+   "headline": "Cam Spencer and Cedric Coward lead a 136-103 Grizzlies rout of the Bucks",
+   "facts": [
+    {
+     "claim": "The Memphis Grizzlies beat the Milwaukee Bucks 136-103 in Memphis, a 33-point win.",
+     "sources": [
+      "AP scores list via panow.com: Scores and sports schedule for Saturday, Dec. 12, 2026",
+      "AP via ABC News: Spencer and Coward each score 25 as the Grizzlies beat the Bucks 136-103",
+      "Legion Report: Grizzlies 136, Bucks 103 (Dec 12)"
+     ]
+    },
+    {
+     "claim": "Cedric Coward scored 25 points.",
+     "sources": [
+      "AP via ABC News headline",
+      "ESPN NBA Daily Leaders Dec 12, 2026 (box score feed): Coward 25 pts, 11 reb, 7 ast, 6-11 3PT"
+     ]
+    },
+    {
+     "claim": "Cam Spencer and Cedric Coward led Memphis.",
+     "sources": [
+      "AP via ABC News headline",
+      "SI Grizzlies On SI: Cam Spencer and Cedric Coward lead Grizzlies past Taylor Jenkins, Bucks"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Cedric Coward (MEM) 25 pts, 11 reb, 7 ast, 8-17 FG, 6-11 3PT"
+   ],
+   "notes": "Largest margin of the night. Quarter scores not available this run: no box score tool, and the box score pages fetched (CBS, NBA.com) served pre-game versions. Writers need 2 sources before using any quarter number."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Giannis Antetokounmpo's 23 points and 16 rebounds as Miami held off the Knicks 104-98 (ESPN daily leaders, Yardbarker, Fastbreak Journal)",
+  "Jamal Murray's 31 points in Denver's 137-123 win at Utah (ESPN daily leaders, NerdSports, JKN)"
+ ],
+ "game_of_the_night": {
+  "game": "NYK @ MIA",
+  "why": "Tied for the closest finish of the night (6 points, with CHA-WAS) but the only one with two stars and a late comeback push: Giannis went 23 and 16 and Miami had to hold off a Knicks fightback to close it. ATL @ POR (7-point road rally) is the backup pick if Clutch wants a comeback story.",
+  "final_minutes": [
+   {
+    "clock": "late 4th (exact clock not found)",
+    "score": "final 104-98",
+    "play": "Klay Thompson made the late play that sealed Miami's win (details not found).",
+    "sources": [
+     "VAVEL USA: Knicks 98-104 Heat, Klay Thompson seals late NBA win"
+    ],
+    "single_source": true
+   }
+  ],
+  "notes": "Play-by-play for the final minutes could not be reached this run (research cap hit, box score pages were pre-game copies). Clutch needs to pull the final 3 minutes from NBA.com play-by-play: https://www.nba.com/game/nyk-vs-mia-0022600345 and check 2 sources per play."
+ },
+ "cut": [
+  "Cam Spencer scored 25 (AP only; other copies are AP syndication)",
+  "Grizzlies won the second quarter 39-22 (Yahoo only)",
+  "Stephen Curry scored 24 (AP only)",
+  "Cavaliers described as slumping (AP only)",
+  "Jalen Brunson shot 9 of 24 (Posting and Toasting only; Yahoo is the same story)",
+  "Klay Thompson sealed the win late (VAVEL only)",
+  "Heat's 10th straight home win (Fadeaway World only)",
+  "Knicks are the defending champions (SI only)",
+  "Hawks' first win in Portland since 2017 (Field Level Media roundup only, syndicated)",
+  "Hawks win came 'behind Flemings' (NerdSports only)",
+  "Nikola Jokic had 10 assists (JKN only)",
+  "Nuggets ended the Jazz's hot stretch (Sports Capitol DC only)",
+  "Knicks: Miles McBride and Jordan Clarkson out, OG Anunoby day-to-day (VAVEL pre-game only)",
+  "Mikal Bridges 16 pts, 4-9 3PT; Avdija 25/8/11; Brandon Miller 25 pts; Maxey 29; Miles Bridges 26 on 10-11 FG (box score feed only: fine in top_lines, need a 2nd source before going in a script)"
+ ]
+}
