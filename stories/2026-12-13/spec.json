@@ -1,0 +1,697 @@
+{
+ "slug": "2026-12-13",
+ "games_date": "2026-12-12",
+ "date_label": "SAT DEC 12",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "CHA",
+   "home": "WAS",
+   "card": {
+    "big": "23",
+    "kicker": "HORNETS ERASE",
+    "punch": "AND WON",
+    "big_y": 640,
+    "skin": "dark",
+    "scene": {
+     "team": "CHA",
+     "opp": "WAS",
+     "home": "WAS",
+     "final": {
+      "CHA": 96,
+      "WAS": 90
+     },
+     "player": "MILLER",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "If you went to bed early, you missed this."
+    },
+    {
+     "say": "Charlotte, down twenty-three."
+    },
+    {
+     "say": "And won. Stay for the stat of the night.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "CHA",
+   "home": "WAS",
+   "same_story": true,
+   "card": {
+    "team": "CHA",
+    "opp": "WAS",
+    "home": "WAS",
+    "shot": "layup",
+    "skin": "medium",
+    "period": "4TH",
+    "clock": "24.0",
+    "clock_label": "SECONDS LEFT",
+    "spot": "paint",
+    "player": "COBY WHITE",
+    "before": {
+     "CHA": 90,
+     "WAS": 90
+    },
+    "after": {
+     "CHA": 92,
+     "WAS": 90
+    },
+    "label": "GO-AHEAD",
+    "sub": "WERE DOWN 23"
+   },
+   "lines": [
+    {
+     "say": "They closed on a twenty-to-three run.",
+     "cap": "*20-3* RUN",
+     "do": "setup"
+    },
+    {
+     "say": "Miller's three ties it. Coby White, go-ahead layup.",
+     "do": "shot"
+    },
+    {
+     "say": "Twenty-four seconds left. Hornets win.",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DEN",
+   "home": "UTA",
+   "card": {
+    "first": "JAMAL",
+    "last": "MURRAY",
+    "team": "DEN",
+    "badge": "COACH EJECTED",
+    "skin": "medium",
+    "scene": {
+     "team": "DEN",
+     "opp": "UTA",
+     "home": "UTA",
+     "final": {
+      "DEN": 137,
+      "UTA": 123
+     },
+     "skin": "medium",
+     "spots": [
+      "left-wing",
+      "top",
+      "right-elbow",
+      "left-corner",
+      "right-wing",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Jamal Murray: thirty-one, five threes.",
+     "do": "stats"
+    },
+    {
+     "say": "Even after Denver's coach got ejected.",
+     "cap": "COACH *EJECTED*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "UTA",
+   "same_story": true,
+   "card": {
+    "top": "JAZZ LOSE",
+    "value": "35",
+    "label": "SENSABAUGH",
+    "sub": "27 IN 1ST HALF",
+    "team": "UTA",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "UTA",
+     "opp": "DEN",
+     "home": "UTA",
+     "final": {
+      "DEN": 137,
+      "UTA": 123
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Utah's Brice Sensabaugh: thirty-five in a loss.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "home": "CLE",
+   "card": {
+    "first": "YAXEL",
+    "last": "LENDEBORG",
+    "team": "GSW",
+    "badge": "WIN IN CLEVELAND",
+    "skin": "dark",
+    "scene": {
+     "team": "GSW",
+     "opp": "CLE",
+     "home": "CLE",
+     "final": {
+      "GSW": 116,
+      "CLE": 106
+     },
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "left-elbow",
+      "right-wing",
+      "top",
+      "left-wing",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Rookie Lendeborg: twenty-seven, nine assists.",
+     "do": "stats"
+    },
+    {
+     "say": "Warriors win in Cleveland.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "CLE",
+   "same_story": true,
+   "card": {
+    "top": "CAVS LOSE",
+    "value": "38",
+    "label": "MITCHELL",
+    "sub": "7 LOSSES IN 8",
+    "team": "CLE",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "CLE",
+     "opp": "GSW",
+     "home": "CLE",
+     "final": {
+      "GSW": 116,
+      "CLE": 106
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Donovan Mitchell's thirty-eight wasn't enough. Seven losses in eight.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIA",
+   "home": "MIA",
+   "card": {
+    "first": "GIANNIS",
+    "last": "ANTETOKOUNMPO",
+    "team": "MIA",
+    "badge": "16 REB \u00b7 7 AST",
+    "skin": "dark",
+    "scene": {
+     "team": "MIA",
+     "opp": "NYK",
+     "home": "MIA",
+     "final": {
+      "MIA": 104,
+      "NYK": 98
+     },
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "left-block",
+      "right-elbow",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 23,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Giannis: twenty-three, sixteen boards, seven assists.",
+     "do": "stats"
+    },
+    {
+     "say": "Heat hold off the Knicks.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MEM",
+   "home": "MEM",
+   "card": {
+    "first": "CEDRIC",
+    "last": "COWARD",
+    "team": "MEM",
+    "badge": "WON BY 33",
+    "skin": "medium",
+    "scene": {
+     "team": "MEM",
+     "opp": "MIL",
+     "home": "MEM",
+     "final": {
+      "MEM": 136,
+      "MIL": 103
+     },
+     "skin": "medium",
+     "spots": [
+      "left-wing",
+      "right-corner",
+      "top",
+      "left-corner",
+      "right-wing",
+      "halfcourt"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 25,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Cedric Coward: twenty-five, plus a half-court shot.",
+     "do": "stats"
+    },
+    {
+     "say": "Memphis by thirty-three.",
+     "cap": "BY *33*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "ORL",
+   "home": "PHI",
+   "card": {
+    "title": "WIRE TO WIRE",
+    "final": {
+     "ORL": 118,
+     "PHI": 100
+    },
+    "label": "IN PHILLY",
+    "note": "MAXEY 29",
+    "scene": {
+     "mode": "celebrate",
+     "team": "ORL",
+     "opp": "PHI",
+     "home": "PHI",
+     "final": {
+      "ORL": 118,
+      "PHI": 100
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Orlando led Philly wire to wire.",
+     "do": "score"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "ATL",
+   "home": "POR",
+   "card": {
+    "title": "HAWKS ERASE 16",
+    "final": {
+     "ATL": 121,
+     "POR": 114
+    },
+    "label": "IN PORTLAND",
+    "note": "FLEMINGS 17 AST",
+    "scene": {
+     "mode": "celebrate",
+     "team": "ATL",
+     "opp": "POR",
+     "home": "POR",
+     "final": {
+      "ATL": 121,
+      "POR": 114
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Atlanta lost Jalen Johnson early, then erased sixteen.",
+     "do": "score"
+    },
+    {
+     "say": "Kingston Flemings: seventeen assists.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIN",
+   "home": "PHX",
+   "card": {
+    "first": "BONES",
+    "last": "HYLAND",
+    "team": "MIN",
+    "badge": "28 POINTS",
+    "skin": "dark",
+    "scene": {
+     "team": "MIN",
+     "opp": "PHX",
+     "home": "PHX",
+     "final": {
+      "MIN": 131,
+      "PHX": 119
+     },
+     "skin": "dark",
+     "spots": [
+      "left-wing",
+      "right-corner",
+      "top",
+      "left-corner",
+      "right-wing",
+      "deep",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 7,
+       "label": "THREES"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Bones Hyland: twenty-eight, seven threes.",
+     "do": "stats"
+    },
+    {
+     "say": "Wolves were up twenty-three after one.",
+     "cap": "UP *23*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHX",
+   "home": "PHX",
+   "same_story": true,
+   "card": {
+    "first": "MILES",
+    "last": "BRIDGES",
+    "team": "PHX",
+    "badge": "STAT OF THE NIGHT",
+    "skin": "dark",
+    "scene": {
+     "team": "PHX",
+     "opp": "MIN",
+     "home": "PHX",
+     "final": {
+      "MIN": 131,
+      "PHX": 119
+     },
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "right-elbow",
+      "left-block",
+      "paint",
+      "right-midrange",
+      "left-elbow"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 10,
+       "label": "FOR 11"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Stat of the night: Miles Bridges, ten for eleven.",
+     "do": "stats"
+    },
+    {
+     "say": "And Phoenix still lost.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "10 FOR 11",
+     "STILL LOST"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Tired of keeping up with the NBA?",
+     "do": "ask"
+    },
+    {
+     "say": "We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: the Hornets erased a 23-point deficit and beat the Wizards 96-90, closing on a 20-3 run with Brandon Miller's game-tying three and Coby White's go-ahead layup with 24 seconds left. Jamal Murray scored 31 as Denver beat Utah 137-123 after coach David Adelman was ejected, and rookie Yaxel Lendeborg had 27 and 9 assists in the Warriors' win at Cleveland. Giannis put up 23, 16 and 7 as Miami held off the Knicks, Memphis beat Milwaukee by 33, Orlando won wire to wire in Philly and Atlanta came back from 16 down in Portland. Stat of the night: Miles Bridges shot 10 of 11 and Phoenix still lost to Minnesota.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#hornets",
+   "#brandonmiller",
+   "#basketball"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Hornets beat Wizards 96-90 in Washington",
+   "sources": [
+    "research facts (AP list, ESPN)",
+    "cbnc Sunday recap",
+    "Yahoo/AP: Miller helps Hornets rally from 23-point deficit"
+   ]
+  },
+  {
+   "claim": "Charlotte trailed by 23 and came back",
+   "sources": [
+    "Yahoo/AP 'erased an early 23-point deficit'",
+    "NBA.com Hornets: 'deep 23-point hole'",
+    "Field Level Media 'rally from down 23'",
+    "cbnc"
+   ]
+  },
+  {
+   "claim": "Charlotte closed on a 20-3 run",
+   "sources": [
+    "Yahoo/AP",
+    "cbnc"
+   ]
+  },
+  {
+   "claim": "Miller's three tied it (90-90, after George's three made it 90-87 with 2:14 left)",
+   "sources": [
+    "Yahoo/AP 'Miller answered George's late 3 with his own'",
+    "NBA.com Hornets 'capped by Miller's three-pointer... tied the game'"
+   ]
+  },
+  {
+   "claim": "Coby White go-ahead layup with 24 seconds left after Young turnover",
+   "sources": [
+    "Yahoo/AP",
+    "cbnc"
+   ]
+  },
+  {
+   "claim": "Brandon Miller 25 pts",
+   "sources": [
+    "research top_lines ESPN leaders",
+    "NBA.com Hornets",
+    "Yahoo/AP",
+    "cbnc"
+   ]
+  },
+  {
+   "claim": "Nuggets 137, Jazz 123; Jamal Murray 31 pts, 5 threes",
+   "sources": [
+    "research facts",
+    "cbnc",
+    "TalkBasket"
+   ]
+  },
+  {
+   "claim": "Coach David Adelman ejected in the second quarter after two technicals",
+   "sources": [
+    "cbnc",
+    "TalkBasket 'Murray leads Nuggets past Jazz after Adelman ejection'"
+   ]
+  },
+  {
+   "claim": "Brice Sensabaugh 35 pts (27 in first half) in a loss",
+   "sources": [
+    "cbnc",
+    "TalkBasket",
+    "ABC4 'Sensabaugh scores 35, Jazz fall to Nuggets'"
+   ]
+  },
+  {
+   "claim": "Warriors 116, Cavaliers 106 in Cleveland; rookie Yaxel Lendeborg 27 pts, 9 ast",
+   "sources": [
+    "research facts",
+    "cbnc",
+    "TalkBasket ('rookie Yaxel Lendeborg', 27/7/9)"
+   ]
+  },
+  {
+   "claim": "Donovan Mitchell 38 pts; Cleveland has lost 7 of 8",
+   "sources": [
+    "cbnc",
+    "TalkBasket"
+   ]
+  },
+  {
+   "claim": "Heat 104, Knicks 98; Giannis 23 pts, 16 reb, 7 ast; held off late Knicks push",
+   "sources": [
+    "research facts (ESPN leaders, Yardbarker, Fastbreak Journal)",
+    "cbnc"
+   ]
+  },
+  {
+   "claim": "Grizzlies 136, Bucks 103 (33-point win); Cedric Coward 25 pts",
+   "sources": [
+    "research facts",
+    "cbnc",
+    "The Telegraph/AP 'Spencer and Coward each score 25'"
+   ]
+  },
+  {
+   "claim": "Coward hit a half-court shot to end the third quarter",
+   "sources": [
+    "cbnc",
+    "Yahoo 'This Cedric Coward halfcourt shot...' (as the third quarter ended)"
+   ]
+  },
+  {
+   "claim": "Magic 118, 76ers 100, never trailed (wire to wire); Maxey 29",
+   "sources": [
+    "research facts",
+    "cbnc 'never trailed'",
+    "The Big 1050 'wire-to-wire road win'",
+    "Inquirer (Maxey 29)"
+   ]
+  },
+  {
+   "claim": "Hawks 121, Blazers 114 after trailing by 16; Jalen Johnson left with an ankle injury in the first quarter",
+   "sources": [
+    "cbnc",
+    "infonews/AP 'Hawks overcome a 16-point deficit'",
+    "Yahoo 'Hawks rally past Trail Blazers after Jalen Johnson exits'"
+   ]
+  },
+  {
+   "claim": "Kingston Flemings 17 assists",
+   "sources": [
+    "cbnc (16 pts, 17 ast)",
+    "infonews/AP (16 pts, 17 ast)"
+   ]
+  },
+  {
+   "claim": "Timberwolves 131, Suns 119; Bones Hyland 28 pts, 7 threes; Minnesota led 43-20 after one (23)",
+   "sources": [
+    "research facts",
+    "cbnc",
+    "Hoops Nightly"
+   ]
+  },
+  {
+   "claim": "Miles Bridges 26 pts on 10-of-11 FG in a loss",
+   "sources": [
+    "research top_lines ESPN leaders",
+    "cbnc",
+    "Hoops Nightly"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "'Matches largest road comeback in team history' (NBA.com Hornets only) cut",
+  "Miller's game-tying three clock (38 s, NBA.com only) not used: play card shows White's layup at 24 s (2 sources); 90-90 before score derived from George's 90-87 three + Miller's tying three",
+  "Coward shot called 'half-court shot', not 'buzzer-beater' (buzzer wording one source)",
+  "Avdija rebounds/assists (sources disagree 25/11/8 vs 25/10/7) cut",
+  "Brunson shooting (9-26 vs 9-24 disagree) cut",
+  "Pullin 'career-high' (one source) cut",
+  "Suggs 22 / Landale 5-5 threes / Hawks first win in Portland since 2017 / Philly third straight loss (one source each) cut",
+  "Jersey numbers omitted (no 2-source check this run)",
+  "Spencer 25, Curry 24, Podziemski 24, Sixers' LeBron 16 left out for length"
+ ]
+}
