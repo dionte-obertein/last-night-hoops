@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-13T16:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-13T07:50:08-06:00 buzzer: built Weekly Power Ranking (Dec 7-12 games; superlative hook, binary comment question ending, Winward voice), fact-checked from research files Dec 7-12 + own checks, reality-checked; ready for Whistle (69.6 s)"
-  ]
+    "2026-12-13T07:50:08-06:00 buzzer: built Weekly Power Ranking (Dec 7-12 games; superlative hook, binary comment question ending, Winward voice), fact-checked from research files Dec 7-12 + own checks, reality-checked; ready for Whistle (69.6 s)",
+    "2026-12-13T08:14:00-06:00 whistle: claimed for checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-13T08:14:00-06:00"
+  }
 }
