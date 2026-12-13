@@ -9,7 +9,7 @@
    "home": "TOR",
    "card": {
     "big": "54",
-    "kicker": "FRANCHISE RECORD",
+    "kicker": "TIED RAPTORS RECORD",
     "punch": "TOP 5 THIS WEEK",
     "big_y": 640,
     "skin": "dark",
@@ -50,7 +50,7 @@
     "first": "YAXEL",
     "last": "LENDEBORG",
     "team": "GSW",
-    "badge": "ROOKIE \u00b7 2 WINS",
+    "badge": "ROOKIE \u00b7 25 + 27",
     "skin": "dark",
     "scene": {
      "team": "GSW",
@@ -63,23 +63,17 @@
      "skin": "dark",
      "spots": [
       "paint",
-      "left-elbow",
-      "right-wing",
-      "paint",
-      "top"
+      "left-wing",
+      "top",
+      "right-elbow",
+      "paint"
      ],
      "beats": [
       {
        "line": 0,
        "mode": "score",
-       "value": 25,
-       "label": "POINTS"
-      },
-      {
-       "line": 1,
-       "mode": "score",
-       "value": 27,
-       "label": "AT CLEVELAND"
+       "value": 52,
+       "label": "PTS IN 2 WINS"
       }
      ]
     }
@@ -233,7 +227,7 @@
     "first": "VICTOR",
     "last": "WEMBANYAMA",
     "team": "SAS",
-    "badge": "65 IN 2 GAMES",
+    "badge": "35 + 30",
     "skin": "dark",
     "scene": {
      "team": "SAS",
@@ -247,23 +241,17 @@
      "skin": "dark",
      "spots": [
       "paint",
-      "top",
       "left-elbow",
+      "top",
       "paint",
-      "right-wing"
+      "right-elbow"
      ],
      "beats": [
       {
        "line": 0,
        "mode": "score",
-       "value": 35,
-       "label": "POINTS"
-      },
-      {
-       "line": 1,
-       "mode": "score",
-       "value": 30,
-       "label": "IN THE FINAL"
+       "value": 65,
+       "label": "PTS IN 2 GAMES"
       }
      ]
     }
@@ -295,16 +283,16 @@
     "stats": [
      {
       "v": 54,
-      "k": "PTS",
+      "k": "PTS MON",
       "hi": true
      },
      {
       "v": 27,
-      "k": "PTS"
+      "k": "PTS THU"
      },
      {
       "v": 11,
-      "k": "AST"
+      "k": "AST THU"
      }
     ],
     "badge": "TIED RAPTORS RECORD"
