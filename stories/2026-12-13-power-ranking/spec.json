@@ -142,7 +142,7 @@
      "do": "stats"
     },
     {
-     "say": "plus the assist on the winner in New Orleans.",
+     "say": "In the final minute, he found Bassey for the go-ahead bucket.",
      "do": "badge"
     }
    ]
@@ -220,7 +220,7 @@
    },
    "lines": [
     {
-     "say": "Boston's first Cup title.",
+     "say": "Boston's first Cup title, ninety-four, eighty-four.",
      "do": "score"
     }
    ]
@@ -388,8 +388,12 @@
    },
    "lines": [
     {
-     "say": "Just missed: Randle's thirty-two in overtime, and Giannis.",
+     "say": "Just missed: Randle's thirty-two in overtime,",
      "do": "stats"
+    },
+    {
+     "say": "and Giannis: twenty-three, sixteen and seven on Saturday.",
+     "do": "badge"
     }
    ]
   },
