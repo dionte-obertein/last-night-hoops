@@ -9,7 +9,7 @@
    "home": "SAS",
    "card": {
     "big": "46",
-    "kicker": "WEMBY \u00b7 DOWN 24",
+    "kicker": "WEMBY · DOWN 24",
     "punch": "THAT'S #1",
     "big_y": 640,
     "scene": {
@@ -21,10 +21,13 @@
      "skin": "dark",
      "mode": "score",
      "spots": [
-      "paint"
+      "left-elbow"
      ],
      "freeze": 1.0,
-     "freeze_cam": 0
+     "freeze_cam": 0,
+     "shots": [
+      "floater"
+     ]
     }
    },
    "lines": [
@@ -522,6 +525,7 @@
   "Ten technical fouls in Pacers-Pistons: one source, cut; ejection reasons not given",
   "Clippers missed 7 FTs in 4th, Wemby 8 of 14 OT points, Wemby first lead at 1:25: single source, cut",
   "Zubac 28 and 16: one outlet, cut",
-  "Pelicans score confirmed via AP + NBA.com before use"
+  "Pelicans score confirmed via AP + NBA.com before use",
+  "Whistle: hook scene moved from paint drive to left-elbow floater (paint freeze put the Clippers defender's head inside the net on the cover)"
  ]
 }
