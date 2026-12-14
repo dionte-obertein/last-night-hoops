@@ -1,0 +1,527 @@
+{
+ "slug": "2026-12-14",
+ "games_date": "2026-12-13",
+ "date_label": "SUN DEC 13",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "SAS",
+   "home": "SAS",
+   "card": {
+    "big": "46",
+    "kicker": "WEMBY \u00b7 DOWN 24",
+    "punch": "THAT'S #1",
+    "big_y": 640,
+    "scene": {
+     "team": "SAS",
+     "opp": "LAC",
+     "home": "SAS",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Forty-six points. Fifteen boards. Eight assists."
+    },
+    {
+     "say": "And Wemby's Spurs were down twenty-four.",
+     "cap": "DOWN *24*"
+    },
+    {
+     "say": "That's number one. Here's the top five.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "NOP",
+   "rank": 5,
+   "card": {
+    "first": "MICHAEL",
+    "last": "PORTER JR.",
+    "team": "NOP",
+    "badge": "PELICANS 122, KINGS 110",
+    "scene": {
+     "opp": "SAC",
+     "home": "SAC",
+     "skin": "light",
+     "final": {
+      "NOP": 122,
+      "SAC": 110
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 28,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five. Michael Porter Junior's Pelicans debut: twenty-eight points.",
+     "do": "stats"
+    },
+    {
+     "say": "Pelicans win in Sacramento.",
+     "cap": "*122-110*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "IND",
+   "rank": 4,
+   "card": {
+    "first": "AARON",
+    "last": "NESMITH",
+    "team": "IND",
+    "badge": "PACERS 122, PISTONS 108",
+    "scene": {
+     "opp": "DET",
+     "home": "IND",
+     "skin": "light",
+     "final": {
+      "IND": 122,
+      "DET": 108
+     },
+     "spots": [
+      "left-corner",
+      "paint",
+      "right-wing",
+      "left-wing",
+      "paint",
+      "right-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 32,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four. Aaron Nesmith drops thirty-two on Detroit.",
+     "do": "stats"
+    },
+    {
+     "say": "Pacers win it, one twenty-two, one-oh-eight.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "DET",
+   "same_story": true,
+   "card": {
+    "top": "PISTONS EJECTED",
+    "value": "2",
+    "label": "PLAYERS",
+    "sub": "ROBINSON + A. THOMPSON",
+    "color": "red",
+    "team": "DET",
+    "scene": {
+     "mode": "walkoff",
+     "team": "DET",
+     "opp": "IND",
+     "home": "IND",
+     "final": {
+      "IND": 122,
+      "DET": 108
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Two Pistons got ejected:",
+     "do": "number"
+    },
+    {
+     "say": "Duncan Robinson and Ausar Thompson.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "CHI",
+   "rank": 3,
+   "card": {
+    "title": "STREAK OVER",
+    "final": {
+     "CHI": 115,
+     "HOU": 107
+    },
+    "label": "IN CHICAGO",
+    "note": "ROCKETS HAD WON 7",
+    "scene": {
+     "mode": "celebrate",
+     "team": "CHI",
+     "opp": "HOU",
+     "home": "CHI",
+     "final": {
+      "CHI": 115,
+      "HOU": 107
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three. The Bulls snap Houston's seven-game win streak.",
+     "do": "score"
+    },
+    {
+     "say": "One-fifteen, one-oh-seven.",
+     "cap": "*115-107*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "rank": 2,
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "team": "BOS",
+    "badge": "6 STRAIGHT WINS",
+    "scene": {
+     "opp": "BKN",
+     "home": "BKN",
+     "number": 0,
+     "skin": "dark",
+     "final": {
+      "BOS": 115,
+      "BKN": 105
+     },
+     "spots": [
+      "right-corner",
+      "paint",
+      "left-wing",
+      "right-wing",
+      "paint",
+      "left-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 36,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number two. Fresh off the Cup title, Tatum drops thirty-six",
+     "do": "stats"
+    },
+    {
+     "say": "and eleven assists in Brooklyn."
+    },
+    {
+     "say": "Six straight for Boston.",
+     "cap": "*6* STRAIGHT",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "OKC",
+   "card": {
+    "first": "SHAI",
+    "last": "GILGEOUS-ALEXANDER",
+    "team": "OKC",
+    "badge": "THUNDER 116, RAPTORS 110",
+    "scene": {
+     "opp": "TOR",
+     "home": "OKC",
+     "number": 2,
+     "skin": "dark",
+     "final": {
+      "OKC": 116,
+      "TOR": 110
+     },
+     "spots": [
+      "right-elbow",
+      "left-midrange",
+      "paint",
+      "ft-line",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 32,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Also last night: SGA scored thirty-two,",
+     "do": "stats"
+    },
+    {
+     "say": "and the Thunder rallied in the fourth to beat Toronto.",
+     "cap": "*116-110*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "lead",
+   "team": "LAC",
+   "rank": 1,
+   "card": {
+    "team": "LAC",
+    "opp": "SAS",
+    "lead": 24,
+    "final": {
+     "SAS": 111,
+     "LAC": 106
+    },
+    "stat": {
+     "v": "97-97",
+     "k": "END OF REG"
+    },
+    "tag": "SPURS WIN IN OT"
+   },
+   "lines": [
+    {
+     "say": "Number one. Two days after losing the Cup final,",
+     "do": "up"
+    },
+    {
+     "say": "the Spurs fell behind the Clippers by twenty-four."
+    },
+    {
+     "say": "All the way back. Overtime.",
+     "do": "collapse"
+    },
+    {
+     "say": "And won it, one-eleven, one-oh-six.",
+     "do": "final"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "same_story": true,
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "SPURS 111, CLIPPERS 106 OT",
+    "scene": {
+     "opp": "LAC",
+     "home": "SAS",
+     "number": 1,
+     "skin": "dark",
+     "final": {
+      "SAS": 111,
+      "LAC": 106
+     },
+     "spots": [
+      "left-corner",
+      "paint",
+      "right-wing",
+      "left-wing",
+      "paint",
+      "right-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 46,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Wemby carried them: forty-six,",
+     "do": "stats"
+    },
+    {
+     "say": "fifteen rebounds and eight assists."
+    },
+    {
+     "say": "And a rookie added seventeen, all in the second half.",
+     "cap": "*17* OFF THE BENCH",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "EVERY NIGHT.",
+     "EVERY GAME.",
+     "WEMBY'S LINE:"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Follow, we recap every night.",
+     "do": "ask"
+    },
+    {
+     "say": "And remember Wemby's line:",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap last night: Wemby had 46 points, 15 rebounds and 8 assists as the Spurs came back from 24 down to beat the Clippers 111-106 in overtime. Tatum scored 36 with 11 assists as the Celtics won their sixth straight, 115-105 in Brooklyn, two days after the NBA Cup title. The Bulls snapped Houston's seven-game win streak 115-107, Aaron Nesmith scored 32 in a Pacers win over Detroit with two Pistons ejected, Michael Porter Jr. had 28 in his Pelicans debut, and SGA scored 32 as OKC beat Toronto.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#wembanyama",
+   "#spurs",
+   "#celtics"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Spurs beat Clippers 111-106 in OT; came back from 24 down; regulation ended 97-97",
+   "sources": [
+    "research/2026-12-13.json facts (CBS Sports, Yahoo Sports, AP headline, NBA.com, GSM/NBA)"
+   ]
+  },
+  {
+   "claim": "Wembanyama 46 pts, 15 reb, 8 ast",
+   "sources": [
+    "CBS Sports",
+    "Yahoo Sports",
+    "AP headline",
+    "BasketUSA (via research)"
+   ]
+  },
+  {
+   "claim": "Rookie (Ja'Kobi Gillespie) scored 17 off the bench, all in the second half",
+   "sources": [
+    "CBS Sports",
+    "Yahoo Sports (via research)"
+   ]
+  },
+  {
+   "claim": "Spurs lost the NBA Cup final to Boston two days earlier",
+   "sources": [
+    "CBS Sports",
+    "AFP via Flashscore (via research)"
+   ]
+  },
+  {
+   "claim": "Wemby #1, Tatum #0, SGA #2; skins dark/dark/dark",
+   "sources": [
+    "verified in earlier specs 2026-12-01, 2026-12-05, 2026-12-09 (team rosters + NBA.com)"
+   ]
+  },
+  {
+   "claim": "Celtics 115-105 at Nets, sixth straight win",
+   "sources": [
+    "ESPN recap",
+    "NBA.com",
+    "AFP via Flashscore",
+    "GSM/NBA"
+   ]
+  },
+  {
+   "claim": "Tatum 36 points, 11 assists",
+   "sources": [
+    "WHDH/AP: Tatum leads the Celtics past the Nets 115-105",
+    "TalkBasket: Tatum drops 36",
+    "Particle: Tatum's 36 Points",
+    "AFP via research"
+   ]
+  },
+  {
+   "claim": "Thunder 116-110 over Raptors, SGA 32, rallied in the 4th",
+   "sources": [
+    "Yahoo Sports: Gilgeous-Alexander scores 32 as Thunder beat Raptors 116-110",
+    "ABC News/AP: Thunder rally in the 4th quarter and beat the Raptors 116-110",
+    "TalkBasket: Thunder rally in the fourth"
+   ]
+  },
+  {
+   "claim": "Bulls 115-107 over Rockets, ending Rockets' 7-game win streak",
+   "sources": [
+    "CBS Chicago",
+    "TalkBasket",
+    "Field Level Media (via research)",
+    "ESPN recap"
+   ]
+  },
+  {
+   "claim": "Pacers 122-108 over Pistons, Nesmith 32",
+   "sources": [
+    "ESPN / Yahoo final score",
+    "NerdSports: Pacers beat Pistons behind Nesmith's 32",
+    "Legion Report: Aaron Nesmith scores 32",
+    "dongqiudi: Nesmith's 32 points"
+   ]
+  },
+  {
+   "claim": "Pistons' Duncan Robinson and Ausar Thompson ejected",
+   "sources": [
+    "Yahoo Sports: Ausar Thompson joins Duncan Robinson as the second Piston ejected",
+    "Heavy: Pistons' Ausar Thompson, Duncan Robinson Ejected",
+    "ClutchPoints: Ausar Thompson ejected"
+   ]
+  },
+  {
+   "claim": "Pelicans 122-110 at Kings; Michael Porter Jr. 28 in Pelicans debut; ended 3-game skid",
+   "sources": [
+    "ABC News/AP: Porter scores 28 points in his debut as Pelicans down Kings 122-110 to end 3-game skid",
+    "NBA.com Game Recap: Pelicans 122, Kings 110",
+    "Legion Report: Michael Porter Jr. Scores 28"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Gillespie named only as 'a rookie off the bench' (pronunciation unknown)",
+  "Amen Thompson 31 in the loss: only one source, cut",
+  "Ten technical fouls in Pacers-Pistons: one source, cut; ejection reasons not given",
+  "Clippers missed 7 FTs in 4th, Wemby 8 of 14 OT points, Wemby first lead at 1:25: single source, cut",
+  "Zubac 28 and 16: one outlet, cut",
+  "Pelicans score confirmed via AP + NBA.com before use"
+ ]
+}
