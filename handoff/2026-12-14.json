@@ -12,12 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-14T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-14T07:27:46-06:00 buzzer: built recap (Monday countdown, full slate of 6 games; shocking number hook, seamless loop ending, Winward voice), fact-checked from research/2026-12-13.json + own 2-source checks (Tatum 36/11, SGA 32, Nesmith 32, Pistons ejections, MPJ 28 debut, Pelicans score), reality-checked; ready for Whistle (77.1 s)",
     "2026-12-14T08:13:53-06:00 whistle: checking",
     "2026-12-14T08:18:16-06:00 whistle: facts pass; hook/cover frame has the Clippers defender's head inside the net (reality rule). Fixing: hook moved to a left-elbow floater, full re-render running. Do not post the current mp4.",
-    "2026-12-14T09:19:05-06:00 whistle: approved after fixing hook (defender inside net) and re-rendering; facts and frames pass"
+    "2026-12-14T09:19:05-06:00 whistle: approved after fixing hook (defender inside net) and re-rendering; facts and frames pass",
+    "2026-12-14T09:45:16-06:00 coach: scheduled on Instagram and TikTok for 10:01 Central (9:00 slot passed during re-render)"
   ],
   "check": {
     "by": "whistle",
@@ -37,5 +38,17 @@
     "fixed": [
       "hook scene: paint drive -> left-elbow floater, video re-rendered"
     ]
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b200f050367622328465e2a",
+      "due": "2026-12-14T10:01:00-06:00",
+      "scheduled_at": "2026-12-14T09:45:09-06:00"
+    },
+    "tiktok": {
+      "id": "6b200f0b5f640df8f7a6915d",
+      "due": "2026-12-14T10:01:00-06:00",
+      "scheduled_at": "2026-12-14T09:45:15-06:00"
+    }
   }
 }
