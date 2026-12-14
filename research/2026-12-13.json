@@ -1,0 +1,285 @@
+{
+  "games_date": "2026-12-13",
+  "made_at": "2026-12-14T04:56:43-06:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "LAC",
+      "home": "SAS",
+      "final": {
+        "LAC": 106,
+        "SAS": 111
+      },
+      "quarters": null,
+      "headline": "Wembanyama drops 46 and 15 as the Spurs erase a 24-point hole and beat the Clippers 111-106 in OT",
+      "facts": [
+        {
+          "claim": "The San Antonio Spurs beat the LA Clippers 111-106 in overtime in San Antonio on Sunday, Dec. 13, 2026.",
+          "sources": [
+            "CBS Sports: Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers",
+            "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')",
+            "NBA.com video: Game Recap: Spurs 111, Clippers 106 (Dec. 13)",
+            "AP headline (via Greenwich Time): Wembanyama has 46 points, 15 rebounds as Spurs rally to topple Clippers 111-106 in overtime"
+          ]
+        },
+        {
+          "claim": "The Spurs came back from 24 points down to win.",
+          "sources": [
+            "CBS Sports: Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers",
+            "Yahoo Sports (Kari Anderson): Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT",
+            "Sky Sports: Victor Wembanyama shines as San Antonio Spurs rally from 24-point deficit",
+            "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')"
+          ]
+        },
+        {
+          "claim": "Victor Wembanyama had 46 points, 15 rebounds and 8 assists.",
+          "sources": [
+            "CBS Sports: Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers",
+            "Yahoo Sports (Kari Anderson): Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT",
+            "BasketUSA: Avec 46 points, 15 rebonds et 8 passes, Victor Wembanyama sort les Spurs de l'enfer",
+            "AP headline (via Greenwich Time): Wembanyama has 46 points, 15 rebounds as Spurs rally to topple Clippers 111-106 in overtime"
+          ]
+        },
+        {
+          "claim": "Regulation ended tied 97-97; the Spurs scored 14 points in overtime.",
+          "sources": [
+            "GSM Global News: NBA Results on December 13 (credited 'Source: NBA') (regulation 97-97)",
+            "Yahoo Sports (Kari Anderson): Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT (14 OT points; 111-14 = 97)"
+          ]
+        },
+        {
+          "claim": "Rookie Ja'Kobi Gillespie scored 17 points off the bench, all of them in the second half.",
+          "sources": [
+            "CBS Sports: Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers",
+            "Yahoo Sports (Kari Anderson): Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT"
+          ]
+        },
+        {
+          "claim": "The game came two days after the Spurs lost the NBA Cup final to the Boston Celtics.",
+          "sources": [
+            "CBS Sports: Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers",
+            "AFP via Flashscore: NBA roundup Dec 13, 2026"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Victor Wembanyama (SAS) 46 pts, 15 reb, 8 ast, 3 blk, 3 stl, 18-35 FG",
+        "Darius Garland (LAC) 28 pts",
+        "Ja'Kobi Gillespie (SAS) 17 pts off the bench, 5-7 3PT, 5 stl",
+        "Brandon Ingram (LAC) 22 pts"
+      ],
+      "notes": "Wemby's blk/stl/FG, Garland 28, Ingram 22 and Gillespie's 5-7 3PT and 5 steals are CBS only: fine in top_lines, need a 2nd source before a script. Quarter scores not found (only Q1 LAC 36-15 from CBS). Records per Yahoo only: Spurs 21-5, Clippers 5-19."
+    },
+    {
+      "away": "BOS",
+      "home": "BKN",
+      "final": {
+        "BOS": 115,
+        "BKN": 105
+      },
+      "quarters": null,
+      "headline": "Fresh off the NBA Cup title, Boston wins its sixth straight, 115-105 in Brooklyn",
+      "facts": [
+        {
+          "claim": "The Boston Celtics won 115-105 at the Brooklyn Nets on Sunday, Dec. 13, 2026.",
+          "sources": [
+            "app.hooplifenba.com NBA Scores Sunday Dec 13, 2026 (scores feed)",
+            "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')",
+            "ESPN: Celtics 115-105 Nets (Dec 13, 2026) Final Score",
+            "NBA.com video: Game Recap: Celtics 115, Nets 105 (Dec. 13)"
+          ]
+        },
+        {
+          "claim": "It was Boston's sixth straight win.",
+          "sources": [
+            "AFP via Flashscore: NBA roundup Dec 13, 2026",
+            "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')"
+          ]
+        },
+        {
+          "claim": "The Celtics beat the Spurs in the NBA Cup final two days earlier.",
+          "sources": [
+            "AFP via Flashscore: NBA roundup Dec 13, 2026",
+            "CBS Sports: Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Jayson Tatum (BOS) 36 pts, 11 ast, 6 reb (20 in the 3rd quarter)",
+        "Julius Randle (BKN) 26 pts",
+        "Derrick White (BOS) 22 pts"
+      ],
+      "notes": "All stat lines are AFP only (no box score feed reached this run). Boston trailed until midway through the 3rd (AFP only)."
+    },
+    {
+      "away": "TOR",
+      "home": "OKC",
+      "final": {
+        "TOR": 110,
+        "OKC": 116
+      },
+      "quarters": null,
+      "headline": "Shai scores 32 and the Thunder hold off Toronto 116-110",
+      "facts": [
+        {
+          "claim": "The Oklahoma City Thunder beat the Toronto Raptors 116-110 in Oklahoma City on Sunday, Dec. 13, 2026.",
+          "sources": [
+            "app.hooplifenba.com NBA Scores Sunday Dec 13, 2026 (scores feed)",
+            "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')",
+            "AFP via Flashscore: NBA roundup Dec 13, 2026"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Shai Gilgeous-Alexander (OKC) 32 pts",
+        "Scottie Barnes (TOR) 24 pts, 14 reb, 6 ast"
+      ],
+      "notes": "Stat lines and the late SGA jumper are AFP only."
+    },
+    {
+      "away": "HOU",
+      "home": "CHI",
+      "final": {
+        "HOU": 107,
+        "CHI": 115
+      },
+      "quarters": null,
+      "headline": "Bulls snap Houston's seven-game win streak, 115-107",
+      "facts": [
+        {
+          "claim": "The Chicago Bulls beat the Houston Rockets 115-107 in Chicago on Sunday, Dec. 13, 2026.",
+          "sources": [
+            "app.hooplifenba.com NBA Scores Sunday Dec 13, 2026 (scores feed)",
+            "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')"
+          ]
+        },
+        {
+          "claim": "The loss ended the Rockets' seven-game winning streak.",
+          "sources": [
+            "Field Level Media roundup (953thescore.com, kwsn.com): NBA roundup: Bulls halt Rockets' seven-game winning streak",
+            "Archysport: Bulls Snap Rockets' 7-Game Streak; Wembanyama Drops 46 in OT Win"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Amen Thompson (HOU) 31 pts in the loss"
+      ],
+      "notes": "Thompson 31 is GSM Global News only."
+    },
+    {
+      "away": "DET",
+      "home": "IND",
+      "final": {
+        "DET": 108,
+        "IND": 122
+      },
+      "quarters": null,
+      "headline": "Nesmith scores 32 as the Pacers beat the Pistons 122-108",
+      "facts": [
+        {
+          "claim": "The Indiana Pacers beat the Detroit Pistons 122-108 in Indianapolis on Sunday, Dec. 13, 2026.",
+          "sources": [
+            "app.hooplifenba.com NBA Scores Sunday Dec 13, 2026 (scores feed)",
+            "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')",
+            "ESPN: Pacers 122-108 Pistons (Dec 13, 2026) Final Score"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Aaron Nesmith (IND) 32 pts"
+      ],
+      "notes": "Nesmith 32 is GSM Global News only."
+    },
+    {
+      "away": "NOP",
+      "home": "SAC",
+      "final": {
+        "NOP": 122,
+        "SAC": 110
+      },
+      "quarters": null,
+      "headline": "Pelicans win 122-110 in Sacramento (score single-source, confirm)",
+      "facts": [],
+      "top_lines": [],
+      "notes": "SINGLE SOURCE GAME: final 122-110 comes from GSM Global News only (hooplife feed was pre-game when read). Writers must confirm 122-110 on a box score before putting the number on screen. No stat lines found."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Victor Wembanyama's 46 points, 15 rebounds and 8 assists as San Antonio erased a 24-point deficit and beat the Clippers 111-106 in OT (CBS, Yahoo, AP headline, BasketUSA)",
+    "Boston's sixth straight win, 115-105 at Brooklyn, two days after winning the NBA Cup (AFP, GSM, CBS)"
+  ],
+  "game_of_the_night": {
+    "game": "LAC @ SAS",
+    "why": "Easy pick: the only overtime game, the biggest comeback of the night (24 points), a 46-15-8 star line from Wembanyama, and a Spurs team bouncing back two days after losing the NBA Cup final. Every other game was decided by 6+ in regulation.",
+    "final_minutes": [
+      {
+        "clock": "1:25 4th",
+        "score": "SAS 96-95",
+        "play": "Wembanyama layup gives San Antonio its first lead of the night.",
+        "sources": [
+          "CBS Sports: Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "4th quarter (no clock)",
+        "score": "n/a",
+        "play": "Clippers miss seven free throws in the fourth quarter, helping the Spurs force overtime.",
+        "sources": [
+          "Yahoo Sports (Kari Anderson): Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:00 4th",
+        "score": "97-97",
+        "play": "Regulation ends tied, sending it to overtime.",
+        "sources": [
+          "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')",
+          "Yahoo Sports (Kari Anderson): Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT (14 Spurs OT points imply 97 at end of regulation)"
+        ]
+      },
+      {
+        "clock": "OT",
+        "score": "n/a",
+        "play": "Wembanyama scores 8 of the Spurs' 14 overtime points and assists on 6 more.",
+        "sources": [
+          "Yahoo Sports (Kari Anderson): Victor Wembanyama, Spurs storm back from 24-point deficit to beat Clippers in OT"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:00 OT",
+        "score": "SAS 111-106",
+        "play": "Final: Spurs win in overtime.",
+        "sources": [
+          "CBS Sports: Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers",
+          "GSM Global News: NBA Results on December 13 (credited 'Source: NBA')",
+          "NBA.com video: Game Recap: Spurs 111, Clippers 106 (Dec. 13)"
+        ]
+      }
+    ],
+    "notes": "No play-by-play reached this run (research cap). Clutch should pull the last 3 minutes of the 4th and OT from NBA.com play-by-play: https://www.nba.com/game/0022600353-clippers-vs-spurs-san-antonio-tx-12-13-2026 and check 2 sources per play."
+  },
+  "cut": [
+    "Wembanyama layup at 1:25 for SAS's first lead, 96-95 (CBS only)",
+    "Clippers missed 7 free throws in the 4th (Yahoo only)",
+    "Wembanyama scored 8 of 14 Spurs OT points, assisted on 6 more (Yahoo only)",
+    "Clippers led 36-15 after the 1st quarter, shot 68% (CBS only)",
+    "Clippers' fourth straight loss (CBS only)",
+    "Wembanyama 20th fastest to 5,000 career points (CBS only)",
+    "Wembanyama's 8th 40-point game this season, Spurs 7-1 in them, season high 52 (Yahoo only)",
+    "Gillespie scored 14 in the first 8 minutes of the 4th (Yahoo only)",
+    "De'Aaron Fox out at least 3 weeks with a right hamstring strain; Dylan Harper (ankle) and Keldon Johnson (hamstring) out (CBS only)",
+    "Tobias Harris season debut after 26 games out with a calf strain (CBS only)",
+    "NBA Cup final score 94-84 (CBS only)",
+    "Spurs 21-5, Clippers 5-19 (Yahoo only)",
+    "Tatum scored 20 in the 3rd quarter; Boston trailed until midway through the 3rd; Tatum named Cup MVP; Boston one game behind East-leading 76ers (AFP only)",
+    "SGA mid-range jumper with 30 seconds left for a 7-point lead; OKC moved to 13-12 (AFP only)",
+    "Amen Thompson 31 pts; Aaron Nesmith 32 pts (GSM only)",
+    "Pelicans 122-110 at Sacramento final score (GSM only; kept in final field, flagged in notes)",
+    "Pelicans snapped a three-game losing streak (GSM only); Porter Jr. Pelicans debut (Archysport headline only)",
+    "Stat lines in top_lines with one source are listed in each game's notes: fine for top_lines, need a 2nd source before a script"
+  ]
+}
