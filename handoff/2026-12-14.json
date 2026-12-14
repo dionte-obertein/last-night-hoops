@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-14",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-14T07:27:46-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-14.mp4",
+  "length_s": 77.1,
+  "thumbnailOffset": 1300,
+  "cover": "46 / WEMBY · DOWN 24",
+  "caption": "NBA recap last night: Wemby had 46 points, 15 rebounds and 8 assists as the Spurs came back from 24 down to beat the Clippers 111-106 in overtime. Tatum scored 36 with 11 assists as the Celtics won their sixth straight, 115-105 in Brooklyn, two days after the NBA Cup title. The Bulls snapped Houston's seven-game win streak 115-107, Aaron Nesmith scored 32 in a Pacers win over Detroit with two Pistons ejected, Michael Porter Jr. had 28 in his Pelicans debut, and SGA scored 32 as OKC beat Toronto.\n\n#nba #nbarecap #wembanyama #spurs #celtics",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-14T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-14T07:27:46-06:00 buzzer: built recap (Monday countdown, full slate of 6 games; shocking number hook, seamless loop ending, Winward voice), fact-checked from research/2026-12-13.json + own 2-source checks (Tatum 36/11, SGA 32, Nesmith 32, Pistons ejections, MPJ 28 debut, Pelicans score), reality-checked; ready for Whistle (77.1 s)"
+  ]
+}
