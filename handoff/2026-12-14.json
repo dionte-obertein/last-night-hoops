@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-14T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-14T07:27:46-06:00 buzzer: built recap (Monday countdown, full slate of 6 games; shocking number hook, seamless loop ending, Winward voice), fact-checked from research/2026-12-13.json + own 2-source checks (Tatum 36/11, SGA 32, Nesmith 32, Pistons ejections, MPJ 28 debut, Pelicans score), reality-checked; ready for Whistle (77.1 s)"
-  ]
+    "2026-12-14T07:27:46-06:00 buzzer: built recap (Monday countdown, full slate of 6 games; shocking number hook, seamless loop ending, Winward voice), fact-checked from research/2026-12-13.json + own 2-source checks (Tatum 36/11, SGA 32, Nesmith 32, Pistons ejections, MPJ 28 debut, Pelicans score), reality-checked; ready for Whistle (77.1 s)",
+    "2026-12-14T08:13:53-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-14T08:13:53-06:00"
+  }
 }
