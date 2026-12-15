@@ -1,0 +1,319 @@
+{
+  "games_date": "2026-12-14",
+  "made_at": "2026-12-15T04:57:21-06:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "BKN",
+      "home": "DET",
+      "final": {
+        "BKN": 108,
+        "DET": 106
+      },
+      "quarters": {
+        "BKN": [
+          22,
+          30,
+          25,
+          31
+        ],
+        "DET": [
+          28,
+          24,
+          29,
+          25
+        ]
+      },
+      "headline": "Julius Randle's turnaround at the buzzer lifts the Nets past the Pistons 108-106 after Detroit tied it with 1.8 seconds left",
+      "facts": [
+        {
+          "claim": "The Brooklyn Nets beat the Detroit Pistons 108-106 in Detroit on Monday, Dec. 14, 2026.",
+          "sources": [
+            "NBA.com video: Game Recap: Nets 108, Pistons 106 (Dec. 14)",
+            "VAVEL USA: Brooklyn Nets 108-106 Detroit Pistons, Egor Demin seals dramatic NBA win late (box score + play-by-play)",
+            "Legion Report: Nets 108, Pistons 106: Julius Randle Has 25 and 11 Rebounds as the Nets Edge the Pistons"
+          ]
+        },
+        {
+          "claim": "Julius Randle hit the game-winning shot, a turnaround jumper at the buzzer.",
+          "sources": [
+            "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
+            "The Ticket / Yardbarker: Nets' Julius Randle scores 25, hits game-winner against Pistons",
+            "NBA.com Inside the Game blueprint: The Brooklyn Nets held off Detroit's late push with Randle's clutch finish",
+            "Newsy Today: Julius Randle Hits Fadeaway Buzzer-Beater to Lift Nets Past Pistons 108-106"
+          ]
+        },
+        {
+          "claim": "Randle finished with 25 points and 11 rebounds.",
+          "sources": [
+            "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
+            "VAVEL USA: Brooklyn Nets 108-106 Detroit Pistons, Egor Demin seals dramatic NBA win late (box score + play-by-play)",
+            "Legion Report: Nets 108, Pistons 106: Julius Randle Has 25 and 11 Rebounds as the Nets Edge the Pistons",
+            "The Ticket / Yardbarker: Nets' Julius Randle scores 25, hits game-winner against Pistons"
+          ]
+        },
+        {
+          "claim": "Rookie Mikel Brown Jr. had 22 points and 8 assists; Noah Clowney scored 21 and Egor Demin 19.",
+          "sources": [
+            "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
+            "VAVEL USA: Brooklyn Nets 108-106 Detroit Pistons, Egor Demin seals dramatic NBA win late (box score + play-by-play)"
+          ]
+        },
+        {
+          "claim": "Detroit played without Cade Cunningham and Jalen Duren.",
+          "sources": [
+            "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
+            "VAVEL USA: Brooklyn Nets 108-106 Detroit Pistons, Egor Demin seals dramatic NBA win late (box score + play-by-play)"
+          ]
+        },
+        {
+          "claim": "The loss dropped Detroit to 15-10.",
+          "sources": [
+            "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
+            "VAVEL USA: Brooklyn Nets 108-106 Detroit Pistons, Egor Demin seals dramatic NBA win late (box score + play-by-play)"
+          ]
+        },
+        {
+          "claim": "Demin made three straight free throws in the final minute to put Brooklyn ahead.",
+          "sources": [
+            "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
+            "VAVEL USA: Brooklyn Nets 108-106 Detroit Pistons, Egor Demin seals dramatic NBA win late (box score + play-by-play)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Julius Randle (BKN) 25 pts, 11 reb, game-winner",
+        "Mikel Brown Jr. (BKN) 22 pts, 8 ast, 0 TO",
+        "Daniss Jenkins (DET) 21 pts, 5-8 3PT",
+        "Egor Demin (BKN) 19 pts, 9-9 FT"
+      ],
+      "notes": "Quarters from VAVEL only (single source). Jenkins 21 and 5-8 3PT, Demin 9-9 FT, Brown 0 TO from one source each: fine in top_lines, need a 2nd source before a script. Nets record 9-16 per VAVEL only."
+    },
+    {
+      "away": "GSW",
+      "home": "MEM",
+      "final": {
+        "GSW": 129,
+        "MEM": 135
+      },
+      "quarters": null,
+      "headline": "Grizzlies outscore the Warriors 135-129 in a shootout in Memphis",
+      "facts": [
+        {
+          "claim": "The Memphis Grizzlies beat the Golden State Warriors 135-129 in Memphis on Dec. 14, 2026.",
+          "sources": [
+            "ESPN: Grizzlies 135-129 Warriors (Dec 14, 2026) Final Score",
+            "NBA.com video: Game Recap: Grizzlies 135, Warriors 129 (Dec. 14)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Research cap hit before stat lines or story could be pulled. Writers need their own 2 sources for anything beyond the final."
+    },
+    {
+      "away": "NYK",
+      "home": "HOU",
+      "final": {
+        "NYK": 113,
+        "HOU": 107
+      },
+      "quarters": null,
+      "headline": "Knicks win 113-107 in Houston",
+      "facts": [
+        {
+          "claim": "The New York Knicks beat the Houston Rockets 113-107 in Houston on Dec. 14, 2026.",
+          "sources": [
+            "ESPN: Knicks 113-107 Rockets (Dec 14, 2026) Game Recap",
+            "NBA.com video: Game Recap: Knicks 113, Rockets 107 (Dec. 14)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "No story or stat lines pulled (research cap)."
+    },
+    {
+      "away": "PHI",
+      "home": "ORL",
+      "final": {
+        "PHI": 101,
+        "ORL": 133
+      },
+      "quarters": null,
+      "headline": "Magic rout the 76ers 133-101",
+      "facts": [
+        {
+          "claim": "The Orlando Magic beat the Philadelphia 76ers 133-101 on Dec. 14, 2026.",
+          "sources": [
+            "ESPN: Magic 133-101 76ers (Dec 14, 2026) Game Recap",
+            "NBA.com video: Game Recap: Magic 133, 76ers 101 (Dec. 14)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Home team per pregame schedule (thesportscast.net: 76ers @ Magic). No story or stat lines pulled."
+    },
+    {
+      "away": "ATL",
+      "home": "PHX",
+      "final": {
+        "ATL": 106,
+        "PHX": 124
+      },
+      "quarters": null,
+      "headline": "Suns beat the Hawks 124-106",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Final from ESPN only (single source); not in facts. No story pulled."
+    },
+    {
+      "away": "MIN",
+      "home": "UTA",
+      "final": {
+        "MIN": 119,
+        "UTA": 115
+      },
+      "quarters": null,
+      "headline": "Timberwolves edge the Jazz 119-115 in Utah",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Final from NBA.com recap video title only (single source). No story pulled."
+    },
+    {
+      "away": "TOR",
+      "home": "CHA",
+      "final": {
+        "TOR": 99,
+        "CHA": 110
+      },
+      "quarters": null,
+      "headline": "Hornets beat the Raptors 110-99",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Final from NBA.com recap video title only (single source). No story pulled."
+    },
+    {
+      "away": "WAS",
+      "home": "BOS",
+      "final": {
+        "WAS": 103,
+        "BOS": 134
+      },
+      "quarters": null,
+      "headline": "Celtics blow out the Wizards 134-103",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Final from NBA.com recap video title only (single source). No story pulled."
+    },
+    {
+      "away": "MIA",
+      "home": "CHI",
+      "final": null,
+      "quarters": null,
+      "headline": "Final not found",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Game was scheduled and played (NBA.com box score page exists) but no final score surfaced within the research cap. Writers must look it up."
+    },
+    {
+      "away": "MIL",
+      "home": "DAL",
+      "final": null,
+      "quarters": null,
+      "headline": "Final not found",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Played (NBA.com and CBS box score pages exist); final not found within the research cap."
+    },
+    {
+      "away": "NOP",
+      "home": "LAL",
+      "final": null,
+      "quarters": null,
+      "headline": "Final not found",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Played (NBA.com box score page exists); final not found within the research cap."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Julius Randle's turnaround jumper at the buzzer beats the Pistons 108-106 (NY Post via Yahoo, The Ticket/Yardbarker, NBA.com)"
+  ],
+  "game_of_the_night": {
+    "game": "BKN @ DET",
+    "why": "Closest game of the night (2 points), a tying Detroit 3 in the final seconds and a Randle buzzer-beater to win it, with the young Nets beating a 15-10 team on the road. Memphis 135-129 over Golden State and Minnesota 119-115 at Utah were the other close ones but have no verified story.",
+    "final_minutes": [
+      {
+        "clock": "1:56",
+        "score": "BKN 101-100",
+        "play": "Randle putback gives Brooklyn the lead",
+        "sources": [
+          "VAVEL USA: Brooklyn Nets 108-106 Detroit Pistons, Egor Demin seals dramatic NBA win late (box score + play-by-play)"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:22.9",
+        "score": "BKN 104-102 (NY Post has 104-100)",
+        "play": "Demin makes three straight free throws",
+        "sources": [
+          "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
+          "VAVEL USA: Brooklyn Nets 108-106 Detroit Pistons, Egor Demin seals dramatic NBA win late (box score + play-by-play)"
+        ],
+        "single_source": true,
+        "note": "Both sources have the three free throws; the score after them conflicts, so do not state it."
+      },
+      {
+        "clock": "0:04.2",
+        "score": "BKN 106-102",
+        "play": "Demin hits a left-wing jumper",
+        "sources": [
+          "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "before inbound",
+        "score": "BKN 106-103",
+        "play": "Nets foul Isaiah Joe before the inbound; he makes the free throw",
+        "sources": [
+          "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:01.8",
+        "score": "106-106",
+        "play": "Daniss Jenkins hits a game-tying 3",
+        "sources": [
+          "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:00.3",
+        "score": "BKN 108-106",
+        "play": "Randle catches Demin's inbound and hits a 16-foot turnaround over John Collins to win it",
+        "sources": [
+          "NY Post (Brian Lewis) via Yahoo Sports: Julius Randle's last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
+          "The Ticket / Yardbarker: Nets' Julius Randle scores 25, hits game-winner against Pistons",
+          "NBA.com Inside the Game blueprint: The Brooklyn Nets held off Detroit's late push with Randle's clutch finish"
+        ],
+        "single_source": false,
+        "note": "Game-winner and turnaround are 2+ sources; the 0.3 clock and 16-foot distance are NY Post only."
+      }
+    ]
+  },
+  "cut": [
+    "Nets trailed by 12 (44-32) in the first half: NY Post only, and VAVEL lists Detroit's largest lead as 8. Conflict.",
+    "Score after Demin's three free throws (104-100 per NY Post vs 104-102 per VAVEL). Conflict.",
+    "Game-winner came with 0.3 seconds left, from 16 feet, over John Collins: NY Post only.",
+    "Daniss Jenkins' game-tying 3 with 1.8 seconds left: NY Post only.",
+    "Demin's jumper for 106-102 with 4.2 seconds left: NY Post only.",
+    "Mikel Brown Jr. first rookie in Nets history with 20+ points, 8+ assists and no turnovers: NY Post only.",
+    "Nets 3-13 start then 6 wins in 9 games, youngest team in the league: NY Post only.",
+    "Clowney's 21 came in a spot start for Trey Murphy III: NY Post only.",
+    "Pistons blew the game with sloppy play and turnovers: Yahoo headline only, no text read.",
+    "Finals for ATL @ PHX, MIN @ UTA, TOR @ CHA, WAS @ BOS: one source each (kept in final fields, flagged in notes)."
+  ]
+}
