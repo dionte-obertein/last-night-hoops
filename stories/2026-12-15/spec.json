@@ -1,0 +1,584 @@
+{
+ "slug": "2026-12-15",
+ "games_date": "2026-12-14",
+ "date_label": "MON DEC 14",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "BKN",
+   "home": "DET",
+   "card": {
+    "big": "0.0",
+    "kicker": "RANDLE AT THE BUZZER",
+    "punch": "STAT OF THE NIGHT: WAIT",
+    "big_y": 640,
+    "scene": {
+     "team": "BKN",
+     "opp": "DET",
+     "home": "DET",
+     "player": "RANDLE",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "jumper"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Tied game. Zero on the clock. Julius Randle..."
+    },
+    {
+     "say": "and a whole arena in Detroit went silent."
+    },
+    {
+     "say": "And stay for the stat of the night.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "BKN",
+   "home": "DET",
+   "card": {
+    "team": "BKN",
+    "opp": "DET",
+    "home": "DET",
+    "shot": "jumper",
+    "period": "4TH",
+    "spot": "right-elbow",
+    "player": "RANDLE",
+    "skin": "dark",
+    "before": {
+     "BKN": 106,
+     "DET": 106
+    },
+    "after": {
+     "BKN": 108,
+     "DET": 106
+    },
+    "label": "AT THE BUZZER",
+    "sub": "25 PTS · 11 REB"
+   },
+   "lines": [
+    {
+     "say": "Nets at Detroit, tied at one-oh-six.",
+     "do": "setup"
+    },
+    {
+     "say": "Randle catches it, turns, fades...",
+     "do": "shot"
+    },
+    {
+     "say": "Buzzer. Nets win, one-oh-eight, one-oh-six.",
+     "cap": "*GAME WINNER*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MEM",
+   "card": {
+    "first": "CEDRIC",
+    "last": "COWARD",
+    "team": "MEM",
+    "badge": "GRIZZLIES 135, WARRIORS 129",
+    "scene": {
+     "opp": "GSW",
+     "home": "MEM",
+     "skin": "medium",
+     "final": {
+      "MEM": 135,
+      "GSW": 129
+     },
+     "spots": [
+      "paint",
+      "right-wing",
+      "left-elbow",
+      "paint",
+      "top",
+      "right-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 44,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Cedric Coward went off for forty-four. A career high.",
+     "do": "stats"
+    },
+    {
+     "say": "Grizzlies win by six.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "same_story": true,
+   "card": {
+    "first": "STEPH",
+    "last": "CURRY",
+    "team": "GSW",
+    "badge": "40 AND A LOSS",
+    "scene": {
+     "opp": "MEM",
+     "home": "MEM",
+     "number": 30,
+     "skin": "tan",
+     "final": {
+      "MEM": 135,
+      "GSW": 129
+     },
+     "spots": [
+      "left-wing",
+      "right-corner",
+      "top",
+      "left-corner",
+      "deep"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 40,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "And Steph? Forty points, eight threes...",
+     "do": "stats"
+    },
+    {
+     "say": "and a loss.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DAL",
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "team": "DAL",
+    "badge": "MAVS 119, BUCKS 104",
+    "scene": {
+     "opp": "MIL",
+     "home": "DAL",
+     "number": 32,
+     "skin": "light",
+     "final": {
+      "DAL": 119,
+      "MIL": 104
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "right-wing",
+      "paint",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Flagg: thirty-five points, eleven assists, seven boards.",
+     "do": "stats"
+    },
+    {
+     "say": "Mavs over the Bucks, one nineteen, one-oh-four.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "MIA",
+   "home": "CHI",
+   "card": {
+    "team": "MIA",
+    "opp": "CHI",
+    "home": "CHI",
+    "shot": "three",
+    "period": "4TH",
+    "spot": "top",
+    "player": "ADEBAYO",
+    "skin": "dark",
+    "before": {
+     "MIA": 122,
+     "CHI": 120
+    },
+    "after": {
+     "MIA": 125,
+     "CHI": 120
+    },
+    "label": "DAGGER",
+    "sub": "HEAT LED BY 20+"
+   },
+   "lines": [
+    {
+     "say": "Heat up twenty-plus. Bulls get within two.",
+     "do": "setup"
+    },
+    {
+     "say": "Then Bam pulls up from deep...",
+     "do": "shot"
+    },
+    {
+     "say": "Dagger. Heat win by five.",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "MIA",
+   "same_story": true,
+   "card": {
+    "first": "GIANNIS",
+    "last": "ANTETOKOUNMPO",
+    "team": "MIA",
+    "badge": "TRIPLE-DOUBLE",
+    "scene": {
+     "opp": "CHI",
+     "home": "CHI",
+     "number": 7,
+     "skin": "dark",
+     "final": {
+      "MIA": 125,
+      "CHI": 120
+     },
+     "spots": [
+      "paint",
+      "left-block",
+      "paint",
+      "right-elbow"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 28,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Giannis: twenty-eight,",
+     "do": "stats"
+    },
+    {
+     "say": "and a triple-double.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "NYK",
+   "card": {
+    "title": "KNICKS WIN",
+    "final": {
+     "NYK": 113,
+     "HOU": 107
+    },
+    "label": "IN HOUSTON",
+    "note": "BRIDGES 30",
+    "scene": {
+     "mode": "celebrate",
+     "team": "NYK",
+     "opp": "HOU",
+     "home": "HOU",
+     "final": {
+      "NYK": 113,
+      "HOU": 107
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Knicks win in Houston.",
+     "do": "score"
+    },
+    {
+     "say": "Mikal Bridges: thirty points.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "card": {
+    "first": "AUSTIN",
+    "last": "REAVES",
+    "team": "LAL",
+    "badge": "LAKERS 111, PELICANS 103",
+    "scene": {
+     "opp": "NOP",
+     "home": "LAL",
+     "skin": "light",
+     "final": {
+      "LAL": 111,
+      "NOP": 103
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-corner",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Austin Reaves drops thirty-one,",
+     "do": "stats"
+    },
+    {
+     "say": "and the Lakers beat New Orleans.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BOS",
+   "card": {
+    "title": "BLOWOUTS",
+    "final": {
+     "BOS": 134,
+     "WAS": 103
+    },
+    "label": "IN BOSTON",
+    "note": "MAGIC +32 · HORNETS WIN",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "WAS",
+     "home": "BOS",
+     "final": {
+      "BOS": 134,
+      "WAS": 103
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Blowouts: Boston by thirty-one, Orlando by thirty-two,",
+     "do": "score"
+    },
+    {
+     "say": "and Charlotte beat Toronto.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "GSW",
+   "card": {
+    "top": "STAT OF THE NIGHT",
+    "value": "16TH",
+    "label": "ALL-TIME SCORING",
+    "sub": "STEPH PASSES DEROZAN",
+    "team": "GSW",
+    "scene": {
+     "mode": "score",
+     "team": "GSW",
+     "opp": "MEM",
+     "home": "MEM",
+     "number": 30,
+     "player": "CURRY",
+     "skin": "tan",
+     "spots": [
+      "left-wing",
+      "top",
+      "right-wing"
+     ],
+     "final": {
+      "MEM": 135,
+      "GSW": 129
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Stat of the night: Steph passed DeRozan",
+     "do": "number"
+    },
+    {
+     "say": "for sixteenth all-time in scoring.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "EVERY NIGHT.",
+     "EVERY GAME.",
+     "SEND IT."
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Send this to the Nets fan in your group chat.",
+     "do": "ask"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Julius Randle buzzer-beater: NBA recap last night. Randle hit a turnaround jumper at the buzzer to beat the Pistons 108-106 and finished with 25 and 11. Cedric Coward scored a career-high 44 as Memphis beat Steph Curry's 40 and the Warriors 135-129, and Steph passed DeMar DeRozan for 16th on the all-time scoring list. Cooper Flagg had 35, 11 assists and 7 rebounds in a Mavs win over the Bucks, Bam's late three sealed the Heat's 125-120 win in Chicago with a Giannis triple-double, Mikal Bridges scored 30 as the Knicks won in Houston, and Austin Reaves had 31 for the Lakers.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#juliusrandle",
+   "#stephcurry",
+   "#nets"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Nets 108, Pistons 106 in Detroit; Randle game-winning turnaround jumper at the buzzer; tied 106-106 before it (2-pt shot, final margin 2)",
+   "sources": [
+    "research/2026-12-14.json facts: NY Post via Yahoo, Yardbarker/The Ticket, NBA.com, VAVEL, Newsy Today",
+    "CBS scoreboard 108-106"
+   ]
+  },
+  {
+   "claim": "Randle 25 pts, 11 reb",
+   "sources": [
+    "NY Post via Yahoo",
+    "VAVEL",
+    "Legion Report (research)"
+   ]
+  },
+  {
+   "claim": "Grizzlies 135, Warriors 129; Coward 44 pts, career high, 16-of-26 FG",
+   "sources": [
+    "AP via ABC News",
+    "CBS Sports recap (career high)",
+    "NerdSports (44, 16-26)",
+    "NBA.com caption 'Coward erupts for 44'"
+   ]
+  },
+  {
+   "claim": "Curry 40 pts, 8 threes; passed DeRozan for 16th on all-time scoring list (26,940)",
+   "sources": [
+    "AP via ABC News",
+    "CBS Sports recap",
+    "NerdSports (40, 8-14 3PT)"
+   ]
+  },
+  {
+   "claim": "Mavericks 119, Bucks 104; Flagg 35 pts, 11 ast, 7 reb",
+   "sources": [
+    "AP via WTMJ",
+    "ESPN title",
+    "Dallas Sports Journal",
+    "NerdSports"
+   ]
+  },
+  {
+   "claim": "Heat 125, Bulls 120; Heat led by 20+ (22 per VAVEL, 24 per OnTap: both >20); Adebayo three made it 125-120 from 122-120; Bam 30",
+   "sources": [
+    "VAVEL USA",
+    "OnTap Sports Net",
+    "CBS scoreboard (final)"
+   ]
+  },
+  {
+   "claim": "Giannis 28 pts, triple-double",
+   "sources": [
+    "VAVEL (28-14-10)",
+    "OnTap (28-13-10)",
+    "NerdSports headline"
+   ]
+  },
+  {
+   "claim": "Knicks 113, Rockets 107 in Houston; Bridges 30; Durant 27",
+   "sources": [
+    "thesportsleader (AP)",
+    "Bleacher Report",
+    "ESPN title",
+    "VAVEL title"
+   ]
+  },
+  {
+   "claim": "Lakers 111, Pelicans 103; Reaves 31",
+   "sources": [
+    "NerdSports",
+    "Legion Report title",
+    "Yahoo title",
+    "VAVEL title"
+   ]
+  },
+  {
+   "claim": "Celtics 134-103 Wizards; Magic 133-101 76ers; Hornets 110-99 Raptors",
+   "sources": [
+    "CBS scoreboard",
+    "NBA.com recap video titles / ESPN (research)"
+   ]
+  },
+  {
+   "claim": "Jersey #s: Curry 30, Flagg 32, Giannis 7; skins: Randle dark, Coward medium, Curry tan, Flagg light, Bam dark, Giannis dark, Reaves light",
+   "sources": [
+    "verified in earlier specs (2026-12-02, 12-05, 12-08, 12-13)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Flagg breaking a LeBron teen record (Dallas Sports Journal/Mavs PR only)",
+  "Giannis rebound count (13 vs 14 conflict): said 'triple-double' only",
+  "Heat biggest lead exact number (22 vs 24): said 'more than twenty'",
+  "Randle shot clock 0.3 / 16 feet / over John Collins / Jenkins tying three (NY Post only)",
+  "Bridges 'season high', Knicks lost 6 of 7, KD 9-of-29, Rockets 10-of-46 (one source each)",
+  "Coward jersey #23 (AP only): no number shown",
+  "Suns 124-106 Hawks and Wolves 119-115 Jazz finals (one source each): left out",
+  "Reaves 10 assists (one source)"
+ ]
+}
