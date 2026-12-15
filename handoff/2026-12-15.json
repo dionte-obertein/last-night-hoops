@@ -12,13 +12,28 @@
     "mode": "customScheduled",
     "due": "2026-12-15T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-15T07:41:12-06:00 buzzer: built recap (Tuesday classic + Stat of the Night, full slate of 11 games, buzzer-beater override: Randle leads; open-loop hook, final stat + send line ending, Winward voice). Facts from research/2026-12-14.json + own 2-source checks in spec fact_check (Coward 44 career high, Steph 40/8 threes + passes DeRozan, Flagg 35-11-7, Heat 125-120 + Bam/Giannis, Knicks/Bridges 30, Lakers/Reaves 31, blowout finals). Suns-Hawks and Wolves-Jazz left out (one source). Reality-checked; ready for Whistle (75.2 s)",
-    "2026-12-15T08:13:48-06:00 whistle: checking"
+    "2026-12-15T08:13:48-06:00 whistle: checking",
+    "2026-12-15T08:20:23-06:00 whistle: approved (facts 2-sourced, 75.2 s, 3D style, makes go in, audio ok)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-15T08:13:48-06:00"
+    "started": "2026-12-15T08:13:48-06:00",
+    "at": "2026-12-15T08:20:23-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken/on-screen claim is in research/2026-12-14.json facts (Nets 108-106 at DET, Randle buzzer turnaround, 25/11; MEM 135-129; NYK 113-107 at HOU; ORL 133-101) or spec fact_check with 2+ sources (Coward 44 career high, Curry 40/8 threes + passes DeRozan for 16th, Flagg 35-11-7 + 119-104, Heat 125-120 from 122-120 on Bam three + led by 20+, Giannis 28 + triple-double, Bridges 30, Reaves 31 + 111-103, BOS 134-103, CHA over TOR)",
+      "Margins checked: GSW by 6, BOS by 31, ORL by 32, MIA by 5, all match finals",
+      "Web spot-checks (6 searches on Randle/Nets-Pistons, Coward/Curry/DeRozan, Heat-Bulls/Giannis, Flagg/Mavs-Bucks, BOS/CHA finals, Reaves/Bridges): search index returned no Dec 14, 2026 coverage yet, so nothing confirmed or contradicted; scoreboard fetch was refused. Passed on the 2-source rule",
+      "Names fine (Antetokounmpo in pronunciations.json); made-up shield badges; nothing disrespectful",
+      "Video: HTTP 200, 75.2 s, 1080x1920, audio mean -18.4 dB / max -1.1 dB",
+      "Frames: 3D arena style throughout, no flat jersey cards; feet on floor unless jumping; Randle hook jumper, Randle game-winner and Bam three all visibly drop through the net; no overlapping or cut-off text; on-screen scores and counters match facts (106-106 to 108-106, 122-120 to 125-120, 44/40/35/28/31 pts, 113-107, 134-103, 16TH)",
+      "Cover at 1.3 s: 0.0 / RANDLE AT THE BUZZER with the ball at the rim, clean and readable",
+      "Minor, not blocking: a faint translucent square glows around the ball on release in both play cards; Heat and Bulls both wear red in segment 5; in the hook the DET defender stands chest to chest with the shooter after the make (contact, no clipping)",
+      "Caption: numbers match the facts, 5 hashtags, no em dashes"
+    ],
+    "fixed": []
   }
 }
