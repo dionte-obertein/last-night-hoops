@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-15",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-15T07:41:12-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-15.mp4",
+  "length_s": 75.2,
+  "thumbnailOffset": 1300,
+  "cover": "0.0 / RANDLE AT THE BUZZER",
+  "caption": "Julius Randle buzzer-beater: NBA recap last night. Randle hit a turnaround jumper at the buzzer to beat the Pistons 108-106 and finished with 25 and 11. Cedric Coward scored a career-high 44 as Memphis beat Steph Curry's 40 and the Warriors 135-129, and Steph passed DeMar DeRozan for 16th on the all-time scoring list. Cooper Flagg had 35, 11 assists and 7 rebounds in a Mavs win over the Bucks, Bam's late three sealed the Heat's 125-120 win in Chicago with a Giannis triple-double, Mikal Bridges scored 30 as the Knicks won in Houston, and Austin Reaves had 31 for the Lakers.\n\n#nba #nbarecap #juliusrandle #stephcurry #nets",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-15T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-15T07:41:12-06:00 buzzer: built recap (Tuesday classic + Stat of the Night, full slate of 11 games, buzzer-beater override: Randle leads; open-loop hook, final stat + send line ending, Winward voice). Facts from research/2026-12-14.json + own 2-source checks in spec fact_check (Coward 44 career high, Steph 40/8 threes + passes DeRozan, Flagg 35-11-7, Heat 125-120 + Bam/Giannis, Knicks/Bridges 30, Lakers/Reaves 31, blowout finals). Suns-Hawks and Wolves-Jazz left out (one source). Reality-checked; ready for Whistle (75.2 s)"
+  ]
+}
