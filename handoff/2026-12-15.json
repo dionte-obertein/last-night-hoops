@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-15T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-15T07:41:12-06:00 buzzer: built recap (Tuesday classic + Stat of the Night, full slate of 11 games, buzzer-beater override: Randle leads; open-loop hook, final stat + send line ending, Winward voice). Facts from research/2026-12-14.json + own 2-source checks in spec fact_check (Coward 44 career high, Steph 40/8 threes + passes DeRozan, Flagg 35-11-7, Heat 125-120 + Bam/Giannis, Knicks/Bridges 30, Lakers/Reaves 31, blowout finals). Suns-Hawks and Wolves-Jazz left out (one source). Reality-checked; ready for Whistle (75.2 s)"
-  ]
+    "2026-12-15T07:41:12-06:00 buzzer: built recap (Tuesday classic + Stat of the Night, full slate of 11 games, buzzer-beater override: Randle leads; open-loop hook, final stat + send line ending, Winward voice). Facts from research/2026-12-14.json + own 2-source checks in spec fact_check (Coward 44 career high, Steph 40/8 threes + passes DeRozan, Flagg 35-11-7, Heat 125-120 + Bam/Giannis, Knicks/Bridges 30, Lakers/Reaves 31, blowout finals). Suns-Hawks and Wolves-Jazz left out (one source). Reality-checked; ready for Whistle (75.2 s)",
+    "2026-12-15T08:13:48-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-15T08:13:48-06:00"
+  }
 }
