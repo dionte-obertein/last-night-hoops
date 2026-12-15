@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-15T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-15T07:41:12-06:00 buzzer: built recap (Tuesday classic + Stat of the Night, full slate of 11 games, buzzer-beater override: Randle leads; open-loop hook, final stat + send line ending, Winward voice). Facts from research/2026-12-14.json + own 2-source checks in spec fact_check (Coward 44 career high, Steph 40/8 threes + passes DeRozan, Flagg 35-11-7, Heat 125-120 + Bam/Giannis, Knicks/Bridges 30, Lakers/Reaves 31, blowout finals). Suns-Hawks and Wolves-Jazz left out (one source). Reality-checked; ready for Whistle (75.2 s)",
     "2026-12-15T08:13:48-06:00 whistle: checking",
-    "2026-12-15T08:20:23-06:00 whistle: approved (facts 2-sourced, 75.2 s, 3D style, makes go in, audio ok)"
+    "2026-12-15T08:20:23-06:00 whistle: approved (facts 2-sourced, 75.2 s, 3D style, makes go in, audio ok)",
+    "2026-12-15T08:45:14-06:00 coach: scheduled on Instagram and TikTok for 9:00 Central"
   ],
   "check": {
     "by": "whistle",
@@ -35,5 +36,17 @@
       "Caption: numbers match the facts, 5 hashtags, no em dashes"
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b2152738829b86a3c073d07",
+      "due": "2026-12-15T09:00:00-06:00",
+      "scheduled_at": "2026-12-15T08:45:07-06:00"
+    },
+    "tiktok": {
+      "id": "6b21527a0272c4ba7c522642",
+      "due": "2026-12-15T09:00:00-06:00",
+      "scheduled_at": "2026-12-15T08:45:14-06:00"
+    }
   }
 }
