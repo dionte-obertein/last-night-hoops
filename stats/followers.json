@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T22:44:04Z",
+  "updatedAt": "2026-12-16T03:29:36Z",
   "accounts": {
     "lnh-ig": {
       "followers": 2,
       "following": 0,
-      "posts": 22,
-      "shown": "2 followers, 0 following, 22 posts"
+      "posts": null,
+      "shown": "2 followers, 0 following (post count not shown to logged-out view)"
     },
     "lnh-tt": {
       "followers": 9,
@@ -16,8 +16,8 @@
     "disaster-rewind-ig": {
       "followers": 0,
       "following": 0,
-      "posts": 18,
-      "shown": "0 followers, 0 following, 18 posts"
+      "posts": null,
+      "shown": "0 followers, 0 following (post count not shown to logged-out view)"
     }
   },
   "history": [
