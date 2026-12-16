@@ -12,13 +12,27 @@
     "mode": "customScheduled",
     "due": "2026-12-16T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-16T07:28:13-06:00 buzzer: built recap (Wednesday Collapse of the Night, light night of 2 games: Cavs' late 111-107 lead lost to Wemby's 19 in the 4th, then Jokic 30 + Jokic/Morant ejections; contradiction hook, binary comment question ending, Winward voice). Facts from research/2026-12-15.json + own AP/ESPN checks in spec fact_check (111-107 at 3:28, 2:23 go-ahead, Castle 23/14, Cavs 8 of 9 + 5 straight at home, first win vs CLE since 2022). Spurs 22-5 / fifth straight dropped (Yahoo disagrees). Reality-checked; ready for Whistle (75.1 s)",
-    "2026-12-16T08:14:10-06:00 whistle: checking"
+    "2026-12-16T08:14:10-06:00 whistle: checking",
+    "2026-12-16T08:24:00-06:00 whistle: approved (all facts verified incl. own ESPN check, 75.1 s, 3D style, makes go in, audio OK, cover strong)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-16T08:14:10-06:00"
+    "started": "2026-12-16T08:14:10-06:00",
+    "at": "2026-12-16T08:24:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line, card and caption claim is in research/2026-12-15.json facts or spec fact_check with 2 sources.",
+      "Spot-checked myself: ESPN story 50795586 confirms Mitchell 3 for 111-107 at 3:28, Wemby 17-footer at 2:23 for 112-111, 39/12 with 19 in the 4th, Castle 23 + season-high 14 ast, Mitchell 23, Harden 24, CLE lost 8 of 9 and 5 straight at home, first win vs CLE since Dec 12 2022, NBA-best record.",
+      "Search confirms SAS 117-113 (ESPN, Yahoo, TSN) and Jokic + Ja Morant (Trail Blazers) ejected after late scuffle from an errant groin kick (ESPN, Yahoo, NBC) in DEN 120-111 win.",
+      "Names and pronunciations present (Wembanyama, Wemby, Jokic, Ja Morant); badges are made-up letter badges; nothing disrespectful.",
+      "Video: HTTP 200, 75.1 s, 3D arena style throughout, no flat jersey cards; go-ahead jumper and montage makes visibly drop through the net; feet on floor; no overlapping or cut-off text (only brief word-by-word reveals); scorebug 110-111 -> 112-111, finals 117-113 and 120-111 match facts.",
+      "Cover at 1.3 s: big 19 / WEMBY IN THE 4TH over Wemby driving at the rim, strong and readable.",
+      "Audio: mean -18.0 dB, max -1.1 dB, not silent.",
+      "Caption: 5 hashtags, no em dashes, numbers correct."
+    ],
+    "fixed": []
   }
 }
