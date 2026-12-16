@@ -337,9 +337,9 @@
   "hook_type": "contradiction",
   "hook": "Wemby scored thirty in the NBA Cup final. Tatum scored fourteen. And Tatum's the one holding the MVP trophy.",
   "ending": "binary comment question",
-  "cover": "30 / WEMBY · NO CUP (hook, 1.5 s)",
+  "cover": "30 / WEMBY \u00b7 NO CUP (hook, 1.5 s)",
   "experiments": [
-   "1 name + number cover (30 / WEMBY · NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
+   "1 name + number cover (30 / WEMBY \u00b7 NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
    "2 send line not used (comment question day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -406,9 +406,9 @@
   "hook_type": "shocking number",
   "hook": "Forty-six points. Fifteen boards. Eight assists. And Wemby's Spurs were down twenty-four. That's number one.",
   "ending": "seamless loop",
-  "cover": "46 / WEMBY · DOWN 24 (hook, 1.3 s)",
+  "cover": "46 / WEMBY \u00b7 DOWN 24 (hook, 1.3 s)",
   "experiments": [
-   "1 name + number cover (46 / WEMBY · DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
+   "1 name + number cover (46 / WEMBY \u00b7 DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
    "2 send line not used (seamless loop day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -438,5 +438,27 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 75.2
+ },
+ {
+  "slug": "2026-12-16",
+  "games_date": "2026-12-15",
+  "stories": [
+   "Collapse of the Night: Cavs led 111-107 at 3:28, Wemby 17-footer at 2:23 for 112-111, Spurs close 10-2, win 117-113 at CLE",
+   "Wemby 39 pts 12 reb (19 in the 4th); Castle 23 + season-high 14 ast",
+   "Cavs lost 8 of 9, 5 straight at home; Harden 24, Mitchell 23",
+   "Spurs best record in NBA, first win over CLE since 2022",
+   "Jokic 30, Nuggets win 120-111 at POR; Jokic and Ja Morant ejected after late scuffle; Blazers skid continues"
+  ],
+  "structure": "Collapse of the Night opener (Wednesday, light night: 2 games; Cavs blow a late 4-point lead to Wemby), then deeper quick hits on both games",
+  "hook_type": "contradiction",
+  "hook": "Cleveland was up four with three and a half minutes left. They lost by four. Because Wemby scored nineteen in the fourth.",
+  "ending": "binary comment question",
+  "cover": "19 / WEMBY IN THE 4TH (hook, 1.3 s)",
+  "experiments": [
+   "1 name + number cover (19 / WEMBY IN THE 4TH, Wemby spoken in first 5 s, caption opens with 'Wemby 19 in the 4th')",
+   "2 send line: not applied (comment question day)"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 75.1
  }
 ]

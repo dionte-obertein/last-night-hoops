@@ -1,0 +1,404 @@
+{
+ "slug": "2026-12-16",
+ "games_date": "2026-12-15",
+ "date_label": "TUE DEC 15",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "SAS",
+   "home": "CLE",
+   "card": {
+    "big": "19",
+    "kicker": "WEMBY IN THE 4TH",
+    "punch": "COLLAPSE OF THE NIGHT",
+    "big_y": 640,
+    "scene": {
+     "team": "SAS",
+     "opp": "CLE",
+     "home": "CLE",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Cleveland was up four with three and a half minutes left."
+    },
+    {
+     "say": "They lost by four.",
+     "cap": "LOST BY *4*"
+    },
+    {
+     "say": "Because Wemby scored nineteen in the fourth.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "SAS",
+   "home": "CLE",
+   "card": {
+    "team": "SAS",
+    "opp": "CLE",
+    "home": "CLE",
+    "shot": "jumper",
+    "number": 1,
+    "skin": "dark",
+    "period": "4TH",
+    "clock": "2:23",
+    "clock_label": "LEFT",
+    "spot": "left-elbow",
+    "player": "WEMBANYAMA",
+    "before": {
+     "SAS": 110,
+     "CLE": 111
+    },
+    "after": {
+     "SAS": 112,
+     "CLE": 111
+    },
+    "label": "GO-AHEAD",
+    "sub": "NEVER TRAILED AGAIN"
+   },
+   "lines": [
+    {
+     "say": "Collapse of the Night. Cavs up one-eleven, one-oh-seven, after a Mitchell three.",
+     "cap": "CAVS UP *4*",
+     "do": "setup"
+    },
+    {
+     "say": "Then Wemby goes to work. Seventeen-foot jumper,",
+     "do": "shot"
+    },
+    {
+     "say": "Spurs lead with two twenty-three left, and never give it back.",
+     "cap": "*112-111*",
+     "do": "result"
+    },
+    {
+     "say": "San Antonio closes on a ten-two run."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "same_story": true,
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "SPURS 117, CAVS 113",
+    "scene": {
+     "opp": "CLE",
+     "home": "CLE",
+     "number": 1,
+     "skin": "dark",
+     "final": {
+      "SAS": 117,
+      "CLE": 113
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "top",
+      "paint",
+      "right-elbow"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 39,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "dark"
+   },
+   "lines": [
+    {
+     "say": "Wemby finished with thirty-nine points and twelve boards.",
+     "do": "stats"
+    },
+    {
+     "say": "Stephon Castle added twenty-three and a season-high fourteen assists."
+    },
+    {
+     "say": "Spurs win in Cleveland, one-seventeen, one-thirteen.",
+     "cap": "*117-113*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "CLE",
+   "same_story": true,
+   "card": {
+    "top": "CAVS HAVE LOST",
+    "value": "8",
+    "label": "OF THEIR LAST 9",
+    "sub": "5 STRAIGHT AT HOME",
+    "color": "red",
+    "team": "CLE",
+    "scene": {
+     "mode": "walkoff",
+     "team": "CLE",
+     "opp": "SAS",
+     "home": "CLE",
+     "final": {
+      "SAS": 117,
+      "CLE": 113
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Harden had twenty-four, Mitchell twenty-three. Didn't matter."
+    },
+    {
+     "say": "Cleveland has now lost eight of its last nine.",
+     "do": "number"
+    },
+    {
+     "say": "And five straight at home.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "SAS",
+   "same_story": true,
+   "card": {
+    "title": "BEST RECORD IN THE NBA",
+    "final": {
+     "SAS": 117,
+     "CLE": 113
+    },
+    "label": "ROAD WIN",
+    "note": "1ST WIN VS CLE SINCE 2022",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "CLE",
+     "home": "CLE",
+     "final": {
+      "SAS": 117,
+      "CLE": 113
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The Spurs still own the best record in the league.",
+     "do": "score"
+    },
+    {
+     "say": "And it's their first win over Cleveland since twenty twenty-two.",
+     "do": "note"
+    },
+    {
+     "say": "But the other game last night ended way louder."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DEN",
+   "card": {
+    "first": "NIKOLA",
+    "last": "JOKIC",
+    "team": "DEN",
+    "badge": "NUGGETS 120, BLAZERS 111",
+    "scene": {
+     "opp": "POR",
+     "home": "POR",
+     "skin": "light",
+     "final": {
+      "DEN": 120,
+      "POR": 111
+     },
+     "spots": [
+      "left-elbow",
+      "top",
+      "right-wing",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 30,
+       "label": "POINTS"
+      }
+     ]
+    },
+    "skin": "light"
+   },
+   "lines": [
+    {
+     "say": "In Portland, Jokic dropped thirty.",
+     "do": "stats"
+    },
+    {
+     "say": "Nuggets win, one-twenty, one-eleven.",
+     "cap": "*120-111*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "POR",
+   "same_story": true,
+   "card": {
+    "top": "LATE SCUFFLE",
+    "value": "2",
+    "label": "EJECTED",
+    "sub": "JOKIC AND JA",
+    "color": "red",
+    "team": "POR",
+    "scene": {
+     "mode": "walkoff",
+     "team": "POR",
+     "opp": "DEN",
+     "home": "POR",
+     "final": {
+      "DEN": 120,
+      "POR": 111
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "But late, an errant kick below the belt turned into a scuffle,"
+    },
+    {
+     "say": "and Jokic and Ja Morant were both ejected.",
+     "do": "number"
+    },
+    {
+     "say": "Portland's losing skid keeps rolling.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BETTER NIGHT:",
+     "WEMBY",
+     "OR JOKIC?"
+    ],
+    "line": "TELL US IN THE COMMENTS"
+   },
+   "lines": [
+    {
+     "say": "So, better night: Wemby's nineteen in the fourth, or Jokic's thirty?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Wemby 19 in the 4th: NBA recap last night. The Cavs led 111-107 with 3:28 left and lost 117-113 as Victor Wembanyama finished with 39 points and 12 rebounds, and his 17-footer with 2:23 left put the Spurs ahead for good. Stephon Castle added 23 points and a season-high 14 assists, and Cleveland has now lost 8 of its last 9. In Portland, Nikola Jokic scored 30 in a 120-111 Nuggets win, then he and Ja Morant were both ejected after a late scuffle. Better night: Wemby or Jokic?",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#wembanyama",
+   "#spurs",
+   "#nuggets"
+  ]
+ },
+ "fact_check": {
+  "_note": "Light night (2 games). Research file research/2026-12-15.json (Tipoff, 2-source facts) plus Buzzer checks of AP (ABC News wire) and ESPN story 50795586.",
+  "sas_cle_117_113_in_cleveland": [
+   "Tipoff: ESPN recap, AP via ABC News, NBA.com, CBS"
+  ],
+  "wemby_39_12": [
+   "Tipoff: ESPN recap, GMA News, TalkBasket; AP via ABC News"
+  ],
+  "wemby_19_in_4th": [
+   "ESPN story 50795586",
+   "AP via ABC News",
+   "GSM Global News"
+  ],
+  "cle_led_111_107_at_3_28_mitchell_three": [
+   "AP via ABC News (Buzzer fetch)",
+   "ESPN story 50795586 (Buzzer fetch)"
+  ],
+  "wemby_17_footer_2_23_112_111_lead_for_good": [
+   "AP via ABC News",
+   "ESPN story 50795586",
+   "ESPN recap (Tipoff)"
+  ],
+  "sas_outscored_cle_10_2_close": [
+   "AP via ABC News",
+   "derived: 111-107 -> 117-113, both 2-source"
+  ],
+  "castle_23_pts_season_high_14_ast": [
+   "AP via ABC News",
+   "ESPN story 50795586"
+  ],
+  "harden_24_mitchell_23": [
+   "Harden: ESPN recap + GMA (Tipoff); Mitchell 23: AP via ABC News + ESPN story"
+  ],
+  "cle_lost_8_of_9_five_straight_home": [
+   "AP via ABC News",
+   "ESPN story 50795586"
+  ],
+  "spurs_best_record_nba": [
+   "AP via ABC News",
+   "ESPN story 50795586",
+   "Yahoo Sports (Owens)"
+  ],
+  "first_win_over_cle_since_dec_2022": [
+   "AP via ABC News",
+   "ESPN story 50795586"
+  ],
+  "den_por_120_111_in_portland": [
+   "Tipoff: AP via ABC News, GMA, NBA.com, VAVEL"
+  ],
+  "jokic_30": [
+   "Tipoff: AP via ABC News, GMA, Legion Report"
+  ],
+  "jokic_morant_ejected_late_scuffle": [
+   "Tipoff: ESPN, CBS Sports, Yahoo Sports, AP via ABC News"
+  ],
+  "errant_kick_below_belt_started_it": [
+   "Tipoff: Yahoo Sports, Basketball Network via NewsBreak (no blame assigned)"
+  ],
+  "portland_skid_continues": [
+   "Tipoff: GMA News, Blazers Edge"
+  ],
+  "skin_and_numbers": [
+   "Wembanyama #1 dark (used in earlier verified episodes); Jokic light, no number shown; Morant dark (2026-12-06 spec), not a featured figure"
+  ]
+ },
+ "cut_or_softened": [
+  "Spurs '22-5' and 'fifth straight win' dropped: AP + ESPN say 22-5 / five straight but Yahoo Sports (Owens) says 21-6 / second straight (counting the Cup final). Sources disagree, so said only 'best record in the league'.",
+  "Wemby '15 of the Spurs' final 16 points' (ESPN only) and '28 in the final 16 minutes' (Yahoo only) cut.",
+  "Wemby's three before the go-ahead jumper (ESPN only) not spoken; play card 'before' score 110-111 derived from the 2-source 112-111 after the 2-point jumper.",
+  "Jumper spot on the floor (left elbow) is an illustrative recreation; only '17-footer' is sourced.",
+  "Who kicked whom not said (sources don't say). Portland streak length (4) cut (single source). Avdija 25 cut (single source).",
+  "Jokic and Morant jersey numbers not shown (not re-verified today)."
+ ]
+}
