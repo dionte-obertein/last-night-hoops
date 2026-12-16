@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-16T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-16T07:28:13-06:00 buzzer: built recap (Wednesday Collapse of the Night, light night of 2 games: Cavs' late 111-107 lead lost to Wemby's 19 in the 4th, then Jokic 30 + Jokic/Morant ejections; contradiction hook, binary comment question ending, Winward voice). Facts from research/2026-12-15.json + own AP/ESPN checks in spec fact_check (111-107 at 3:28, 2:23 go-ahead, Castle 23/14, Cavs 8 of 9 + 5 straight at home, first win vs CLE since 2022). Spurs 22-5 / fifth straight dropped (Yahoo disagrees). Reality-checked; ready for Whistle (75.1 s)",
     "2026-12-16T08:14:10-06:00 whistle: checking",
-    "2026-12-16T08:24:00-06:00 whistle: approved (all facts verified incl. own ESPN check, 75.1 s, 3D style, makes go in, audio OK, cover strong)"
+    "2026-12-16T08:24:00-06:00 whistle: approved (all facts verified incl. own ESPN check, 75.1 s, 3D style, makes go in, audio OK, cover strong)",
+    "2026-12-16T08:45:17-06:00 coach: scheduled on Instagram (reel) and TikTok for 9:00 AM Central"
   ],
   "check": {
     "by": "whistle",
@@ -34,5 +35,17 @@
       "Caption: 5 hashtags, no em dashes, numbers correct."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b22a3f89b31d48ecec4f8c0",
+      "due": "2026-12-16T09:00:00-06:00",
+      "scheduled_at": "2026-12-16T08:45:12-06:00"
+    },
+    "tiktok": {
+      "id": "6b22a3fdb347765a7fc62f76",
+      "due": "2026-12-16T09:00:00-06:00",
+      "scheduled_at": "2026-12-16T08:45:17-06:00"
+    }
   }
 }
