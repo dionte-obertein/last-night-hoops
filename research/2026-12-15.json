@@ -1,0 +1,71 @@
+{
+  "games_date": "2026-12-15",
+  "made_at": "2026-12-16T04:56:51-06:00",
+  "slate": "light",
+  "games": [
+    {
+      "away": "SAS",
+      "home": "CLE",
+      "final": {"SAS": 117, "CLE": 113},
+      "quarters": {"SAS": [34, 31, 24, 28], "CLE": [34, 25, 28, 26]},
+      "headline": "Victor Wembanyama takes over the fourth quarter with 39 points as the Spurs rally past the Cavaliers 117-113 for their fifth straight win",
+      "facts": [
+        {"claim": "The San Antonio Spurs beat the Cleveland Cavaliers 117-113 in Cleveland on Tuesday, Dec. 15, 2026.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)", "AP via ABC News: Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers", "NBA.com video: Game Recap: Spurs 117, Cavaliers 113 (Dec. 15)", "CBS Sports gametracker: NBA_20261215_SA@CLE"]},
+        {"claim": "Victor Wembanyama scored 39 points with 12 rebounds.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)", "GMA News: NBA scores today: Spurs vs Cavaliers and Nuggets vs Trail Blazers", "TalkBasket: Victor Wembanyama erupts for 39 as Spurs rally past Cavaliers"]},
+        {"claim": "Wembanyama scored 19 of his 39 points in the fourth quarter and took control late as San Antonio rallied.", "sources": ["ESPN story (espn.co.uk/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth)", "GSM Global News: Wembanyama Scores 39 With 19 in the Fourth as Spurs Rally Past Cavaliers 117-113 for Fifth Straight Win", "AP via ABC News / TSN: Wembanyama takes control in 4th quarter as Spurs rally"]},
+        {"claim": "Wembanyama's 17-foot jumper with 2:23 left gave the Spurs a 112-111 lead they never gave back.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)", "AP via ABC News: Victor Wembanyama takes control in 4th quarter as Spurs rally (headline supports the late takeover; exact clock is ESPN only)"], "notes": "Exact clock and score are ESPN only; Clutch should say 'go-ahead jumper in the final minutes' unless a second source gives 2:23."},
+        {"claim": "It was San Antonio's fifth straight win.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)", "Blog de Basket: Wembanyama delivers another exhibition with 39 points and leads the Spurs to their fifth consecutive victory", "Geo Super: Victor Wembanyama inspires San Antonio Spurs to fifth straight win"]},
+        {"claim": "The Spurs improved to an NBA-best 22-5.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)", "Archysport: Wembanyama Scores 39, Spurs Beat Cavaliers 117-113 for NBA-best 22-5 Record"]},
+        {"claim": "James Harden led Cleveland with 24 points.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)", "GMA News: NBA scores today: Spurs vs Cavaliers and Nuggets vs Trail Blazers"]}
+      ],
+      "top_lines": ["Wembanyama 39 pts, 12 reb (19 in the 4th)", "Harden 24 pts (CLE)"],
+      "notes": "Quarter scores from the ESPN recap only (Q1 34-34, half 65-59 SAS, CLE won Q3 28-24, SAS won Q4 28-26); they add up to the 2-source final. ESPN says 6 lead changes and 4 ties in the final 12 minutes (single source, in cut). Castle 23 pts / 14 ast and Mitchell 23 pts are ESPN only (cut)."
+    },
+    {
+      "away": "DEN",
+      "home": "POR",
+      "final": {"DEN": 120, "POR": 111},
+      "quarters": null,
+      "headline": "Nikola Jokic scores 30 before he and Ja Morant are ejected after a late scuffle as the Nuggets beat the Trail Blazers 120-111",
+      "facts": [
+        {"claim": "The Denver Nuggets beat the Portland Trail Blazers 120-111 in Portland on Tuesday, Dec. 15, 2026.", "sources": ["AP via ABC News: Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers", "GMA News: NBA: Nikola Jokic goes for 30 points as Nuggets extend Blazers' skid", "NBA.com game page: Denver Nuggets vs Portland Trail Blazers Dec 15, 2026 (Portland, OR)", "VAVEL USA: Denver Nuggets 120-111 Portland Trail Blazers"]},
+        {"claim": "Nikola Jokic scored 30 points.", "sources": ["AP via ABC News: Nikola Jokic scores 30 points before getting ejected", "GMA News: Nikola Jokic goes for 30 points as Nuggets extend Blazers' skid", "Legion Report: Nuggets 120, Trail Blazers 111: Nikola Jokic Scores 30"]},
+        {"claim": "Jokic and Portland's Ja Morant were both ejected late in the game after a scuffle.", "sources": ["ESPN: Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle", "CBS Sports: Nikola Jokic, Ja Morant ejected late as Nuggets top Trail Blazers", "Yahoo Sports: Nikola Jokic, Ja Morant ejected for fighting late after errant groin kick", "AP via ABC News: Jokic scores 30 points before getting ejected"]},
+        {"claim": "The altercation started after an errant kick below the belt.", "sources": ["Yahoo Sports: Nikola Jokic, Ja Morant ejected for fighting late after errant groin kick in Nuggets' win over Trail Blazers", "Basketball Network via NewsBreak: What started with a kick below the belt ended with Nikola Jokic and Ja Morant getting tossed"], "notes": "Sources seen do not say who kicked whom or whether it was intentional. Do not assign blame."},
+        {"claim": "Portland's losing streak continued with the loss.", "sources": ["GMA News: Nuggets extend Blazers' skid", "Blazers Edge: Portland Trail Blazers' Skid Continues in Frustrating Loss vs Nuggets"]}
+      ],
+      "top_lines": ["Jokic 30 pts (ejected late)"],
+      "notes": "No quarter scores found within the research cap. Avdija 25 pts / 6 ast and Jokic 6 ast are GMA only (cut). Length of Portland's streak (4) is Blazers Edge only (cut)."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Wembanyama scores 39, including 19 in the fourth quarter, and hits the go-ahead jumper as the Spurs (NBA-best 22-5) win their fifth straight, 117-113 at Cleveland",
+    "Nikola Jokic scores 30, then he and Ja Morant are ejected after a late scuffle that started with an errant kick below the belt, in Denver's 120-111 win at Portland"
+  ],
+  "game_of_the_night": {
+    "game": "SAS @ CLE",
+    "why": "Closest game of a 2-game night (4 points), a fourth-quarter comeback with lead changes down the stretch, and a star takeover: Wembanyama 39 with 19 in the fourth, including the go-ahead jumper, for the NBA's best team's fifth straight win. DEN @ POR was a 9-point game whose story is the ejections, better kept for the recap.",
+    "final_minutes": [
+      {"clock": "3:28", "score": "CLE 111-107", "play": "Donovan Mitchell hits a 3 to put Cleveland up four.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)"], "single_source": true},
+      {"clock": "about 2:40", "score": "CLE 111-110", "play": "Wembanyama hits a 3 to cut it to one.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)"], "single_source": true},
+      {"clock": "2:23", "score": "SAS 112-111", "play": "After a Mitchell miss, Wembanyama's 17-foot jumper gives San Antonio the lead for good.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)"], "single_source": true},
+      {"clock": "0:00", "score": "SAS 117-113", "play": "Final. Spurs close on a 10-2 run from 3:28.", "sources": ["ESPN recap: Spurs 117-113 Cavaliers (Dec 15, 2026)", "AP via ABC News: Spurs rally for 117-113 victory over Cavaliers"], "notes": "Final score is 2-source; the 10-2 run depends on the single-source 111-107 score."}
+    ]
+  },
+  "cut": [
+    "Stephon Castle 23 pts and a season-high 14 assists (ESPN recap only)",
+    "Donovan Mitchell 23 pts (ESPN recap only)",
+    "Harden 9 assists (GMA only)",
+    "Wembanyama scored 15 of the Spurs' last 16 points (ESPN story headline only)",
+    "Six lead changes and four ties in the fourth quarter (ESPN recap only)",
+    "Spurs' first win over Cleveland since Dec. 12, 2022, snapping a 7-game skid vs CLE (ESPN recap only)",
+    "Cavaliers 10-16, lost 8 of 9 and 5 straight at home, longest home skid since 2020-21 (ESPN recap only)",
+    "Spurs 48-40 points in the paint and 18-5 second-chance points (ESPN recap only)",
+    "Deni Avdija 25 pts, 6 ast (GMA only)",
+    "Jokic 6 assists (GMA only)",
+    "Portland's losing streak at 4 games (Blazers Edge only)",
+    "Scuffle spilled into the Trail Blazers' bench (Black Sports Online via NewsBreak only)",
+    "Jokic and Murray sealed the win (VAVEL only)"
+  ]
+}
