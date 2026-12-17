@@ -12,13 +12,26 @@
     "mode": "customScheduled",
     "due": "2026-12-17T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-17T08:02:47-06:00 buzzer: built recap (Thursday Countdown Top 5, full slate of 13 games: #1 Luka 42 + Reaves 35 = 77 in a 121-118 win at MIN, #2 Brunson go-ahead pull-up at 0:29 in 114-113 at NOP + Towns 25-for-25 double-doubles, #3 Suns at DET, #4 Wemby 26 in Toronto, #5 Hornets hold Clippers to 86, then an also-last-night run; shocking-number hook, final stat + send line ending, Winward voice). Facts from research/2026-12-16.json + spec fact_check. Cut: Bulls 131-96 score, OKC-SAC (single source), Booker point total (40 vs 36), Flagg 35, Tatum 36. Reality-checked (Brunson jumper visibly drops through the net at ~34.6 s); ready for Whistle (78.3 s)",
-    "2026-12-17T08:14:00-06:00 whistle: checking"
+    "2026-12-17T08:14:00-06:00 whistle: checking",
+    "2026-12-17T08:31:00-06:00 whistle: approved (all claims 2-sourced, 3 spot-checks pass, 78.3 s, frames and audio clean)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-17T08:14:00-06:00"
+    "started": "2026-12-17T08:14:00-06:00",
+    "at": "2026-12-17T08:31:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line, card number and caption claim is in research/2026-12-16.json facts or spec fact_check with 2 sources (13-foot pull-up at 0:29 from AP + Field Level Media; Wemby 39 the night before from research/2026-12-15.json, 3 sources).",
+      "Spot-checked myself: AP via ABC News + ESPN 401910129 confirm Lakers 121-118 at MIN with Luka 42; AP via ABC News + Yardbarker confirm Knicks 114-113 at NOP with Brunson 25 and a go-ahead jumper, and a recap headline confirms Towns extended his double-double streak; NBA.com, NerdSports and KNUP confirm Spurs 106-93 at TOR with Wemby 26.",
+      "Names and pronunciations match pipeline/pronunciations.json (Dawn-chitch, Wem-bahn-yah-mah, Reeves). Badges are the made-up letter badges. Nothing disrespectful.",
+      "Video: HTTP 200, 78.3 s, 1080x1920, audio mean -18.0 dB / max -1.1 dB.",
+      "Frames every 2 s: 3D arena style throughout (one flat CTA card only), feet on the floor except jumps and celebrations, Brunson jumper visibly drops through the net at about 34.2 s, all on-screen scores match the facts, no cut-off or overlapping text.",
+      "Cover at 1.3 s: big volt 77 over LUKA + REAVES with Luka mid-floater, high contrast and readable.",
+      "Caption: 5 hashtags, no em dashes, numbers match facts."
+    ],
+    "fixed": []
   }
 }
