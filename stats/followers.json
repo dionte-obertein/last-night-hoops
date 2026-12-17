@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:29:36Z",
+  "updatedAt": "2026-12-17T09:38:24Z",
   "accounts": {
     "lnh-ig": {
       "followers": 2,
@@ -10,8 +10,8 @@
     "lnh-tt": {
       "followers": 9,
       "following": 0,
-      "likes": 561,
-      "shown": "0 Following, 9 Followers, 561 Likes"
+      "likes": 577,
+      "shown": "0 Following, 9 Followers, 577 Likes"
     },
     "disaster-rewind-ig": {
       "followers": 0,
@@ -96,6 +96,13 @@
       "lnh-ig": 2,
       "lnh-tt": 9,
       "lnh-tt-likes": 561,
+      "disaster-rewind-ig": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lnh-ig": 2,
+      "lnh-tt": 9,
+      "lnh-tt-likes": 577,
       "disaster-rewind-ig": 0
     }
   ]
