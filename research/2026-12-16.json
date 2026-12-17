@@ -1,0 +1,506 @@
+{
+  "games_date": "2026-12-16",
+  "made_at": "2026-12-17T04:57:14-06:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "NYK",
+      "home": "NOP",
+      "final": {
+        "NYK": 114,
+        "NOP": 113
+      },
+      "quarters": {
+        "NYK": [
+          35,
+          22,
+          31,
+          26
+        ],
+        "NOP": [
+          23,
+          25,
+          44,
+          21
+        ]
+      },
+      "headline": "Jalen Brunson's pull-up jumper with 29 seconds left lifts the Knicks to a 114-113 win in New Orleans after the Pelicans led most of the fourth",
+      "facts": [
+        {
+          "claim": "The New York Knicks beat the New Orleans Pelicans 114-113 in New Orleans on Wednesday, Dec. 16, 2026.",
+          "sources": [
+            "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+            "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans",
+            "ESPN recap title: Knicks 114-113 Pelicans (Dec 16, 2026)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards"
+          ]
+        },
+        {
+          "claim": "Jalen Brunson had 25 points and 12 assists.",
+          "sources": [
+            "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+            "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+          ]
+        },
+        {
+          "claim": "Brunson hit the go-ahead jumper with 29 seconds left for the winning basket.",
+          "sources": [
+            "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+            "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+          ]
+        },
+        {
+          "claim": "Zion Williamson led all scorers with 28 points.",
+          "sources": [
+            "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+            "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+          ]
+        },
+        {
+          "claim": "Karl-Anthony Towns had 16 points and 11 rebounds; he has a double-double in all 25 games he has played this season (25 straight).",
+          "sources": [
+            "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+            "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+          ]
+        },
+        {
+          "claim": "OG Anunoby had 20 points and 10 rebounds, Josh Hart 18 points, Landry Shamet 17 off the bench.",
+          "sources": [
+            "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+            "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+          ]
+        },
+        {
+          "claim": "New York led 57-48 at halftime after leading by double digits in the first quarter.",
+          "sources": [
+            "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+            "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+          ]
+        },
+        {
+          "claim": "New Orleans led for much of the fourth quarter, by as many as six (102-96), before New York came back.",
+          "sources": [
+            "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+            "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Williamson 28 pts (NOP)",
+        "Brunson 25 pts, 12 ast, go-ahead jumper at 0:29",
+        "Anunoby 20 pts, 10 reb",
+        "Towns 16 pts, 11 reb (25th straight double-double)"
+      ],
+      "notes": "Quarters: Q1 35-23 and end of Q3 92-88 NOP are from Field Level Media only (AP has the Knicks up 35-22 late in Q1); half 57-48 is 2-source; Q2/Q4 are derived so they add up to the 2-source final. Pelicans outscored NYK 44-31 in Q3 (FLM only). Pelicans: Jalen Green 18, Michael Porter Jr. 15, Saddiq Bey 15, Jeremiah Fears 12 (AP + FLM agree)."
+    },
+    {
+      "away": "LAL",
+      "home": "MIN",
+      "final": {
+        "LAL": 121,
+        "MIN": 118
+      },
+      "quarters": {},
+      "headline": "Luka Doncic scores 42 and Austin Reaves adds 35 as the Lakers hold off the Timberwolves 121-118 in Minnesota",
+      "facts": [
+        {
+          "claim": "The Lakers beat the Timberwolves 121-118 in Minnesota on Dec. 16, 2026.",
+          "sources": [
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "AP via ABC News: Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense",
+            "ESPN recap title: Lakers 121-118 Timberwolves (Dec 16, 2026)",
+            "CBS Sports gametracker: NBA_20261216_LAL@MIN"
+          ]
+        },
+        {
+          "claim": "Luka Doncic scored 42 points.",
+          "sources": [
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "AP via ABC News: Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense",
+            "Legion Report: Lakers 121, Timberwolves 118: Luka Doncic Scores 42 as the Lakers Edge the Timberwolves",
+            "NerdSports: Lakers Edge Timberwolves 121-118 Behind Doncic's 42"
+          ]
+        },
+        {
+          "claim": "Doncic (42) and Austin Reaves (35) combined for 77 points.",
+          "sources": [
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "The Sporting Tribune: Luka Doncic, Austin Reaves combine for 77 points as Lakers hold off Timberwolves",
+            "Archysport: Doncic, Reaves Combine for 77 Points as Lakers Edge Timberwolves"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Doncic 42 pts",
+        "Reaves 35 pts"
+      ],
+      "notes": "Recap bodies not fetched (research cap); facts come from published headlines. No quarter scores or late-play detail verified."
+    },
+    {
+      "away": "PHX",
+      "home": "DET",
+      "final": {
+        "PHX": 120,
+        "DET": 108
+      },
+      "quarters": {},
+      "headline": "Devin Booker leads the Suns past the Pistons 120-108 in Detroit",
+      "facts": [
+        {
+          "claim": "The Phoenix Suns beat the Detroit Pistons 120-108 on Dec. 16, 2026.",
+          "sources": [
+            "ESPN recap title: Suns 120-108 Pistons (Dec 16, 2026)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "Legion Report: Suns 120, Pistons 108: Devin Booker Scores 40 as the Suns Beat the Pistons"
+          ]
+        },
+        {
+          "claim": "Devin Booker led the Suns to the win.",
+          "sources": [
+            "Legion Report: Suns 120, Pistons 108: Devin Booker Scores 40 as the Suns Beat the Pistons",
+            "NerdSports: Suns Beat Pistons 120-108 Behind Devin Booker's 40",
+            "ByteWire News: Suns Beat Pistons 120-108 Behind Booker's 36 Points"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Booker's point total is disputed: GSM, Legion Report and NerdSports say 40, ByteWire says 36. Per the fact-check rule it is not used; check the box score before saying 40. Detroit as home team is from GSM only."
+    },
+    {
+      "away": "CLE",
+      "home": "ORL",
+      "final": {
+        "CLE": 130,
+        "ORL": 112
+      },
+      "quarters": {},
+      "headline": "James Harden scores 26 as the Cavaliers beat the Magic 130-112 in Orlando",
+      "facts": [
+        {
+          "claim": "The Cleveland Cavaliers beat the Orlando Magic 130-112 in Orlando on Dec. 16, 2026.",
+          "sources": [
+            "ESPN recap title: Cavaliers 130-112 Magic (Dec 16, 2026)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "NBA.com game page: Cleveland Cavaliers vs Orlando Magic Dec 16, 2026 (Orlando, FL)"
+          ]
+        },
+        {
+          "claim": "James Harden scored 26 points.",
+          "sources": [
+            "Legion Report: Cavaliers 130, Magic 112: James Harden Scores 26 as the Cavaliers Beat the Magic",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Harden 26 pts"
+      ],
+      "notes": "Recap bodies not fetched (research cap)."
+    },
+    {
+      "away": "SAS",
+      "home": "TOR",
+      "final": {
+        "SAS": 106,
+        "TOR": 93
+      },
+      "quarters": {},
+      "headline": "Victor Wembanyama scores 26 as the Spurs beat the Raptors 106-93 in Toronto",
+      "facts": [
+        {
+          "claim": "The San Antonio Spurs beat the Toronto Raptors 106-93 in Toronto on Dec. 16, 2026.",
+          "sources": [
+            "ESPN recap title: Spurs 106-93 Raptors (Dec 16, 2026)",
+            "NBA.com video: Game Recap: Spurs 106, Raptors 93 (Dec. 16)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "CBS Sports gametracker: NBA_20261216_SA@TOR"
+          ]
+        },
+        {
+          "claim": "Victor Wembanyama scored 26 points.",
+          "sources": [
+            "Legion Report: Spurs 106, Raptors 93: Victor Wembanyama Has 26 and 16 Rebounds as the Spurs Beat the Raptors",
+            "NerdSports: Spurs Beat Raptors 106-93 Behind Wembanyama's 26 Points"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Wembanyama 26 pts"
+      ],
+      "notes": "Day after Wembanyama's 39 at Cleveland (back-to-back). 16 rebounds is Legion Report only (cut)."
+    },
+    {
+      "away": "MIL",
+      "home": "HOU",
+      "final": {
+        "HOU": 122,
+        "MIL": 111
+      },
+      "quarters": {},
+      "headline": "The Rockets beat the Bucks 122-111",
+      "facts": [
+        {
+          "claim": "The Houston Rockets beat the Milwaukee Bucks 122-111 on Dec. 16, 2026.",
+          "sources": [
+            "ESPN recap title: Rockets 122-111 Bucks (Dec 16, 2026)",
+            "AP via ABC News: Rockets beat Bucks 122-111 to bounce back after losing 2 straight games",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "Legion Report: Rockets 122, Bucks 111: Kevin Durant Scores 21 as the Rockets Beat the Bucks"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Home/away (Houston home) inferred from Legion Report's URL only; check before saying where it was played."
+    },
+    {
+      "away": "DAL",
+      "home": "BKN",
+      "final": {
+        "DAL": 124,
+        "BKN": 118
+      },
+      "quarters": {},
+      "headline": "The Mavericks hold off the Nets 124-118",
+      "facts": [
+        {
+          "claim": "The Dallas Mavericks beat the Brooklyn Nets 124-118 on Dec. 16, 2026.",
+          "sources": [
+            "ESPN recap title: Mavericks 124-118 Nets (Dec 16, 2026)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "Legion Report: Mavericks 124, Nets 118: Cooper Flagg Scores 35 as the Mavericks Hold Off the Nets"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Home/away (Brooklyn home) inferred from Legion Report's URL only. Flagg 35 is single-source (cut)."
+    },
+    {
+      "away": "MIA",
+      "home": "MEM",
+      "final": {
+        "MEM": 113,
+        "MIA": 106
+      },
+      "quarters": {},
+      "headline": "The Grizzlies beat the Heat 113-106",
+      "facts": [
+        {
+          "claim": "The Memphis Grizzlies beat the Miami Heat 113-106 on Dec. 16, 2026.",
+          "sources": [
+            "ESPN recap title: Grizzlies 113-106 Heat (Dec 16, 2026)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "Legion Report: Grizzlies vs Heat Score: Grizzlies 113, Heat 106 (Dec 16)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Home/away (Memphis home) inferred from Legion Report's URL only."
+    },
+    {
+      "away": "WAS",
+      "home": "BOS",
+      "final": {
+        "BOS": 119,
+        "WAS": 114
+      },
+      "quarters": {},
+      "headline": "The Celtics beat the Wizards 119-114 in Boston",
+      "facts": [
+        {
+          "claim": "The Boston Celtics beat the Washington Wizards 119-114 in Boston on Dec. 16, 2026.",
+          "sources": [
+            "NBA.com video: Game Recap: Celtics 119, Wizards 114 (Dec. 16)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "NBA.com game page: Washington Wizards vs Boston Celtics Dec 16, 2026 (was-vs-bos)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Tatum 36 pts, 7 reb, 6 ast is GSM only (cut)."
+    },
+    {
+      "away": "LAC",
+      "home": "CHA",
+      "final": {
+        "CHA": 109,
+        "LAC": 86
+      },
+      "quarters": {},
+      "headline": "The Hornets rout the Clippers 109-86 in Charlotte",
+      "facts": [
+        {
+          "claim": "The Charlotte Hornets beat the LA Clippers 109-86 in Charlotte on Dec. 16, 2026.",
+          "sources": [
+            "ESPN recap title: Hornets 109-86 Clippers (Dec 16, 2026)",
+            "NBA.com video: Game Recap: Hornets 109, Clippers 86 (Dec. 16)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "CBS Sports gametracker: NBA_20261216_LAC@CHA"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "No stat lines verified."
+    },
+    {
+      "away": "GSW",
+      "home": "IND",
+      "final": {
+        "IND": 129,
+        "GSW": 106
+      },
+      "quarters": {},
+      "headline": "The Pacers beat the Warriors 129-106 in Indianapolis",
+      "facts": [
+        {
+          "claim": "The Indiana Pacers beat the Golden State Warriors 129-106 in Indianapolis on Dec. 16, 2026.",
+          "sources": [
+            "NBA.com video: Game Recap: Pacers 129, Warriors 106 (Dec. 16)",
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "CBS Sports gametracker: NBA_20261216_GS@IND"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "No stat lines verified."
+    },
+    {
+      "away": "UTA",
+      "home": "CHI",
+      "final": {
+        "CHI": 131,
+        "UTA": 96
+      },
+      "quarters": {},
+      "headline": "The Bulls rout the Jazz 131-96 in Chicago",
+      "facts": [
+        {
+          "claim": "Utah played at Chicago on Dec. 16, 2026, and the Bulls won.",
+          "sources": [
+            "GSM Global News: NBA Scores, December 16: Bulls Rout Jazz 131-96, Lakers Edge Timberwolves, Celtics Beat Wizards",
+            "NBA.com game page: Utah Jazz vs Chicago Bulls Dec 16, 2026 (uta-vs-chi)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "FINAL SCORE 131-96 IS SINGLE-SOURCE (GSM only); verify before using. If it's right, it was the widest margin of the night (35)."
+    },
+    {
+      "away": "",
+      "home": "",
+      "final": {
+        "OKC": 113,
+        "SAC": 102
+      },
+      "quarters": {},
+      "headline": "The Thunder beat the Kings 113-102",
+      "facts": [],
+      "top_lines": [],
+      "notes": "FINAL SCORE AND VENUE ARE SINGLE-SOURCE (GSM only); verify before using. Home/away unknown."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Jalen Brunson's pull-up jumper with 29 seconds left wins it for the Knicks 114-113 at New Orleans; Jalen Green misses at the buzzer (AP + Field Level Media)",
+    "Luka Doncic scores 42 and Austin Reaves 35 (77 combined) as the Lakers hold off the Timberwolves 121-118 in Minnesota (GSM + AP + Legion Report + Sporting Tribune)"
+  ],
+  "game_of_the_night": {
+    "game": "NYK @ NOP",
+    "why": "Closest game of a 13-game night (1 point), with a comeback: New Orleans outscored New York 44-31 in the third and led by as many as six in the fourth. Then a late back-and-forth, two lead changes in the last 1:08, Brunson's go-ahead pull-up with 29 seconds left, and Jalen Green's miss at the buzzer. LAL @ MIN (121-118, Doncic 42 + Reaves 35) was runner-up, but its late plays couldn't be verified within the research cap.",
+    "final_minutes": [
+      {
+        "clock": "4:07",
+        "score": "NOP 109-103",
+        "play": "Zion Williamson hits two free throws to put New Orleans up six.",
+        "sources": [
+          "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "2:31",
+        "score": "NOP 111-107",
+        "play": "Pelicans still lead by four.",
+        "sources": [
+          "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "after 2:31",
+        "score": "NOP 111-109",
+        "play": "OG Anunoby makes two free throws.",
+        "sources": [
+          "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "1:08",
+        "score": "NYK 112-111",
+        "play": "Brunson drives for a layup, gets fouled by Herb Jones and finishes the three-point play to put the Knicks back in front.",
+        "sources": [
+          "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+          "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+        ]
+      },
+      {
+        "clock": "0:45",
+        "score": "NOP 113-112",
+        "play": "Williamson answers with two free throws to retake the lead.",
+        "sources": [
+          "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+          "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+        ]
+      },
+      {
+        "clock": "0:45",
+        "score": "NOP 113-112",
+        "play": "Knicks coach Mike Brown wins a challenge on a foul called on Josh Hart for poking the ball from Jeremiah Fears.",
+        "sources": [
+          "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:29",
+        "score": "NYK 114-113",
+        "play": "Brunson hits a 13-foot pull-up jumper for the winning basket.",
+        "sources": [
+          "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+          "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+        ]
+      },
+      {
+        "clock": "0:00",
+        "score": "NYK 114-113 (final)",
+        "play": "Jalen Green's last shot from the left corner misses as time expires.",
+        "sources": [
+          "AP via ABC News: Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+          "Field Level Media via Yardbarker: Jalen Brunson hits go-ahead jumper to lift Knicks past Pelicans"
+        ]
+      }
+    ]
+  },
+  "cut": [
+    "Devin Booker's point total vs DET: 40 per GSM/Legion Report/NerdSports, 36 per ByteWire (sources disagree)",
+    "Thunder 113, Kings 102: final score and venue (GSM only)",
+    "Bulls 131, Jazz 96: final score and 'widest margin of the night' (GSM only)",
+    "Brunson's 35th career 20-point/10-assist game, tying Michael Ray Richardson for second in Knicks history (AP only)",
+    "Josh Hart hit his first five 3-pointers (AP only)",
+    "Zion Williamson's 20th 20-point game this season (AP only)",
+    "Knicks have won three of four (AP only) / second straight win after losing six of seven (FLM only)",
+    "Pelicans have lost 16 of their last 20 (FLM only)",
+    "Knicks closed on an 11-4 run over the final 4:07 (FLM only)",
+    "Shamet had 19 points at Houston the game before (AP only)",
+    "Mike Brown's two successful challenges in the final 3:28 (AP only)",
+    "Wembanyama 16 rebounds vs TOR (Legion Report only)",
+    "Cooper Flagg 35 points vs BKN (Legion Report only)",
+    "Kevin Durant 21 points vs MIL (Legion Report only)",
+    "Rockets bounced back after losing 2 straight (AP headline only)",
+    "Jayson Tatum 36 pts, 7 reb, 6 ast vs WAS (GSM only)",
+    "Evan Mobley 24 pts, 12 reb vs ORL (GSM only)",
+    "Austin Reaves 10 rebounds (GSM only)",
+    "Lakers' 'tough late defense' vs MIN (AP headline only)",
+    "Home/away for MIL@HOU, DAL@BKN, MIA@MEM (Legion Report URLs only), PHX@DET (GSM only)"
+  ]
+}
