@@ -1,0 +1,609 @@
+{
+ "slug": "2026-12-17",
+ "games_date": "2026-12-16",
+ "date_label": "WED DEC 16",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "LAL",
+   "home": "MIN",
+   "card": {
+    "big": "77",
+    "kicker": "LUKA + REAVES",
+    "punch": "THAT'S #1",
+    "big_y": 640,
+    "scene": {
+     "team": "LAL",
+     "opp": "MIN",
+     "home": "MIN",
+     "number": 77,
+     "player": "DONCIC",
+     "skin": "light",
+     "mode": "score",
+     "spots": [
+      "left-elbow"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0,
+     "shots": [
+      "floater"
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Seventy-seven points. Two Lakers."
+    },
+    {
+     "say": "Luka and Reaves, in Minnesota.",
+     "cap": "*77* POINTS"
+    },
+    {
+     "say": "That's number one. Here's the top five.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "CHA",
+   "rank": 5,
+   "card": {
+    "title": "CLIPPERS HELD TO 86",
+    "final": {
+     "CHA": 109,
+     "LAC": 86
+    },
+    "label": "HOME WIN",
+    "note": "WON BY 23",
+    "scene": {
+     "mode": "walkoff",
+     "team": "LAC",
+     "opp": "CHA",
+     "home": "CHA",
+     "final": {
+      "CHA": 109,
+      "LAC": 86
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five. Charlotte smothers the Clippers.",
+     "do": "score"
+    },
+    {
+     "say": "Held to just eighty-six points.",
+     "cap": "*109-86*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "rank": 4,
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "SPURS 106, RAPTORS 93",
+    "scene": {
+     "opp": "TOR",
+     "home": "TOR",
+     "number": 1,
+     "skin": "dark",
+     "final": {
+      "SAS": 106,
+      "TOR": 93
+     },
+     "spots": [
+      "paint",
+      "right-wing",
+      "left-elbow",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 26,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four. A night after thirty-nine, Wemby drops twenty-six in Toronto.",
+     "do": "stats"
+    },
+    {
+     "say": "Spurs win by thirteen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "PHX",
+   "rank": 3,
+   "card": {
+    "title": "SUNS WIN",
+    "final": {
+     "PHX": 120,
+     "DET": 108
+    },
+    "label": "ROAD WIN",
+    "note": "BOOKER LEADS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "PHX",
+     "opp": "DET",
+     "home": "DET",
+     "final": {
+      "PHX": 120,
+      "DET": 108
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three. Booker and the Suns win in Detroit.",
+     "do": "score"
+    },
+    {
+     "say": "One-twenty, one-oh-eight.",
+     "cap": "*120-108*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "NYK",
+   "home": "NOP",
+   "rank": 2,
+   "card": {
+    "team": "NYK",
+    "opp": "NOP",
+    "home": "NOP",
+    "shot": "jumper",
+    "period": "4TH",
+    "clock": "29.0",
+    "clock_label": "SECONDS LEFT",
+    "spot": "left-elbow",
+    "player": "BRUNSON",
+    "skin": "tan",
+    "before": {
+     "NYK": 112,
+     "NOP": 113
+    },
+    "after": {
+     "NYK": 114,
+     "NOP": 113
+    },
+    "label": "GO-AHEAD",
+    "sub": "25 PTS, 12 AST"
+   },
+   "lines": [
+    {
+     "say": "Number two. New Orleans led by six in the fourth.",
+     "do": "setup"
+    },
+    {
+     "say": "Knicks down one, twenty-nine seconds left.",
+     "cap": "*29* SECONDS"
+    },
+    {
+     "say": "Brunson rises for a thirteen-foot pull-up. Money.",
+     "do": "shot"
+    },
+    {
+     "say": "Knicks win by one.",
+     "cap": "*114-113*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "NYK",
+   "same_story": true,
+   "card": {
+    "top": "TOWNS: 16 + 11",
+    "value": "25",
+    "label": "STRAIGHT",
+    "sub": "DOUBLE-DOUBLES",
+    "team": "NYK",
+    "scene": {
+     "mode": "celebrate",
+     "team": "NYK",
+     "opp": "NOP",
+     "home": "NOP",
+     "final": {
+      "NYK": 114,
+      "NOP": 113
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Towns: sixteen and eleven.",
+     "do": "number"
+    },
+    {
+     "say": "A double-double in all twenty-five games he's played.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "CLE",
+   "card": {
+    "first": "JAMES",
+    "last": "HARDEN",
+    "team": "CLE",
+    "badge": "CAVS 130, MAGIC 112",
+    "scene": {
+     "opp": "ORL",
+     "home": "ORL",
+     "skin": "dark",
+     "final": {
+      "CLE": 130,
+      "ORL": 112
+     },
+     "spots": [
+      "top",
+      "right-wing",
+      "paint",
+      "left-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 26,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Also: Harden scored twenty-six as the Cavs beat Orlando.",
+     "do": "stats"
+    },
+    {
+     "say": "One-thirty, one-twelve.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "IND",
+   "card": {
+    "title": "PACERS ROLL",
+    "final": {
+     "IND": 129,
+     "GSW": 106
+    },
+    "label": "IN INDY",
+    "note": "BULLS ROUT UTAH",
+    "scene": {
+     "mode": "celebrate",
+     "team": "IND",
+     "opp": "GSW",
+     "home": "IND",
+     "final": {
+      "IND": 129,
+      "GSW": 106
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Indiana ran Golden State out.",
+     "cap": "*129-106*",
+     "do": "score"
+    },
+    {
+     "say": "The Bulls rolled Utah.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "HOU",
+   "card": {
+    "title": "ROCKETS WIN",
+    "final": {
+     "HOU": 122,
+     "MIL": 111
+    },
+    "label": "FINAL",
+    "note": "MAVS TOP NETS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "HOU",
+     "opp": "MIL",
+     "home": "HOU",
+     "final": {
+      "HOU": 122,
+      "MIL": 111
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Houston beat Milwaukee.",
+     "do": "score"
+    },
+    {
+     "say": "Dallas held off Brooklyn.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BOS",
+   "card": {
+    "title": "CELTICS WIN",
+    "final": {
+     "BOS": 119,
+     "WAS": 114
+    },
+    "label": "IN BOSTON",
+    "note": "GRIZZLIES TOP HEAT",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "WAS",
+     "home": "BOS",
+     "final": {
+      "BOS": 119,
+      "WAS": 114
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Boston edged Washington.",
+     "do": "score"
+    },
+    {
+     "say": "Memphis beat Miami.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "rank": 1,
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "team": "LAL",
+    "badge": "LAKERS 121, WOLVES 118",
+    "scene": {
+     "opp": "MIN",
+     "home": "MIN",
+     "number": 77,
+     "skin": "light",
+     "final": {
+      "LAL": 121,
+      "MIN": 118
+     },
+     "spots": [
+      "deep",
+      "left-wing",
+      "paint",
+      "right-elbow",
+      "top",
+      "left-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 42,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number one. Luka: forty-two in Minnesota.",
+     "do": "stats"
+    },
+    {
+     "say": "And he had help.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "same_story": true,
+   "card": {
+    "first": "AUSTIN",
+    "last": "REAVES",
+    "team": "LAL",
+    "badge": "77 COMBINED",
+    "scene": {
+     "opp": "MIN",
+     "home": "MIN",
+     "skin": "light",
+     "final": {
+      "LAL": 121,
+      "MIN": 118
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Austin Reaves added thirty-five.",
+     "do": "stats"
+    },
+    {
+     "say": "Lakers hold on, one-twenty-one, one-eighteen.",
+     "cap": "*121-118*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "77 POINTS.",
+     "TWO LAKERS.",
+     "SEND IT."
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Seventy-seven from two Lakers.",
+     "do": "ask"
+    },
+    {
+     "say": "Send this to the Lakers fan in your group chat.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Luka 42 and Reaves 35: NBA recap last night. Luka Doncic scored 42 and Austin Reaves added 35, 77 combined, as the Lakers held off the Timberwolves 121-118 in Minnesota. Jalen Brunson's pull-up with 29 seconds left beat the Pelicans 114-113, and Karl-Anthony Towns now has a double-double in all 25 games he has played. Wemby had 26 in a Spurs win in Toronto, Booker led the Suns past Detroit 120-108, Harden scored 26 as the Cavs beat Orlando 130-112, and Charlotte held the Clippers to 86. Also: Pacers over Warriors 129-106, plus wins for the Rockets, Mavs, Grizzlies, Celtics and Bulls.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#lukadoncic",
+   "#lakers",
+   "#knicks"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Lakers 121-118 at Minnesota; Doncic 42, Reaves 35, 77 combined",
+   "sources": [
+    "AP via ABC News / La Nacion: Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points",
+    "ESPN final score 401910129",
+    "Sporting Tribune: Doncic, Reaves combine for 77",
+    "GSM Global News",
+    "Bleacher Report: Luka drops 42"
+   ]
+  },
+  {
+   "claim": "Knicks 114-113 at New Orleans; Brunson 25 pts 12 ast, go-ahead pull-up with 29 s left; NOP led by as many as 6 in the 4th; Zion 28; Towns 16-11, double-double in all 25 games played",
+   "sources": [
+    "AP via ABC News",
+    "Field Level Media via Yardbarker",
+    "research/2026-12-16.json facts (Tipoff, 2+ sources each)"
+   ]
+  },
+  {
+   "claim": "Hornets 109-86 over Clippers in Charlotte",
+   "sources": [
+    "ESPN",
+    "NBA.com game recap",
+    "CBS gametracker"
+   ]
+  },
+  {
+   "claim": "Spurs 106-93 at Toronto, Wembanyama 26; Wemby had 39 at Cleveland the night before",
+   "sources": [
+    "ESPN",
+    "NBA.com",
+    "Legion Report",
+    "NerdSports",
+    "research/2026-12-15.json (39 pts, 2 sources)"
+   ]
+  },
+  {
+   "claim": "Suns 120-108 at Detroit, Booker led the Suns (points total not used: 40 vs 36 dispute)",
+   "sources": [
+    "ESPN recap",
+    "Legion Report",
+    "NerdSports",
+    "ByteWire"
+   ]
+  },
+  {
+   "claim": "Cavs 130-112 at Orlando, Harden 26",
+   "sources": [
+    "ESPN",
+    "NBA.com",
+    "Legion Report",
+    "GSM"
+   ]
+  },
+  {
+   "claim": "Pacers 129-106 over Warriors in Indianapolis; Bulls beat Jazz in Chicago (score not used)",
+   "sources": [
+    "NBA.com game recap",
+    "CBS gametracker",
+    "GSM",
+    "NBA.com game page uta-vs-chi"
+   ]
+  },
+  {
+   "claim": "Rockets 122-111 over Bucks (bounced back after 2 losses); Mavericks 124-118 over Nets",
+   "sources": [
+    "ESPN",
+    "AP via ABC News",
+    "GSM",
+    "Legion Report"
+   ]
+  },
+  {
+   "claim": "Celtics 119-114 over Wizards in Boston; Grizzlies 113-106 over Heat",
+   "sources": [
+    "NBA.com",
+    "GSM",
+    "ESPN",
+    "Legion Report"
+   ]
+  },
+  {
+   "claim": "Jersey: Luka 77, Wemby 1; skins Luka light, Reaves light, Wemby dark, Booker medium; Brunson tan, Harden dark (tone only, from photos)",
+   "sources": [
+    "verified in earlier specs (test-upgrade, 2026-12-03, 2026-12-14, 2026-12-15)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Bulls 131-96 score: single source, said only 'Bulls rolled Utah at home'",
+  "Thunder 113-102 over Kings: single source, cut",
+  "Booker 40 vs 36 disputed: no point total",
+  "Flagg 35 and Tatum 36: single source, cut",
+  "Brunson jersey number left off play card (not double-verified); shot spot on the play card is illustrative (13-foot pull-up, side unknown)",
+  "Rockets/Mavs/Grizzlies venues not said (home team inferred from URL only)"
+ ]
+}

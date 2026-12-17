@@ -460,5 +460,28 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 75.1
+ },
+ {
+  "slug": "2026-12-17",
+  "games_date": "2026-12-16",
+  "stories": [
+   "#1 Luka 42 + Reaves 35 (77 combined), Lakers 121-118 at MIN",
+   "#2 Brunson go-ahead 13-foot pull-up with 29 s left, Knicks 114-113 at NOP; Towns double-double in all 25 games",
+   "#3 Booker leads Suns 120-108 at DET",
+   "#4 Wemby 26 in Toronto a night after 39, Spurs 106-93",
+   "#5 Hornets hold Clippers to 86, 109-86",
+   "Also: Harden 26 Cavs 130-112 at ORL; Pacers 129-106 GSW; Bulls beat Utah; Rockets over Bucks; Mavs over Nets; Celtics over Wizards; Grizzlies over Heat"
+  ],
+  "structure": "Countdown: Top 5 from last night (#5 to #1) with an 'also last night' run before #1 (Thursday, full slate: 13 games)",
+  "hook_type": "shocking number",
+  "hook": "Seventy-seven points. Two Lakers. Luka and Reaves, in Minnesota. That's number one.",
+  "ending": "final stat + send line",
+  "cover": "77 / LUKA + REAVES (hook, 1.3 s)",
+  "experiments": [
+   "1 name + number cover (77 / LUKA + REAVES, Luka spoken in first 3 s, caption opens with 'Luka 42 and Reaves 35')",
+   "2 send line ending (Send this to the Lakers fan in your group chat)"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 78.3
  }
 ]
