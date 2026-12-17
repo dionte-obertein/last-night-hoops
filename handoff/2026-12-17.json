@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-17T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-17T08:02:47-06:00 buzzer: built recap (Thursday Countdown Top 5, full slate of 13 games: #1 Luka 42 + Reaves 35 = 77 in a 121-118 win at MIN, #2 Brunson go-ahead pull-up at 0:29 in 114-113 at NOP + Towns 25-for-25 double-doubles, #3 Suns at DET, #4 Wemby 26 in Toronto, #5 Hornets hold Clippers to 86, then an also-last-night run; shocking-number hook, final stat + send line ending, Winward voice). Facts from research/2026-12-16.json + spec fact_check. Cut: Bulls 131-96 score, OKC-SAC (single source), Booker point total (40 vs 36), Flagg 35, Tatum 36. Reality-checked (Brunson jumper visibly drops through the net at ~34.6 s); ready for Whistle (78.3 s)",
     "2026-12-17T08:14:00-06:00 whistle: checking",
-    "2026-12-17T08:31:00-06:00 whistle: approved (all claims 2-sourced, 3 spot-checks pass, 78.3 s, frames and audio clean)"
+    "2026-12-17T08:31:00-06:00 whistle: approved (all claims 2-sourced, 3 spot-checks pass, 78.3 s, frames and audio clean)",
+    "2026-12-17T08:45:13-06:00 coach: scheduled on Instagram (reel) and TikTok for 9:00 AM Central"
   ],
   "check": {
     "by": "whistle",
@@ -33,5 +34,17 @@
       "Caption: 5 hashtags, no em dashes, numbers match facts."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b23f574df6b24cbe6484636",
+      "due": "2026-12-17T09:00:00-06:00",
+      "scheduled_at": "2026-12-17T08:45:08-06:00"
+    },
+    "tiktok": {
+      "id": "6b23f57973c6a9a12688aff0",
+      "due": "2026-12-17T09:00:00-06:00",
+      "scheduled_at": "2026-12-17T08:45:13-06:00"
+    }
   }
 }
