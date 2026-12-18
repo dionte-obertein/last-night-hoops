@@ -1,0 +1,188 @@
+{
+ "games_date": "2026-12-17",
+ "made_at": "2026-12-18T04:56:13-06:00",
+ "slate": "light",
+ "games": [
+  {
+   "away": "DAL",
+   "home": "PHI",
+   "final": {
+    "DAL": 108,
+    "PHI": 111
+   },
+   "quarters": null,
+   "headline": "Maxey (31) and Embiid (30) carry the 76ers past the Mavericks 111-108 and spoil Cooper Flagg's first career triple-double",
+   "facts": [
+    {
+     "claim": "The Philadelphia 76ers beat the Dallas Mavericks 111-108 in Philadelphia on Thursday, Dec. 17, 2026.",
+     "sources": [
+      "AP via ABC News / US News: Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double",
+      "NBA.com (Mavs): Cooper Flagg registered first career triple-double, but Sixers edged Mavs, 111-108",
+      "GMA Network: NBA scores today: 76ers vs Mavs, Blazers vs Pacers, Hawks vs Nuggets"
+     ]
+    },
+    {
+     "claim": "Tyrese Maxey scored 31 points and Joel Embiid scored 30.",
+     "sources": [
+      "AP via ABC News / US News: Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double",
+      "GMA Network: NBA scores today: 76ers vs Mavs, Blazers vs Pacers, Hawks vs Nuggets",
+      "TalkBasket: Maxey, Embiid combine for 61 to spoil Flagg's historic night"
+     ]
+    },
+    {
+     "claim": "Maxey and Embiid combined for 61 points.",
+     "sources": [
+      "TalkBasket: Maxey, Embiid combine for 61 to spoil Flagg's historic night",
+      "AP via ABC News / US News: Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double"
+     ]
+    },
+    {
+     "claim": "Cooper Flagg recorded the first triple-double of his career, in the loss.",
+     "sources": [
+      "AP via ABC News / US News: Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double",
+      "NBA.com (Mavs): Cooper Flagg registered first career triple-double, but Sixers edged Mavs, 111-108",
+      "Mavs Moneyball: 3 thoughts as Flagg's triple-double not enough in Mavericks' 111-108 loss at Philadelphia 76ers"
+     ]
+    },
+    {
+     "claim": "The win snapped a 76ers losing streak.",
+     "sources": [
+      "Philadelphia Inquirer: Joel Embiid and Tyrese Maxey help Sixers snap four-game losing streak with 111-108 win vs. Mavs",
+      "NBC Sports Philadelphia: Recap as Sixers snap losing streak with win over Mavericks",
+      "GMA Network: NBA scores today: 76ers vs Mavs, Blazers vs Pacers, Hawks vs Nuggets"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Maxey 31 pts",
+    "Embiid 30 pts",
+    "Flagg triple-double (first of his career)"
+   ],
+   "notes": "Quarter scores not found within the research cap (NBA.com game pages did not render the box score). Writers: do not state quarter scores without 2 sources. Flagg's exact line (19 pts, 13 reb, 13 ast) and the streak length (four games) have one source each: see cut."
+  },
+  {
+   "away": "ATL",
+   "home": "DEN",
+   "final": {
+    "ATL": 122,
+    "DEN": 115
+   },
+   "quarters": null,
+   "headline": "Nickeil Alexander-Walker scores 32 as the Hawks erase a 19-point deficit to beat the Nuggets 122-115",
+   "facts": [
+    {
+     "claim": "The Atlanta Hawks beat the Denver Nuggets 122-115 on Thursday, Dec. 17, 2026.",
+     "sources": [
+      "AP via Atlanta News First: Alexander-Walker scores 32, Hawks rally to beat Nuggets 122-115",
+      "ESPN: Hawks 122-115 Nuggets (Dec 17, 2026) Game Recap",
+      "GMA Network: NBA scores today: 76ers vs Mavs, Blazers vs Pacers, Hawks vs Nuggets"
+     ]
+    },
+    {
+     "claim": "Nickeil Alexander-Walker scored 32 points to lead the Hawks.",
+     "sources": [
+      "AP via Atlanta News First: Alexander-Walker scores 32, Hawks rally to beat Nuggets 122-115",
+      "GMA Network: NBA scores today: 76ers vs Mavs, Blazers vs Pacers, Hawks vs Nuggets",
+      "IBTimes: Nickeil Alexander-Walker Scores 32 as Hawks Rally From 19 Down to Stun Nuggets 122-115"
+     ]
+    },
+    {
+     "claim": "The Hawks came back from 19 points down.",
+     "sources": [
+      "Yahoo Sports: Hawks rally down 19 points to defeat Nuggets 122-115",
+      "IBTimes: Nickeil Alexander-Walker Scores 32 as Hawks Rally From 19 Down to Stun Nuggets 122-115",
+      "wire.report: Alexander-Walker Powers Hawks' 19-Point Comeback Over Nuggets"
+     ]
+    },
+    {
+     "claim": "The Hawks' rally came in the second half.",
+     "sources": [
+      "NBA.com game page (0022600383) caption: Hawks Rally In 2nd Half",
+      "KTIK: Hawks rally from 17 down in second half to beat Nuggets"
+     ]
+    },
+    {
+     "claim": "Nikola Jokic was on the losing side despite a big night.",
+     "sources": [
+      "VAVEL USA: Atlanta Hawks 122-115 Denver Nuggets, late comeback spoils Nikola Jokic night",
+      "GMA Network: NBA scores today: 76ers vs Mavs, Blazers vs Pacers, Hawks vs Nuggets"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Alexander-Walker 32 pts"
+   ],
+   "notes": "Quarter scores not found within the research cap (NBA.com game pages did not render the box score). Writers: do not state quarter scores without 2 sources. Jokic 29/11/9 and Daniels 12/11/8 with 5 steals are single-source: see cut."
+  },
+  {
+   "away": "POR",
+   "home": "IND",
+   "final": {
+    "POR": 108,
+    "IND": 100
+   },
+   "quarters": null,
+   "headline": "Deni Avdija's double-double and Ja Morant lead the Trail Blazers past the Pacers 108-100 to end a four-game skid",
+   "facts": [
+    {
+     "claim": "The Portland Trail Blazers beat the Indiana Pacers 108-100 on Thursday, Dec. 17, 2026.",
+     "sources": [
+      "NBA.com: Game Recap: Trail Blazers 108, Pacers 100 (Dec.17)",
+      "KATU: Rip City Wrap-Up: Blazers beat the Pacers, 108-100",
+      "AP via Yahoo Sports: Trail Blazers beat the Pacers 108-100 to end a 4-game losing streak"
+     ]
+    },
+    {
+     "claim": "The win ended a four-game Portland losing streak.",
+     "sources": [
+      "AP via Yahoo Sports: Trail Blazers beat the Pacers 108-100 to end a 4-game losing streak",
+      "NBA.com game page (0022600381) caption: Blazers End 4-Game Skid"
+     ]
+    },
+    {
+     "claim": "Deni Avdija had a double-double.",
+     "sources": [
+      "ByteWire News: Trail Blazers Snap Skid, Avdija Double-Double Highlights 108-100 Win Over Pacers",
+      "GMA Network: NBA scores today: 76ers vs Mavs, Blazers vs Pacers, Hawks vs Nuggets"
+     ]
+    },
+    {
+     "claim": "Ja Morant and Deni Avdija led Portland.",
+     "sources": [
+      "VAVEL USA: Portland Trail Blazers 108-100 Indiana Pacers, Ja Morant and Deni Avdija seal NBA win",
+      "GMA Network: NBA scores today: 76ers vs Mavs, Blazers vs Pacers, Hawks vs Nuggets"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Avdija double-double (22 pts, 10 reb, 7 ast per GMA; double-double confirmed by ByteWire)"
+   ],
+   "notes": "Quarter scores not found within the research cap (NBA.com game pages did not render the box score). Writers: do not state quarter scores without 2 sources. Use Avdija's exact numbers only if you find a second source."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Cooper Flagg's first career triple-double, spoiled by Maxey and Embiid's 61 combined points in a 111-108 76ers win",
+  "Hawks erase a 19-point deficit in Denver behind Nickeil Alexander-Walker's 32"
+ ],
+ "game_of_the_night": {
+  "game": "DAL @ PHI",
+  "why": "Closest game of the night (3-point margin), two stars over 30 (Maxey 31, Embiid 30), a milestone (Flagg's first career triple-double) and stakes (Sixers snapped a losing streak). ATL @ DEN had the bigger comeback (19 points) but finished as a 7-point game.",
+  "final_minutes": [],
+  "final_minutes_note": "No play-by-play or clock-by-clock recap text was reachable within the research cap. One headline (GMA) says Maxey came up clutch late, single source. Clutch: build the ending from a box score/play-by-play with 2 sources, or keep the script on the verified facts."
+ },
+ "cut": [
+  "Flagg line 19 pts, 13 reb, 13 ast (GMA only)",
+  "76ers losing streak was four games (Inquirer only)",
+  "Maxey came up clutch late / 5 threes (GMA only)",
+  "Embiid 3 steals (GMA only)",
+  "Jokic 29 pts, 11 reb, 9 ast (GMA only)",
+  "Dyson Daniels 12 pts, 11 reb, 8 ast, 5 stl (GMA only)",
+  "Jamal Murray 33 pts (IBTimes only)",
+  "Nuggets blew their biggest lead of the season (Denver Sports only)",
+  "Hawks rallied from 17 down in the second half (KTIK only)",
+  "Blazers never trailed (fastbreak.com.ph headline, repeated by GMA)",
+  "Ja Morant 21 pts, 13 ast and Avdija 22/10/7 exact numbers (GMA only)",
+  "Aaron Nesmith 22 pts, 3 threes for Indiana (GMA only)"
+ ]
+}
