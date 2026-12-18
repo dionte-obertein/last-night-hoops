@@ -12,12 +12,25 @@
     "mode": "customScheduled",
     "due": "2026-12-18T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
-    "2026-12-18T07:53:29-06:00 buzzer: built recap (Friday Player Spotlight, light night of 3 games: Flagg first career triple-double 19-13-13 with 10 turnovers in a 111-108 loss at PHI, Maxey 31 + Embiid 30, Hawks rally from 19 down to win 122-115 at DEN behind Alexander-Walker 32 vs Jokic 29 / Murray 33, Blazers 108-100 at IND end 4-game skid with Morant 21-13 and Avdija 22-10; contradiction hook, binary comment question ending, Winward voice). Facts from research/2026-12-17.json + spec fact_check. Cut: teen turnover record, late-game sequence, streak length, Jokic rebounds/turnovers (single source or disagreement). Reality-checked (hook floater visibly drops through at ~2.0 s); ready for Whistle (77.2 s)"
+    "2026-12-18T07:53:29-06:00 buzzer: built recap (Friday Player Spotlight, light night of 3 games: Flagg first career triple-double 19-13-13 with 10 turnovers in a 111-108 loss at PHI, Maxey 31 + Embiid 30, Hawks rally from 19 down to win 122-115 at DEN behind Alexander-Walker 32 vs Jokic 29 / Murray 33, Blazers 108-100 at IND end 4-game skid with Morant 21-13 and Avdija 22-10; contradiction hook, binary comment question ending, Winward voice). Facts from research/2026-12-17.json + spec fact_check. Cut: teen turnover record, late-game sequence, streak length, Jokic rebounds/turnovers (single source or disagreement). Reality-checked (hook floater visibly drops through at ~2.0 s); ready for Whistle (77.2 s)",
+    "2026-12-18T08:40:00-06:00 whistle: approved (facts spot-checked on NBA.com, IBTimes, NerdSports; 77.2 s, audio ok, frames clean, cover strong)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-18T08:15:00-06:00"
+    "started": "2026-12-18T08:15:00-06:00",
+    "at": "2026-12-18T08:40:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: finals 111-108, 122-115, 108-100, Maxey 31 / Embiid 30, NAW 32, 19-down rally, Blazers 4-game skid are in research/2026-12-17.json facts; Flagg 19-13-13, 10 TO, 2 blk, age 19, back-to-back, 53-31 boards, 18 team TO, Jokic 29, Murray 33, Morant 21-13, Avdija 22-10 have 2 sources in spec fact_check",
+      "Spot-checked myself: NBA.com Mavs recap (Flagg 19-13-13, 10 of 18 TO, 53-31 boards, back-to-back, Maxey 31, Embiid 30, 111-108), IBTimes (NAW 32, Jokic 29, Murray 33, down 19, comeback in 2nd half, 122-115), NerdSports + TalkBasket + Journal Gazette (Morant 21/13, Avdija 22/10, 108-100, ends 4-game skid)",
+      "Names and pronunciations all in pipeline/pronunciations.json; badges are made-up letter/number badges; nothing disrespectful",
+      "Video: HTTP 200, 77.2 s, 1080x1920, audio mean -18.2 dB / max -1.0 dB",
+      "Frames every 2 s: 3D arena style throughout, one flat card only (cta), feet on floor except jumps/celebrations, hook floater drops through the net at 2.0-2.4 s, Maxey/NAW/Morant montage counters end on 31/32/21, no text overlap or cut-off, on-screen scores match facts",
+      "Cover at 2000 ms: 1ST / FLAGG TRIPLE-DOUBLE big and readable with ball at the rim",
+      "Caption: numbers match, 5 hashtags, no em dash"
+    ],
+    "fixed": []
   }
 }
