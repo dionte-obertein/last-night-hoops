@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-18",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-18T07:53:29-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-18.mp4",
+  "length_s": 77.2,
+  "thumbnailOffset": 2000,
+  "cover": "1ST / FLAGG TRIPLE-DOUBLE",
+  "caption": "Cooper Flagg triple-double: NBA recap last night. Cooper Flagg, 19, posted the first triple-double of his career with 19 points, 13 rebounds and 13 assists, but also 10 turnovers, and Tyrese Maxey (31) and Joel Embiid (30) carried the 76ers past the Mavericks 111-108 to snap a losing streak. The Hawks came back from 19 down in Denver as Nickeil Alexander-Walker scored 32 in a 122-115 win over Jokic (29) and Jamal Murray (33). Ja Morant had 21 points and 13 assists and Deni Avdija 22 and 10 as Portland beat Indiana 108-100 to end a four-game skid. Better night: Flagg or Maxey?\n\n#nba #nbarecap #cooperflagg #mavericks #sixers",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-18T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-18T07:53:29-06:00 buzzer: built recap (Friday Player Spotlight, light night of 3 games: Flagg first career triple-double 19-13-13 with 10 turnovers in a 111-108 loss at PHI, Maxey 31 + Embiid 30, Hawks rally from 19 down to win 122-115 at DEN behind Alexander-Walker 32 vs Jokic 29 / Murray 33, Blazers 108-100 at IND end 4-game skid with Morant 21-13 and Avdija 22-10; contradiction hook, binary comment question ending, Winward voice). Facts from research/2026-12-17.json + spec fact_check. Cut: teen turnover record, late-game sequence, streak length, Jokic rebounds/turnovers (single source or disagreement). Reality-checked (hook floater visibly drops through at ~2.0 s); ready for Whistle (77.2 s)"
+  ]
+}
