@@ -14,23 +14,21 @@ fact-check, safety, style guard, length or posting rules.
 
 ## Active
 
-### 1. Name + number cover headline
-- What changes: the cover moment headline (the 2 to 5 word one at `thumbnailOffset`) always leads with the player fans would search plus his verified number, e.g. "LUKA 45-12-11", "HYLAND AT 0.6", "KLAY PASSES RAY ALLEN". If the top story is a team story, use team + number ("WARRIORS BLEW 21"). Same name is spoken in the first 5 seconds and opens the post caption. Number must be fact-checked like any other; all other cover rules (center 3:4, 0.4 s hold, first 3 s) stay.
-- Videos: both (daily recap and Game of the Night). Not the Sunday power ranking.
-- Start: 2026-12-05. End: 2026-12-18 (14 days).
-- How Replay measures: compare views, average watch time and profile visits/follows per post for these 14 days against the posts from 2026-11-28 to 2026-12-04 (number + phrase covers like "24 / POINTS DOWN"). Also note TikTok search traffic share if the TikTok analytics show it. Small sample at our size: call it Kept only if views per post are clearly up, otherwise Dropped or rerun.
-- Why: TikTok indexes spoken audio, on-screen text and captions for search within minutes of posting since late Jan 2026 (ttcalculator.net roundup, updated 2026-07-09); Instagram uses on-screen text and keyword captions for topic matching (SocialPilot Reels algorithm guide, Sep 2026). Our PLAYBOOK already says player names are the strongest search term, but our covers so far are number + phrase with no name. No SCORECARD data yet (Replay has not posted numbers).
+### 1. First-second number hook
+- What changes: the first spoken words of the video are the night's single biggest verified number, then the player (or team) name, with no setup line before them ("Fifty-four. Scottie Barnes."). The big number graphic is the first thing on screen in the same moment. The hook-type rotation still applies: the number opens every hook type, and the line after it carries the type (contradiction: "Fifty-four. And Toronto almost lost."; superlative: "Fifty-four. Nobody in Raptors history has more."). Same fact-check, same 1.5 s hook rule. Cover moment goes back to the normal VOICE.md cover rules (the name + number cover test is over). Log `experiments` as "number-first hook".
+- Videos: daily recap and Game of the Night. Not the Sunday power ranking.
+- Start: 2026-12-19. End: 2027-01-01 (14 days).
+- How Replay measures: average watch seconds and watch-through % per recap on each platform vs the recaps from 2026-12-05 to 2026-12-18. Also views per post. Christmas week has bigger slates, so judge it on watch time and watch-through first, not raw views. Kept if watch-through is up on both platforms.
+- Why: SCORECARD 2026-12-16 shows "shocking number" and "superlative" hooks hold best (TikTok 13.6 to 15.0 s) and "open loop" the worst (8.6 s), and most viewers still leave in the first 6 to 21 s of a 75 s video. Opening on the result or a bold claim in the first two seconds is the top late-2026 TikTok hook advice, backed by a TikTok-commissioned Ebiquity study (tikaccss.com, 2026-11-25), and play duration is a named Creator Rewards factor.
 
-- Chalk note 2026-12-15 (for Replay's Dec 16 call): a Nov 15, 2026 TikTok search write-up (evolveamz.com) says TikTok has only confirmed captions, sounds and hashtags as search signals, not on-screen text or spoken words. So if views stay down, judge this mainly on watch time and views, not on a search effect we cannot see. Replay's Dec 9 early read: views per post down about a third, watch time up 2 to 3 s.
+### 2. Question first line in the caption
+- What changes: the first line of the post caption (the part people see before "more") is one short fan-style question built on the top story, with the player or team name in it, e.g. "Was Randle's buzzer-beater the best NBA shot this season?" It counts as the first of the usual 3 to 5 plain caption sentences, followed by the recap sentences with the real numbers. Same hashtag rules (max 5, always #nba). The question must be a fair basketball debate: never mock a player, never about betting, injuries or anything off the court. Log `experiments` as "question caption".
+- Videos: daily recap and Game of the Night. Not the Sunday power ranking.
+- Start: 2026-12-19. End: 2027-01-01 (14 days).
+- How Replay measures: comments per 1,000 views and views per post on each platform vs the recaps from 2026-12-05 to 2026-12-18 (TikTok had 0 comments Dec 10 to 15, Instagram 0 in 28 days). Kept if comments per 1,000 views rise on either platform without views per post falling.
+- Why: comments have gone to zero on both platforms (SCORECARD 2026-12-16), and the 2 binary question endings that week got 0 comments, so the spoken question alone is not pulling replies. A direct question caption ("do u or nah?") was one of the top NBA team TikToks in SocialInsider's NBA report (updated 2026-12-03), and TikTok uses captions to match videos to searches (tikaccss.com, 2026-11-25). Does not mix with the hook test: one changes the video's first second, the other only the text under it.
 
-### 2. "Send this" ending
-- What changes: on about 2 days a week, in the slot where the "strong final stat + follow line" ending would go, end on the final stat and then a send line instead of the follow line: "Send this to the <Team> fan in your group chat." Pick the team from the night's biggest story (a winner or a historic night, never to mock a player). Ending rotation rules stay: never the same ending 2 days in a row. Log `ending` as "final stat + send line".
-- Videos: both.
-- Start: 2026-12-05. End: 2026-12-18 (14 days).
-- How Replay measures: shares/sends per 1,000 views on "send line" posts vs "follow line" and "comment question" posts in the same window; also follows on those posts.
-- Why: sends per reach is one of Instagram's confirmed main ranking signals for reaching non-followers (confirmed Jan 2025, still the main signal in SocialPilot's Sep 2026 guide), and TikTok reportedly weighs shares and saves more in 2026 (ttcalculator.net roundup). At 1 follower per account, non-follower reach is the only way to grow.
-
-## Queued (not live: writers ignore this list; Chalk starts one when a slot frees after 2026-12-18)
+## Queued (not live: writers ignore this list; Chalk starts one when a slot frees)
 
 ### A. "You make the call" ending
 - What changes: in the comment-question ending slot, show the night's most debated verified moment (a late foul call, a reviewed shot, a block or charge that decided the game) as a frozen 3D play card and ask one binary question: "Foul or clean? You make the call." Only plays where the official result is public; never question a ref's integrity, never mock a player. Ending rotation rules stay.
@@ -38,25 +36,20 @@ fact-check, safety, style guard, length or posting rules.
 - Measure: comments per 1,000 views and average watch time vs "binary comment question" posts in the same window.
 - Why: a rules-debate prompt was one of the top basketball TikTok formats in October 2026 (fypnow.com top 20 basketball TikToks, published 2026-11-02, @espn steps debate).
 
-### B. First-second number hook
-- What changes: the first spoken words AND the first on-screen text are the night's single biggest verified number with the player name ("Fifty-four. Scottie Barnes."), with no setup line before it. Same fact-check, same cover rules.
-- Videos: both.
-- Measure: 3-second hold rate / average watch time vs the previous 14 days.
-- Why: Instagram and TikTok weigh retention past the first 3 seconds (Sprout Social Reels list 2026-01-28 and Hootsuite 2026-07-15, via SocialScaleHub guide updated 2026-09-14). Best started after "Name + number cover" so the two effects do not mix.
-
 ### C. Game of the Night: finish first
 - What changes: Game of the Night opens on the deciding moment (the last shot, the final stop or the run that ended it) as the 1.5 s hook, spoken and shown, then rewinds ("Here's how it got there.") and builds back to it. The finish is shown a second time at the end with the final score. Same facts, same length rules, same fact-check.
 - Videos: Game of the Night only.
 - Measure: Game of the Night average watch time and watch-through % vs the Game of the Night posts from the previous 14 days.
 - Why: SCORECARD 2026-12-09 has Game of the Night watch-through at 8 to 10% vs 15 to 18% for recaps, so viewers leave before the finish that the video is built around. TikTok gates wider distribution on completion from the first test audience (SocialPilot TikTok algorithm guide, 2026-09-21). Start this one first when a slot frees after 2026-12-18, unless Dionte approves the 50-second Game of the Night test, in which case wait until that test ends so the effects do not mix.
 
-### D. Question first line in the caption
-- What changes: the first line of the post caption (the part people see before "more") is one short fan-style question built on the top story, with the player or team name in it, e.g. "Was Randle's buzzer-beater the best shot of the season so far?" Then the usual 3 to 5 plain recap sentences with the real numbers, same hashtag rules. The question must be a fair debate, never mock a player, never about betting or injuries.
-- Videos: both.
-- Measure: comments per 1,000 views and views per post vs posts from the 14 days before, on each platform.
-- Why: the top TikTok posts from NBA team accounts in SocialInsider's NBA report (published 2026-11-05, updated 2026-12-03) included a direct question caption ("do u or nah?"), and TikTok confirms captions are used to recommend videos (TikTok newsroom, via evolveamz.com 2026-11-15). Instagram has had 0 comments in 28 days (SCORECARD 2026-12-09). Start only after "Name + number cover" ends, since that one also sets the caption's first words.
-
-Suggested order when slots free after 2026-12-18: C first (unless the 50-second Game of the Night test is approved), then D, then B, then A.
+Suggested order when a slot frees: C first, but only once Game of the Night is posting again (none has gone out since 2026-12-04, so there is nothing to test it on), then A.
 
 ## Finished
-(none yet)
+
+### Name + number cover headline (2026-12-05 to 2026-12-18): Dropped
+- Recaps with name + number covers (Dec 5 to 15, n=11): TikTok 358 views per post, 13.5 s avg watch (16.8%); Instagram 129 views, 13.3 s (16.9%). Baseline number + phrase covers (Nov 30 to Dec 4, n=5): TikTok 561 views, 10.3 s (12.8%); Instagram 184 views, 12.5 s (16.0%).
+- Views per post down 36% on TikTok and 30% on Instagram, so it failed the "views clearly up" bar set on Dec 5. Watch time rose (TikTok +3.2 s), but that may come from hook and ending choices. Baseline holds the account's first-days spikes, so this is a weak "no", not proof covers with names hurt. Search effect could not be measured (Buffer has no search or follow data). Replay, SCORECARD 2026-12-16.
+
+### "Send this" ending (2026-12-05 to 2026-12-18): Dropped
+- 4 send line posts (Dec 6, 8, 11, 15): 0 shares on 1,129 TikTok and 491 Instagram views. Other endings in the same window: 1.2 shares per 1,000 TikTok views, 0.8 on Instagram.
+- Send line posts also had fewer views (TikTok 282 vs 369) and lower watch-through (TikTok 14.3% vs 17.5%, Instagram 13.2% vs 18.8%). The follow line ending led on shares (5 of 8 TikTok shares in 28 days). Replay, SCORECARD 2026-12-16. Writers go back to the normal ending rotation in VOICE.md.
