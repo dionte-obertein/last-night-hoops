@@ -483,5 +483,26 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 78.3
+ },
+ {
+  "slug": "2026-12-18",
+  "games_date": "2026-12-17",
+  "stories": [
+   "Spotlight: Cooper Flagg first career triple-double 19-13-13 (2 blocks, 10 turnovers) at 19, Mavs lose 111-108 at PHI; Dallas +22 boards, 18 turnovers",
+   "Maxey 31 + Embiid 30 = 61, Sixers snap losing streak",
+   "Hawks rally from 19 down to win 122-115 at DEN; Alexander-Walker 32; Jokic 29, Murray 33",
+   "Blazers 108-100 at IND end 4-game skid; Morant 21 pts 13 ast, Avdija 22-10"
+  ],
+  "structure": "Player Spotlight opener (Friday, light night: 3 games; Cooper Flagg's first triple-double built up stat by stat), then deeper quick hits on all 3 games",
+  "hook_type": "contradiction",
+  "hook": "Cooper Flagg just got his first triple-double. He's nineteen. And he still lost.",
+  "ending": "binary comment question",
+  "cover": "1ST / FLAGG TRIPLE-DOUBLE (hook, 2.0 s)",
+  "experiments": [
+   "1 name + number cover (1ST / FLAGG TRIPLE-DOUBLE, Flagg spoken in first 2 s, caption opens with 'Cooper Flagg triple-double')",
+   "2 send line: not applied (comment question day)"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 77.2
  }
 ]

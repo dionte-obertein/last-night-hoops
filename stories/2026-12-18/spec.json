@@ -1,0 +1,574 @@
+{
+ "slug": "2026-12-18",
+ "games_date": "2026-12-17",
+ "date_label": "THU DEC 17",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "DAL",
+   "home": "PHI",
+   "card": {
+    "big": "1ST",
+    "kicker": "FLAGG TRIPLE-DOUBLE",
+    "punch": "AND STILL LOST",
+    "big_y": 640,
+    "skin": "light",
+    "scene": {
+     "team": "DAL",
+     "opp": "PHI",
+     "home": "PHI",
+     "number": 32,
+     "player": "FLAGG",
+     "skin": "light",
+     "mode": "score",
+     "spots": [
+      "left-elbow"
+     ],
+     "freeze": 1.0,
+     "freeze_cam": 0,
+     "shots": [
+      "floater"
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Cooper Flagg just got his first triple-double."
+    },
+    {
+     "say": "He's nineteen."
+    },
+    {
+     "say": "And he still lost.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "DAL",
+   "home": "PHI",
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "number": 32,
+    "team": "DAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "19",
+      "k": "PTS"
+     },
+     {
+      "v": "13",
+      "k": "REB"
+     },
+     {
+      "v": "13",
+      "k": "AST",
+      "hi": true
+     }
+    ],
+    "badge": "1ST TRIPLE-DOUBLE"
+   },
+   "lines": [
+    {
+     "say": "Player spotlight. Then, a nineteen-point comeback.",
+     "do": "jersey"
+    },
+    {
+     "say": "Nineteen points. Thirteen rebounds. Thirteen assists.",
+     "cap": "*19-13-13*",
+     "do": "stats"
+    },
+    {
+     "say": "On a back-to-back, in Philly.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DAL",
+   "same_story": true,
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "team": "DAL",
+    "badge": "+22 ON THE GLASS",
+    "scene": {
+     "opp": "PHI",
+     "home": "PHI",
+     "number": 32,
+     "skin": "light",
+     "final": {
+      "PHI": 111,
+      "DAL": 108
+     },
+     "spots": [
+      "paint",
+      "left-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "blocks",
+       "value": 2,
+       "label": "BLOCKS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "He swatted two shots, too.",
+     "do": "stats"
+    },
+    {
+     "say": "And Dallas won the boards by twenty-two.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "DAL",
+   "same_story": true,
+   "card": {
+    "top": "THE CATCH",
+    "value": "10",
+    "label": "TURNOVERS",
+    "sub": "18 AS A TEAM",
+    "team": "DAL",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "DAL",
+     "opp": "PHI",
+     "home": "PHI",
+     "final": {
+      "PHI": 111,
+      "DAL": 108
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The catch? Ten turnovers from Flagg alone.",
+     "do": "number"
+    },
+    {
+     "say": "Eighteen as a team.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHI",
+   "card": {
+    "first": "TYRESE",
+    "last": "MAXEY",
+    "team": "PHI",
+    "badge": "EMBIID 30",
+    "scene": {
+     "opp": "DAL",
+     "home": "PHI",
+     "skin": "medium",
+     "final": {
+      "PHI": 111,
+      "DAL": 108
+     },
+     "spots": [
+      "top",
+      "paint",
+      "right-wing",
+      "left-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Because Philly had two answers. Maxey: thirty-one.",
+     "do": "stats"
+    },
+    {
+     "say": "Embiid: thirty more.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "PHI",
+   "same_story": true,
+   "card": {
+    "top": "MAXEY + EMBIID",
+    "value": "61",
+    "label": "POINTS",
+    "sub": "SKID SNAPPED",
+    "team": "PHI",
+    "scene": {
+     "mode": "celebrate",
+     "team": "PHI",
+     "opp": "DAL",
+     "home": "PHI",
+     "final": {
+      "PHI": 111,
+      "DAL": 108
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Sixty-one combined. Sixers win, one-eleven, one-oh-eight.",
+     "cap": "*111-108*",
+     "do": "number"
+    },
+    {
+     "say": "Losing streak over.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "ATL",
+   "card": {
+    "top": "HAWKS IN DENVER",
+    "value": "19",
+    "label": "POINTS DOWN",
+    "sub": "THEN THEY WON",
+    "team": "ATL",
+    "scene": {
+     "mode": "celebrate",
+     "team": "ATL",
+     "opp": "DEN",
+     "home": "DEN",
+     "final": {
+      "ATL": 122,
+      "DEN": 115
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Now that comeback. Atlanta trailed Denver by nineteen.",
+     "do": "number"
+    },
+    {
+     "say": "Then the second half happened.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ATL",
+   "same_story": true,
+   "card": {
+    "first": "NICKEIL",
+    "last": "ALEXANDER-WALKER",
+    "team": "ATL",
+    "badge": "HAWKS 122, NUGGETS 115",
+    "scene": {
+     "opp": "DEN",
+     "home": "DEN",
+     "skin": "medium",
+     "final": {
+      "ATL": 122,
+      "DEN": 115
+     },
+     "spots": [
+      "right-wing",
+      "left-baseline",
+      "top",
+      "paint",
+      "right-midrange",
+      "left-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 32,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Nickeil Alexander-Walker led it with thirty-two points.",
+     "do": "stats"
+    },
+    {
+     "say": "Hawks win, one-twenty-two, one-fifteen.",
+     "cap": "*122-115*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "DEN",
+   "same_story": true,
+   "card": {
+    "top": "JOKIC 29 \u00b7 MURRAY 33",
+    "value": "62",
+    "label": "COMBINED",
+    "sub": "NOT ENOUGH",
+    "team": "DEN",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "DEN",
+     "opp": "ATL",
+     "home": "DEN",
+     "final": {
+      "ATL": 122,
+      "DEN": 115
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Jokic had twenty-nine. Murray had thirty-three.",
+     "do": "number"
+    },
+    {
+     "say": "Not enough.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "POR",
+   "card": {
+    "title": "BLAZERS SNAP SKID",
+    "final": {
+     "POR": 108,
+     "IND": 100
+    },
+    "label": "ROAD WIN",
+    "note": "4 LOSSES, OVER",
+    "scene": {
+     "mode": "celebrate",
+     "team": "POR",
+     "opp": "IND",
+     "home": "IND",
+     "final": {
+      "POR": 108,
+      "IND": 100
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "And Portland ended a four-game skid in Indiana.",
+     "do": "score"
+    },
+    {
+     "say": "One-oh-eight to one hundred.",
+     "cap": "*108-100*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "POR",
+   "same_story": true,
+   "card": {
+    "first": "JA",
+    "last": "MORANT",
+    "team": "POR",
+    "badge": "AVDIJA 22 + 10",
+    "scene": {
+     "opp": "IND",
+     "home": "IND",
+     "skin": "dark",
+     "final": {
+      "POR": 108,
+      "IND": 100
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "paint",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 21,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Ja Morant: twenty-one points, thirteen assists.",
+     "do": "stats"
+    },
+    {
+     "say": "Deni Avdija: twenty-two and ten.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BETTER NIGHT?",
+     "FLAGG",
+     "OR MAXEY"
+    ],
+    "line": "COMMENT ONE NAME"
+   },
+   "lines": [
+    {
+     "say": "So, better night: Flagg, or Maxey?",
+     "do": "ask"
+    },
+    {
+     "say": "One name in the comments. And follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Cooper Flagg triple-double: NBA recap last night. Cooper Flagg, 19, posted the first triple-double of his career with 19 points, 13 rebounds and 13 assists, but also 10 turnovers, and Tyrese Maxey (31) and Joel Embiid (30) carried the 76ers past the Mavericks 111-108 to snap a losing streak. The Hawks came back from 19 down in Denver as Nickeil Alexander-Walker scored 32 in a 122-115 win over Jokic (29) and Jamal Murray (33). Ja Morant had 21 points and 13 assists and Deni Avdija 22 and 10 as Portland beat Indiana 108-100 to end a four-game skid. Better night: Flagg or Maxey?",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#cooperflagg",
+   "#mavericks",
+   "#sixers"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "76ers beat Mavericks 111-108 in Philadelphia on Dec 17, 2026",
+   "sources": [
+    "research/2026-12-17.json (AP via ABC News, NBA.com Mavs, GMA)",
+    "Dallas Sports Journal: Mavericks' Cooper Flagg Gets First Triple-Double in Loss at 76ers"
+   ]
+  },
+  {
+   "claim": "Maxey 31, Embiid 30, 61 combined",
+   "sources": [
+    "research/2026-12-17.json (AP via ABC News, GMA, TalkBasket)"
+   ]
+  },
+  {
+   "claim": "76ers win snapped a losing streak",
+   "sources": [
+    "research/2026-12-17.json (Philadelphia Inquirer, NBC Sports Philadelphia, GMA)"
+   ]
+  },
+  {
+   "claim": "Flagg's first career triple-double: 19 pts, 13 reb, 13 ast, 2 blocks, 10 turnovers",
+   "sources": [
+    "Dallas Sports Journal: Mavericks' Cooper Flagg Gets First Triple-Double in Loss at 76ers",
+    "Yahoo Sports: Mavericks' Cooper Flagg enters unwanted NBA history despite triple-double vs. 76ers",
+    "Eastern Herald headline (10 turnovers)",
+    "GMA via research cut (19/13/13)"
+   ]
+  },
+  {
+   "claim": "Flagg is 19 (turns 20 on Dec 21)",
+   "sources": [
+    "Yahoo Sports: Mavericks' Cooper Flagg enters unwanted NBA history",
+    "Public birth date Dec 21, 2006 (NBA.com / Basketball Reference player pages)"
+   ]
+  },
+  {
+   "claim": "Second night of a back-to-back (Mavs beat Brooklyn Dec 16)",
+   "sources": [
+    "Dallas Sports Journal (second night of back-to-back, 124-118 over Brooklyn)",
+    "stories/2026-12-17 spec fact_check / research/2026-12-16.json (Mavs held off Nets)"
+   ]
+  },
+  {
+   "claim": "Dallas out-rebounded Philadelphia by 22 (53-31) and had 18 turnovers",
+   "sources": [
+    "Yahoo Sports: Flagg enters unwanted NBA history (53-31 boards, 18 turnovers)",
+    "Dallas Sports Journal: How 18 Turnovers Undid Mavericks' 22-Rebound Edge vs. 76ers"
+   ]
+  },
+  {
+   "claim": "Flagg wears #32, skin light",
+   "sources": [
+    "stories/2026-12-05 fact_check (SI, Bleacher Report, CBS)",
+    "Dallas Sports Journal photo caption"
+   ]
+  },
+  {
+   "claim": "Hawks beat Nuggets 122-115 in Denver; Alexander-Walker 32; came back from 19 down; rally in the second half",
+   "sources": [
+    "research/2026-12-17.json (AP via Atlanta News First, ESPN, GMA, IBTimes, Yahoo, NBA.com)"
+   ]
+  },
+  {
+   "claim": "Jokic 29 points",
+   "sources": [
+    "ESPN recap 401910132",
+    "GMA (research cut list)"
+   ]
+  },
+  {
+   "claim": "Jamal Murray 33 points",
+   "sources": [
+    "ESPN recap 401910132",
+    "IBTimes (research cut list)"
+   ]
+  },
+  {
+   "claim": "Trail Blazers beat Pacers 108-100 in Indiana, ending a four-game losing streak",
+   "sources": [
+    "research/2026-12-17.json (NBA.com, KATU, AP via Yahoo)",
+    "TalkBasket: Trail Blazers beat Pacers as Ja Morant posts 21 points, 13 assists"
+   ]
+  },
+  {
+   "claim": "Morant 21 pts 13 ast; Avdija 22 pts 10 reb",
+   "sources": [
+    "TalkBasket: Trail Blazers beat Pacers as Ja Morant posts 21 points, 13 assists",
+    "GMA Network (research cut list: 21/13 and 22/10/7)"
+   ]
+  },
+  {
+   "claim": "Skin tones: Maxey medium, Alexander-Walker medium, Morant dark (tone only, no likeness)",
+   "sources": [
+    "team photos / bios"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Flagg 'most turnovers by a teenager in a triple-double' and 'sixth teenager with a triple-double' (Yahoo only): cut",
+  "Late-game sequence (Flagg alley-oops at 5:50 and 14.9 s, Dallas up 98-93) single source (Dallas Sports Journal): not used",
+  "76ers streak length (four games) one source: said only 'losing streak over'",
+  "Jokic rebounds (10 vs 11) sources disagree; Jokic 10 turnovers one source: only his 29 points used",
+  "Alexander-Walker four-play and late step-back (ESPN only): not used",
+  "Nuggets trade of Aaron Gordon (one garbled source): not used",
+  "Aaron Nesmith 22 for Indiana: two sources but cut for time",
+  "Jersey numbers for Maxey, Alexander-Walker, Morant not verified in-run: shown without numbers"
+ ]
+}
