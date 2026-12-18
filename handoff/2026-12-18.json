@@ -12,8 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-18T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
     "2026-12-18T07:53:29-06:00 buzzer: built recap (Friday Player Spotlight, light night of 3 games: Flagg first career triple-double 19-13-13 with 10 turnovers in a 111-108 loss at PHI, Maxey 31 + Embiid 30, Hawks rally from 19 down to win 122-115 at DEN behind Alexander-Walker 32 vs Jokic 29 / Murray 33, Blazers 108-100 at IND end 4-game skid with Morant 21-13 and Avdija 22-10; contradiction hook, binary comment question ending, Winward voice). Facts from research/2026-12-17.json + spec fact_check. Cut: teen turnover record, late-game sequence, streak length, Jokic rebounds/turnovers (single source or disagreement). Reality-checked (hook floater visibly drops through at ~2.0 s); ready for Whistle (77.2 s)"
-  ]
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-18T08:15:00-06:00"
+  }
 }
