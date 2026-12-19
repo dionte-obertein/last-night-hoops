@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-19",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-19T07:27:15-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-19.mp4",
+  "length_s": 74.9,
+  "thumbnailOffset": 1300,
+  "cover": "45 / CAREER HIGH",
+  "caption": "Who had the better night: Jalen Suggs or Luka Doncic? NBA recap last night: Jalen Suggs scored a career-high 45 as a shorthanded Magic team beat the Nets 101-97, hitting the go-ahead floater in the final minute. Luka Doncic had 42 points, 11 assists and 7 rebounds and Austin Reaves 35 in a 131-116 Lakers win in Minnesota, the same 42 and 35 they scored against the Wolves on Wednesday. The Bulls ended the Spurs' win streak 111-107, Grayson Allen scored 28 as the Hornets beat the Thunder for a fourth straight win, and the Celtics made a season-high 28 threes in a 144-129 win over Utah. Also: Wizards over Knicks 108-105, Raptors and Pistons snap skids, Rockets by 27 in Memphis, plus wins for the Heat, Suns and Kings.\n\n#nba #nbarecap #jalensuggs #luka #orlandomagic",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-19T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-19T07:27:15-06:00 buzzer: built recap (Saturday head-to-head, full slate of 12: Suggs career-high 45 + go-ahead floater, ORL 101-97 at BKN vs Luka 42-11-7 with Reaves 35, 77 again vs MIN, LAL 131-116; quick hits on all 12 games; Celtics season-high 28 threes as stat of the night). Number-first shocking-number hook, final stat + follow line ending, Winward voice, 74.9 s. Facts: research/2026-12-18.json + spec fact_check. Cut: Suggs shooting/reb/ast and exact 0:50 clock, Celtics streak count (AP 8 vs Globe 9), single-source lines. Reality-checked (hook and go-ahead floater both drop through the net); ready for Whistle"
+  ]
+}
