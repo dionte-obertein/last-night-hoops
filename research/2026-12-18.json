@@ -1,0 +1,448 @@
+{
+  "games_date": "2026-12-18",
+  "made_at": "2026-12-19T04:57:07-06:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "CHI",
+      "home": "SAS",
+      "final": {
+        "CHI": 111,
+        "SAS": 107
+      },
+      "quarters": null,
+      "headline": "Bulls go into San Antonio and end the Spurs' winning streak 111-107 behind Norman Powell's late plays",
+      "facts": [
+        {
+          "claim": "The Chicago Bulls beat the San Antonio Spurs 111-107 in San Antonio on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Bulls 111, Spurs 107 (Dec. 18)",
+            "Legion Report: Bulls vs Spurs Score: Bulls 111, Spurs 107 (Dec 18)",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games"
+          ]
+        },
+        {
+          "claim": "The loss ended a Spurs winning streak.",
+          "sources": [
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run",
+            "NBA.com game page Bulls vs Spurs Dec 18, 2026 (caption: 'Bulls stop Spurs' streak')"
+          ]
+        },
+        {
+          "claim": "Norman Powell made the key late plays that lifted Chicago to the win.",
+          "sources": [
+            "GMA Network headline: Norman Powell's late heroics lift Bulls past Spurs",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "All individual stat lines here are single-source (Kuwait Times/AFP): Powell 24 pts; Giddey 13 pts, 10 reb, 10 ast (triple-double); Wembanyama 28 pts, 13 reb; Dylan Harper 25. Spurs 23-6 and 'six-game winning run' also single-source. See cut."
+    },
+    {
+      "away": "NYK",
+      "home": "WAS",
+      "final": {
+        "WAS": 108,
+        "NYK": 105
+      },
+      "quarters": null,
+      "headline": "Wizards hold off the Knicks 108-105 to snap a three-game skid",
+      "facts": [
+        {
+          "claim": "The Washington Wizards beat the New York Knicks 108-105 on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Wizards 108, Knicks 105 (Dec. 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run",
+            "Yahoo Sports: Recap: Wizards snap three-game skid, down Knicks, 108-105"
+          ]
+        },
+        {
+          "claim": "The win snapped a three-game Wizards losing streak.",
+          "sources": [
+            "Yahoo Sports: Recap: Wizards snap three-game skid, down Knicks, 108-105",
+            "Yardbarker / Sports Capitol DC: Wizards eke out win over Knicks to snap 3-game skid",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Home team: Kuwait Times says the game was in Washington (single source, listed as home here but treat venue as single-source). Single-source only: Kyshawn George's two late free throws and buzzer block of a Jalen Brunson corner three; Dybantsa, Sarr and George 18 pts each."
+    },
+    {
+      "away": "GSW",
+      "home": "TOR",
+      "final": {
+        "TOR": 115,
+        "GSW": 112
+      },
+      "quarters": null,
+      "headline": "Raptors close it out late and beat the Warriors 115-112 to end a losing streak",
+      "facts": [
+        {
+          "claim": "The Toronto Raptors beat the Golden State Warriors 115-112 in Toronto on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Raptors 115, Warriors 112 (Dec. 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "The win ended a Raptors losing streak.",
+          "sources": [
+            "GMA Network headline: Raptors clutch up late to beat Warriors, end losing streak",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Single-source only: Immanuel Quickley game-high 30 incl. two free throws with 5.9 seconds left; streak length (three games)."
+    },
+    {
+      "away": "ORL",
+      "home": "BKN",
+      "final": {
+        "ORL": 101,
+        "BKN": 97
+      },
+      "quarters": null,
+      "headline": "Jalen Suggs drops 45 as the Magic edge the Nets 101-97 in Brooklyn",
+      "facts": [
+        {
+          "claim": "The Orlando Magic beat the Brooklyn Nets 101-97 in Brooklyn on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Magic 101, Nets 97 (Dec. 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "Jalen Suggs scored 45 points in the win.",
+          "sources": [
+            "GMA Network headline: Jalen Suggs' career-high 45 points help Magic edge Nets",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Suggs 45 pts (ORL)"
+      ],
+      "notes": "'Career high' appears only in the GMA headline, not in Kuwait Times, so the phrase is cut per RUNBOOK. 'Six in the final minute' is Kuwait Times only."
+    },
+    {
+      "away": "OKC",
+      "home": "CHA",
+      "final": {
+        "OKC": 109,
+        "CHA": 121
+      },
+      "quarters": {
+        "OKC": [
+          31,
+          26,
+          29,
+          23
+        ],
+        "CHA": [
+          25,
+          33,
+          38,
+          25
+        ]
+      },
+      "headline": "Hornets beat the Thunder 121-109 for a fourth straight win as Grayson Allen scores 28",
+      "facts": [
+        {
+          "claim": "The Charlotte Hornets beat the Oklahoma City Thunder 121-109 in Charlotte on Friday, Dec. 18, 2026.",
+          "sources": [
+            "ESPN game page + box score: Thunder vs. Hornets, Dec 18, 2026 (line score, game leaders, AP recap blurb)",
+            "NBA.com game recap video: Hornets 121, Thunder 109 (Dec. 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "Grayson Allen scored a game-high 28 points for Charlotte.",
+          "sources": [
+            "ESPN game page + box score: Thunder vs. Hornets, Dec 18, 2026 (line score, game leaders, AP recap blurb)",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "It was Charlotte's fourth straight win.",
+          "sources": [
+            "AP recap blurb on ESPN game page: Hornets 121, Thunder 109",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "Ryan Kalkbrenner grabbed 13 rebounds off the bench.",
+          "sources": [
+            "ESPN game page + box score: Thunder vs. Hornets, Dec 18, 2026 (line score, game leaders, AP recap blurb)",
+            "AP recap blurb on ESPN game page: Hornets 121, Thunder 109"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Allen 28 pts (CHA)",
+        "Kalkbrenner 13 reb off the bench (CHA)"
+      ],
+      "notes": "Quarters from the ESPN line score (one source, adds up to the final). Charlotte won the third 38-29. Single-source only: Kalkbrenner's 16 points, 23 threes (season high), ending OKC's three-game win streak. ESPN leaders also list Jared McCain 23 pts and Naz Reid 6 ast, but the page didn't make team attribution clear, so they are left out."
+    },
+    {
+      "away": "UTA",
+      "home": "BOS",
+      "final": {
+        "BOS": 144,
+        "UTA": 129
+      },
+      "quarters": null,
+      "headline": "Jayson Tatum and the Celtics bomb from three to cruise past the Jazz 144-129",
+      "facts": [
+        {
+          "claim": "The Boston Celtics beat the Utah Jazz 144-129 in Boston on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Celtics 144, Jazz 129 (Dec. 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Single-source only (Kuwait Times): eighth straight win, 20-8 record, Tatum 35 pts and 11 ast with 22 in the first half, Paul George 23, 13-0 run to end Q1 (29-23), 71-51 at half."
+    },
+    {
+      "away": "CLE",
+      "home": "DET",
+      "final": {
+        "DET": 118,
+        "CLE": 109
+      },
+      "quarters": null,
+      "headline": "Pistons snap their skid by beating the Cavaliers 118-109",
+      "facts": [
+        {
+          "claim": "The Detroit Pistons beat the Cleveland Cavaliers 118-109 on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Pistons 118, Cavaliers 109 (Dec. 18)",
+            "Legion Report: Pistons vs Cavaliers Score: Pistons 118, Cavaliers 109 (Dec 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "The win snapped a Pistons losing streak.",
+          "sources": [
+            "GMA Network headline: Pistons snap skid, take control against Cavaliers",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Venue Detroit per Kuwait Times. Single-source: Ausar Thompson 18 pts, 13 reb; streak length three."
+    },
+    {
+      "away": "LAC",
+      "home": "MIA",
+      "final": {
+        "MIA": 117,
+        "LAC": 106
+      },
+      "quarters": null,
+      "headline": "Heat beat the Clippers 117-106 and the Clippers' slide keeps going",
+      "facts": [
+        {
+          "claim": "The Miami Heat beat the LA Clippers 117-106 on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Heat 117, Clippers 106 (Dec. 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "The loss extended a Clippers losing streak.",
+          "sources": [
+            "GMA Network headline: Heat extend hot streak, Clippers' long skid with victory",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Venue Miami per Kuwait Times. Single-source: Giannis Antetokounmpo 30 pts, 14 reb for Miami; Clippers skid at six; Heat 'hot streak'."
+    },
+    {
+      "away": "HOU",
+      "home": "MEM",
+      "final": {
+        "HOU": 131,
+        "MEM": 104
+      },
+      "quarters": null,
+      "headline": "Rockets run away from the Grizzlies 131-104 in Memphis",
+      "facts": [
+        {
+          "claim": "The Houston Rockets beat the Memphis Grizzlies 131-104 on Friday, Dec. 18, 2026, the widest margin of the night (27).",
+          "sources": [
+            "NBA.com game recap video: Rockets 131, Grizzlies 104 (Dec. 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Venue Memphis per Kuwait Times. Margin is computed from the verified finals. Single-source: Sengun 25, Smart 22, 'ninth win in 11 games', Grizzlies cold shooting."
+    },
+    {
+      "away": "MIL",
+      "home": "PHX",
+      "final": {
+        "PHX": 119,
+        "MIL": 113
+      },
+      "quarters": null,
+      "headline": "Devin Booker and the Suns handle the Bucks 119-113",
+      "facts": [
+        {
+          "claim": "The Phoenix Suns beat the Milwaukee Bucks 119-113 on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Suns 119, Bucks 113 (Dec. 18)",
+            "Legion Report: Suns vs Bucks Score: Suns 119, Bucks 113 (Dec 18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Venue Phoenix per Kuwait Times. Single-source: Booker 34, Miles Bridges 26, Bucks six-game losing streak, Bucks 'shorthanded' (GMA headline; who was out not reported)."
+    },
+    {
+      "away": "LAL",
+      "home": "MIN",
+      "final": {
+        "LAL": 131,
+        "MIN": 116
+      },
+      "quarters": null,
+      "headline": "Luka Doncic and Austin Reaves carry the Lakers past the Timberwolves 131-116 in Minnesota",
+      "facts": [
+        {
+          "claim": "The Los Angeles Lakers beat the Minnesota Timberwolves 131-116 in Minnesota on Friday, Dec. 18, 2026.",
+          "sources": [
+            "NBA.com game recap video: Lakers 131, Timberwolves 116 (Dec. 18)",
+            "365Scores game report: Los Angeles Lakers 131 - 116 Minnesota Timberwolves (12/18)",
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "Luka Doncic and Austin Reaves led the Lakers.",
+          "sources": [
+            "GMA Network headline: Luka Doncic, Austin Reaves carry Lakers past Timberwolves",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "WARNING: Kuwait Times gives Doncic 42 and Reaves 35 (77 combined), and the NBA.com page caption says 'Luka, Reaves combine for 77', but our Dec 16 research has the SAME 42 + 35 for the Dec 16 Lakers @ Wolves game (121-118). Possible mix-up between the two games, so the individual numbers are cut until a box score confirms them."
+    },
+    {
+      "away": "SAC",
+      "home": "NOP",
+      "final": {
+        "SAC": 123,
+        "NOP": 112
+      },
+      "quarters": null,
+      "headline": "Zach LaVine scores 24 as the Kings beat the Pelicans 123-112",
+      "facts": [
+        {
+          "claim": "The Sacramento Kings beat the New Orleans Pelicans 123-112 on Friday, Dec. 18, 2026.",
+          "sources": [
+            "GMA Network (Dec 19): NBA scores today: Raptors vs Warriors, Spurs vs Bulls, and other games",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        },
+        {
+          "claim": "Zach LaVine scored 24 points for Sacramento.",
+          "sources": [
+            "GMA Network headline: Led by Zach LaVine's 24 points, Kings defeat Pelicans for rare win",
+            "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+          ]
+        }
+      ],
+      "top_lines": [
+        "LaVine 24 pts (SAC)"
+      ],
+      "notes": "Venue New Orleans per Kuwait Times. Single-source: Sabonis 22 pts, 19 reb; 'rare win'."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Jalen Suggs scores 45 as the Magic edge the Nets 101-97 in Brooklyn (GMA Network + Kuwait Times/AFP; do NOT say career high, only one source)",
+    "The Bulls end the Spurs' winning streak 111-107 in San Antonio, with Norman Powell's late plays sealing it (Kuwait Times/AFP + NBA.com + GMA Network)",
+    "Hornets beat the Thunder 121-109 for their fourth straight win, Grayson Allen 28 (ESPN/AP + Kuwait Times/AFP)"
+  ],
+  "game_of_the_night": {
+    "game": "CHI @ SAS",
+    "why": "Best mix on a 12-game night: a 4-point road win over the 23-6 Spurs that ended their winning streak, a late lead change (Harper's tying three, then Powell's go-ahead three with 49 seconds left), Wembanyama (28 and 13) on the losing side and a Giddey triple-double. WAS-NYK (108-105, buzzer block on Brunson) and TOR-GSW (115-112) were closer, but had less at stake. Every late play below has only ONE source (Kuwait Times/AFP); the only 2-source late claim is that Norman Powell made the key late plays.",
+    "final_minutes": [
+      {
+        "clock": "under 1:00 (exact time not reported)",
+        "score": "105-105",
+        "play": "Dylan Harper hits a three to tie it for San Antonio.",
+        "sources": [
+          "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:49",
+        "score": "CHI 108-105",
+        "play": "Norman Powell hits a three to put Chicago up three.",
+        "sources": [
+          "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:38",
+        "score": "CHI 108-107",
+        "play": "Victor Wembanyama makes two free throws.",
+        "sources": [
+          "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "final seconds",
+        "score": "CHI 111-107 (final)",
+        "play": "Powell makes three late free throws to seal it.",
+        "sources": [
+          "Kuwait Times (AFP), Dec 19: Celtics extend winning streak to eight as Bulls end Spurs' run"
+        ],
+        "single_source": true
+      }
+    ]
+  },
+  "cut": [
+    "Doncic 42 pts, 11 ast, 7 reb and Reaves 35 (77 combined) vs MIN on Dec 18: identical to the Dec 16 lines in our research, possible mix-up (Kuwait Times + NBA.com caption)",
+    "Jalen Suggs 45 was a 'career high' (GMA headline only)",
+    "Suggs scored six in the final minute (Kuwait Times only)",
+    "Celtics' winning streak at eight, record 20-8 (Kuwait Times only)",
+    "Tatum 35 pts, 11 ast, 22 in first half; Paul George 23; 13-0 run to end Q1; 71-51 halftime (Kuwait Times only)",
+    "Norman Powell 24 pts; Giddey 13-10-10 triple-double; Wembanyama 28 and 13; Dylan Harper 25; Spurs 23-6; streak was six games (Kuwait Times only)",
+    "Kyshawn George's late free throws and buzzer block of Brunson's corner three; George, Dybantsa, Sarr 18 each (Kuwait Times only)",
+    "Knicks are 'defending champions' (TalkBasket headline only)",
+    "Immanuel Quickley game-high 30 incl. FTs with 5.9 seconds left; Raptors' skid was three games (Kuwait Times only)",
+    "Hornets made a season-high 23 threes; Kalkbrenner 16 points (AP blurb only); ended OKC's three-game win streak (Kuwait Times only)",
+    "Ausar Thompson 18 pts, 13 reb; Pistons' skid was three games (Kuwait Times only)",
+    "Giannis Antetokounmpo 30 pts, 14 reb for Miami; Clippers' skid at six; Heat 'hot streak' (single sources)",
+    "Sengun 25, Smart 22; Rockets 'ninth win in 11 games' (single sources)",
+    "Booker 34, Bridges 26; Bucks six straight losses; Bucks 'shorthanded' (single sources)",
+    "Sabonis 22 pts, 19 reb; Kings 'rare win' (single sources)",
+    "Lakers 21-6, within a game of the Spurs (Kuwait Times only)",
+    "All 12 venues except BOS, CHA, MIN, SAS, TOR, BKN rest on Kuwait Times only"
+  ]
+}
