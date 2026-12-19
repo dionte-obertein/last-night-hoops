@@ -12,13 +12,26 @@
     "mode": "customScheduled",
     "due": "2026-12-19T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-19T07:27:15-06:00 buzzer: built recap (Saturday head-to-head, full slate of 12: Suggs career-high 45 + go-ahead floater, ORL 101-97 at BKN vs Luka 42-11-7 with Reaves 35, 77 again vs MIN, LAL 131-116; quick hits on all 12 games; Celtics season-high 28 threes as stat of the night). Number-first shocking-number hook, final stat + follow line ending, Winward voice, 74.9 s. Facts: research/2026-12-18.json + spec fact_check. Cut: Suggs shooting/reb/ast and exact 0:50 clock, Celtics streak count (AP 8 vs Globe 9), single-source lines. Reality-checked (hook and go-ahead floater both drop through the net); ready for Whistle",
-    "2026-12-19T08:14:00-06:00 whistle: checking"
+    "2026-12-19T08:14:00-06:00 whistle: checking",
+    "2026-12-19T08:15:11-06:00 whistle: approved (facts + 3 spot-checks pass incl. Luka/Reaves 77 repeat confirmed by AP; 74.9 s, audio ok, 3D frames clean)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-19T08:14:00-06:00"
+    "started": "2026-12-19T08:14:00-06:00",
+    "at": "2026-12-19T08:15:11-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: all 12 finals match research/2026-12-18.json facts; Suggs 45, Bulls streak-snap/Powell, Allen 28 + 4 straight, skid snaps, HOU +27 widest, LaVine-free lines all in facts",
+      "Spot-checked by search: Suggs career-high 45 in 101-97 at BKN (ABC/AP, NBA.com Magic, Spokesman); Luka 42-11-7 + Reaves 35 in 131-116 at MIN, duplicating Wednesday's 42 and 35 in 121-118 (AP via KFGO, Yahoo, WaPo); Celtics season-high 28 threes, Tatum 35, 144-129 (AP via ABC/WRAL/KUTV)",
+      "Tipoff had cut the Luka line as a possible Dec 16 mix-up; AP confirms it was a real repeat, so the '77 AGAIN' segment is correct",
+      "Video: 74.87 s, HTTP 200, audio mean -18.0 dB / max -1.3 dB; 3D arena style throughout, made-up badges, no flat jersey-card style",
+      "Frames: hook and go-ahead floater drop through the net, feet on floor except jumps, no text-on-text or cut-off text beyond normal slide-in, on-screen scores 95-95/97-95/101-97, 111-107, 108-105, +27, 144-129, 28 threes all match facts",
+      "Cover at 1.3 s: big 45 / CAREER HIGH over Suggs at the rim, readable",
+      "Caption: numbers match, 5 hashtags, no em dash"
+    ],
+    "fixed": []
   }
 }
