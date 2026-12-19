@@ -1,0 +1,537 @@
+{
+ "slug": "2026-12-19",
+ "games_date": "2026-12-18",
+ "date_label": "FRI DEC 18",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "ORL",
+   "home": "BKN",
+   "card": {
+    "big": "45",
+    "kicker": "CAREER HIGH",
+    "punch": "OR WAS IT LUKA?",
+    "big_y": 640,
+    "scene": {
+     "team": "ORL",
+     "opp": "BKN",
+     "home": "BKN",
+     "number": 4,
+     "player": "SUGGS",
+     "skin": "medium",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    },
+    "skin": "medium"
+   },
+   "lines": [
+    {
+     "say": "Forty-five. Jalen Suggs."
+    },
+    {
+     "say": "A career high, for a shorthanded Magic.",
+     "cap": "*SHORTHANDED*"
+    },
+    {
+     "say": "But was it the best night? Luka says hold on.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ORL",
+   "card": {
+    "first": "JALEN",
+    "last": "SUGGS",
+    "team": "ORL",
+    "badge": "CAREER HIGH",
+    "scene": {
+     "opp": "BKN",
+     "home": "BKN",
+     "number": 4,
+     "player": "SUGGS",
+     "skin": "medium",
+     "final": {
+      "ORL": 101,
+      "BKN": 97
+     },
+     "spots": [
+      "paint",
+      "right-elbow",
+      "left-wing",
+      "paint",
+      "top",
+      "left-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 45,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Floaters, pull-ups, drives. Suggs got wherever he wanted.",
+     "do": "stats"
+    },
+    {
+     "say": "Orlando needed every bucket.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "ORL",
+   "home": "BKN",
+   "same_story": true,
+   "card": {
+    "team": "ORL",
+    "opp": "BKN",
+    "home": "BKN",
+    "shot": "floater",
+    "number": 4,
+    "skin": "medium",
+    "period": "4TH",
+    "clock": "1:00",
+    "clock_label": "UNDER",
+    "spot": "paint",
+    "player": "SUGGS",
+    "before": {
+     "ORL": 95,
+     "BKN": 95
+    },
+    "after": {
+     "ORL": 97,
+     "BKN": 95
+    },
+    "label": "GO-AHEAD",
+    "sub": "THEN 4 FREE THROWS"
+   },
+   "lines": [
+    {
+     "say": "Tied at ninety-five, under a minute left.",
+     "cap": "*95-95*",
+     "do": "setup"
+    },
+    {
+     "say": "Suggs floats it in.",
+     "do": "shot"
+    },
+    {
+     "say": "Four free throws to ice it.",
+     "cap": "*101-97*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "LAL",
+   "home": "MIN",
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "number": 77,
+    "team": "LAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "42",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "11",
+      "k": "AST"
+     },
+     {
+      "v": "7",
+      "k": "REB"
+     }
+    ],
+    "badge": "IN MINNESOTA"
+   },
+   "lines": [
+    {
+     "say": "Now Luka, in Minnesota.",
+     "do": "jersey"
+    },
+    {
+     "say": "Forty-two, eleven assists, seven boards.",
+     "do": "stats"
+    },
+    {
+     "say": "Reaves added thirty-five.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAL",
+   "same_story": true,
+   "card": {
+    "top": "LUKA + REAVES",
+    "value": "77",
+    "label": "AGAIN",
+    "sub": "SAME TEAMS, 2 DAYS APART",
+    "team": "LAL",
+    "scene": {
+     "mode": "celebrate",
+     "team": "LAL",
+     "opp": "MIN",
+     "home": "MIN",
+     "final": {
+      "LAL": 131,
+      "MIN": 116
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The wild part: Wednesday, same teams, same forty-two and thirty-five.",
+     "do": "number"
+    },
+    {
+     "say": "So, Suggs or Luka?",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "CHI",
+   "home": "SAS",
+   "card": {
+    "title": "STREAK OVER",
+    "final": {
+     "CHI": 111,
+     "SAS": 107
+    },
+    "label": "ROAD WIN",
+    "note": "POWELL LATE",
+    "scene": {
+     "mode": "celebrate",
+     "team": "CHI",
+     "opp": "SAS",
+     "home": "SAS",
+     "final": {
+      "CHI": 111,
+      "SAS": 107
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The Bulls snapped the Spurs' win streak in San Antonio.",
+     "do": "score"
+    },
+    {
+     "say": "Norman Powell made the big plays late.",
+     "cap": "*111-107*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "CHA",
+   "card": {
+    "first": "GRAYSON",
+    "last": "ALLEN",
+    "team": "CHA",
+    "badge": "4 STRAIGHT WINS",
+    "scene": {
+     "opp": "OKC",
+     "home": "CHA",
+     "player": "ALLEN",
+     "skin": "light",
+     "final": {
+      "CHA": 121,
+      "OKC": 109
+     },
+     "spots": [
+      "top",
+      "paint",
+      "left-elbow",
+      "right-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 28,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Grayson Allen scored twenty-eight as Charlotte beat the Thunder.",
+     "do": "stats"
+    },
+    {
+     "say": "Four straight wins.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "WAS",
+   "home": "WAS",
+   "card": {
+    "title": "KNICKS FALL",
+    "final": {
+     "WAS": 108,
+     "NYK": 105
+    },
+    "label": "ROAD LOSS",
+    "note": "TOR + DET WIN TOO",
+    "scene": {
+     "mode": "walkoff",
+     "team": "NYK",
+     "opp": "WAS",
+     "home": "WAS",
+     "final": {
+      "WAS": 108,
+      "NYK": 105
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The Knicks lost in Washington by three.",
+     "cap": "*108-105*",
+     "do": "score"
+    },
+    {
+     "say": "Toronto and Detroit snapped skids too.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "HOU",
+   "card": {
+    "top": "ROCKETS IN MEMPHIS",
+    "value": "+27",
+    "label": "BIGGEST WIN OF THE NIGHT",
+    "sub": "MIA \u00b7 PHX \u00b7 SAC WIN TOO",
+    "team": "HOU",
+    "scene": {
+     "mode": "walkoff",
+     "team": "MEM",
+     "opp": "HOU",
+     "home": "MEM",
+     "final": {
+      "HOU": 131,
+      "MEM": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Houston crushed Memphis by twenty-seven.",
+     "do": "number"
+    },
+    {
+     "say": "Plus wins for Miami, Phoenix and Sacramento.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "team": "BOS",
+    "badge": "144-129 OVER UTAH",
+    "scene": {
+     "opp": "UTA",
+     "home": "BOS",
+     "number": 0,
+     "player": "TATUM",
+     "skin": "dark",
+     "final": {
+      "BOS": 144,
+      "UTA": 129
+     },
+     "spots": [
+      "right-wing",
+      "left-corner",
+      "top",
+      "right-corner",
+      "left-wing",
+      "deep"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 28,
+       "label": "THREES"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Stat of the night: Boston made twenty-eight threes against Utah.",
+     "do": "stats"
+    },
+    {
+     "say": "A season high. Tatum had thirty-five and eleven.",
+     "cap": "TATUM *35* + *11*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "28 THREES.",
+     "ONE NIGHT."
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Tired of keeping up with the NBA?",
+     "do": "ask"
+    },
+    {
+     "say": "We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Who had the better night: Jalen Suggs or Luka Doncic? NBA recap last night: Jalen Suggs scored a career-high 45 as a shorthanded Magic team beat the Nets 101-97, hitting the go-ahead floater in the final minute. Luka Doncic had 42 points, 11 assists and 7 rebounds and Austin Reaves 35 in a 131-116 Lakers win in Minnesota, the same 42 and 35 they scored against the Wolves on Wednesday. The Bulls ended the Spurs' win streak 111-107, Grayson Allen scored 28 as the Hornets beat the Thunder for a fourth straight win, and the Celtics made a season-high 28 threes in a 144-129 win over Utah. Also: Wizards over Knicks 108-105, Raptors and Pistons snap skids, Rockets by 27 in Memphis, plus wins for the Heat, Suns and Kings.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#jalensuggs",
+   "#luka",
+   "#orlandomagic"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Magic 101, Nets 97 in Brooklyn; Suggs 45 points",
+   "sources": [
+    "research/2026-12-18.json facts (NBA.com, GMA, Kuwait Times/AFP)",
+    "Spokesman-Review Dec 18: Gonzaga product Jalen Suggs has career night"
+   ]
+  },
+  {
+   "claim": "45 is Suggs' career high",
+   "sources": [
+    "Spokesman-Review: career night, previous high 32",
+    "Yahoo Sports (Orlando Magic On SI / Beede's Breakdown / NetsDaily): career-high 45",
+    "ClutchPoints: Suggs talks career night",
+    "GMA Network headline: career-high 45"
+   ]
+  },
+  {
+   "claim": "Magic were shorthanded (Wagner, Banchero, Carter Jr. out)",
+   "sources": [
+    "NetsDaily/Yahoo: 'Nets lose vs. shorthanded Magic'",
+    "Beede's Breakdown (Yahoo): Magic without Franz Wagner, Paolo Banchero, Wendell Carter Jr."
+   ]
+  },
+  {
+   "claim": "Tied 95-95 with under a minute left, Suggs short floater/jumper for the lead, then four free throws in the last 30 s",
+   "sources": [
+    "Spokesman-Review: tied 95-95, short-range go-ahead jumper with 50 s left, four FTs in last 30 s",
+    "Beede's Breakdown (Yahoo): tied 95, 10-foot floater under a minute, FTs at 29.4 and 14.5"
+   ]
+  },
+  {
+   "claim": "Suggs wears #4; skin medium",
+   "sources": [
+    "RealGM player page 'Jalen Suggs SG #4'",
+    "Sportskeeda: Magic reveal jersey numbers for Suggs",
+    "StatMuse 'suggs number'"
+   ]
+  },
+  {
+   "claim": "Lakers 131-116 at Minnesota; Doncic 42 pts 11 ast 7 reb; Reaves 35; same 42 and 35 as Wednesday's 121-118 win over Minnesota (77 again)",
+   "sources": [
+    "AP via KFGO / Lethbridge Herald: Doncic, Reaves combine for 77 points again",
+    "NerdSports: Lakers beat Timberwolves 131-116 behind Doncic's 42",
+    "RespectMyRegion: Doncic 42 again, 131-116",
+    "Kuwait Times/AFP (research notes)",
+    "research/2026-12-16.json + stories/2026-12-17 fact_check (Dec 16: 42 + 35, 121-118)"
+   ]
+  },
+  {
+   "claim": "Luka #77, skin light",
+   "sources": [
+    "stories/2026-12-17 spec (verified Dec 17)",
+    "NBA.com/ESPN roster"
+   ]
+  },
+  {
+   "claim": "Bulls 111-107 at San Antonio, ended Spurs win streak, Powell key late plays",
+   "sources": [
+    "research/2026-12-18.json facts (NBA.com, GMA, Kuwait Times/AFP)"
+   ]
+  },
+  {
+   "claim": "Hornets 121-109 over OKC, 4th straight win, Grayson Allen 28",
+   "sources": [
+    "research/2026-12-18.json facts (ESPN/AP, Kuwait Times/AFP)"
+   ]
+  },
+  {
+   "claim": "Wizards 108-105 over Knicks (snapped 3-game skid), Raptors 115-112 over GSW (ended skid), Pistons 118-109 over Cavs (snapped skid)",
+   "sources": [
+    "research/2026-12-18.json facts (NBA.com, Yahoo, GMA, Kuwait Times/AFP)"
+   ]
+  },
+  {
+   "claim": "Rockets 131-104 at Memphis, widest margin (27); Heat 117-106 over Clippers extending Clippers skid; Suns 119-113 over Bucks; Kings 123-112 over Pelicans, LaVine 24",
+   "sources": [
+    "research/2026-12-18.json facts (NBA.com, GMA, Kuwait Times/AFP)"
+   ]
+  },
+  {
+   "claim": "Celtics 144-129 over Jazz, 28 made threes (season high), Tatum 35 pts 11 ast; Tatum #0 skin dark",
+   "sources": [
+    "AP via Central Maine: Tatum leads Celtics, 28 of 57 threes season high, 35 and 11",
+    "AP via NewsTimes headline: Tatum scores 35, Celtics hit season-high 28 3-pointers",
+    "Yahoo: Celtics bury Jazz under 28 threes",
+    "Kuwait Times/AFP (research notes: 35 pts, 11 ast)",
+    "Tatum #0 verified in stories/2026-12-12"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Suggs 17-of-28, 7 reb, 7 ast, previous high 32 (Spokesman only)",
+  "Exact clock 0:50 on the go-ahead shot (one source; shown as 'under 1:00')",
+  "Names of missing Magic players not spoken (one source); 'shorthanded' kept (2 sources)",
+  "Celtics streak: AP says 8 straight, Boston Globe headline says ninth: count dropped",
+  "Giannis 30-14, Booker 34, Sengun 25, Wemby 28-13, Quickley 30, Clippers skid length (single source)",
+  "Spurs record, Bulls stat lines (single source; Clutch covers CHI@SAS)"
+ ]
+}
