@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-19T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-19T07:27:15-06:00 buzzer: built recap (Saturday head-to-head, full slate of 12: Suggs career-high 45 + go-ahead floater, ORL 101-97 at BKN vs Luka 42-11-7 with Reaves 35, 77 again vs MIN, LAL 131-116; quick hits on all 12 games; Celtics season-high 28 threes as stat of the night). Number-first shocking-number hook, final stat + follow line ending, Winward voice, 74.9 s. Facts: research/2026-12-18.json + spec fact_check. Cut: Suggs shooting/reb/ast and exact 0:50 clock, Celtics streak count (AP 8 vs Globe 9), single-source lines. Reality-checked (hook and go-ahead floater both drop through the net); ready for Whistle"
-  ]
+    "2026-12-19T07:27:15-06:00 buzzer: built recap (Saturday head-to-head, full slate of 12: Suggs career-high 45 + go-ahead floater, ORL 101-97 at BKN vs Luka 42-11-7 with Reaves 35, 77 again vs MIN, LAL 131-116; quick hits on all 12 games; Celtics season-high 28 threes as stat of the night). Number-first shocking-number hook, final stat + follow line ending, Winward voice, 74.9 s. Facts: research/2026-12-18.json + spec fact_check. Cut: Suggs shooting/reb/ast and exact 0:50 clock, Celtics streak count (AP 8 vs Globe 9), single-source lines. Reality-checked (hook and go-ahead floater both drop through the net); ready for Whistle",
+    "2026-12-19T08:14:00-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-19T08:14:00-06:00"
+  }
 }
