@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-19T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-19T07:27:15-06:00 buzzer: built recap (Saturday head-to-head, full slate of 12: Suggs career-high 45 + go-ahead floater, ORL 101-97 at BKN vs Luka 42-11-7 with Reaves 35, 77 again vs MIN, LAL 131-116; quick hits on all 12 games; Celtics season-high 28 threes as stat of the night). Number-first shocking-number hook, final stat + follow line ending, Winward voice, 74.9 s. Facts: research/2026-12-18.json + spec fact_check. Cut: Suggs shooting/reb/ast and exact 0:50 clock, Celtics streak count (AP 8 vs Globe 9), single-source lines. Reality-checked (hook and go-ahead floater both drop through the net); ready for Whistle",
     "2026-12-19T08:14:00-06:00 whistle: checking",
-    "2026-12-19T08:15:11-06:00 whistle: approved (facts + 3 spot-checks pass incl. Luka/Reaves 77 repeat confirmed by AP; 74.9 s, audio ok, 3D frames clean)"
+    "2026-12-19T08:15:11-06:00 whistle: approved (facts + 3 spot-checks pass incl. Luka/Reaves 77 repeat confirmed by AP; 74.9 s, audio ok, 3D frames clean)",
+    "2026-12-19T08:45:07-06:00 coach: scheduled on Instagram (reel) and TikTok for 9:00 AM Central"
   ],
   "check": {
     "by": "whistle",
@@ -33,5 +34,17 @@
       "Caption: numbers match, 5 hashtags, no em dash"
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b26986dbd21f8f7dd24723b",
+      "due": "2026-12-19T09:00:00-06:00",
+      "scheduled_at": "2026-12-19T08:45:01-06:00"
+    },
+    "tiktok": {
+      "id": "6b269873b93d5bf2fbabb730",
+      "due": "2026-12-19T09:00:00-06:00",
+      "scheduled_at": "2026-12-19T08:45:07-06:00"
+    }
   }
 }
