@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-20T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-20T07:30:26-06:00 buzzer: built recap (Sunday classic, light night of 4: Flagg season-high 48 in last game as a teen + subbed out 2 short of 50, POR OT win ends CHA streak with Morant 31, Lakers win at DEN without Luka (Reaves 27, 4 straight), Hawks 99-91 over Magic; superlative number-first hook, binary question ending; Winward voice; 71.5 s; reality check passed)"
-  ]
+    "2026-12-20T07:30:26-06:00 buzzer: built recap (Sunday classic, light night of 4: Flagg season-high 48 in last game as a teen + subbed out 2 short of 50, POR OT win ends CHA streak with Morant 31, Lakers win at DEN without Luka (Reaves 27, 4 straight), Hawks 99-91 over Magic; superlative number-first hook, binary question ending; Winward voice; 71.5 s; reality check passed)",
+    "2026-12-20T08:14:00-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-20T08:14:00-06:00"
+  }
 }
