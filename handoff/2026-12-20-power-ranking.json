@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-20-power-ranking",
+  "type": "power_ranking",
+  "made_by": "buzzer",
+  "made_at": "2026-12-20T08:32:52-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-20-power-ranking.mp4",
+  "length_s": 71.7,
+  "thumbnailOffset": 1300,
+  "cover": "128 / 4 GAMES · 4 WINS",
+  "caption": "NBA power rankings this week: Austin Reaves is No. 1 with 128 points in four Lakers wins (31, 35, 35 and 27), including Saturday's 114-106 win in Denver without Luka Doncic. Cooper Flagg is No. 2: 35 and 11 assists Monday, his first career triple-double Thursday and a season-high 48 Saturday. Luka is No. 3 with 42 points twice in Minnesota, Wemby No. 4 with 39 (19 in the fourth) in Cleveland and 26 in Toronto, and Jalen Suggs No. 5 with a career-high 45. Just missed: Nickeil Alexander-Walker and Julius Randle.\n\n#nba #nbapowerrankings #austinreaves #lakers #cooperflagg",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-20T16:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-20T08:32:52-06:00 buzzer: built Weekly Power Ranking (games Dec 14-19): #5 Suggs, #4 Wemby, #3 Luka, #2 Flagg, #1 Austin Reaves 128 pts in a 4-0 week; contradiction hook, seamless loop ending; Winward voice; 71.7 s; reality check passed"
+  ]
+}
