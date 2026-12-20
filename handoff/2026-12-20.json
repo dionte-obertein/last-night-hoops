@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-20T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-20T07:30:26-06:00 buzzer: built recap (Sunday classic, light night of 4: Flagg season-high 48 in last game as a teen + subbed out 2 short of 50, POR OT win ends CHA streak with Morant 31, Lakers win at DEN without Luka (Reaves 27, 4 straight), Hawks 99-91 over Magic; superlative number-first hook, binary question ending; Winward voice; 71.5 s; reality check passed)",
     "2026-12-20T08:14:00-06:00 whistle: checking",
-    "2026-12-20T08:22:00-06:00 whistle: approved (facts verified, 71.5 s, 3D style OK, audio OK)"
+    "2026-12-20T08:22:00-06:00 whistle: approved (facts verified, 71.5 s, 3D style OK, audio OK)",
+    "2026-12-20T08:45:09-06:00 coach: scheduled on Instagram (reel) and TikTok for 9:00 AM Central"
   ],
   "check": {
     "by": "whistle",
@@ -32,5 +33,17 @@
       "Caption: numbers match, 5 hashtags, no em dashes"
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b27e9efba690c34a151cd7f",
+      "due": "2026-12-20T09:00:00-06:00",
+      "scheduled_at": "2026-12-20T08:45:03-06:00"
+    },
+    "tiktok": {
+      "id": "6b27e9f51ade8fa540a02fdc",
+      "due": "2026-12-20T09:00:00-06:00",
+      "scheduled_at": "2026-12-20T08:45:09-06:00"
+    }
   }
 }
