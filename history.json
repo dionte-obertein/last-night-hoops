@@ -549,5 +549,25 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 71.5
+ },
+ {
+  "slug": "2026-12-20-power-ranking",
+  "games_date": "2026-12-14 to 2026-12-19",
+  "stories": [
+   "#5 Suggs career-high 45 + go-ahead floater",
+   "#4 Wemby 39 (19 in 4th) at CLE, 26 at TOR, 2 wins",
+   "#3 Luka 42 twice at MIN (11 ast Fri)",
+   "#2 Flagg 35+11 Mon, first triple-double Thu, season-high 48 Sat",
+   "#1 Austin Reaves 31-35-35-27 = 128 pts, 32 ppg, Lakers 4-0 (won at DEN without Luka)",
+   "Just missed: Alexander-Walker 32 + 24 in two Hawks wins, Randle buzzer-beater at DET"
+  ],
+  "structure": "power_ranking",
+  "hook_type": "contradiction",
+  "hook": "A hundred twenty-eight points this week. Four games. Four wins. And this week's number one is not Luka.",
+  "ending": "seamless loop",
+  "cover": "128 / 4 GAMES · 4 WINS (hook, 1.3 s)",
+  "experiments": [],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 71.7
  }
 ]
