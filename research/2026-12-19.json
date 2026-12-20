@@ -1,0 +1,83 @@
+{
+  "games_date": "2026-12-19",
+  "made_at": "2026-12-20T05:20:00-06:00",
+  "slate": "light",
+  "games": [
+    {
+      "away": "CHI", "home": "DAL",
+      "final": {"CHI": 107, "DAL": 128},
+      "quarters": {"DAL": [33, 27, 30, 38], "CHI": [19, 26, 31, 31], "source": "ESPN box score (single source, line score only)"},
+      "headline": "Cooper Flagg drops a season-high 48 in his last game as a teenager as Dallas routs Chicago 128-107",
+      "facts": [
+        {"claim": "The Dallas Mavericks beat the Chicago Bulls 128-107 on Saturday, Dec. 19, 2026.", "sources": ["ESPN box score, Bulls vs. Mavericks (Dec 19, 2026)", "GMA Network: NBA Scores today: Nuggets vs Lakers, Mavericks vs Bulls, and other games", "AP via WSLS (Dec 20): Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107"]},
+        {"claim": "Cooper Flagg scored 48 points, a season high.", "sources": ["AP via WSLS / CBS17 (Dec 20): Flagg scores season-high 48 in final game as a teen", "The Sportscast (Dec 20): Cooper Flagg shines with season-high 48 as Mavs throttle Bulls", "ESPN box score: Flagg 48 pts"]},
+        {"claim": "It was Flagg's final game as a teenager.", "sources": ["AP via WSLS / CBS17: Flagg scores season-high 48 in final game as a teen", "ESPN (Dec 2026): In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win"]},
+        {"claim": "Flagg finished with 48 points, 7 rebounds and 8 assists.", "sources": ["ESPN box score", "GMA Network NBA Scores today (Dec 19 slate)"]},
+        {"claim": "Tre Jones led Chicago with 23 points and 5 assists.", "sources": ["ESPN box score", "GMA Network NBA Scores today (Dec 19 slate)"]}
+      ],
+      "top_lines": ["Cooper Flagg 48 pts, 7 reb, 8 ast (season high)", "Tre Jones 23 pts, 5 ast"],
+      "notes": "Single source (ESPN box only): Flagg 18-of-24 FG, 2-of-5 from three; Risacher 15 pts on 7-10 FG; Morez Johnson Jr. 14 pts, 9 reb, 5 ast; Buzelis 19 pts (3-4 3PT); Powell 16 pts. Dallas led 33-19 after one and 60-45 at half per ESPN line score. A Mavs player was listed DNP-right knee sprain but the name was not readable. See cut for the 'left before 50' story."
+    },
+    {
+      "away": "POR", "home": "CHA",
+      "final": {"POR": 119, "CHA": 108},
+      "quarters": null,
+      "headline": "Blazers win in overtime in Charlotte 119-108 behind Ja Morant's 31 and end the Hornets' four-game win streak",
+      "facts": [
+        {"claim": "The Portland Trail Blazers beat the Charlotte Hornets 119-108 in overtime on Saturday, Dec. 19, 2026, in Charlotte.", "sources": ["AP via ABC News: Toumani Camara's eight points in OT help Trail Blazers end Hornets' 4-game win streak, 119-108", "GMA Network NBA Scores today: Trail Blazers 119, Hornets 108 (OT)", "NBA.com game page por-vs-cha-0022600396 (caption: 'Blazers stop Hornets in OT')", "Yahoo Sports: Trail Blazers beat Hornets 119-108 in OT"]},
+        {"claim": "The loss ended Charlotte's four-game winning streak.", "sources": ["AP via ABC News / Yahoo: Trail Blazers end Hornets' 4-game win streak", "World Today News: Trail Blazers Rally Past Hornets in Overtime to Snap Charlotte's Four-Game Win Streak"]},
+        {"claim": "Ja Morant scored 31 points for Portland.", "sources": ["GMA Network NBA Scores today: Ja Morant 31 pts", "CBS Sports fantasy news: Trail Blazers' Ja Morant: Drops 31 points in overtime win", "Field Level Media via JOX FM: Ja Morant scores 31 as Trail Blazers surge past Hornets in OT"]},
+        {"claim": "Toumani Camara was Portland's key scorer in overtime.", "sources": ["AP via ABC News: Toumani Camara's eight points in OT help Trail Blazers...", "Blazers Edge: Toumani Camara Shoots Blazers into Overtime Victory"]}
+      ],
+      "top_lines": ["Ja Morant 31 pts"],
+      "notes": "Single source: Naz Reid 28 pts, 8 reb for Charlotte (GMA). Portland led 26-20 after the first quarter (VAVEL live blog). Because the game went to OT tied, Portland won overtime by 11 (math from final, not a reported stat). Absences listed pregame by VAVEL conflicted with its own box (Holiday listed out but played), so none are used. Portland came in off a 108-100 win at Indiana on Dec. 18 (VAVEL only)."
+    },
+    {
+      "away": "LAL", "home": "DEN",
+      "final": {"LAL": 114, "DEN": 106},
+      "quarters": null,
+      "headline": "Lakers win at Denver 114-106 for their fourth straight",
+      "facts": [
+        {"claim": "The Los Angeles Lakers beat the Denver Nuggets 114-106 on Saturday, Dec. 19, 2026.", "sources": ["NBA.com game recap video: Lakers 114, Nuggets 106 (Dec. 19)", "ESPN: Lakers 114-106 Nuggets (Dec 19, 2026) Game Recap", "GMA Network NBA Scores today (Dec 19 slate)"]},
+        {"claim": "It was the Lakers' fourth straight win.", "sources": ["NBA.com game page lal-vs-den-0022600399 (caption: 'Lakers win 4th straight')", "Field Level Media: Luka Doncic-less Lakers win 4th straight game after battle vs. Nuggets"]}
+      ],
+      "top_lines": [],
+      "notes": "No verified stat lines found for this game within the research cap. Doncic missing the game is reported only by Field Level Media (Yardbarker and JOX copies are the same FLM story), so it is in cut. Game played in Denver per NBA.com URL (lal-vs-den) and FLM."
+    },
+    {
+      "away": "ORL", "home": "ATL",
+      "final": {"ORL": 91, "ATL": 99},
+      "quarters": null,
+      "headline": "Hawks hold off the Magic 99-91",
+      "facts": [
+        {"claim": "The Atlanta Hawks beat the Orlando Magic 99-91 on Saturday, Dec. 19, 2026, in Atlanta.", "sources": ["GMA Network NBA Scores today: Hawks 99, Magic 91", "NBA.com box score page orl-vs-atl-0022600397 (caption: 'Hawks hold off Magic')"]}
+      ],
+      "top_lines": [],
+      "notes": "Single source (GMA): Nickeil Alexander-Walker 24 pts, 7 reb, 6 ast; Desmond Bane 22 pts. Thin game for research, lowest-scoring of the night."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Cooper Flagg scored a season-high 48 (with 7 rebounds and 8 assists) in his final game as a teenager as Dallas beat Chicago 128-107.",
+    "Portland beat Charlotte 119-108 in overtime to end the Hornets' four-game win streak, with Ja Morant scoring 31 and Toumani Camara leading the overtime push."
+  ],
+  "game_of_the_night": {
+    "game": "POR @ CHA",
+    "why": "Only close game and only overtime game of a 4-game Saturday: tied after regulation, Portland pulled away in OT behind Toumani Camara, Ja Morant had 31, and it snapped Charlotte's four-game win streak. The other three finals were 8, 8 and 21 points. Flagg's 48 is the night's biggest single story but it came in a 21-point blowout, so it belongs in the recap and signature_moments, not GOTN.",
+    "final_minutes": [
+      {"clock": "end of 4th", "score": "tied", "play": "Game goes to overtime tied after regulation (exact score and the tying play not found within the research cap).", "sources": ["AP via ABC News", "GMA Network", "NBA.com game page caption"]},
+      {"clock": "OT", "score": "POR wins OT by 11", "play": "Toumani Camara scores eight points in overtime as Portland pulls away.", "sources": ["AP via ABC News / Yahoo (same AP story)"], "single_source": true},
+      {"clock": "OT", "score": "119-108 final", "play": "Deni Avdija seals the overtime win.", "sources": ["VAVEL USA headline: Deni Avdija seals overtime win"], "single_source": true}
+    ]
+  },
+  "cut": [
+    "Cooper Flagg explained why he left the game before reaching 50 points (ClutchPoints only).",
+    "Lakers played without Luka Doncic (Field Level Media only; Yardbarker and JOX are syndicated copies of the same story).",
+    "Hawks 'continue recent mastery of Magic' (GMA/FLM headline only, no second source on the head-to-head run).",
+    "Camara scored exactly 8 points in overtime (AP only; Yahoo copy is the same AP story).",
+    "Deni Avdija sealed the overtime win (VAVEL headline only).",
+    "Portland overcame a deficit to force overtime (Memesita only).",
+    "Naz Reid 28 points, 8 rebounds (GMA only).",
+    "Nickeil Alexander-Walker 24 points, 7 rebounds, 6 assists and Desmond Bane 22 points (GMA only)."
+  ]
+}
