@@ -12,13 +12,25 @@
     "mode": "customScheduled",
     "due": "2026-12-20T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-20T07:30:26-06:00 buzzer: built recap (Sunday classic, light night of 4: Flagg season-high 48 in last game as a teen + subbed out 2 short of 50, POR OT win ends CHA streak with Morant 31, Lakers win at DEN without Luka (Reaves 27, 4 straight), Hawks 99-91 over Magic; superlative number-first hook, binary question ending; Winward voice; 71.5 s; reality check passed)",
-    "2026-12-20T08:14:00-06:00 whistle: checking"
+    "2026-12-20T08:14:00-06:00 whistle: checking",
+    "2026-12-20T08:22:00-06:00 whistle: approved (facts verified, 71.5 s, 3D style OK, audio OK)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-20T08:14:00-06:00"
+    "started": "2026-12-20T08:14:00-06:00",
+    "at": "2026-12-20T08:22:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: all 4 finals, Flagg 48/8/7 season high in last teen game, POR OT win ends CHA 4-game streak, Morant 31, Camara OT, Lakers 4th straight match research/2026-12-19.json facts; subbed out at 48, Luka out, Reaves 27, NAW 24, Reaves week 31/35/35/27 covered by spec fact_check with 2+ sources",
+      "Spot-checked by web: AP/WaPo + NBA.com (Flagg 48, final teen game, 128-107), AP via ABC/ESPN (Reaves 27, Lakers 114-106 without Doncic), AP via ABC/KPTV (Camara 8 in OT, Blazers 119-108, ends Hornets 4-game streak)",
+      "Names and pronunciations present for Flagg, Morant, Camara, Reaves, Alexander-Walker; made-up letter badges; nothing disrespectful",
+      "Video: HTTP 200, 71.5 s, audio mean -17.9 dB / max -0.9 dB; 3D arena style throughout, feet grounded except jumps/celebrations, Flagg make visibly drops through rim, on-screen scores and stats match facts, no overlapping or cut-off text (count-up numbers and CTA slide-in mid-animation only)",
+      "Cover at 1.3 s: big 48 SEASON HIGH over Flagg layup, strong and readable",
+      "Caption: numbers match, 5 hashtags, no em dashes"
+    ],
+    "fixed": []
   }
 }
