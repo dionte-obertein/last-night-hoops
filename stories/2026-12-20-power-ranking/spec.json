@@ -1,0 +1,483 @@
+{
+ "slug": "2026-12-20-power-ranking",
+ "games_date": "2026-12-19",
+ "date_label": "DEC 14-19",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "LAL",
+   "home": "DEN",
+   "card": {
+    "big": "128",
+    "kicker": "4 GAMES · 4 WINS",
+    "punch": "NOT LUKA",
+    "big_y": 640,
+    "skin": "light",
+    "scene": {
+     "team": "LAL",
+     "opp": "DEN",
+     "home": "DEN",
+     "number": 15,
+     "player": "REAVES",
+     "skin": "light",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "A hundred twenty-eight points this week."
+    },
+    {
+     "say": "Four games. Four wins."
+    },
+    {
+     "say": "And this week's number one is not Luka.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ORL",
+   "rank": 5,
+   "card": {
+    "first": "JALEN",
+    "last": "SUGGS",
+    "team": "ORL",
+    "badge": "CAREER HIGH",
+    "skin": "medium",
+    "scene": {
+     "team": "ORL",
+     "opp": "BKN",
+     "home": "BKN",
+     "number": 4,
+     "player": "SUGGS",
+     "skin": "medium",
+     "final": {
+      "ORL": 101,
+      "BKN": 97
+     },
+     "spots": [
+      "paint",
+      "right-elbow",
+      "left-wing",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 45,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five: Jalen Suggs. A career-high forty-five in Brooklyn,",
+     "do": "stats"
+    },
+    {
+     "say": "including the go-ahead floater in the final minute.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "rank": 4,
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "19 IN THE 4TH",
+    "skin": "dark",
+    "scene": {
+     "team": "SAS",
+     "opp": "CLE",
+     "home": "CLE",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "final": {
+      "SAS": 117,
+      "CLE": 113
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "top",
+      "paint",
+      "right-midrange"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 39,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four: Wemby. Thirty-nine in Cleveland, nineteen in the fourth,",
+     "do": "stats"
+    },
+    {
+     "say": "then twenty-six in Toronto. Two more Spurs wins.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "LAL",
+   "home": "MIN",
+   "rank": 3,
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "number": 77,
+    "team": "LAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "42",
+      "k": "PTS WED",
+      "hi": true
+     },
+     {
+      "v": "42",
+      "k": "PTS FRI",
+      "hi": true
+     },
+     {
+      "v": "11",
+      "k": "AST FRI"
+     }
+    ],
+    "badge": "2-0 IN MINNESOTA"
+   },
+   "lines": [
+    {
+     "say": "Number three: Luka.",
+     "do": "jersey"
+    },
+    {
+     "say": "Forty-two in Minnesota on Wednesday.",
+     "do": "stats"
+    },
+    {
+     "say": "Then forty-two again, same building, on Friday.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DAL",
+   "rank": 2,
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "team": "DAL",
+    "badge": "STILL 19",
+    "skin": "light",
+    "scene": {
+     "team": "DAL",
+     "opp": "CHI",
+     "home": "DAL",
+     "number": 32,
+     "player": "FLAGG",
+     "skin": "light",
+     "final": {
+      "DAL": 128,
+      "CHI": 107
+     },
+     "spots": [
+      "paint",
+      "left-wing",
+      "right-elbow",
+      "paint",
+      "top",
+      "left-block",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS MON"
+      },
+      {
+       "line": 2,
+       "mode": "score",
+       "value": 48,
+       "label": "POINTS SAT"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number two: Cooper Flagg. Thirty-five and eleven assists on Monday.",
+     "do": "stats"
+    },
+    {
+     "say": "His first career triple-double on Thursday."
+    },
+    {
+     "say": "Then a season-high forty-eight on Saturday.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "LAL",
+   "home": "DEN",
+   "rank": 1,
+   "card": {
+    "first": "AUSTIN",
+    "last": "REAVES",
+    "number": 15,
+    "team": "LAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "128",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "32",
+      "k": "PER GAME"
+     },
+     {
+      "v": "4-0",
+      "k": "WEEK"
+     }
+    ],
+    "badge": "NO. 1 THIS WEEK"
+   },
+   "lines": [
+    {
+     "say": "Number one: Austin Reaves.",
+     "do": "jersey"
+    },
+    {
+     "say": "Thirty-one, thirty-five, thirty-five, twenty-seven.",
+     "do": "stats"
+    },
+    {
+     "say": "Thirty-two a night, and the Lakers never lost.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAL",
+   "same_story": true,
+   "card": {
+    "top": "REAVES THIS WEEK",
+    "value": "128",
+    "label": "POINTS IN 4 WINS",
+    "sub": "LAKERS 4-0",
+    "team": "LAL",
+    "scene": {
+     "mode": "celebrate",
+     "team": "LAL",
+     "opp": "DEN",
+     "home": "DEN",
+     "final": {
+      "LAL": 114,
+      "DEN": 106
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Including a win in Denver without Luka on Saturday.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ATL",
+   "card": {
+    "first": "NICKEIL",
+    "last": "ALEXANDER-WALKER",
+    "team": "ATL",
+    "badge": "JUST MISSED",
+    "skin": "medium",
+    "scene": {
+     "team": "ATL",
+     "opp": "DEN",
+     "home": "DEN",
+     "player": "ALEXANDER-WALKER",
+     "skin": "medium",
+     "final": {
+      "ATL": 122,
+      "DEN": 115
+     },
+     "spots": [
+      "top",
+      "left-wing",
+      "paint",
+      "right-corner",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 56,
+       "label": "PTS IN 2 WINS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Just missed: Nickeil Alexander-Walker, thirty-two and twenty-four in two Hawks wins,",
+     "do": "stats"
+    },
+    {
+     "say": "and Julius Randle's buzzer-beater in Detroit.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "REMEMBER",
+     "THIS NUMBER"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Follow for next week's top five.",
+     "do": "follow"
+    },
+    {
+     "say": "And remember this number:",
+     "do": "ask"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA power rankings this week: Austin Reaves is No. 1 with 128 points in four Lakers wins (31, 35, 35 and 27), including Saturday's 114-106 win in Denver without Luka Doncic. Cooper Flagg is No. 2: 35 and 11 assists Monday, his first career triple-double Thursday and a season-high 48 Saturday. Luka is No. 3 with 42 points twice in Minnesota, Wemby No. 4 with 39 (19 in the fourth) in Cleveland and 26 in Toronto, and Jalen Suggs No. 5 with a career-high 45. Just missed: Nickeil Alexander-Walker and Julius Randle.",
+  "hashtags": [
+   "#nba",
+   "#nbapowerrankings",
+   "#austinreaves",
+   "#lakers",
+   "#cooperflagg"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Week = games Mon Dec 14 to Sat Dec 19 (no Sunday games had finished at run time)",
+   "sources": [
+    "research/2026-12-14 .. 2026-12-19.json"
+   ]
+  },
+  {
+   "claim": "Reaves 31 in Lakers 111-103 win over Pelicans (Mon Dec 14)",
+   "sources": [
+    "stories/2026-12-15 fact_check: NerdSports, Legion Report, Yahoo"
+   ]
+  },
+  {
+   "claim": "Reaves 35, Doncic 42 in Lakers 121-118 win at Minnesota (Wed Dec 16)",
+   "sources": [
+    "research/2026-12-16.json facts",
+    "stories/2026-12-17 fact_check: AP via ABC News, ESPN, Sporting Tribune"
+   ]
+  },
+  {
+   "claim": "Reaves 35, Doncic 42 pts 11 ast in Lakers 131-116 win at Minnesota (Fri Dec 18)",
+   "sources": [
+    "stories/2026-12-19 fact_check: AP via KFGO/Lethbridge Herald, NerdSports, RespectMyRegion"
+   ]
+  },
+  {
+   "claim": "Reaves 27 in Lakers 114-106 win at Denver (Sat Dec 19), without Doncic; 4th straight win",
+   "sources": [
+    "NerdSports + Hyperlocal Loop (Reaves 27)",
+    "Bleacher Report + TLDR Daily News (Luka out)",
+    "research/2026-12-19.json (NBA.com, FLM: 4th straight)"
+   ]
+  },
+  {
+   "claim": "Lakers 4-0 this week; Reaves 128 points = 32.0 per game",
+   "sources": [
+    "Lakers played Mon/Wed/Fri/Sat only (research slates Dec 14-19), all wins; Saturday was their 4th straight (NBA.com, FLM)",
+    "arithmetic: 31+35+35+27=128, /4=32"
+   ]
+  },
+  {
+   "claim": "Flagg 35 pts 11 ast (Mon, MIL), first career triple-double (Thu at PHI), season-high 48 (Sat vs CHI); turns 20 Dec 21",
+   "sources": [
+    "stories/2026-12-15 fact_check (AP via WTMJ, ESPN, Dallas Sports Journal)",
+    "research/2026-12-17.json (AP, NBA.com Mavs)",
+    "research/2026-12-19.json (AP, Sportscast, ESPN); GMA"
+   ]
+  },
+  {
+   "claim": "Wembanyama 39 with 19 in 4th, Spurs 117-113 at Cleveland (Tue); 26 in 106-93 win at Toronto (Wed)",
+   "sources": [
+    "research/2026-12-15.json (ESPN, AP, GSM)",
+    "research/2026-12-16.json + stories/2026-12-17 fact_check (ESPN, NBA.com, Legion Report)"
+   ]
+  },
+  {
+   "claim": "Suggs career-high 45, go-ahead floater in the final minute, Magic 101-97 at Brooklyn",
+   "sources": [
+    "stories/2026-12-19 fact_check (Spokesman-Review, Yahoo/Beede's Breakdown, ClutchPoints)"
+   ]
+  },
+  {
+   "claim": "Alexander-Walker 32 in Hawks 122-115 win at Denver (Thu) and 24 in 99-91 win over Orlando (Sat) = 56",
+   "sources": [
+    "research/2026-12-17.json signature + top lines",
+    "AP via ABC News + Yardbarker + Legion Report (24)"
+   ]
+  },
+  {
+   "claim": "Randle buzzer-beater, Nets 108-106 at Detroit (Mon)",
+   "sources": [
+    "research/2026-12-14.json (NY Post via Yahoo, Yardbarker, NBA.com)"
+   ]
+  },
+  {
+   "claim": "Jerseys/skins: Reaves 15 light, Luka 77 light, Flagg 32 light, Wemby 1 dark, Suggs 4 medium; NAW medium, no number",
+   "sources": [
+    "RealGM + Sportskeeda (Reaves #15)",
+    "earlier verified specs 2026-12-17/18/19"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Luka missing Monday's game: not confirmed, so only Saturday's absence is said"
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "slug": "2026-12-20",
+ "games_date": "2026-12-19",
+ "date_label": "SAT DEC 19",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "DAL",
+   "home": "DAL",
+   "card": {
+    "big": "48",
+    "kicker": "SEASON HIGH",
+    "punch": "LAST GAME AS A TEEN",
+    "big_y": 640,
+    "skin": "light",
+    "scene": {
+     "team": "DAL",
+     "opp": "CHI",
+     "home": "DAL",
+     "number": 32,
+     "player": "FLAGG",
+     "skin": "light",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Forty-eight. Cooper Flagg."
+    },
+    {
+     "say": "His most all season."
+    },
+    {
+     "say": "In his very last game as a teenager.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DAL",
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "team": "DAL",
+    "badge": "128-107",
+    "scene": {
+     "opp": "CHI",
+     "home": "DAL",
+     "number": 32,
+     "player": "FLAGG",
+     "skin": "light",
+     "final": {
+      "DAL": 128,
+      "CHI": 107
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "right-wing",
+      "paint",
+      "top",
+      "right-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 48,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Bucket after bucket. Chicago had no answer.",
+     "do": "stats"
+    },
+    {
+     "say": "Dallas rolled, one-twenty-eight to one-oh-seven.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "DAL",
+   "home": "DAL",
+   "same_story": true,
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "number": 32,
+    "team": "DAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "48",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "8",
+      "k": "AST"
+     },
+     {
+      "v": "7",
+      "k": "REB"
+     }
+    ],
+    "badge": "TURNS 20 MONDAY"
+   },
+   "lines": [
+    {
+     "say": "The full line:",
+     "do": "jersey"
+    },
+    {
+     "say": "Forty-eight points, eight assists, seven boards.",
+     "do": "stats"
+    },
+    {
+     "say": "Two nights after his first career triple-double.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "DAL",
+   "same_story": true,
+   "card": {
+    "top": "FLAGG CHECKED OUT AT",
+    "value": "48",
+    "label": "2 SHORT OF 50",
+    "sub": "WATCH FOR OVERTIME",
+    "team": "DAL",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DAL",
+     "opp": "CHI",
+     "home": "DAL",
+     "final": {
+      "DAL": 128,
+      "CHI": 107
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Craziest part? He subbed out two points short of fifty.",
+     "do": "number"
+    },
+    {
+     "say": "And stick around, because Charlotte went to overtime.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "POR",
+   "home": "CHA",
+   "card": {
+    "title": "OVERTIME",
+    "final": {
+     "POR": 119,
+     "CHA": 108
+    },
+    "label": "IN CHARLOTTE",
+    "note": "4-GAME STREAK OVER",
+    "scene": {
+     "mode": "walkoff",
+     "team": "CHA",
+     "opp": "POR",
+     "home": "CHA",
+     "final": {
+      "POR": 119,
+      "CHA": 108
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "The Hornets had won four straight. Tied after regulation.",
+     "do": "score"
+    },
+    {
+     "say": "Then Portland won overtime by eleven.",
+     "cap": "*119-108*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "POR",
+   "same_story": true,
+   "card": {
+    "first": "JA",
+    "last": "MORANT",
+    "team": "POR",
+    "badge": "CAMARA IN OT",
+    "scene": {
+     "opp": "CHA",
+     "home": "CHA",
+     "player": "MORANT",
+     "skin": "dark",
+     "final": {
+      "POR": 119,
+      "CHA": 108
+     },
+     "spots": [
+      "paint",
+      "left-wing",
+      "paint",
+      "right-elbow",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Ja Morant scored thirty-one for the Blazers.",
+     "do": "stats"
+    },
+    {
+     "say": "And Toumani Camara took over in the extra period.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "LAL",
+   "home": "DEN",
+   "card": {
+    "title": "NO LUKA",
+    "final": {
+     "LAL": 114,
+     "DEN": 106
+    },
+    "label": "IN DENVER",
+    "note": "4 STRAIGHT WINS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "LAL",
+     "opp": "DEN",
+     "home": "DEN",
+     "final": {
+      "LAL": 114,
+      "DEN": 106
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "No Luka in Denver. The Lakers won anyway.",
+     "do": "score"
+    },
+    {
+     "say": "One-fourteen, one-oh-six. Four straight wins.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "same_story": true,
+   "card": {
+    "first": "AUSTIN",
+    "last": "REAVES",
+    "team": "LAL",
+    "badge": "LED THE LAKERS",
+    "scene": {
+     "opp": "DEN",
+     "home": "DEN",
+     "number": 15,
+     "player": "REAVES",
+     "skin": "light",
+     "final": {
+      "LAL": 114,
+      "DEN": 106
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Austin Reaves carried them with twenty-seven.",
+     "do": "stats"
+    },
+    {
+     "say": "Thirty-one, thirty-five, thirty-five, now twenty-seven this week.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ATL",
+   "card": {
+    "first": "NICKEIL",
+    "last": "ALEXANDER-WALKER",
+    "team": "ATL",
+    "badge": "99-91",
+    "scene": {
+     "opp": "ORL",
+     "home": "ATL",
+     "player": "ALEXANDER-WALKER",
+     "skin": "medium",
+     "final": {
+      "ATL": 99,
+      "ORL": 91
+     },
+     "spots": [
+      "top",
+      "left-wing",
+      "paint",
+      "right-corner",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 24,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "In Atlanta, Nickeil Alexander-Walker scored twenty-four.",
+     "do": "stats"
+    },
+    {
+     "say": "The Hawks held off Orlando, ninety-nine, ninety-one.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "THE 48",
+     "OR THE",
+     "TRIPLE-DOUBLE?"
+    ],
+    "line": "COMMENT ONE"
+   },
+   "lines": [
+    {
+     "say": "So, Flagg's best night this week: the forty-eight, or the triple-double?",
+     "do": "ask"
+    },
+    {
+     "say": "Pick one in the comments.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Cooper Flagg's 48 or his first triple-double: which was his better night this week? NBA recap last night: Flagg scored a season-high 48 with 8 assists and 7 rebounds in his last game as a teenager, and the Mavericks beat the Bulls 128-107. He subbed out two points short of 50. Portland beat Charlotte 119-108 in overtime to end the Hornets' four-game win streak, with Ja Morant scoring 31 and Toumani Camara taking over in OT. Without Luka Doncic, Austin Reaves scored 27 as the Lakers won 114-106 in Denver for their fourth straight win, and Nickeil Alexander-Walker had 24 as the Hawks held off the Magic 99-91.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#cooperflagg",
+   "#mavericks",
+   "#lakers"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Mavericks 128, Bulls 107 (Dec 19, in Dallas)",
+   "sources": [
+    "research/2026-12-19.json facts (ESPN box, GMA, AP via WSLS)",
+    "Yardbarker: Flagg's 48 sends Bulls to 128-107 loss in Dallas"
+   ]
+  },
+  {
+   "claim": "Flagg 48 points, season high, in his final game as a teenager",
+   "sources": [
+    "research/2026-12-19.json facts (AP via WSLS/CBS17, The Sportscast, ESPN)",
+    "GMA Network: Mavericks cruise past Bulls behind Cooper Flagg's 48 points"
+   ]
+  },
+  {
+   "claim": "Flagg 48 pts, 8 ast, 7 reb",
+   "sources": [
+    "research/2026-12-19.json facts (ESPN box score, GMA Network)"
+   ]
+  },
+  {
+   "claim": "Flagg subbed out two points short of 50 (asked out at 48)",
+   "sources": [
+    "Dallas Sports Journal: Mavericks' Cooper Flagg turns down shot at 50 against Bulls (asked out at 48)",
+    "HITC: Cooper Flagg's four word response on why he subbed out after scoring 48",
+    "ClutchPoints: Flagg explains why he left Bulls game before reaching 50"
+   ]
+  },
+  {
+   "claim": "Flagg's first career triple-double was two nights earlier (Dec 17 at PHI)",
+   "sources": [
+    "research/2026-12-17.json facts (AP via ABC News, NBA.com Mavs)",
+    "stories/2026-12-18 fact_check (Dallas Sports Journal, Yahoo)"
+   ]
+  },
+  {
+   "claim": "Flagg turns 20 on Monday Dec 21 (born Dec 21, 2006); #32; skin light",
+   "sources": [
+    "stories/2026-12-18 fact_check (Yahoo, NBA.com/Basketball Reference birth date)",
+    "stories/2026-12-05 + 12-18 fact_check (#32: SI, Bleacher Report, CBS, Dallas Sports Journal)"
+   ]
+  },
+  {
+   "claim": "Trail Blazers 119, Hornets 108 in OT in Charlotte; ended Hornets' 4-game win streak; tied after regulation so Portland won OT by 11",
+   "sources": [
+    "research/2026-12-19.json facts (AP via ABC News, GMA, NBA.com, Yahoo, World Today News)",
+    "OT margin is arithmetic from the verified final + OT"
+   ]
+  },
+  {
+   "claim": "Ja Morant 31 points; Toumani Camara key OT scorer",
+   "sources": [
+    "research/2026-12-19.json facts (GMA, CBS Sports, Field Level Media; AP via ABC News, Blazers Edge)"
+   ]
+  },
+  {
+   "claim": "Lakers 114, Nuggets 106 in Denver; 4th straight win",
+   "sources": [
+    "research/2026-12-19.json facts (NBA.com, ESPN, GMA, FLM)",
+    "Legion Report: Lakers 114, Nuggets 106 (Dec 19)"
+   ]
+  },
+  {
+   "claim": "Lakers played without Luka Doncic",
+   "sources": [
+    "Bleacher Report: Lakers top Nuggets... with Luka out injured",
+    "TLDR Daily News: Lakers defeat Nuggets 114-106 without Doncic",
+    "Field Level Media (research notes)"
+   ]
+  },
+  {
+   "claim": "Austin Reaves 27 points",
+   "sources": [
+    "NerdSports: Lakers beat Nuggets 114-106 behind Austin Reaves",
+    "Hyperlocal Loop: Lakers rally past Nuggets 114-106 as Reaves scores 27"
+   ]
+  },
+  {
+   "claim": "Reaves #15, skin light",
+   "sources": [
+    "RealGM: Austin Reaves PG #15",
+    "Sportskeeda: Austin Reaves #15"
+   ]
+  },
+  {
+   "claim": "Hawks 99, Magic 91 in Atlanta; Alexander-Walker 24 points",
+   "sources": [
+    "AP via ABC News: Alexander-Walker has 24 points as Hawks hold on for 99-91 win",
+    "Yardbarker: Hawks beat Magic as Nickeil Alexander-Walker leads with 24",
+    "Legion Report: Hawks 99, Magic 91"
+   ]
+  },
+  {
+   "claim": "Skin tones (tone only, no likeness): Flagg light, Reaves light, Morant dark, Alexander-Walker medium",
+   "sources": [
+    "stories/2026-12-15, 12-17, 12-18 specs",
+    "team photos / bios"
+   ]
+  },
+  {
+   "claim": "Reaves this week: 31 (Mon vs NOP), 35 (Wed at MIN), 35 (Fri at MIN), 27 (Sat at DEN)",
+   "sources": [
+    "stories/2026-12-15 fact_check (NerdSports, Legion Report, Yahoo)",
+    "stories/2026-12-17 + 12-19 fact_check (AP, ESPN, Sporting Tribune, NerdSports)",
+    "NerdSports + Hyperlocal Loop (27)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Flagg 18-of-24 FG (ESPN box only)",
+  "Dallas led 33-19 after one (ESPN line score only)",
+  "Camara exactly 8 points in OT (AP only) -> 'took over in the extra period'",
+  "Avdija sealed the OT win (VAVEL only)",
+  "Naz Reid 28 and 8; Desmond Bane 22; Tre Jones 23 (left out for time)",
+  "Hawks seven straight over Magic (Fadeaway World only)",
+  "Why Flagg asked out (quote) left out; only the fact that he subbed out at 48"
+ ]
+}
