@@ -12,12 +12,25 @@
     "mode": "customScheduled",
     "due": "2026-12-21T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
-    "2026-12-21T07:40:24-06:00 buzzer: built recap (Monday countdown, full slate of 10: #1 Raptors erase 16 and beat HOU 108-106 on Murray-Boyles' go-ahead layup at 0:28, #2 Tatum 35 + Celtics 9 straight, #3 Giannis 33/6 blk + Bam 30, Heat 12 straight at home, #4 Pacers 132-124 at LAC, #5 Steph 31 at MIL + Bucks $15M fine; also SGA 34, Wemby 27/12, PHX, CLE, BKN; direct-address number-first hook, final stat + follow ending; Winward voice; 76.9 s; reality check passed)"
+    "2026-12-21T07:40:24-06:00 buzzer: built recap (Monday countdown, full slate of 10: #1 Raptors erase 16 and beat HOU 108-106 on Murray-Boyles' go-ahead layup at 0:28, #2 Tatum 35 + Celtics 9 straight, #3 Giannis 33/6 blk + Bam 30, Heat 12 straight at home, #4 Pacers 132-124 at LAC, #5 Steph 31 at MIL + Bucks $15M fine; also SGA 34, Wemby 27/12, PHX, CLE, BKN; direct-address number-first hook, final stat + follow ending; Winward voice; 76.9 s; reality check passed)",
+    "2026-12-21T08:26:00-06:00 whistle: approved (all facts verified, 3 spot-checks by web search, 76.9 s, 3D style and audio OK, cover strong)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-21T08:14:00-06:00"
+    "started": "2026-12-21T08:14:00-06:00",
+    "at": "2026-12-21T08:26:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: all finals (TOR 108-106 HOU, BOS 118-115 DET, MIA 119-107 SAC, GSW 116-101 MIL, IND 132-124 LAC, OKC 120-110 ATL, SAS 109-96 NOP, PHX 105-96 MEM, CLE 119-115 UTA, BKN 105-102 WAS) match research/2026-12-20.json facts or spec fact_check with 2+ sources",
+      "Spot-checked by web search: Raptors rally from 16 down, Murray-Boyles 20 (AP/WaPo, TSN, theScore, TalkBasket); Giannis + Bam, Heat 12th straight home win 119-107 (AP/ABC, Yahoo, ESPN); Wemby 27 and 12 in 109-96 (AP via infonews, NBA.com); SGA 34 in 120-110 (NerdSports, NBA.com)",
+      "First Heat 30-pt/6-blk game since Mourning 2000, Bucks $15M + 2 firsts + GM suspended, Celtics 9 straight: in research facts (2 sources each)",
+      "Names: Murray-Boyles, Siakam, Nembhard, Adebayo, VanVleet in pronunciations.json; Murray-Boyles number correctly omitted; made-up badges only; nothing disrespectful",
+      "Video: HTTP 200, 76.9 s, audio mean -18.0 dB / max -1.1 dB; 3D arena style throughout, countdown #5 to #1 badges, feet on floor except jumps, no text overlap or cut-off; on-screen scores match facts",
+      "Cover at 1.3 s: big 16 POINT COMEBACK over a layup at the rim, readable and inside the safe area",
+      "Caption: numbers match, 5 hashtags, no em dashes"
+    ],
+    "fixed": []
   }
 }
