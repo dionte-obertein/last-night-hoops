@@ -1,6 +1,7 @@
 {
  "_note": "Real spelling -> how the narrator should say it. voice.py swaps these in automatically before ElevenLabs reads a line, so spec.json 'say' lines use REAL spellings. Whole-word match, case sensitive, possessive 's kept. Add any new name the first time it shows up (respelling: lowercase syllables joined by hyphens, first letter capital). Only names the voice gets wrong belong here.",
  "names": {
+    "Collin Murray-Boyles": "Collin Murray Boyles",
   "Giannis Antetokounmpo": "Yah-nis Ahn-teh-toh-koon-poh",
   "Thanasis Antetokounmpo": "Thah-nah-sis Ahn-teh-toh-koon-poh",
   "Alex Antetokounmpo": "Alex Ahn-teh-toh-koon-poh",

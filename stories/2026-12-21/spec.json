@@ -1,0 +1,639 @@
+{
+ "slug": "2026-12-21",
+ "games_date": "2026-12-20",
+ "date_label": "SUN DEC 20",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "TOR",
+   "home": "TOR",
+   "card": {
+    "big": "16",
+    "kicker": "POINT COMEBACK",
+    "punch": "THAT'S #1",
+    "big_y": 640,
+    "skin": "dark",
+    "scene": {
+     "team": "TOR",
+     "opp": "HOU",
+     "home": "TOR",
+     "player": "MURRAY-BOYLES",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Sixteen down."
+    },
+    {
+     "say": "If you skipped Raptors-Rockets, you missed the comeback of the night."
+    },
+    {
+     "say": "That's number one.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "card": {
+    "first": "STEPHEN",
+    "last": "CURRY",
+    "team": "GSW",
+    "badge": "WARRIORS 116, BUCKS 101",
+    "scene": {
+     "opp": "MIL",
+     "home": "MIL",
+     "skin": "tan",
+     "final": {
+      "GSW": 116,
+      "MIL": 101
+     },
+     "spots": [
+      "deep",
+      "left-wing",
+      "top",
+      "right-wing",
+      "left-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ],
+     "number": 30
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five. Steph drops thirty-one in Milwaukee.",
+     "do": "stats"
+    },
+    {
+     "say": "Warriors by fifteen.",
+     "do": "badge"
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "type": "number",
+   "team": "MIL",
+   "same_story": true,
+   "card": {
+    "top": "BUCKS FINED",
+    "value": "$15M",
+    "label": "+ 2 FIRSTS",
+    "sub": "GM SUSPENDED",
+    "team": "MIL",
+    "scene": {
+     "mode": "walkoff",
+     "team": "MIL",
+     "opp": "GSW",
+     "home": "MIL",
+     "final": {
+      "GSW": 116,
+      "MIL": 101
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Same weekend: the Bucks got fined fifteen million dollars.",
+     "do": "number"
+    },
+    {
+     "say": "Plus two first-round picks, over Trent's signing.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "IND",
+   "card": {
+    "title": "PACERS WIN SHOOTOUT",
+    "final": {
+     "IND": 132,
+     "LAC": 124
+    },
+    "label": "IN L.A.",
+    "note": "SIAKAM CLOSES",
+    "scene": {
+     "mode": "celebrate",
+     "team": "IND",
+     "opp": "LAC",
+     "home": "LAC",
+     "final": {
+      "IND": 132,
+      "LAC": 124
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four. Siakam and Nembhard win a shootout with the Clippers.",
+     "do": "score"
+    },
+    {
+     "say": "One-thirty-two, one-twenty-four.",
+     "do": "note",
+     "cap": "*132-124*"
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "type": "stat",
+   "team": "MIA",
+   "card": {
+    "first": "GIANNIS",
+    "last": "ANTETOKOUNMPO",
+    "team": "MIA",
+    "badge": "FIRST SINCE 2000",
+    "scene": {
+     "opp": "SAC",
+     "home": "MIA",
+     "skin": "dark",
+     "final": {
+      "MIA": 119,
+      "SAC": 107
+     },
+     "spots": [
+      "paint",
+      "right-block",
+      "left-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 33,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "blocks",
+       "value": 6,
+       "label": "BLOCKS"
+      }
+     ],
+     "number": 7
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three. Giannis: thirty-three points.",
+     "do": "stats"
+    },
+    {
+     "say": "Six blocks."
+    },
+    {
+     "say": "First Heat player to do that since two thousand.",
+     "do": "badge"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "type": "number",
+   "team": "MIA",
+   "same_story": true,
+   "card": {
+    "top": "GIANNIS + BAM",
+    "value": "63",
+    "label": "POINTS",
+    "sub": "12 STRAIGHT AT HOME",
+    "team": "MIA",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MIA",
+     "opp": "SAC",
+     "home": "MIA",
+     "final": {
+      "MIA": 119,
+      "SAC": 107
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Bam added thirty.",
+     "do": "number"
+    },
+    {
+     "say": "Twelve straight wins at home.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "team": "BOS",
+    "badge": "CELTICS 118, PISTONS 115",
+    "scene": {
+     "opp": "DET",
+     "home": "BOS",
+     "skin": "dark",
+     "final": {
+      "BOS": 118,
+      "DET": 115
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ],
+     "number": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Number two. Tatum: thirty-five against Detroit.",
+     "do": "stats"
+    },
+    {
+     "say": "Boston wins by three. Nine straight.",
+     "do": "badge",
+     "cap": "*9* STRAIGHT"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "type": "stat",
+   "team": "OKC",
+   "card": {
+    "first": "SHAI",
+    "last": "GILGEOUS-ALEXANDER",
+    "team": "OKC",
+    "badge": "THUNDER 120, HAWKS 110",
+    "scene": {
+     "opp": "ATL",
+     "home": "ATL",
+     "skin": "dark",
+     "final": {
+      "OKC": 120,
+      "ATL": 110
+     },
+     "spots": [
+      "left-elbow",
+      "paint",
+      "right-elbow",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 34,
+       "label": "POINTS"
+      }
+     ],
+     "number": 2
+    }
+   },
+   "lines": [
+    {
+     "say": "Also: SGA scored thirty-four in an OKC win.",
+     "do": "stats"
+    },
+    {
+     "say": "Thunder by ten.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "27 PTS, 12 REB",
+    "scene": {
+     "opp": "NOP",
+     "home": "NOP",
+     "skin": "dark",
+     "final": {
+      "SAS": 109,
+      "NOP": 96
+     },
+     "spots": [
+      "paint",
+      "top",
+      "paint",
+      "right-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ],
+     "number": 1
+    }
+   },
+   "lines": [
+    {
+     "say": "Wemby: twenty-seven and twelve.",
+     "do": "stats"
+    },
+    {
+     "say": "Spurs win.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "PHX",
+   "card": {
+    "title": "SUNS WIN IN MEMPHIS",
+    "final": {
+     "PHX": 105,
+     "MEM": 96
+    },
+    "label": "ROAD WIN",
+    "note": "NETS, CAVS WIN",
+    "scene": {
+     "mode": "celebrate",
+     "team": "PHX",
+     "opp": "MEM",
+     "home": "MEM",
+     "final": {
+      "PHX": 105,
+      "MEM": 96
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Phoenix won in Memphis.",
+     "do": "score"
+    },
+    {
+     "say": "Brooklyn and Cleveland won close ones.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "TOR",
+   "card": {
+    "first": "COLLIN",
+    "last": "MURRAY-BOYLES",
+    "team": "TOR",
+    "badge": "GO-AHEAD AT 0:28",
+    "scene": {
+     "opp": "HOU",
+     "home": "TOR",
+     "skin": "dark",
+     "final": {
+      "TOR": 108,
+      "HOU": 106
+     },
+     "spots": [
+      "paint",
+      "left-block",
+      "right-block",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 20,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number one. Houston led by sixteen in the third."
+    },
+    {
+     "say": "Then Murray-Boyles took over. Twenty points.",
+     "do": "stats"
+    },
+    {
+     "say": "Twenty-eight seconds left: the go-ahead layup.",
+     "do": "badge",
+     "cap": "*28* SECONDS"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "type": "score",
+   "team": "TOR",
+   "card": {
+    "title": "RAPTORS STEAL IT",
+    "final": {
+     "TOR": 108,
+     "HOU": 106
+    },
+    "label": "FINAL",
+    "note": "DOWN 16, WON",
+    "scene": {
+     "mode": "walkoff",
+     "team": "HOU",
+     "opp": "TOR",
+     "home": "TOR",
+     "final": {
+      "TOR": 108,
+      "HOU": 106
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Durant and VanVleet both miss threes.",
+     "do": "score"
+    },
+    {
+     "say": "One-oh-eight, one-oh-six.",
+     "do": "note",
+     "cap": "*108-106*"
+    }
+   ],
+   "same_story": true
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "DOWN 16.",
+     "WON BY 2."
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Down sixteen. Won by two.",
+     "do": "ask"
+    },
+    {
+     "say": "Tired of keeping up with the NBA? We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Was Toronto's 16-point comeback the best finish of the NBA weekend? NBA recap last night: the Raptors erased a 16-point deficit and Collin Murray-Boyles' reverse layup with 28 seconds left beat the Rockets 108-106. Jayson Tatum scored 35 as the Celtics won their ninth straight, 118-115 over Detroit, and Giannis had 33 points and 6 blocks with Bam Adebayo adding 30 for Miami's 12th straight home win. Steph scored 31 in a 116-101 Warriors win in Milwaukee, the weekend the NBA fined the Bucks $15 million, and the Pacers beat the Clippers 132-124. Also: SGA 34 in a Thunder win, Wemby 27 and 12, plus wins for the Suns, Cavs and Nets.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#raptors",
+   "#celtics",
+   "#jaysontatum"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Raptors 108, Rockets 106; Toronto rallied from 16 down (HOU led 72-56 in 3rd)",
+   "sources": [
+    "research/2026-12-20.json facts (ESPN, AP/ABC, TSN, TalkBasket)",
+    "AP via Lethbridge Herald"
+   ]
+  },
+  {
+   "claim": "Murray-Boyles 20 pts, go-ahead reverse layup with 28 s left",
+   "sources": [
+    "research/2026-12-20.json facts (AP, ByteWire, TalkBasket)"
+   ]
+  },
+  {
+   "claim": "Durant and VanVleet missed threes in final 16 s",
+   "sources": [
+    "research/2026-12-20.json facts (AP, TalkBasket)"
+   ]
+  },
+  {
+   "claim": "Celtics 118, Pistons 115, 9th straight; Tatum 35, George 30, Tatum carried late",
+   "sources": [
+    "research/2026-12-20.json facts (AP, NBC Boston, Boston Globe, Yahoo)",
+    "TalkBasket: Tatum drops 35 as Celtics beat Pistons for 9th straight win; Yahoo: Tatum drops 35 points"
+   ]
+  },
+  {
+   "claim": "Heat 119, Kings 107, 12th straight home win; Giannis 33 pts 6 blk, Adebayo 30 & 15, 63 combined; first Heat 30-pt/6-blk game since Mourning Apr 9 2000",
+   "sources": [
+    "research/2026-12-20.json facts (AP, Yahoo, Hot Hot Hoops, Basketnews)"
+   ]
+  },
+  {
+   "claim": "Warriors 116, Bucks 101 in Milwaukee; Curry 31, Lendeborg 26",
+   "sources": [
+    "research/2026-12-20.json facts (ESPN, AP/ABC, AroundPrague, NerdSports)"
+   ]
+  },
+  {
+   "claim": "NBA fined Bucks $15M, took two first-round picks, suspended GM Jon Horst over cap circumvention tied to Gary Trent Jr.'s signing",
+   "sources": [
+    "research/2026-12-20.json facts news (AP, ESPN, Sky Sports)"
+   ]
+  },
+  {
+   "claim": "Pacers 132, Clippers 124 at Intuit Dome; Siakam and Nembhard led, Siakam sealed it late",
+   "sources": [
+    "research/2026-12-20.json facts (AP/ABC, VAVEL, TalkBasket, Wire.report)"
+   ]
+  },
+  {
+   "claim": "Thunder 120, Hawks 110 in Atlanta; SGA 34",
+   "sources": [
+    "ESPN recap Thunder 120-110 Hawks (Dec 20, 2026)",
+    "AP via ABC News: Shai Gilgeous-Alexander scores 34, leads Thunder to 120-110 win",
+    "wire.report: Gilgeous-Alexander scores 34 as Thunder pull away"
+   ]
+  },
+  {
+   "claim": "Spurs 109, Pelicans 96 in New Orleans; Wembanyama 27 pts 12 reb",
+   "sources": [
+    "AP via ABC News: Wembanyama's 27 points and 12 rebounds lead the Spurs past the Pelicans 109-96",
+    "TalkBasket: Wembanyama's 23rd double-double leads Spurs past Pelicans",
+    "ESPN recap Spurs 109-96 Pelicans"
+   ]
+  },
+  {
+   "claim": "Suns 105, Grizzlies 96 in Memphis; Booker led a third-quarter rally",
+   "sources": [
+    "AP via ABC News/Yahoo: Devin Booker leads third-quarter rally as Suns defeat Grizzlies 105-96",
+    "VAVEL: Suns 105-96 Grizzlies, Devin Booker guides comeback win",
+    "ESPN recap Suns 105-96 Grizzlies"
+   ]
+  },
+  {
+   "claim": "Cavaliers 119, Jazz 115",
+   "sources": [
+    "ESPN recap Cavaliers 119-115 Jazz (Dec 20, 2026)",
+    "AP via ABC News: Cavaliers beat Jazz 119-115"
+   ]
+  },
+  {
+   "claim": "Nets 105, Wizards 102",
+   "sources": [
+    "research/2026-12-20.json facts (NBA.com, AP)"
+   ]
+  },
+  {
+   "claim": "Jersey numbers / skin: Curry 30 tan, Giannis 7 (MIA) dark, Tatum 0 dark, SGA 2 dark, Wemby 1 dark (verified in earlier specs); Murray-Boyles dark, number omitted (12 vs 30 conflict)",
+   "sources": [
+    "earlier fact-checked specs 2026-12-04 to 2026-12-20",
+    "team photos/bios"
+   ]
+  },
+  {
+   "claim": "Brooklyn (by 3) and Cleveland (by 4) won close games",
+   "sources": [
+    "finals above"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Murray-Boyles jersey number (sources conflict on 12 vs 30): omitted",
+  "Score before/after the go-ahead layup not reported: no play card, used a scoring montage instead",
+  "Tatum '14 of Boston's final 16' (AP only): softened to 'closed it late'",
+  "Booker 35 / 4th straight win, Mitchell 28, Cavs first home win in a month (AP only): cut",
+  "Siakam 24 and other IND-LAC box numbers (single, suspect source): cut",
+  "Tatum tied a Celtics record (record not named): cut"
+ ]
+}
