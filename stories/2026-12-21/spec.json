@@ -112,11 +112,11 @@
    },
    "lines": [
     {
-     "say": "Same weekend: the Bucks got fined fifteen million dollars.",
+     "say": "Off the court: Bucks fined fifteen million.",
      "do": "number"
     },
     {
-     "say": "Plus two first-round picks, over Trent's signing.",
+     "say": "Plus two firsts, over Trent's signing.",
      "do": "sub"
     }
    ]
@@ -145,7 +145,7 @@
    },
    "lines": [
     {
-     "say": "Number four. Siakam and Nembhard win a shootout with the Clippers.",
+     "say": "Number four. Siakam and Nembhard outgun the Clippers.",
      "do": "score"
     },
     {
@@ -282,7 +282,7 @@
      "do": "stats"
     },
     {
-     "say": "Boston wins by three. Nine straight.",
+     "say": "Nine straight for Boston.",
      "do": "badge",
      "cap": "*9* STRAIGHT"
     }
@@ -324,7 +324,7 @@
    },
    "lines": [
     {
-     "say": "Also: SGA scored thirty-four in an OKC win.",
+     "say": "Also: SGA scored thirty-four.",
      "do": "stats"
     },
     {
@@ -405,7 +405,7 @@
      "do": "score"
     },
     {
-     "say": "Brooklyn and Cleveland won close ones.",
+     "say": "Nets and Cavs won close ones.",
      "do": "note"
     }
    ]
@@ -444,10 +444,10 @@
    },
    "lines": [
     {
-     "say": "Number one. Houston led by sixteen in the third."
+     "say": "Number one. Houston was up sixteen."
     },
     {
-     "say": "Then Murray-Boyles took over. Twenty points.",
+     "say": "Murray-Boyles: twenty points.",
      "do": "stats"
     },
     {
