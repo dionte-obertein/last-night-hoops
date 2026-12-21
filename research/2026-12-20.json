@@ -1,0 +1,463 @@
+{
+ "games_date": "2026-12-20",
+ "made_at": "2026-12-21T04:56:38-06:00",
+ "slate": "full",
+ "games": [
+  {
+   "away": "HOU",
+   "home": "TOR",
+   "final": {
+    "HOU": 106,
+    "TOR": 108
+   },
+   "quarters": {
+    "note": "Full line score not found within research cap. AP + TalkBasket: Houston led 72-56 at 9:12 of the 3rd; Toronto led 82-79 after three."
+   },
+   "headline": "Raptors erase a 16-point hole and Collin Murray-Boyles wins it late, 108-106 over Houston",
+   "facts": [
+    {
+     "claim": "The Toronto Raptors beat the Houston Rockets 108-106 on Sunday, Dec. 20, 2026.",
+     "sources": [
+      "ESPN recap: Raptors 108-106 Rockets (Dec 20, 2026)",
+      "AP via ABC News: Murray-Boyles leads Toronto with 20, Raptors rally from 16-point deficit to beat Rockets 108-106",
+      "TSN: Raptors use big second half to rally past Rockets"
+     ]
+    },
+    {
+     "claim": "Toronto came back from a 16-point deficit.",
+     "sources": [
+      "AP via ABC News headline (rally from 16-point deficit)",
+      "TalkBasket: Raptors rally from 16-point deficit to survive Rockets 108-106"
+     ]
+    },
+    {
+     "claim": "Houston led 72-56 after a Fred VanVleet three with 9:12 left in the third quarter, and Toronto led 82-79 going into the fourth.",
+     "sources": [
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+      "TalkBasket recap (Dec 20, 2026)"
+     ]
+    },
+    {
+     "claim": "Collin Murray-Boyles led Toronto with 20 points.",
+     "sources": [
+      "AP via ABC News headline",
+      "TalkBasket recap (Dec 20, 2026)"
+     ]
+    },
+    {
+     "claim": "Murray-Boyles scored the go-ahead basket in the final minute (reverse layup off an RJ Barrett assist, 28 seconds left).",
+     "sources": [
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+      "ByteWire News: Raptors rally from 16 down to beat Rockets 108-106 on Murray-Boyles' game-winner",
+      "TalkBasket recap"
+     ]
+    },
+    {
+     "claim": "Alperen Sengun had 26 points, 10 rebounds and 7 assists for Houston, 12 of the points in the fourth quarter.",
+     "sources": [
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+      "TalkBasket recap"
+     ]
+    },
+    {
+     "claim": "Fred VanVleet and Kevin Durant both missed three-pointers in the final 16 seconds.",
+     "sources": [
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+      "TalkBasket recap"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Sengun 26 pts, 10 reb, 7 ast",
+    "Murray-Boyles 20 pts, go-ahead layup at 0:28",
+    "VanVleet 22 pts",
+    "Quickley 18 pts"
+   ],
+   "notes": "TalkBasket's text closely mirrors the AP story, so treat AP + TalkBasket as near-single-source for the fine details; the comeback and the late winner are also in independent headlines (TSN, ByteWire, ESPN). Toronto snapped a 5-game losing streak to Houston (AP only, in cut)."
+  },
+  {
+   "away": "DET",
+   "home": "BOS",
+   "final": {
+    "DET": 115,
+    "BOS": 118
+   },
+   "quarters": {
+    "note": "Line score not found within research cap."
+   },
+   "headline": "Jayson Tatum scores 35, closes it late, and Boston wins its ninth straight, 118-115 over Detroit",
+   "facts": [
+    {
+     "claim": "The Boston Celtics beat the Detroit Pistons 118-115 on Dec. 20, 2026.",
+     "sources": [
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+      "NBC Boston recap: Jayson Tatum, Paul George propel C's to ninth straight win",
+      "CelticsBlog: Jayson Tatum's heroics takes down scrappy Pistons, Celtics win 118-115"
+     ]
+    },
+    {
+     "claim": "It was Boston's ninth straight win.",
+     "sources": [
+      "AP via Houston Chronicle: Tatum pours in 35 as the Celtics survive the Pistons 118-115 for 9th straight win",
+      "NBC Boston recap",
+      "Boston Globe: Jayson Tatum's late flurry lifts Celtics over Pistons to ninth straight win"
+     ]
+    },
+    {
+     "claim": "Jayson Tatum scored 35 points.",
+     "sources": [
+      "AP via Houston Chronicle headline",
+      "GSM Global News roundup (credits AP, not independent of AP)"
+     ]
+    },
+    {
+     "claim": "Tatum carried Boston late with a fourth-quarter flurry (AP: 14 of Boston's final 16 points).",
+     "sources": [
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+      "Boston Globe headline: Fourth-quarter fire: Jayson Tatum's late flurry lifts Celtics over Pistons"
+     ]
+    },
+    {
+     "claim": "Tatum and Paul George led the Celtics (George had 30).",
+     "sources": [
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+      "NBC Boston recap headline",
+      "Yahoo Sports: Jayson Tatum, Paul George power Boston Celtics past Detroit Pistons in 118-115 win"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Tatum 35 pts (14 of BOS final 16)",
+    "George 30 pts (11 of first 13 shots)",
+    "Jenkins 23 pts (DET)",
+    "Collins 16 pts, 10 reb (DET)"
+   ],
+   "notes": "AP: 16 lead changes, 13 ties; Boston led 117-114 with 4.3 s left and Detroit intentionally missed a free throw (AP only, in cut). Yahoo headline says Tatum tied a Celtics record but the record is not named: cut."
+  },
+  {
+   "away": "SAC",
+   "home": "MIA",
+   "final": {
+    "SAC": 107,
+    "MIA": 119
+   },
+   "quarters": {
+    "note": "Not found within research cap."
+   },
+   "headline": "Giannis and Bam combine for 63 as Miami wins its 12th straight at home, 119-107 over Sacramento",
+   "facts": [
+    {
+     "claim": "The Miami Heat beat the Sacramento Kings 119-107 for their 12th straight home win.",
+     "sources": [
+      "AP via Yahoo Sports: Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+      "Yahoo Sports: Antetokounmpo, Adebayo power Heat past Kings for 12th home win in a row",
+      "Hot Hot Hoops: Giannis Antetokounmpo, Heat roll past Kings, 119-107"
+     ]
+    },
+    {
+     "claim": "Giannis Antetokounmpo (33 pts, 10 reb, 6 blk) and Bam Adebayo (30 pts, 15 reb) combined for 63 points and 25 rebounds.",
+     "sources": [
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+      "Yahoo Sports: Antetokounmpo and Adebayo combined for 63 points, 25 rebounds, five steals and eight blocks"
+     ]
+    },
+    {
+     "claim": "Antetokounmpo became the first Heat player with a 30-point, 6-block game since Alonzo Mourning on April 9, 2000.",
+     "sources": [
+      "Yahoo Sports: Giannis Antetokounmpo became the first Heat player with a 30-point game with 6 blocks since Alonzo Mourning on Apr 9, 2000",
+      "Basketnews: Giannis makes Heat history"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Antetokounmpo 33 pts, 10 reb, 6 ast, 6 blk",
+    "Adebayo 30 pts, 15 reb",
+    "Acuff Jr. 25 pts (SAC)",
+    "Sabonis 20 pts, 15 reb (SAC)"
+   ],
+   "notes": "AP: longest Heat home streak since 17 in 2012-13; Klay Thompson 4 threes from 3,000 (AP only, in cut). Basketnews says the Mourning-style line also matches a Wembanyama feat; wording not checked, do not use."
+  },
+  {
+   "away": "GSW",
+   "home": "MIL",
+   "final": {
+    "GSW": 116,
+    "MIL": 101
+   },
+   "quarters": {
+    "note": "AP only: MIL led 25-21 after one and 53-47 at half."
+   },
+   "headline": "Curry hits 31 with six threes as Golden State pulls away from Milwaukee, 116-101, on the day of the Bucks' penalty",
+   "facts": [
+    {
+     "claim": "The Golden State Warriors beat the Milwaukee Bucks 116-101 in Milwaukee.",
+     "sources": [
+      "ESPN recap: Warriors 116-101 Bucks (Dec 20, 2026)",
+      "AP via ABC News: Curry scores 31 points, Lendeborg 26 to lead Warriors past Bucks 116-101",
+      "Yahoo Sports: Warriors 116, Bucks 101"
+     ]
+    },
+    {
+     "claim": "Stephen Curry scored 31 points and Yaxel Lendeborg scored 26.",
+     "sources": [
+      "AP via ABC News headline",
+      "AroundPrague: Warriors beat Milwaukee 116-101 as Curry scores 31 and Lendeborg 26",
+      "NerdSports: Warriors beat Bucks 116-101 behind Curry's 31"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Curry 31 pts, 6-11 3PT",
+    "Lendeborg 26 pts",
+    "Trent Jr. 26 pts, season high (MIL)",
+    "Rollins 24 pts (MIL)"
+   ],
+   "notes": "Played the same weekend the NBA fined the Bucks $15M over the Gary Trent Jr. deal (see news). Curry playing through an inflamed right elbow: AP only, in cut."
+  },
+  {
+   "away": "IND",
+   "home": "LAC",
+   "final": {
+    "IND": 132,
+    "LAC": 124
+   },
+   "quarters": {
+    "IND": [
+     38,
+     29,
+     38,
+     27
+    ],
+    "LAC": [
+     35,
+     32,
+     31,
+     26
+    ],
+    "source": "HoopsNightly (single source; Q4 derived from totals)"
+   },
+   "headline": "Pascal Siakam and Andrew Nembhard carry Indiana past the Clippers in a 132-124 shootout",
+   "facts": [
+    {
+     "claim": "The Indiana Pacers beat the LA Clippers 132-124 at Intuit Dome.",
+     "sources": [
+      "AP via ABC News: Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124",
+      "VAVEL: Indiana Pacers 132-124 LA Clippers, Pascal Siakam seals win at Intuit Dome",
+      "TalkBasket: Siakam's fourth-quarter surge lifts Pacers past Clippers"
+     ]
+    },
+    {
+     "claim": "Siakam and Nembhard led Indiana.",
+     "sources": [
+      "AP via ABC News headline",
+      "Wire.report: Nembhard, Siakam power Pacers past Clippers in 132-124 shootout",
+      "NerdSports: Pacers beat Clippers 132-124 behind Siakam, Nembhard"
+     ]
+    },
+    {
+     "claim": "Siakam took over late (fourth-quarter surge, sealed the win).",
+     "sources": [
+      "TalkBasket headline",
+      "VAVEL headline"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Siakam 24 pts, 9-19 FG (HoopsNightly only)"
+   ],
+   "notes": "Box details were single source and partly suspect (HoopsNightly lists Max Strus for LAC): do not use other player numbers without your own 2 sources."
+  },
+  {
+   "away": "OKC",
+   "home": "ATL",
+   "final": {
+    "OKC": 120,
+    "ATL": 110
+   },
+   "quarters": {
+    "note": "AP only: OKC led 17-2 early, 54-52 at half; 21-9 run to close the 3rd."
+   },
+   "headline": "SGA scores 34 and Oklahoma City pulls away from Atlanta, 120-110",
+   "facts": [
+    {
+     "claim": "The Oklahoma City Thunder beat the Atlanta Hawks 120-110 in Atlanta.",
+     "sources": [
+      "ESPN recap: Thunder 120-110 Hawks (Dec 20, 2026)",
+      "NBA.com Game Recap: Thunder 120, Hawks 110",
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Gilgeous-Alexander 34 pts",
+    "McCain 25 pts, season high",
+    "Okongwu 28 pts, 10 reb (ATL)",
+    "Hartenstein 10 pts, 16 reb"
+   ],
+   "notes": "Stat lines are AP only (GSM roundup re-runs AP). Treat as one source."
+  },
+  {
+   "away": "SAS",
+   "home": "NOP",
+   "final": {
+    "SAS": 109,
+    "NOP": 96
+   },
+   "quarters": {
+    "note": "AP only: SAS led 53-47 at half after leading by 19 in the 2nd."
+   },
+   "headline": "Wembanyama double-double as the Spurs handle New Orleans, 109-96",
+   "facts": [
+    {
+     "claim": "The San Antonio Spurs beat the New Orleans Pelicans 109-96 in New Orleans.",
+     "sources": [
+      "ESPN recap: Spurs 109-96 Pelicans (Dec 20, 2026)",
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Wembanyama 27 pts, 12 reb, 4 blk",
+    "Champagnie 24 pts",
+    "Vassell 21 pts",
+    "Williamson 17 pts (NOP)"
+   ],
+   "notes": "Stat lines AP only."
+  },
+  {
+   "away": "WAS",
+   "home": "BKN",
+   "final": {
+    "WAS": 102,
+    "BKN": 105
+   },
+   "quarters": {
+    "note": "Not found within research cap."
+   },
+   "headline": "Brooklyn holds off Washington 105-102",
+   "facts": [
+    {
+     "claim": "The Brooklyn Nets beat the Washington Wizards 105-102.",
+     "sources": [
+      "NBA.com Game Recap: Nets 105, Wizards 102",
+      "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Murphy III 22 pts, clinching steal",
+    "Brown Jr. 20 pts, 4-7 3PT",
+    "A. Davis 23 pts (WAS)",
+    "Young 21 pts, 9 ast (WAS)"
+   ],
+   "notes": "Stat lines AP only."
+  },
+  {
+   "away": "UTA",
+   "home": "CLE",
+   "final": {
+    "UTA": 115,
+    "CLE": 119
+   },
+   "quarters": {
+    "note": "Not found within research cap."
+   },
+   "headline": "Evan Mobley's late three helps Cleveland end a home skid, 119-115 over Utah",
+   "facts": [],
+   "top_lines": [
+    "Mitchell 28 pts",
+    "Harden 22 pts, 8 ast",
+    "Bailey 24 pts (UTA)",
+    "George 21 pts, 12 ast (UTA)"
+   ],
+   "notes": "Final and everything else from AP only (AP story + GSM roundup of AP). No independent second source found within cap: writers must confirm the final before using."
+  },
+  {
+   "away": "PHX",
+   "home": "MEM",
+   "final": {
+    "PHX": 105,
+    "MEM": 96
+   },
+   "quarters": {
+    "note": "AP only: PHX won the 3rd 35-24 with a 20-2 run."
+   },
+   "headline": "Devin Booker's 35 lifts Phoenix past Memphis, 105-96",
+   "facts": [],
+   "top_lines": [
+    "Booker 35 pts (15 in 3rd)",
+    "Coward 28 or 31 pts (AP wording inconsistent) (MEM)",
+    "Bridges 19 pts"
+   ],
+   "notes": "Final and everything else from AP only. No independent second source found within cap: writers must confirm before using."
+  }
+ ],
+ "news": [
+  {
+   "claim": "The NBA fined the Milwaukee Bucks $15 million, took two first-round picks and suspended GM Jon Horst for salary-cap circumvention tied to Gary Trent Jr.'s signing.",
+   "sources": [
+    "AP via ABC News: Bucks fined $15M, lose 2 first-round picks, GM suspended for salary cap circumvention",
+    "ESPN: NBA to strip Bucks of two first-round picks over Trent deal",
+    "Sky Sports: Milwaukee Bucks fined $15m and general manager suspended"
+   ]
+  }
+ ],
+ "signature_moments": [
+  "Raptors erase a 16-point deficit and Collin Murray-Boyles' go-ahead layup with 28 seconds left beats Houston 108-106",
+  "Jayson Tatum's 35 and late fourth-quarter flurry give Boston its ninth straight win, 118-115 over Detroit",
+  "Giannis Antetokounmpo's 33-point, 6-block night is the first by a Heat player since Alonzo Mourning in 2000, as Miami wins its 12th straight at home"
+ ],
+ "game_of_the_night": {
+  "game": "HOU @ TOR",
+  "why": "Scored all 10: TOR-HOU wins on comeback size (16 down), closest margin (2), a go-ahead basket at 0:28 and stars (Durant, VanVleet) missing threes to tie or win in the last 16 s. DET @ BOS (3 pts, 16 lead changes, Tatum 35 for a 9th straight win) was the close runner-up; Clutch could also use it if Tatum's star power is preferred. UTA @ CLE (4 pts) is AP-only.",
+  "final_minutes": [
+   {
+    "clock": "0:50",
+    "score": "HOU by 1",
+    "play": "Alperen Sengun's driving basket puts Houston ahead by one.",
+    "sources": [
+     "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+     "TalkBasket recap"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:28",
+    "score": "TOR ahead",
+    "play": "Collin Murray-Boyles scores the go-ahead reverse layup off an RJ Barrett assist.",
+    "sources": [
+     "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+     "ByteWire News (Murray-Boyles' game-winner)",
+     "TalkBasket recap"
+    ]
+   },
+   {
+    "clock": "final 0:16",
+    "score": "TOR 108-106 final",
+    "play": "Fred VanVleet and Kevin Durant both miss three-pointers; Toronto holds on.",
+    "sources": [
+     "AP via Lethbridge Herald (Dec 20, 2026 AP game stories)",
+     "TalkBasket recap"
+    ],
+    "single_source": true
+   }
+  ]
+ },
+ "cut": [
+  "DET@BOS: 16 lead changes, 13 ties; Boston led 117-114 with 4.3 s left, Collins intentional miss (AP only)",
+  "DET@BOS: Tatum tied a Celtics record (Yahoo headline, record not named)",
+  "DET@BOS: Tatum fifth straight 30-point game; George 11 of first 13 shots (AP only)",
+  "HOU@TOR: Toronto snapped 5-game losing streak to Houston; Barnes out sore right knee; Jabari Smith Jr. left with sprained right ankle (single source)",
+  "HOU@TOR: score after each late play (not reported)",
+  "MIA: longest home streak since 17 in 2012-13; Thompson 4 threes from 3,000; first time since 2011 two Heat teammates had 30 and 10 (AP only)",
+  "GSW@MIL: Curry playing through inflamed right elbow; Trent season-high 26; GSW 5-of-27 from three in 1st half (AP only)",
+  "IND@LAC: Siakam 24 pts, Strus 25, Ingram 22, paint 58-50, bench 55-39, quarter scores (HoopsNightly only, partly suspect)",
+  "OKC@ATL: SGA 34, McCain season-high 25, 21-9 3rd-quarter run (AP only)",
+  "SAS@NOP: Wembanyama 27/12/4 blk, 23rd double-double; led by 22 (AP only)",
+  "WAS@BKN: Murphy 22 + clinching steal; Davis 2 pts after half; Nets 3-10 at home (AP only)",
+  "UTA@CLE: final 119-115, Mobley go-ahead three at 2:38, Cavs first home win in a month, Jazz 5 straight losses (AP only)",
+  "PHX@MEM: final 105-96, Booker 35 and fourth straight 30-point game, 20-2 run, Brooks out (left knee) (AP only)",
+  "HOU@TOR: Sengun 'late three' (TalkBasket only, possibly garbled)",
+  "NBPA president VanVleet backing Trent after Bucks ruling (single headline)"
+ ]
+}
