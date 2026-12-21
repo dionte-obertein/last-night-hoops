@@ -12,8 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-21T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
     "2026-12-21T07:40:24-06:00 buzzer: built recap (Monday countdown, full slate of 10: #1 Raptors erase 16 and beat HOU 108-106 on Murray-Boyles' go-ahead layup at 0:28, #2 Tatum 35 + Celtics 9 straight, #3 Giannis 33/6 blk + Bam 30, Heat 12 straight at home, #4 Pacers 132-124 at LAC, #5 Steph 31 at MIL + Bucks $15M fine; also SGA 34, Wemby 27/12, PHX, CLE, BKN; direct-address number-first hook, final stat + follow ending; Winward voice; 76.9 s; reality check passed)"
-  ]
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-21T08:14:00-06:00"
+  }
 }
