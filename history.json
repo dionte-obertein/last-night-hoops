@@ -337,9 +337,9 @@
   "hook_type": "contradiction",
   "hook": "Wemby scored thirty in the NBA Cup final. Tatum scored fourteen. And Tatum's the one holding the MVP trophy.",
   "ending": "binary comment question",
-  "cover": "30 / WEMBY · NO CUP (hook, 1.5 s)",
+  "cover": "30 / WEMBY \u00b7 NO CUP (hook, 1.5 s)",
   "experiments": [
-   "1 name + number cover (30 / WEMBY · NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
+   "1 name + number cover (30 / WEMBY \u00b7 NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
    "2 send line not used (comment question day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -406,9 +406,9 @@
   "hook_type": "shocking number",
   "hook": "Forty-six points. Fifteen boards. Eight assists. And Wemby's Spurs were down twenty-four. That's number one.",
   "ending": "seamless loop",
-  "cover": "46 / WEMBY · DOWN 24 (hook, 1.3 s)",
+  "cover": "46 / WEMBY \u00b7 DOWN 24 (hook, 1.3 s)",
   "experiments": [
-   "1 name + number cover (46 / WEMBY · DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
+   "1 name + number cover (46 / WEMBY \u00b7 DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
    "2 send line not used (seamless loop day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -565,9 +565,32 @@
   "hook_type": "contradiction",
   "hook": "A hundred twenty-eight points this week. Four games. Four wins. And this week's number one is not Luka.",
   "ending": "seamless loop",
-  "cover": "128 / 4 GAMES · 4 WINS (hook, 1.3 s)",
+  "cover": "128 / 4 GAMES \u00b7 4 WINS (hook, 1.3 s)",
   "experiments": [],
   "voice": "Winward (ElevenLabs)",
   "length_s": 71.7
+ },
+ {
+  "slug": "2026-12-21",
+  "games_date": "2026-12-20",
+  "stories": [
+   "#1 TOR 108-106 over HOU: Raptors erase 16-point deficit, Murray-Boyles 20 + go-ahead reverse layup at 0:28, Durant/VanVleet miss threes",
+   "#2 Tatum 35, BOS 118-115 over DET, 9th straight",
+   "#3 Giannis 33 pts + 6 blk (first Heat 30/6 game since Mourning 2000), Bam 30 & 15, MIA 119-107 over SAC, 12 straight at home",
+   "#4 IND 132-124 at LAC, Siakam + Nembhard",
+   "#5 Steph 31, Lendeborg 26, GSW 116-101 at MIL; NBA fines Bucks $15M + 2 firsts, GM suspended over Trent signing",
+   "Also: SGA 34 OKC 120-110 at ATL; Wemby 27 & 12 SAS 109-96 at NOP; PHX 105-96 at MEM; BKN 105-102 WAS; CLE 119-115 UTA"
+  ],
+  "structure": "Countdown: Top 5 from last night (#5 to #1), Bucks fine news with #5, 'also last night' run before #1 (Monday, full slate: 10 games)",
+  "hook_type": "direct address",
+  "hook": "Sixteen down. If you skipped Raptors-Rockets, you missed the comeback of the night. That's number one.",
+  "ending": "strong final stat + follow line",
+  "cover": "16 / POINT COMEBACK (hook, 1.3 s)",
+  "experiments": [
+   "1 number-first hook ('Sixteen down.' as the first spoken words, 16 on screen at once)",
+   "2 question caption (first line: 'Was Toronto's 16-point comeback the best finish of the NBA weekend?')"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 76.9
  }
 ]
