@@ -12,12 +12,25 @@
     "mode": "customScheduled",
     "due": "2026-12-22T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
-    "2026-12-22T07:30:53-06:00 buzzer: built recap (Tuesday classic, full slate of 10: hook Klay's 3,000th three, only Steph + Harden before him, Heat 13 straight at home; Luka 39 + LaRavia strip at 5.7 in LAL 109-108; Booker 40, Suns 5 straight; Nuggets by 38; Harper 30 without Wemby; Bane 7 threes; CHA, BKN, MEM; Stat of the Night Merrill 8 threes; superlative number-first hook, Booker-or-Luka comment question ending; Winward voice; 72.3 s; reality check passed)"
+    "2026-12-22T07:30:53-06:00 buzzer: built recap (Tuesday classic, full slate of 10: hook Klay's 3,000th three, only Steph + Harden before him, Heat 13 straight at home; Luka 39 + LaRavia strip at 5.7 in LAL 109-108; Booker 40, Suns 5 straight; Nuggets by 38; Harper 30 without Wemby; Bane 7 threes; CHA, BKN, MEM; Stat of the Night Merrill 8 threes; superlative number-first hook, Booker-or-Luka comment question ending; Winward voice; 72.3 s; reality check passed)",
+    "2026-12-22T08:31:00-06:00 whistle: approved (facts match research + 3 web spot checks, 72.3 s, audio ok, frames clean)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-22T08:15:00-06:00"
+    "started": "2026-12-22T08:15:00-06:00",
+    "at": "2026-12-22T08:31:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: all 10 finals and every spoken/on-screen number (Klay 3,000th three + only Curry/Harden before him, Heat 13 straight at home, Luka 39, Kessler 17/20, LaRavia strip at 5.7, Booker 40, 5 straight for LAL and PHX, DEN by 38, Hachimura 23, Harper 30 no Wemby, Bane 30 + 7 threes, Allen 22 no Embiid, PHI 5 of 6, Merrill 8 threes, no Brunson) match research/2026-12-21.json facts",
+      "Spot-checked by web: Klay 3,000 joining Curry/Harden vs Bulls (Yahoo, ClutchPoints, Dallas Sports Journal); Lakers 109-108, Luka 39, 5th straight (AP/ABC, CBS LA, ESPN); Booker 40, Suns 119-113 (AP/ABC, NBC Sports, TalkBasket)",
+      "Names/pronunciations in pipeline/pronunciations.json (Jokic, Hachimura, Nembhard, LaRavia, Kessler, Embiid); badges are the made-up letter badges; nothing disrespectful",
+      "Video: HTTP 200, 72.3 s, 1080x1920, audio mean -18.1 dB / max -1.1 dB",
+      "Frames every 2 s + close looks at hook and Merrill: 3D arena throughout, feet on floor, dunks/shots at the rim, counters land on 39/40/30/7/8, no text overlap or cut-off, Stat of the Night caption clears before the counter",
+      "Cover at 3000 ms: 3000 CAREER THREES + ONLY 3 EVER over a dunk at the rim, readable. Minor: hook montage shows a dunk for a threes milestone (style choice, not a fact error)",
+      "Caption: numbers right, 5 hashtags, no em dash"
+    ],
+    "fixed": []
   }
 }
