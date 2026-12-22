@@ -21,12 +21,12 @@
      "skin": "medium",
      "mode": "score",
      "spots": [
-      "left-block"
+      "paint"
      ],
-     "freeze": 1.0,
+     "freeze": 0.3,
      "freeze_cam": 0,
      "shots": [
-      "layup"
+      "dunk"
      ]
     }
    },
