@@ -12,10 +12,11 @@
     "mode": "customScheduled",
     "due": "2026-12-22T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-22T07:30:53-06:00 buzzer: built recap (Tuesday classic, full slate of 10: hook Klay's 3,000th three, only Steph + Harden before him, Heat 13 straight at home; Luka 39 + LaRavia strip at 5.7 in LAL 109-108; Booker 40, Suns 5 straight; Nuggets by 38; Harper 30 without Wemby; Bane 7 threes; CHA, BKN, MEM; Stat of the Night Merrill 8 threes; superlative number-first hook, Booker-or-Luka comment question ending; Winward voice; 72.3 s; reality check passed)",
-    "2026-12-22T08:31:00-06:00 whistle: approved (facts match research + 3 web spot checks, 72.3 s, audio ok, frames clean)"
+    "2026-12-22T08:31:00-06:00 whistle: approved (facts match research + 3 web spot checks, 72.3 s, audio ok, frames clean)",
+    "2026-12-22T08:45:11-06:00 coach: scheduled on Instagram (reel) and TikTok for 9:00 AM Central"
   ],
   "check": {
     "by": "whistle",
@@ -32,5 +33,17 @@
       "Caption: numbers right, 5 hashtags, no em dash"
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b2a8cf13bd3059e06eb5d6c",
+      "due": "2026-12-22T09:00:00-06:00",
+      "scheduled_at": "2026-12-22T08:45:05-06:00"
+    },
+    "tiktok": {
+      "id": "6b2a8cf7a79ab3da20b5b73c",
+      "due": "2026-12-22T09:00:00-06:00",
+      "scheduled_at": "2026-12-22T08:45:11-06:00"
+    }
   }
 }
