@@ -42,7 +42,15 @@ fact-check, safety, style guard, length or posting rules.
 - Measure: Game of the Night average watch time and watch-through % vs the Game of the Night posts from the previous 14 days.
 - Why: SCORECARD 2026-12-09 has Game of the Night watch-through at 8 to 10% vs 15 to 18% for recaps, so viewers leave before the finish that the video is built around. TikTok gates wider distribution on completion from the first test audience (SocialPilot TikTok algorithm guide, 2026-09-21). Start this one first when a slot frees after 2026-12-18, unless Dionte approves the 50-second Game of the Night test, in which case wait until that test ends so the effects do not mix.
 
-Suggested order when a slot frees: C first, but only once Game of the Night is posting again (none has gone out since 2026-12-04, so there is nothing to test it on), then A.
+### D. Search-words caption line
+- What changes: the first caption line is a plain search line built from the words fans type: "NBA recap <Mon D>: <Player> <number>, <Team> <result>", e.g. "NBA recap Dec 22: Klay 3,000 threes, Booker 40, Luka 39". Real spelling of every name in it (the narrator still uses the fan names). The rest of the caption stays 3 to 5 plain sentences with the real numbers; same hashtag rules (max 5, always #nba). Log `experiments` as "search caption".
+- Videos: daily recap only (Game of the Night keeps the normal caption so the two can be compared).
+- Measure: views per post on each platform vs the 14 recaps before the start date; if Dionte has approved the weekly TikTok Studio check, also the Search share of TikTok traffic.
+- Why: TikTok indexes spoken words, on-screen text and captions within minutes of posting, and creator-community data puts search-referred views up about 40% since January 2026 (ttcalculator.net, updated 2026-07-09). Posts using #nba also get the NBA's Tap to Watch link on TikTok (Sports Video Group, 2026-10-19). Only start it when "Question first line in the caption" has ended, since both change the caption's first line.
+
+Suggested order when a slot frees (Jan 1 or earlier if Replay ends one): D in the caption slot once experiment 2 ends; C first in the other slot, but only once Game of the Night is posting again (none has gone out since 2026-12-04, so there is nothing to test it on); then A.
+
+Research note 2026-12-22 (Chalk): Virlo's sports data (posts Oct 6 to Nov 16, 2026, updated 2026-11-19) found sports videos that broke out had a median length of 62 s vs 51 s for all sports videos, "direct address" hooks broke out most often (27.6%) and question hooks least often (19.1%), and first frames with motion beat text-only frames (26.5% vs 23.8%). This lines up with our number-first hook test (it opens with a statement, not a question). Our own direct address data is thin (n=2), so this is a reason to keep it in the rotation, not a new rule.
 
 ## Finished
 
