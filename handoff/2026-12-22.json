@@ -12,8 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-22T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
     "2026-12-22T07:30:53-06:00 buzzer: built recap (Tuesday classic, full slate of 10: hook Klay's 3,000th three, only Steph + Harden before him, Heat 13 straight at home; Luka 39 + LaRavia strip at 5.7 in LAL 109-108; Booker 40, Suns 5 straight; Nuggets by 38; Harper 30 without Wemby; Bane 7 threes; CHA, BKN, MEM; Stat of the Night Merrill 8 threes; superlative number-first hook, Booker-or-Luka comment question ending; Winward voice; 72.3 s; reality check passed)"
-  ]
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-22T08:15:00-06:00"
+  }
 }
