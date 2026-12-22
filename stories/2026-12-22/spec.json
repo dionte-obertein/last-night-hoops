@@ -21,10 +21,13 @@
      "skin": "medium",
      "mode": "score",
      "spots": [
-      "paint"
+      "left-block"
      ],
-     "freeze": 0.7,
-     "freeze_cam": 0
+     "freeze": 1.0,
+     "freeze_cam": 0,
+     "shots": [
+      "layup"
+     ]
     }
    },
    "lines": [
@@ -32,10 +35,7 @@
      "say": "Three thousand. Klay Thompson."
     },
     {
-     "say": "Three thousand career threes. Only Steph and Harden got there first."
-    },
-    {
-     "say": "And stay for the stat of the night.",
+     "say": "Career threes. Stay for the stat of the night.",
      "do": "punch"
     }
    ]
@@ -45,10 +45,10 @@
    "team": "MIA",
    "same_story": true,
    "card": {
-    "top": "HEAT HOLD OFF BULLS",
-    "value": "13",
-    "label": "STRAIGHT AT HOME",
-    "sub": "128-122",
+    "top": "THE 3,000 CLUB",
+    "value": "3",
+    "label": "PLAYERS EVER",
+    "sub": "HEAT 128, BULLS 122",
     "team": "MIA",
     "scene": {
      "mode": "celebrate",
@@ -63,13 +63,12 @@
    },
    "lines": [
     {
-     "say": "Heat beat the Bulls by six.",
+     "say": "Only Steph and Harden got there first.",
      "do": "number"
     },
     {
-     "say": "Thirteen straight wins at home.",
-     "do": "sub",
-     "cap": "*13* STRAIGHT"
+     "say": "Heat beat the Bulls by six. Thirteen straight at home.",
+     "do": "sub"
     }
    ]
   },
@@ -143,8 +142,7 @@
    "lines": [
     {
      "say": "Pacers ball, down one, five point seven left.",
-     "do": "number",
-     "cap": "*5.7* LEFT"
+     "do": "number"
     },
     {
      "say": "LaRavia strips Nembhard. Lakers win five straight.",
@@ -221,8 +219,7 @@
    "lines": [
     {
      "say": "Nuggets crush the Clippers by thirty-eight.",
-     "do": "score",
-     "cap": "*126-88*"
+     "do": "score"
     },
     {
      "say": "Hachimura twenty-three.",
