@@ -32,10 +32,10 @@
      "say": "Three thousand. Klay Thompson."
     },
     {
-     "say": "Three thousand career threes. Only Steph and Harden had ever done that."
+     "say": "Three thousand career threes. Only Steph and Harden got there first."
     },
     {
-     "say": "And wait for tonight's stat of the night.",
+     "say": "And stay for the stat of the night.",
      "do": "punch"
     }
    ]
@@ -63,11 +63,11 @@
    },
    "lines": [
     {
-     "say": "Heat beat the Bulls, one-twenty-eight, one-twenty-two.",
+     "say": "Heat beat the Bulls by six.",
      "do": "number"
     },
     {
-     "say": "Giannis and Bam, twenty-four each. Thirteen straight at home.",
+     "say": "Thirteen straight wins at home.",
      "do": "sub",
      "cap": "*13* STRAIGHT"
     }
@@ -109,11 +109,11 @@
    },
    "lines": [
     {
-     "say": "Luka drops thirty-nine on the Pacers.",
+     "say": "Luka: thirty-nine on the Pacers.",
      "do": "stats"
     },
     {
-     "say": "Walker Kessler: seventeen points, twenty rebounds.",
+     "say": "Kessler: seventeen and twenty.",
      "do": "badge"
     }
    ]
@@ -147,7 +147,7 @@
      "cap": "*5.7* LEFT"
     },
     {
-     "say": "Jake LaRavia strips Nembhard. No shot. Lakers win five straight.",
+     "say": "LaRavia strips Nembhard. Lakers win five straight.",
      "do": "sub"
     }
    ]
@@ -187,11 +187,11 @@
    },
    "lines": [
     {
-     "say": "Booker drops forty in Minnesota.",
+     "say": "Booker: forty in Minnesota.",
      "do": "stats"
     },
     {
-     "say": "Suns rally, one-nineteen, one-thirteen. Five straight.",
+     "say": "Suns win their fifth straight.",
      "do": "badge"
     }
    ]
@@ -206,7 +206,7 @@
      "LAC": 88
     },
     "label": "BY 38",
-    "note": "BIGGEST OF THE NIGHT",
+    "note": "HACHIMURA 23",
     "scene": {
      "mode": "celebrate",
      "team": "DEN",
@@ -220,12 +220,12 @@
    },
    "lines": [
     {
-     "say": "Biggest blowout of the night: Nuggets by thirty-eight over the Clippers.",
+     "say": "Nuggets crush the Clippers by thirty-eight.",
      "do": "score",
      "cap": "*126-88*"
     },
     {
-     "say": "Hachimura twenty-three. Jokic, another double-double.",
+     "say": "Hachimura twenty-three.",
      "do": "note"
     }
    ]
@@ -268,7 +268,7 @@
      "do": "stats"
     },
     {
-     "say": "Castle added twenty-five. Spurs beat the Bucks by fifteen.",
+     "say": "Spurs beat the Bucks by fifteen.",
      "do": "badge"
     }
    ]
@@ -312,7 +312,7 @@
      "do": "stats"
     },
     {
-     "say": "Magic crush the Kings by thirty-three.",
+     "say": "Magic by thirty-three.",
      "do": "badge"
     }
    ]
@@ -341,7 +341,7 @@
    },
    "lines": [
     {
-     "say": "Hornets beat the Sixers, no Embiid. Grayson Allen with twenty-two.",
+     "say": "Hornets beat the Sixers, no Embiid.",
      "do": "score"
     },
     {
@@ -374,11 +374,11 @@
    },
    "lines": [
     {
-     "say": "Nets handle Portland by seventeen.",
+     "say": "Nets beat Portland.",
      "do": "score"
     },
     {
-     "say": "And Memphis wins in New Orleans, one-oh-two, ninety.",
+     "say": "Grizzlies win in New Orleans.",
      "do": "note"
     }
    ]
@@ -427,7 +427,7 @@
      "do": "stats"
     },
     {
-     "say": "Cavs beat the Knicks, with no Brunson. One-oh-seven, one hundred.",
+     "say": "Cavs beat the Knicks, no Brunson.",
      "do": "badge"
     }
    ]
@@ -445,11 +445,11 @@
    },
    "lines": [
     {
-     "say": "So who had the better night: Booker or Luka?",
+     "say": "Better night: Booker or Luka? Comment below.",
      "do": "ask"
     },
     {
-     "say": "Tell us in the comments, and follow Last Night Hoops.",
+     "say": "And follow Last Night Hoops.",
      "do": "follow"
     }
    ]
