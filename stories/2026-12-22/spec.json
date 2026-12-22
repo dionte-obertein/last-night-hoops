@@ -222,7 +222,7 @@
      "do": "score"
     },
     {
-     "say": "Hachimura twenty-three.",
+     "say": "Hachimura twenty-three. Jokic with a double-double.",
      "do": "note"
     }
    ]
@@ -338,7 +338,7 @@
    },
    "lines": [
     {
-     "say": "Hornets beat the Sixers, no Embiid.",
+     "say": "Hornets beat the Sixers, no Embiid. Grayson Allen, twenty-two.",
      "do": "score"
     },
     {
