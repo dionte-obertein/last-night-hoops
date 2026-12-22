@@ -337,9 +337,9 @@
   "hook_type": "contradiction",
   "hook": "Wemby scored thirty in the NBA Cup final. Tatum scored fourteen. And Tatum's the one holding the MVP trophy.",
   "ending": "binary comment question",
-  "cover": "30 / WEMBY \u00b7 NO CUP (hook, 1.5 s)",
+  "cover": "30 / WEMBY · NO CUP (hook, 1.5 s)",
   "experiments": [
-   "1 name + number cover (30 / WEMBY \u00b7 NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
+   "1 name + number cover (30 / WEMBY · NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
    "2 send line not used (comment question day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -406,9 +406,9 @@
   "hook_type": "shocking number",
   "hook": "Forty-six points. Fifteen boards. Eight assists. And Wemby's Spurs were down twenty-four. That's number one.",
   "ending": "seamless loop",
-  "cover": "46 / WEMBY \u00b7 DOWN 24 (hook, 1.3 s)",
+  "cover": "46 / WEMBY · DOWN 24 (hook, 1.3 s)",
   "experiments": [
-   "1 name + number cover (46 / WEMBY \u00b7 DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
+   "1 name + number cover (46 / WEMBY · DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
    "2 send line not used (seamless loop day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -565,7 +565,7 @@
   "hook_type": "contradiction",
   "hook": "A hundred twenty-eight points this week. Four games. Four wins. And this week's number one is not Luka.",
   "ending": "seamless loop",
-  "cover": "128 / 4 GAMES \u00b7 4 WINS (hook, 1.3 s)",
+  "cover": "128 / 4 GAMES · 4 WINS (hook, 1.3 s)",
   "experiments": [],
   "voice": "Winward (ElevenLabs)",
   "length_s": 71.7
@@ -592,5 +592,30 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 76.9
+ },
+ {
+  "slug": "2026-12-22",
+  "games_date": "2026-12-21",
+  "stories": [
+   "Hook: Klay Thompson 3,000th career three (3rd ever, after Steph + Harden), MIA 128-122 CHI, 13 straight at home",
+   "Luka 39, Kessler 17 & 20, LAL 109-108 IND; LaRavia strips Nembhard with 5.7 left, 5 straight",
+   "Booker 40, PHX 119-113 at MIN, 5 straight",
+   "DEN 126-88 at LAC (Hachimura 23, Jokic double-double)",
+   "Harper 30, Castle 25, SAS 118-103 MIL (no Wemby)",
+   "Bane 30 + 7 threes, ORL 136-103 SAC",
+   "CHA 107-96 PHI (no Embiid, Allen 22, Philly 5 of 6 lost); BKN 112-95 POR; MEM 102-90 at NOP",
+   "Stat of the Night: Merrill 8 threes, CLE 107-100 NYK (no Brunson)"
+  ],
+  "structure": "Classic recap closing on Stat of the Night (Tuesday, full slate: 10 games; Klay 3,000 milestone leads)",
+  "hook_type": "superlative",
+  "hook": "Three thousand. Klay Thompson. Career threes. Stay for the stat of the night.",
+  "ending": "binary comment question",
+  "cover": "3000 / CAREER THREES + ONLY 3 EVER (hook, 3.0 s, dunk through the rim)",
+  "experiments": [
+   "1 number-first hook ('Three thousand. Klay Thompson.' as the first spoken words, 3000 on screen at once)",
+   "2 question caption (first line: 'Who had the better NBA night: Devin Booker's 40 or Luka Doncic's 39?')"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 72.3
  }
 ]
