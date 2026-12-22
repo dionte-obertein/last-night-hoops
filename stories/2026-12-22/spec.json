@@ -1,0 +1,578 @@
+{
+ "slug": "2026-12-22",
+ "games_date": "2026-12-21",
+ "date_label": "MON DEC 21",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "MIA",
+   "home": "MIA",
+   "card": {
+    "big": "3000",
+    "kicker": "CAREER THREES",
+    "punch": "ONLY 3 EVER",
+    "big_y": 640,
+    "skin": "medium",
+    "scene": {
+     "team": "MIA",
+     "opp": "CHI",
+     "home": "MIA",
+     "player": "THOMPSON",
+     "skin": "medium",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Three thousand. Klay Thompson."
+    },
+    {
+     "say": "Three thousand career threes. Only Steph and Harden had ever done that."
+    },
+    {
+     "say": "And wait for tonight's stat of the night.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "MIA",
+   "same_story": true,
+   "card": {
+    "top": "HEAT HOLD OFF BULLS",
+    "value": "13",
+    "label": "STRAIGHT AT HOME",
+    "sub": "128-122",
+    "team": "MIA",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MIA",
+     "opp": "CHI",
+     "home": "MIA",
+     "final": {
+      "MIA": 128,
+      "CHI": 122
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Heat beat the Bulls, one-twenty-eight, one-twenty-two.",
+     "do": "number"
+    },
+    {
+     "say": "Giannis and Bam, twenty-four each. Thirteen straight at home.",
+     "do": "sub",
+     "cap": "*13* STRAIGHT"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "team": "LAL",
+    "badge": "LAKERS 109, PACERS 108",
+    "scene": {
+     "opp": "IND",
+     "home": "LAL",
+     "skin": "light",
+     "final": {
+      "LAL": 109,
+      "IND": 108
+     },
+     "spots": [
+      "left-wing",
+      "paint",
+      "top",
+      "right-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 39,
+       "label": "POINTS"
+      }
+     ],
+     "number": 77
+    }
+   },
+   "lines": [
+    {
+     "say": "Luka drops thirty-nine on the Pacers.",
+     "do": "stats"
+    },
+    {
+     "say": "Walker Kessler: seventeen points, twenty rebounds.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "IND",
+   "same_story": true,
+   "card": {
+    "top": "PACERS BALL, DOWN 1",
+    "value": "5.7",
+    "label": "SECONDS LEFT",
+    "sub": "STRIPPED. NO SHOT.",
+    "team": "IND",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "IND",
+     "opp": "LAL",
+     "home": "LAL",
+     "final": {
+      "LAL": 109,
+      "IND": 108
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Pacers ball, down one, five point seven left.",
+     "do": "number",
+     "cap": "*5.7* LEFT"
+    },
+    {
+     "say": "Jake LaRavia strips Nembhard. No shot. Lakers win five straight.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHX",
+   "card": {
+    "first": "DEVIN",
+    "last": "BOOKER",
+    "team": "PHX",
+    "badge": "5 STRAIGHT WINS",
+    "scene": {
+     "opp": "MIN",
+     "home": "MIN",
+     "skin": "medium",
+     "final": {
+      "PHX": 119,
+      "MIN": 113
+     },
+     "spots": [
+      "right-elbow",
+      "top",
+      "left-wing",
+      "paint",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 40,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Booker drops forty in Minnesota.",
+     "do": "stats"
+    },
+    {
+     "say": "Suns rally, one-nineteen, one-thirteen. Five straight.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "DEN",
+   "card": {
+    "title": "NUGGETS ROLL",
+    "final": {
+     "DEN": 126,
+     "LAC": 88
+    },
+    "label": "BY 38",
+    "note": "BIGGEST OF THE NIGHT",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DEN",
+     "opp": "LAC",
+     "home": "LAC",
+     "final": {
+      "DEN": 126,
+      "LAC": 88
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Biggest blowout of the night: Nuggets by thirty-eight over the Clippers.",
+     "do": "score",
+     "cap": "*126-88*"
+    },
+    {
+     "say": "Hachimura twenty-three. Jokic, another double-double.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "DYLAN",
+    "last": "HARPER",
+    "team": "SAS",
+    "badge": "SPURS 118, BUCKS 103",
+    "scene": {
+     "opp": "MIL",
+     "home": "SAS",
+     "skin": "medium",
+     "final": {
+      "SAS": 118,
+      "MIL": 103
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 30,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "No Wemby? Dylan Harper scored thirty.",
+     "do": "stats"
+    },
+    {
+     "say": "Castle added twenty-five. Spurs beat the Bucks by fifteen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ORL",
+   "card": {
+    "first": "DESMOND",
+    "last": "BANE",
+    "team": "ORL",
+    "badge": "MAGIC 136, KINGS 103",
+    "scene": {
+     "opp": "SAC",
+     "home": "ORL",
+     "skin": "dark",
+     "final": {
+      "ORL": 136,
+      "SAC": 103
+     },
+     "spots": [
+      "left-wing",
+      "deep",
+      "right-corner",
+      "top",
+      "left-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 7,
+       "label": "THREES"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Desmond Bane: thirty points, seven threes.",
+     "do": "stats"
+    },
+    {
+     "say": "Magic crush the Kings by thirty-three.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "CHA",
+   "card": {
+    "title": "HORNETS HOLD OFF PHILLY",
+    "final": {
+     "CHA": 107,
+     "PHI": 96
+    },
+    "label": "NO EMBIID",
+    "note": "PHILLY: 5 OF 6 LOST",
+    "scene": {
+     "mode": "celebrate",
+     "team": "CHA",
+     "opp": "PHI",
+     "home": "CHA",
+     "final": {
+      "CHA": 107,
+      "PHI": 96
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Hornets beat the Sixers, no Embiid. Grayson Allen with twenty-two.",
+     "do": "score"
+    },
+    {
+     "say": "Philly has lost five of six.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BKN",
+   "card": {
+    "title": "NETS + GRIZZLIES WIN",
+    "final": {
+     "BKN": 112,
+     "POR": 95
+    },
+    "label": "FINAL",
+    "note": "MEM 102, NOP 90",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BKN",
+     "opp": "POR",
+     "home": "BKN",
+     "final": {
+      "BKN": 112,
+      "POR": 95
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Nets handle Portland by seventeen.",
+     "do": "score"
+    },
+    {
+     "say": "And Memphis wins in New Orleans, one-oh-two, ninety.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "CLE",
+   "card": {
+    "first": "SAM",
+    "last": "MERRILL",
+    "team": "CLE",
+    "badge": "CAVS 107, KNICKS 100",
+    "scene": {
+     "opp": "NYK",
+     "home": "CLE",
+     "skin": "light",
+     "final": {
+      "CLE": 107,
+      "NYK": 100
+     },
+     "spots": [
+      "left-wing",
+      "right-corner",
+      "top",
+      "deep",
+      "left-corner",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 8,
+       "label": "THREES"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Stat of the night: eight.",
+     "cap": "*STAT OF THE NIGHT*"
+    },
+    {
+     "say": "Sam Merrill hit eight threes.",
+     "do": "stats"
+    },
+    {
+     "say": "Cavs beat the Knicks, with no Brunson. One-oh-seven, one hundred.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BOOKER 40",
+     "OR LUKA 39?"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "So who had the better night: Booker or Luka?",
+     "do": "ask"
+    },
+    {
+     "say": "Tell us in the comments, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Who had the better NBA night: Devin Booker's 40 or Luka Doncic's 39? NBA recap last night: Klay Thompson hit his 3,000th career three, joining only Stephen Curry and James Harden, as the Heat beat the Bulls 128-122 for their 13th straight home win. Luka scored 39 and Jake LaRavia stripped Andrew Nembhard in the final seconds as the Lakers edged the Pacers 109-108 for their fifth straight, while Booker's 40 lifted the Suns past Minnesota 119-113, also five straight. Denver routed the Clippers 126-88, Dylan Harper scored 30 as the Spurs beat the Bucks without Wemby, and Desmond Bane hit seven threes in a 136-103 Magic win. Stat of the night: Sam Merrill's eight threes in the Cavs' 107-100 win over the Knicks. Also: Hornets over the 76ers, Nets over Portland, Grizzlies over the Pelicans.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#klaythompson",
+   "#heat",
+   "#lakers"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Heat 128, Bulls 122; Klay Thompson's 3,000th career three",
+   "sources": [
+    "research/2026-12-21.json facts (FLM/Reuters, CBS Miami, Yahoo, FOX Sports)",
+    "ESPN recap"
+   ]
+  },
+  {
+   "claim": "Only Curry and Harden had 3,000 career threes before Thompson",
+   "sources": [
+    "Yahoo Sports",
+    "Dallas Sports Journal"
+   ]
+  },
+  {
+   "claim": "Giannis and Adebayo 24 each; Heat 13th straight home win",
+   "sources": [
+    "CBS Miami",
+    "FLM/Reuters roundup (12 straight through Dec 20 + this win)"
+   ]
+  },
+  {
+   "claim": "Lakers 109, Pacers 108; Luka 39; Kessler 17 pts 20 reb; 5th straight",
+   "sources": [
+    "FLM/Reuters",
+    "IndyStar via Yahoo",
+    "TalkBasket"
+   ]
+  },
+  {
+   "claim": "Pacers ball down 1 with 5.7 s left, LaRavia stripped Nembhard, no shot",
+   "sources": [
+    "IndyStar via Yahoo",
+    "TalkBasket"
+   ]
+  },
+  {
+   "claim": "Suns 119, Wolves 113 in Minneapolis; Booker 40; rally; 5th straight",
+   "sources": [
+    "FLM/Reuters",
+    "AP via myMotherLode",
+    "TalkBasket"
+   ]
+  },
+  {
+   "claim": "Nuggets 126, Clippers 88 (38, widest margin); Hachimura 23; Jokic double-double",
+   "sources": [
+    "FLM/Reuters",
+    "ESPN",
+    "NerdSports",
+    "Fantasy Alarm"
+   ]
+  },
+  {
+   "claim": "Spurs 118, Bucks 103 without Wembanyama; Harper 30, Castle 25",
+   "sources": [
+    "FLM/Reuters",
+    "TalkBasket",
+    "GSM Global (AP)",
+    "NerdSports"
+   ]
+  },
+  {
+   "claim": "Magic 136, Kings 103; Bane 30 pts, 7 threes",
+   "sources": [
+    "FLM/Reuters",
+    "Yardbarker",
+    "NBC Sports"
+   ]
+  },
+  {
+   "claim": "Hornets 107, 76ers 96; Allen 22; Embiid out; Philly lost 5 of 6",
+   "sources": [
+    "FLM/Reuters",
+    "AP via InfoNews",
+    "CBS Philadelphia",
+    "Yahoo"
+   ]
+  },
+  {
+   "claim": "Nets 112, Blazers 95; Grizzlies 102, Pelicans 90",
+   "sources": [
+    "FLM/Reuters",
+    "GSM Global (AP)"
+   ]
+  },
+  {
+   "claim": "Cavs 107, Knicks 100; Merrill 8 threes; Brunson out",
+   "sources": [
+    "FLM/Reuters",
+    "AP via Washington Post",
+    "TalkBasket",
+    "Yahoo"
+   ]
+  },
+  {
+   "claim": "Jersey number Luka 77 (Lakers)",
+   "sources": [
+    "verified in stories/2026-12-17 and 2026-12-19 specs"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Jokic 13-12-8 line (FLM only): said 'double-double' only",
+  "Merrill 26 pts (FLM only)",
+  "Reaves go-ahead floater timing (sources conflict)",
+  "Norman Powell 40 for Chicago (FLM only)",
+  "Jersey numbers for Klay, Booker, Harper, Bane, Merrill not verified this run: figures without numbers"
+ ]
+}
