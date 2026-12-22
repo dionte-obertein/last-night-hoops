@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-21T03:11:25Z",
+  "updatedAt": "2026-12-22T03:11:49Z",
   "accounts": {
     "lnh-ig": {
       "followers": 4,
       "following": 0,
-      "posts": 28,
-      "shown": "4 followers, 0 following, 28 posts"
+      "posts": 29,
+      "shown": "4 followers, 0 following, 29 posts"
     },
     "lnh-tt": {
-      "followers": 11,
+      "followers": 13,
       "following": 0,
-      "likes": 873,
-      "shown": "0 Following, 11 Followers, 873 Likes"
+      "likes": 907,
+      "shown": "0 Following, 13 Followers, 907 Likes"
     },
     "disaster-rewind-ig": {
       "followers": 0,
       "following": 0,
-      "posts": 23,
-      "shown": "0 followers, 0 following, 23 posts"
+      "posts": 24,
+      "shown": "0 followers, 0 following, 24 posts"
     }
   },
   "history": [
@@ -124,6 +124,13 @@
       "lnh-ig": 4,
       "lnh-tt": 11,
       "lnh-tt-likes": 873,
+      "disaster-rewind-ig": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lnh-ig": 4,
+      "lnh-tt": 13,
+      "lnh-tt-likes": 907,
       "disaster-rewind-ig": 0
     }
   ]
