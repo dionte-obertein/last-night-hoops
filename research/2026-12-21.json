@@ -1,0 +1,518 @@
+{
+ "games_date": "2026-12-21",
+ "made_at": "2026-12-22T04:56:37-06:00",
+ "slate": "full",
+ "games": [
+  {
+   "away": "IND",
+   "home": "LAL",
+   "final": {
+    "IND": 108,
+    "LAL": 109
+   },
+   "quarters": {
+    "note": "Full line score not found within the research cap. IndyStar: Pacers scored 20 in the 1st quarter and won the 2nd quarter 35-23."
+   },
+   "headline": "Luka drops 39, Lakers strip the Pacers on the final possession to win 109-108 for a 5th straight",
+   "facts": [
+    {
+     "claim": "The Los Angeles Lakers beat the Indiana Pacers 109-108 at home on Monday, Dec. 21, 2026.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "Indianapolis Star via Yahoo Sports (Dustin Dopirak): Pacers come up just short against Lakers, 109-108",
+      "TalkBasket: Luka Doncic scores 39 as Lakers survive Pacers"
+     ]
+    },
+    {
+     "claim": "Luka Doncic scored 39 points.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "Indianapolis Star via Yahoo Sports",
+      "TalkBasket"
+     ]
+    },
+    {
+     "claim": "Doncic shot 14 of 31 from the field and 5 of 17 from three, with 7 assists.",
+     "sources": [
+      "Indianapolis Star via Yahoo Sports",
+      "TalkBasket"
+     ]
+    },
+    {
+     "claim": "Walker Kessler had 17 points and 20 rebounds; Austin Reaves scored 16.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "Indianapolis Star via Yahoo Sports",
+      "TalkBasket"
+     ]
+    },
+    {
+     "claim": "Aaron Nesmith led Indiana with 23 points and Pascal Siakam added 22.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "Indianapolis Star via Yahoo Sports",
+      "TalkBasket"
+     ]
+    },
+    {
+     "claim": "Tyrese Haliburton was out for Indiana (hamstring).",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "Indianapolis Star via Yahoo Sports",
+      "TalkBasket"
+     ]
+    },
+    {
+     "claim": "It was the Lakers' fifth straight win; they are 23-6 and Indiana is 12-17.",
+     "sources": [
+      "TalkBasket (5 straight, 23-6, 12-17)",
+      "Indianapolis Star via Yahoo Sports (23-6, 12-17)",
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers (fifth straight)"
+     ]
+    },
+    {
+     "claim": "Indiana had the ball down one with 5.7 seconds left, but Jake LaRavia stripped Andrew Nembhard and the Pacers never got a shot off.",
+     "sources": [
+      "Indianapolis Star via Yahoo Sports",
+      "TalkBasket"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Doncic 39 pts, 7 ast (14-31 FG)",
+    "Kessler 17 pts, 20 reb",
+    "Nesmith 23 pts",
+    "Siakam 22 pts"
+   ],
+   "notes": "Sources conflict on the last basket timing (TalkBasket: Reaves go-ahead floater at 2:42; FLM: Pacers scoreless over final 1:38), so neither is in facts."
+  },
+  {
+   "away": "DEN",
+   "home": "LAC",
+   "final": {
+    "DEN": 126,
+    "LAC": 88
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Nuggets rout the Clippers by 38, Rui Hachimura leads with 23",
+   "facts": [
+    {
+     "claim": "The Denver Nuggets beat the Clippers 126-88 in Inglewood, a 38-point margin, the widest of the night.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "ESPN: Nuggets 126-88 Clippers (Dec 21, 2026) recap",
+      "GSM Global (credits AP): All 10 NBA Games End December 21 as Lakers Edge Pacers 109-108"
+     ]
+    },
+    {
+     "claim": "Rui Hachimura led Denver with 23 points.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "NerdSports: Nuggets Beat Clippers 126-88 Behind Hachimura's 23",
+      "World of Sports: Hachimura's 23 points spark Denver's 126-88 rout"
+     ]
+    },
+    {
+     "claim": "Nikola Jokic posted a double-double.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers (13 pts, 12 ast, 8 reb)",
+      "Fantasy Alarm: Jokic posts double-double in Nuggets' win over Clippers"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Hachimura 23 pts",
+    "Jokic 13 pts, 12 ast, 8 reb (FLM box line)"
+   ],
+   "notes": "Jokic franchise-record games-played note only specific in one source; see cut."
+  },
+  {
+   "away": "CHI",
+   "home": "MIA",
+   "final": {
+    "CHI": 122,
+    "MIA": 128
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Klay Thompson hits his 3,000th career three as Miami holds off Chicago 128-122",
+   "facts": [
+    {
+     "claim": "The Miami Heat beat the Chicago Bulls 128-122 at home.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "CBS Miami: Thompson hits 3,000th career 3-pointer as Heat hold off Bulls 128-122",
+      "ESPN: Heat 128-122 Bulls recap"
+     ]
+    },
+    {
+     "claim": "Klay Thompson made the 3,000th 3-pointer of his career.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "CBS Miami",
+      "Yahoo Sports: Klay Thompson hits 3,000th-career 3-pointer",
+      "FOX Sports: Klay3K"
+     ]
+    },
+    {
+     "claim": "Thompson joined Stephen Curry and James Harden as the only players with 3,000 career threes.",
+     "sources": [
+      "Yahoo Sports: ...joining only Stephen Curry and James Harden",
+      "Dallas Sports Journal: Klay Thompson Joins Curry, Harden In 3,000 Club"
+     ]
+    },
+    {
+     "claim": "Giannis Antetokounmpo and Bam Adebayo each scored 24.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "CBS Miami (Adebayo, Antetokounmpo each score 24)"
+     ]
+    },
+    {
+     "claim": "It was Miami's 13th straight home win.",
+     "sources": [
+      "CBS Miami headline (13th straight home win)",
+      "Field Level Media Dec 21 roundup (12th straight home win through Dec 20)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Antetokounmpo 24 pts",
+    "Adebayo 24 pts",
+    "Thompson 3,000th career three"
+   ],
+   "notes": ""
+  },
+  {
+   "away": "PHX",
+   "home": "MIN",
+   "final": {
+    "PHX": 119,
+    "MIN": 113
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Devin Booker scores 40 as the Suns rally past Minnesota for a 5th straight win",
+   "facts": [
+    {
+     "claim": "The Phoenix Suns beat the Timberwolves 119-113 in Minneapolis.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "AP via myMotherLode: Devin Booker's 40-point game helps to rally Suns past Timberwolves 119-113",
+      "TalkBasket"
+     ]
+    },
+    {
+     "claim": "Devin Booker scored 40 points.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "AP via myMotherLode",
+      "TalkBasket: Booker scores 40 as Suns beat Timberwolves for fifth straight win"
+     ]
+    },
+    {
+     "claim": "It was Phoenix's fifth straight win.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "TalkBasket",
+      "GSM Global (credits AP): All 10 NBA Games End December 21 as Lakers Edge Pacers 109-108"
+     ]
+    },
+    {
+     "claim": "Phoenix rallied late to win.",
+     "sources": [
+      "AP via myMotherLode headline (helps to rally Suns)",
+      "FINCHANNEL: Booker Scores 40 as Phoenix Closes on 17-4 Run"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Booker 40 pts, 7 ast"
+   ],
+   "notes": ""
+  },
+  {
+   "away": "MIL",
+   "home": "SAS",
+   "final": {
+    "MIL": 103,
+    "SAS": 118
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Spurs beat the Bucks 118-103 without Wembanyama as Dylan Harper scores 30",
+   "facts": [
+    {
+     "claim": "San Antonio beat Milwaukee 118-103 at home.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "ESPN: Spurs 118-103 Bucks final",
+      "GSM Global (credits AP): All 10 NBA Games End December 21 as Lakers Edge Pacers 109-108"
+     ]
+    },
+    {
+     "claim": "San Antonio played without Victor Wembanyama.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "TalkBasket: Harper and Castle lead Spurs past Bucks without Wembanyama",
+      "Respect My Region: San Antonio Wins 118-103 Without Wembanyama"
+     ]
+    },
+    {
+     "claim": "Dylan Harper scored 30 and Stephon Castle 25.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "GSM Global (credits AP): All 10 NBA Games End December 21 as Lakers Edge Pacers 109-108",
+      "NerdSports: Spurs Beat Bucks 118-103 Behind Dylan Harper's 30 Points"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Harper 30 pts",
+    "Castle 25 pts"
+   ],
+   "notes": ""
+  },
+  {
+   "away": "PHI",
+   "home": "CHA",
+   "final": {
+    "PHI": 96,
+    "CHA": 107
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Hornets hold off the Embiid-less 76ers 107-96 behind Grayson Allen's 22",
+   "facts": [
+    {
+     "claim": "Charlotte beat Philadelphia 107-96 at home.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "ESPN: Hornets 107-96 76ers final",
+      "CBS Philadelphia: LeBron James, Sixers fall to Hornets"
+     ]
+    },
+    {
+     "claim": "Grayson Allen led Charlotte with 22 points and Coby White came up big late.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers (White 15 of his 18 in the 4th)",
+      "AP via InfoNews: Grayson Allen scores 22, Coby White comes up big late as Hornets hold off 76ers"
+     ]
+    },
+    {
+     "claim": "Joel Embiid did not play.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers (ankle)",
+      "News USA Today: Hornets Top 76ers 107-96 on Embiid's Absence"
+     ]
+    },
+    {
+     "claim": "Philadelphia has lost five of its last six games.",
+     "sources": [
+      "CBS Philadelphia: 5th loss in last 6 games",
+      "Yahoo Sports: 76ers fall to Hornets for fifth loss in 6 games"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Allen 22 pts",
+    "Reid 17 pts, 16 reb (FLM)"
+   ],
+   "notes": "LeBron James plays for Philadelphia per CBS Philadelphia headline."
+  },
+  {
+   "away": "NYK",
+   "home": "CLE",
+   "final": {
+    "NYK": 100,
+    "CLE": 107
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Sam Merrill rains 8 threes as Cleveland beats the Brunson-less Knicks 107-100",
+   "facts": [
+    {
+     "claim": "Cleveland beat New York 107-100 at home.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "AP via Washington Post: Merrill makes 8 3-pointers as Cavaliers defeat Knicks 107-100",
+      "TalkBasket"
+     ]
+    },
+    {
+     "claim": "Sam Merrill made eight 3-pointers.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "AP via Washington Post / Yahoo",
+      "TalkBasket: Merrill's 8 threes lead Cavaliers"
+     ]
+    },
+    {
+     "claim": "Jalen Brunson did not play for the Knicks.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers (first missed game of the season)",
+      "Yahoo Sports: Knicks burned by Cavs deluge of 3s in tough loss without Jalen Brunson",
+      "Mcgoo Magazine headline"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Merrill 26 pts, 8 threes (FLM)",
+    "Towns 22 pts, 19 reb (FLM)",
+    "Mobley 22 pts, 12 reb (FLM)"
+   ],
+   "notes": "Lines marked FLM are single-source box lines; writers verify before using."
+  },
+  {
+   "away": "SAC",
+   "home": "ORL",
+   "final": {
+    "SAC": 103,
+    "ORL": 136
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Desmond Bane hits 7 threes for 30 as Orlando blows out Sacramento 136-103",
+   "facts": [
+    {
+     "claim": "Orlando beat Sacramento 136-103 at home.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "GSM Global (credits AP): All 10 NBA Games End December 21 as Lakers Edge Pacers 109-108"
+     ]
+    },
+    {
+     "claim": "Desmond Bane scored 30 points with seven 3-pointers.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "Yardbarker: Desmond Bane hits 7 treys, scores 30 as Magic crown Kings",
+      "NBC Sports: Desmond Bane torches Kings for 30 points"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Bane 30 pts, 7 threes",
+    "Suggs 22 pts, 11 ast (FLM)"
+   ],
+   "notes": ""
+  },
+  {
+   "away": "POR",
+   "home": "BKN",
+   "final": {
+    "POR": 95,
+    "BKN": 112
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Brooklyn handles Portland 112-95",
+   "facts": [
+    {
+     "claim": "Brooklyn beat Portland 112-95 at home.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "GSM Global (credits AP): All 10 NBA Games End December 21 as Lakers Edge Pacers 109-108"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Bilodeau 19 pts (FLM)",
+    "Demin 19 pts (FLM)"
+   ],
+   "notes": "Only the final had 2 sources within the cap."
+  },
+  {
+   "away": "MEM",
+   "home": "NOP",
+   "final": {
+    "MEM": 102,
+    "NOP": 90
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap."
+   },
+   "headline": "Memphis wins 102-90 in New Orleans",
+   "facts": [
+    {
+     "claim": "Memphis beat New Orleans 102-90 on the road.",
+     "sources": [
+      "Field Level Media NBA roundup via Reuters (WKZO, Dec 22, 2026): Luka Doncic scores 39 as Lakers slip past Pacers",
+      "GSM Global (credits AP): All 10 NBA Games End December 21 as Lakers Edge Pacers 109-108"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Coward 18 pts, 9 reb, 6 ast (FLM)"
+   ],
+   "notes": "Only the final had 2 sources within the cap."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Klay Thompson made his 3,000th career three, joining only Stephen Curry and James Harden (Heat 128, Bulls 122).",
+  "Lakers 109, Pacers 108: Luka Doncic scores 39 and Jake LaRavia strips Andrew Nembhard on Indiana's last possession, down one with 5.7 seconds left.",
+  "Devin Booker scores 40 as the Suns win their fifth straight, 119-113 at Minnesota."
+ ],
+ "game_of_the_night": {
+  "game": "IND @ LAL",
+  "why": "Closest game of the night (1 point), decided on a defensive strip on the final possession with Indiana down one, a 39-point star game from Doncic, and the Lakers' 5th straight win. Runner-up: MIA-CHI (Klay's 3,000th three, 6-point game).",
+  "final_minutes": [
+   {
+    "clock": "2:42",
+    "score": "LAL 109-108",
+    "play": "Austin Reaves hits a go-ahead floating layup, the last field goal of the game.",
+    "sources": [
+     "TalkBasket"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:05.7",
+    "score": "LAL 109-108",
+    "play": "Indiana gets the ball down one with 5.7 seconds left.",
+    "sources": [
+     "Indianapolis Star via Yahoo Sports",
+     "TalkBasket"
+    ]
+   },
+   {
+    "clock": "0:05.7 to 0:00",
+    "score": "LAL 109-108 (final)",
+    "play": "Jake LaRavia strips Andrew Nembhard, Indiana never gets a shot off and the clock runs out.",
+    "sources": [
+     "Indianapolis Star via Yahoo Sports",
+     "TalkBasket"
+    ]
+   }
+  ]
+ },
+ "cut": [
+  "LAL-IND: Pacers held scoreless over the final 1:38 (FLM) conflicts with TalkBasket's Reaves go-ahead floater at 2:42 / no Indiana FG in final 2:25; both timing claims cut.",
+  "LAL-IND: Doncic 23 first-half points (FLM only).",
+  "LAL-IND: Lakers led by 16 in the 2nd quarter (TalkBasket only).",
+  "LAL-IND: Doncic had missed 3 of the previous 5 games with a bruised right calf (TalkBasket only).",
+  "LAL-IND: Lakers shot-clock violation with 5.7 left (TalkBasket only).",
+  "DEN-LAC: Jokic's 837th Nuggets game matched the franchise record for games played (number only in FLM; other headlines say 'matches franchise record' without saying which).",
+  "DEN-LAC: Jokic sat the entire fourth quarter (Mcgoo only).",
+  "DEN-LAC: Clippers' 8th straight loss (FLM only); Gordon/Hachimura trade details (unclear, weak sources).",
+  "MIA-CHI: Norman Powell season-high 40 for Chicago (FLM only).",
+  "MIA-CHI: Heat led by 18 early in the 4th; Mitchell layup at 1:06 put them ahead for good (FLM only).",
+  "MIA-CHI: Thompson's 3,000th came with 2:07 left (Yahoo only).",
+  "PHX-MIN: Phoenix closed on a 17-4 run (FINCHANNEL only); Ball 39 for Minnesota (FLM only); perfect road trip (Bright Side only).",
+  "SAS-MIL: Bucks' 8th straight loss and Bryant career-high 19 (FLM only); GSM said Wembanyama was not rested, reason for absence left out.",
+  "CHA-PHI: 76ers doubled up on the boards (Yahoo only); Charlotte won 5 of 6 (FLM only); LeBron 21 pts (FLM only).",
+  "NYK-CLE: Towns' 27th straight double-double; Merrill 26 pts season high; Cavs first back-to-back wins in over a month (all FLM only).",
+  "ORL-SAC: Orlando led 70-49 at halftime (FLM only).",
+  "POR-BKN: Bilodeau career-high 19; Morant left with nose contusion; Brooklyn led by 24 (FLM only).",
+  "MEM-NOP: Pelicans' 5th straight loss; Boozer return (FLM only)."
+ ]
+}
