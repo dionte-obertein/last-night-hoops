@@ -1,0 +1,544 @@
+{
+ "slug": "2026-12-23",
+ "games_date": "2026-12-22",
+ "date_label": "TUE DEC 22",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "TOR",
+   "home": "WAS",
+   "card": {
+    "big": "40",
+    "kicker": "AND THEY LOST",
+    "punch": "STAY FOR THE 20",
+    "big_y": 640,
+    "skin": "dark",
+    "scene": {
+     "team": "TOR",
+     "opp": "WAS",
+     "home": "WAS",
+     "player": "QUICKLEY",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.3,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Forty. Immanuel Quickley. And Toronto still lost."
+    },
+    {
+     "say": "Plus, one team hit twenty threes on the road. Stay for that.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "TOR",
+   "home": "WAS",
+   "card": {
+    "title": "COLLAPSE OF THE NIGHT",
+    "final": {
+     "WAS": 109,
+     "TOR": 102
+    },
+    "label": "IN WASHINGTON",
+    "note": "4TH QTR: 31-19",
+    "scene": {
+     "mode": "walkoff",
+     "team": "TOR",
+     "opp": "WAS",
+     "home": "WAS",
+     "final": {
+      "WAS": 109,
+      "TOR": 102
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Collapse of the night. Toronto led going into the fourth quarter in Washington.",
+     "do": "score"
+    },
+    {
+     "say": "Then Washington won the fourth, thirty-one to nineteen.",
+     "cap": "*31-19* IN THE 4TH",
+     "do": "note"
+    },
+    {
+     "say": "Raptors walk off. One-oh-nine, one-oh-two."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "TOR",
+   "same_story": true,
+   "card": {
+    "first": "IMMANUEL",
+    "last": "QUICKLEY",
+    "team": "TOR",
+    "badge": "40 IN A LOSS",
+    "skin": "dark",
+    "scene": {
+     "opp": "WAS",
+     "home": "WAS",
+     "final": {
+      "WAS": 109,
+      "TOR": 102
+     },
+     "skin": "dark",
+     "spots": [
+      "top",
+      "paint",
+      "left-wing",
+      "ft-line",
+      "right-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 40,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 16,
+       "label": "FOR 16 AT THE LINE"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Quickley did everything. Forty points on twenty-six shots,",
+     "do": "stats"
+    },
+    {
+     "say": "sixteen for sixteen at the line."
+    },
+    {
+     "say": "Still not enough.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "WAS",
+   "home": "WAS",
+   "card": {
+    "first": "AJ",
+    "last": "DYBANTSA",
+    "number": 4,
+    "team": "WAS",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": 23,
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "#1",
+      "k": "PICK"
+     }
+    ],
+    "badge": "GEORGE ADDS 23"
+   },
+   "lines": [
+    {
+     "say": "Washington's answer? The number one pick, AJ Dybantsa. Twenty-three points.",
+     "do": "jersey"
+    },
+    {
+     "say": "Kyshawn George matched him. Twenty-three each.",
+     "cap": "*23* EACH",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "WAS",
+   "home": "WAS",
+   "same_story": true,
+   "card": {
+    "title": "WIZARDS RALLY",
+    "final": {
+     "WAS": 109,
+     "TOR": 102
+    },
+    "label": "AT HOME",
+    "note": "AD: 15 PTS, 16 REB",
+    "scene": {
+     "mode": "celebrate",
+     "team": "WAS",
+     "opp": "TOR",
+     "home": "WAS",
+     "final": {
+      "WAS": 109,
+      "TOR": 102
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Anthony Davis added fifteen points and sixteen boards.",
+     "do": "note"
+    },
+    {
+     "say": "Wizards party at center court."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DET",
+   "card": {
+    "first": "DUNCAN",
+    "last": "ROBINSON",
+    "team": "DET",
+    "badge": "PISTONS 127, THUNDER 117",
+    "skin": "light",
+    "scene": {
+     "opp": "OKC",
+     "home": "OKC",
+     "final": {
+      "DET": 127,
+      "OKC": 117
+     },
+     "skin": "light",
+     "spots": [
+      "left-corner",
+      "right-wing",
+      "top",
+      "left-wing",
+      "right-corner"
+     ],
+     "shots": [
+      "three"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 20,
+       "label": "PISTONS THREES"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 22,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Now those threes. Detroit walked into OKC and hit twenty. A season high.",
+     "do": "stats"
+    },
+    {
+     "say": "Duncan Robinson: twenty-two points, five threes."
+    },
+    {
+     "say": "Pistons win, one-twenty-seven, one-seventeen.",
+     "cap": "*127-117*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "OKC",
+   "same_story": true,
+   "card": {
+    "top": "SGA SCORED",
+    "value": "31",
+    "label": "POINTS",
+    "sub": "THUNDER LOSE AT HOME",
+    "team": "OKC",
+    "scene": {
+     "mode": "walkoff",
+     "team": "OKC",
+     "opp": "DET",
+     "home": "OKC",
+     "final": {
+      "DET": 127,
+      "OKC": 117
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "SGA scored thirty-one for OKC. The Thunder still lost at home.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DAL",
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "team": "DAL",
+    "badge": "MAVS 128, WARRIORS 118",
+    "skin": "light",
+    "scene": {
+     "opp": "GSW",
+     "home": "GSW",
+     "number": 32,
+     "final": {
+      "DAL": 128,
+      "GSW": 118
+     },
+     "skin": "light",
+     "spots": [
+      "right-elbow",
+      "paint",
+      "left-wing",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 29,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "In San Francisco, Golden State threw a box-and-one at Cooper Flagg.",
+     "do": "stats"
+    },
+    {
+     "say": "He still went twenty-nine, eight rebounds, seven assists."
+    },
+    {
+     "say": "Mavs win, one-twenty-eight, one-eighteen. No Steph for the Warriors.",
+     "cap": "*128-118*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "DAL",
+   "home": "GSW",
+   "same_story": true,
+   "card": {
+    "title": "SIX IN DOUBLE FIGURES",
+    "final": {
+     "DAL": 128,
+     "GSW": 118
+    },
+    "label": "IN SAN FRANCISCO",
+    "note": "CHRISTIE 22, RISACHER 20",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DAL",
+     "opp": "GSW",
+     "home": "GSW",
+     "final": {
+      "DAL": 128,
+      "GSW": 118
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Max Christie added twenty-two, Risacher twenty. Six Mavs in double figures.",
+     "cap": "*6* IN DOUBLE FIGURES",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "TOP SCORER",
+     "LOST WITH..."
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Three games. Two road wins. And the top scorer of the whole night?",
+     "do": "ask"
+    },
+    {
+     "say": "He lost. With...",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Quickley's 40 or the Pistons' 20 threes: what was the most impressive NBA stat last night? NBA recap last night: Immanuel Quickley scored 40 on 16-for-16 free throws, but the Wizards won the fourth quarter 31-19 to beat the Raptors 109-102 behind 23 each from AJ Dybantsa and Kyshawn George. Detroit hit a season-high 20 threes to win 127-117 in Oklahoma City, with Duncan Robinson scoring 22 and SGA 31 in the loss. Cooper Flagg had 29, 8 rebounds and 7 assists against a box-and-one as Dallas beat a Curry-less Golden State 128-118.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#raptors",
+   "#pistons",
+   "#cooperflagg"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "WAS 109, TOR 102 in Washington, Dec 22",
+   "sources": [
+    "research/2026-12-22.json (FLM, ESPN, NBA.com)"
+   ]
+  },
+  {
+   "claim": "Quickley 40 pts",
+   "sources": [
+    "research facts (FLM, AP via ABC, IBTimes)",
+    "wire.report recap",
+    "Raptors Republic"
+   ]
+  },
+  {
+   "claim": "Quickley 10-of-26 FG, 16-of-16 FT",
+   "sources": [
+    "Raptors Republic quick reaction box line (10-26 FG, 16-16 FT)",
+    "wire.report (10-of-26)",
+    "FLM via research cut (16-for-16 FT)"
+   ]
+  },
+  {
+   "claim": "Toronto led entering the 4th; WAS won the 4th 31-19",
+   "sources": [
+    "research facts (FLM, IBTimes, Sport News Africa: trailed going into 4th)",
+    "wire.report (83-78 entering 4th, 4th 31-19)",
+    "FLM via research notes (31-19 4th)"
+   ]
+  },
+  {
+   "claim": "Dybantsa and George 23 each",
+   "sources": [
+    "research facts (FLM, IBTimes)",
+    "Flashscore roundup",
+    "wire.report"
+   ]
+  },
+  {
+   "claim": "Dybantsa #4, 2026 No. 1 pick, skin dark",
+   "sources": [
+    "ClutchPoints jersey reveal (No. 4)",
+    "NBA.com player profile (#4)",
+    "Deseret News (top selection)",
+    "WJLA"
+   ]
+  },
+  {
+   "claim": "Anthony Davis 15 pts, 16 reb",
+   "sources": [
+    "FLM via research cut",
+    "Flashscore roundup"
+   ]
+  },
+  {
+   "claim": "DET 127, OKC 117 at OKC",
+   "sources": [
+    "SI Pistons On SI",
+    "Flashscore roundup",
+    "fantasyteamadvice box score",
+    "Yahoo 'Final: Pistons 127, Thunder 117'"
+   ]
+  },
+  {
+   "claim": "Pistons 20 threes, season high",
+   "sources": [
+    "SI (season-best 20 of 48)",
+    "KMJ / The Sports Leader FLM headline (season-high 20)",
+    "Flashscore (20)"
+   ]
+  },
+  {
+   "claim": "Robinson 22 pts, 5 threes; skin light",
+   "sources": [
+    "SI (22, 5-of-8 3PT)",
+    "Flashscore (22, five threes)",
+    "fantasyteamadvice (22)"
+   ]
+  },
+  {
+   "claim": "SGA 31",
+   "sources": [
+    "SI",
+    "Flashscore",
+    "fantasyteamadvice"
+   ]
+  },
+  {
+   "claim": "DAL 128, GSW 118 in San Francisco; Curry did not play",
+   "sources": [
+    "research facts (ESPN, NBA.com, Sky Sports, GSM)",
+    "Flashscore",
+    "SI Mavericks On SI"
+   ]
+  },
+  {
+   "claim": "Flagg 29 pts, 8 reb, 7 ast; #32; skin light",
+   "sources": [
+    "Flashscore (29/8/7)",
+    "SI Mavericks On SI (29/8/7)",
+    "#32 from stories/2026-12-05 + 12-18 fact_check"
+   ]
+  },
+  {
+   "claim": "Warriors used a box-and-one on Flagg",
+   "sources": [
+    "SI Mavericks On SI",
+    "Yardbarker",
+    "ClutchPoints headline"
+   ]
+  },
+  {
+   "claim": "Christie 22, Risacher 20, six Mavs in double figures",
+   "sources": [
+    "Flashscore (22, 20, six in double figures)",
+    "SI (Christie 22, Risacher 20, Martin 16, Johnson 16, Gafford 13 + Flagg 29 = six)"
+   ]
+  },
+  {
+   "claim": "Two road wins (DET at OKC, DAL at GSW); three games",
+   "sources": [
+    "research slate (GSM, Sports Mole)",
+    "Flashscore"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Quickley 'career-high-tying' 40: only FLM, BVM, Raptors Republic (no AP/NBA.com/ESPN text): not said.",
+  "Toronto's lead entering the 4th (5 per wire.report, 7 per FLM): sources disagree, said only 'led going into the fourth'.",
+  "Thunder cut a 16-point deficit to 2 (Flashscore only): cut.",
+  "Ausar Thompson career-high 13 assists (SI only): cut.",
+  "Podziemski 29 and 11 (Flashscore only): cut.",
+  "Christie 'off the bench' (Flashscore only): cut.",
+  "Dybantsa 6 reb 5 ast (wire.report only): cut.",
+  "Quickley jersey number not re-verified: no number on his figure."
+ ]
+}
