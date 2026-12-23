@@ -1,0 +1,79 @@
+{
+  "games_date": "2026-12-22",
+  "made_at": "2026-12-23T04:57:10-06:00",
+  "slate": "light",
+  "games": [
+    {
+      "away": "TOR",
+      "home": "WAS",
+      "final": {"TOR": 102, "WAS": 109},
+      "quarters": {"note": "Line score not found within the research cap. FLM gives fragments only: WAS led 29-14 in the 1st, TOR took a 56-51 lead late in the 1st half on a 15-0 run, WAS won the 4th 31-19. These are single-source and the numbers do not add up with FLM's own 'Toronto led by 7 entering the fourth' (31-19 on a 109-102 final means TOR led 83-78, by 5), so none are in facts."},
+      "headline": "Immanuel Quickley drops 40 but the Wizards rally late, AJ Dybantsa and Kyshawn George score 23 each in a 109-102 win",
+      "facts": [
+        {"claim": "The Washington Wizards beat the Toronto Raptors 109-102 in Washington on Tuesday, Dec. 22, 2026.", "sources": ["Field Level Media: Big fourth quarter powers Wizards over Raptors (Dec 22, 2026)", "ESPN game recap: Wizards 109-102 Raptors (Dec 22, 2026)", "NBA.com: Game Recap: Wizards 109, Raptors 102 (Dec. 22)"]},
+        {"claim": "Immanuel Quickley scored 40 points for Toronto in the loss.", "sources": ["Field Level Media: Big fourth quarter powers Wizards over Raptors", "AP via ABC News: Memphis hosts Toronto after Quickley's 40-point game", "IBTimes: AJ Dybantsa, Kyshawn George Score 23 Each as Wizards Rally Past Raptors Despite Immanuel Quickley's 40 Points"]},
+        {"claim": "AJ Dybantsa and Kyshawn George each scored 23 points for Washington.", "sources": ["Field Level Media: Big fourth quarter powers Wizards over Raptors", "IBTimes: AJ Dybantsa, Kyshawn George Score 23 Each as Wizards Rally Past Raptors"]},
+        {"claim": "Washington came from behind to win, outscoring Toronto in a big fourth quarter after trailing going into it.", "sources": ["Field Level Media: Big fourth quarter powers Wizards over Raptors", "IBTimes: ... Wizards Rally Past Raptors ...", "Sport News Africa: Young Wizards rally past Toronto despite Quickley's 40 points, 109-102"]}
+      ],
+      "top_lines": ["Quickley (TOR) 40 pts", "Dybantsa (WAS) 23 pts", "George (WAS) 23 pts"],
+      "notes": "Many FLM details are single-source and sit in cut (Davis 15/16/3 blk, Young 12 pts 11 ast, Murray-Boyles 22, Quickley 16-for-16 FT, George 11 in the 4th, Raptors injuries). Quickley's 40 being 'career-high-tying' is in FLM and BVM Sports but not in an AP/NBA.com/ESPN text I could read, so it is cut per RUNBOOK; 'career night' (Yahoo/ClutchPoints headlines) is safe wording only if a writer re-checks."
+    },
+    {
+      "away": "DAL",
+      "home": "GSW",
+      "final": {"DAL": 128, "GSW": 118},
+      "quarters": {"note": "Full line score not found. ESPN live page (single source, mid-3rd snapshot) showed DAL 34-32 after the 1st and DAL 66-58 at the half; not in facts."},
+      "headline": "Cooper Flagg scores 29 as the Mavericks beat a Curry-less Warriors 128-118 at Chase Center",
+      "facts": [
+        {"claim": "The Dallas Mavericks beat the Golden State Warriors 128-118 in San Francisco on Tuesday, Dec. 22, 2026.", "sources": ["ESPN: Mavericks 128-118 Warriors (Dec 22, 2026) Final Score", "NBA.com: Game Recap: Mavericks 128, Warriors 118 (Dec. 22)", "SI.com scoreboard: Mavericks vs Warriors, Dec 22, 2026", "Vavel: Clinical Dallas Mavericks silence Chase Center"]},
+        {"claim": "Cooper Flagg led Dallas with 29 points.", "sources": ["Sky Sports: Cooper Flagg leads Dallas Mavericks to victory over Golden State Warriors with 29 points as Steph Curry sits out", "TalkBasket: Cooper Flagg scores 29 as Mavericks beat Warriors", "NerdSports / World Today Journal headlines (Flagg 29)"]},
+        {"claim": "Stephen Curry did not play for Golden State.", "sources": ["Sky Sports: ... as Steph Curry sits out", "GSM Global News: Flagg Scores 29 as Mavericks Beat Warriors 128-118 ... and Curry Out"]}
+      ],
+      "top_lines": ["Flagg (DAL) 29 pts"],
+      "notes": "Research cap hit before a full box score could be read: no 2-source rebound/assist numbers and no Warriors leading scorer. Reason for Curry's absence not confirmed; do not state one."
+    },
+    {
+      "away": "DET",
+      "home": "OKC",
+      "final": {},
+      "quarters": {},
+      "headline": "UNVERIFIED: result not confirmed within the research cap",
+      "facts": [
+        {"claim": "Detroit played at Oklahoma City on Tuesday, Dec. 22, 2026 (one of three NBA games that night).", "sources": ["GSM Global News: Three NBA Games Set for December 22 With Raptors at Wizards, Pistons at Thunder and Mavericks at Warriors", "Sports Mole: NBA picks today, every game, Tuesday 22 December 2026"]}
+      ],
+      "top_lines": [],
+      "notes": "Final score NOT verified. A Field Level Media headline 'Pistons' season-high 20 treys spark win over Thunder' appeared in search but its date could not be confirmed and there is no second source (see cut). Buzzer: get 2 sources for the final before using this game, or leave it out."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Immanuel Quickley scores 40 for Toronto, but the Wizards rally to win 109-102 behind 23 each from AJ Dybantsa and Kyshawn George.",
+    "Cooper Flagg scores 29 as Dallas beats Golden State 128-118 with Stephen Curry sitting out."
+  ],
+  "game_of_the_night": {
+    "game": "TOR @ WAS",
+    "why": "Closest verified game (7 points), a come-from-behind fourth quarter by Washington, a 40-point star game from Quickley in the loss, and Dybantsa and George at 23 each. Runner-up: DAL @ GSW (10 points, Flagg 29, no Curry). DET @ OKC could not be verified.",
+    "final_minutes": [
+      {"clock": "4th qtr", "score": "WAS 87-85", "play": "Kyshawn George scores seven straight points to put Washington ahead 87-85.", "sources": ["Field Level Media: Big fourth quarter powers Wizards over Raptors"], "single_source": true},
+      {"clock": "4th qtr", "score": "WAS 94-87", "play": "Bilal Coulibaly dunk pushes the lead to 94-87.", "sources": ["Field Level Media"], "single_source": true},
+      {"clock": "1:50", "score": "WAS 97-95", "play": "Collin Murray-Boyles layup cuts it to 97-95.", "sources": ["Field Level Media"], "single_source": true},
+      {"clock": "after 1:50", "score": "WAS 100-95", "play": "Coulibaly three starts Washington's closing 12-7 run.", "sources": ["Field Level Media"], "single_source": true},
+      {"clock": "0:00", "score": "WAS 109-102 (final)", "play": "Wizards close it out, 109-102.", "sources": ["Field Level Media", "ESPN game recap: Wizards 109-102 Raptors", "NBA.com Game Recap: Wizards 109, Raptors 102"]}
+    ]
+  },
+  "cut": [
+    "TOR-WAS: Quickley's 40 tied his career high (FLM + BVM Sports; no AP/NBA.com/ESPN text read, RUNBOOK requires a major outlet for 'career high').",
+    "TOR-WAS: Quickley 16-for-16 from the line (FLM only).",
+    "TOR-WAS: Anthony Davis 15 pts, 16 reb, 3 blk; Trae Young 12 pts, 11 ast; Collin Murray-Boyles 22 pts (FLM only).",
+    "TOR-WAS: George had 11 in the 4th; WAS outscored TOR 31-19 in the 4th; TOR led by 7 entering the 4th (FLM only, and 31-19 vs 'led by 7' do not add up).",
+    "TOR-WAS: WAS led 29-14 / by 16 early; TOR 15-0 run to lead 56-51 late in the 1st half; Dybantsa buzzer corner three (FLM only).",
+    "TOR-WAS: WAS 53.2% FG, 56-38 points in the paint, 18 turnovers (FLM only).",
+    "TOR-WAS: Scottie Barnes (knee), Jakob Poeltl (right oblique), Kawhi Leonard (knee) out for Toronto (FLM only).",
+    "TOR-WAS: late sequence plays (George 7 straight for 87-85, Coulibaly dunk 94-87, Murray-Boyles layup 97-95 at 1:50, Coulibaly three starting 12-7 close) are FLM only.",
+    "DAL-GSW: Dallas made a season-high 18 threes (GSM Global News only).",
+    "DAL-GSW: Zaccharie Risacher big game alongside Flagg (Golden State of Mind headline only, no numbers).",
+    "DAL-GSW: Warriors' late push that Dallas withstood (Vavel only); Flagg 'closes out' the game (Dallas Sports Journal only).",
+    "DAL-GSW: DAL 66-58 halftime lead (ESPN live page only).",
+    "DET-OKC: Pistons beat Thunder with a season-high 20 threes (one undated FLM headline; final score and date unconfirmed)."
+  ]
+}
