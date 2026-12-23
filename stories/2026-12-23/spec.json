@@ -35,7 +35,7 @@
      "say": "Forty. Immanuel Quickley. And Toronto still lost."
     },
     {
-     "say": "Plus, one team hit twenty threes on the road. Stay for that.",
+     "say": "And wait till you see twenty threes.",
      "do": "punch"
     }
    ]
@@ -65,7 +65,7 @@
    },
    "lines": [
     {
-     "say": "Collapse of the night. Toronto led going into the fourth quarter in Washington.",
+     "say": "Collapse of the night. Toronto led going into the fourth.",
      "do": "score"
     },
     {
@@ -122,7 +122,7 @@
    },
    "lines": [
     {
-     "say": "Quickley did everything. Forty points on twenty-six shots,",
+     "say": "Quickley: forty points on twenty-six shots,",
      "do": "stats"
     },
     {
@@ -159,7 +159,7 @@
    },
    "lines": [
     {
-     "say": "Washington's answer? The number one pick, AJ Dybantsa. Twenty-three points.",
+     "say": "Washington's answer? Number one pick AJ Dybantsa, twenty-three.",
      "do": "jersey"
     },
     {
@@ -197,9 +197,6 @@
     {
      "say": "Anthony Davis added fifteen points and sixteen boards.",
      "do": "note"
-    },
-    {
-     "say": "Wizards party at center court."
     }
    ]
   },
@@ -248,7 +245,7 @@
    },
    "lines": [
     {
-     "say": "Now those threes. Detroit walked into OKC and hit twenty. A season high.",
+     "say": "Now those threes. Detroit hit twenty in OKC. A season high.",
      "do": "stats"
     },
     {
@@ -284,7 +281,7 @@
    },
    "lines": [
     {
-     "say": "SGA scored thirty-one for OKC. The Thunder still lost at home.",
+     "say": "SGA scored thirty-one. Thunder still lost at home.",
      "do": "number"
     }
    ]
@@ -326,14 +323,14 @@
    },
    "lines": [
     {
-     "say": "In San Francisco, Golden State threw a box-and-one at Cooper Flagg.",
+     "say": "Golden State threw a box-and-one at Cooper Flagg.",
      "do": "stats"
     },
     {
      "say": "He still went twenty-nine, eight rebounds, seven assists."
     },
     {
-     "say": "Mavs win, one-twenty-eight, one-eighteen. No Steph for the Warriors.",
+     "say": "Mavs win, one-twenty-eight, one-eighteen. No Steph.",
      "cap": "*128-118*",
      "do": "badge"
     }
@@ -365,7 +362,7 @@
    },
    "lines": [
     {
-     "say": "Max Christie added twenty-two, Risacher twenty. Six Mavs in double figures.",
+     "say": "Christie twenty-two, Risacher twenty. Six Mavs in double figures.",
      "cap": "*6* IN DOUBLE FIGURES",
      "do": "note"
     }
@@ -384,7 +381,7 @@
    },
    "lines": [
     {
-     "say": "Three games. Two road wins. And the top scorer of the whole night?",
+     "say": "Three games. Two road wins. And the top scorer?",
      "do": "ask"
     },
     {
