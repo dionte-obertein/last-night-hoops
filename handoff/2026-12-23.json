@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-23T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-23T07:37:01-06:00 buzzer: built recap (Wednesday Collapse of the Night, light night of 3: Quickley 40 + 16-16 FT but Raptors lose the 4th 31-19, WAS 109-102 behind Dybantsa + George 23 each, AD 15 & 16; Pistons season-high 20 threes at OKC 127-117, Robinson 22, SGA 31; Flagg 29-8-7 vs box-and-one, DAL 128-118 at GSW, no Steph; contradiction number-first hook, seamless loop ending; Winward voice; 77.1 s; reality check passed)"
-  ]
+    "2026-12-23T07:37:01-06:00 buzzer: built recap (Wednesday Collapse of the Night, light night of 3: Quickley 40 + 16-16 FT but Raptors lose the 4th 31-19, WAS 109-102 behind Dybantsa + George 23 each, AD 15 & 16; Pistons season-high 20 threes at OKC 127-117, Robinson 22, SGA 31; Flagg 29-8-7 vs box-and-one, DAL 128-118 at GSW, no Steph; contradiction number-first hook, seamless loop ending; Winward voice; 77.1 s; reality check passed)",
+    "2026-12-23T08:14:00-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-23T08:14:00-06:00"
+  }
 }
