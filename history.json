@@ -617,5 +617,26 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 72.3
+ },
+ {
+  "slug": "2026-12-23",
+  "games_date": "2026-12-22",
+  "stories": [
+   "Hook + Collapse of the Night: Quickley 40 (16-16 FT), Raptors led into the 4th, WAS won the 4th 31-19, WAS 109-102 TOR",
+   "Dybantsa (No. 1 pick) 23 + George 23, AD 15 & 16, Wizards celebrate",
+   "Pistons season-high 20 threes at OKC, Robinson 22 (5 threes), DET 127-117; SGA 31 in the loss",
+   "Flagg 29-8-7 vs box-and-one, DAL 128-118 at GSW, no Steph; Christie 22, Risacher 20, six Mavs in double figures"
+  ],
+  "structure": "Collapse of the Night opener (Wednesday, light night: 3 games; Raptors lose the 4th 31-19 despite Quickley's 40), then deeper quick hits on all 3 games",
+  "hook_type": "contradiction",
+  "hook": "Forty. Immanuel Quickley. And Toronto still lost. And wait till you see twenty threes.",
+  "ending": "seamless loop",
+  "cover": "40 / AND THEY LOST (hook, 1.3 s)",
+  "experiments": [
+   "1 number-first hook ('Forty. Immanuel Quickley.' as the first spoken words, 40 on screen at once)",
+   "2 question caption (first line: \"Quickley's 40 or the Pistons' 20 threes: what was the most impressive NBA stat last night?\")"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 77.1
  }
 ]
