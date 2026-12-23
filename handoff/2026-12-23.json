@@ -12,13 +12,27 @@
     "mode": "customScheduled",
     "due": "2026-12-23T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-23T07:37:01-06:00 buzzer: built recap (Wednesday Collapse of the Night, light night of 3: Quickley 40 + 16-16 FT but Raptors lose the 4th 31-19, WAS 109-102 behind Dybantsa + George 23 each, AD 15 & 16; Pistons season-high 20 threes at OKC 127-117, Robinson 22, SGA 31; Flagg 29-8-7 vs box-and-one, DAL 128-118 at GSW, no Steph; contradiction number-first hook, seamless loop ending; Winward voice; 77.1 s; reality check passed)",
-    "2026-12-23T08:14:00-06:00 whistle: checking"
+    "2026-12-23T08:14:00-06:00 whistle: checking",
+    "2026-12-23T08:30:00-06:00 whistle: approved (facts spot-checked vs AP, 77.1 s, audio ok, frames clean)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-23T08:14:00-06:00"
+    "started": "2026-12-23T08:14:00-06:00",
+    "at": "2026-12-23T08:30:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken/on-screen claim is in research facts or spec fact_check with 2+ sources.",
+      "Spot-checked myself: AP (ABC News) WAS 109-102 TOR, Quickley 40 on 10-26 FG and 16-16 FT, TOR led 83-78 after three, WAS won 4th 31-19, AD 15 pts 16 reb; AP DET 127-117 at OKC, Pistons 20-42 from three, Robinson 22, SGA 31.",
+      "Flagg 29/8/7, box-and-one, Christie 22, Risacher 20, six in double figures, Pistons season-high: not re-searched (cap), rely on spec's 2 sources each.",
+      "Career-high-tying 40 correctly left unsaid (AP says 'matching his career high' but the video does not claim it; fine).",
+      "Video: HTTP 200, 77.07 s, 1080x1920, audio mean -18.2 dB / max -1.3 dB.",
+      "Frames every 2 s + cover: 3D arena throughout, flat card only on the CTA, no floating players, made shots go in, no overlapping or cut-off text, all on-screen scores/numbers match facts, Dybantsa #4 and Flagg #32 jerseys, made-up badges.",
+      "Cover (1.3 s): '40 / AND THEY LOST' big and readable; figure in frame is a Wizards defender, acceptable.",
+      "Caption: numbers match, 5 hashtags, no em dash."
+    ],
+    "fixed": []
   }
 }
