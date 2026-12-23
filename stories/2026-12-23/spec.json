@@ -50,7 +50,7 @@
      "WAS": 109,
      "TOR": 102
     },
-    "label": "IN WASHINGTON",
+    "label": "IN D.C.",
     "note": "4TH QTR: 31-19",
     "scene": {
      "mode": "walkoff",
@@ -70,7 +70,6 @@
     },
     {
      "say": "Then Washington won the fourth, thirty-one to nineteen.",
-     "cap": "*31-19* IN THE 4TH",
      "do": "note"
     },
     {
@@ -253,7 +252,6 @@
     },
     {
      "say": "Pistons win, one-twenty-seven, one-seventeen.",
-     "cap": "*127-117*",
      "do": "badge"
     }
    ]
@@ -305,11 +303,11 @@
      },
      "skin": "light",
      "spots": [
-      "right-elbow",
+      "top",
+      "right-wing",
       "paint",
-      "left-wing",
-      "paint",
-      "top"
+      "left-elbow",
+      "ft-line"
      ],
      "beats": [
       {
@@ -331,7 +329,6 @@
     },
     {
      "say": "Mavs win, one-twenty-eight, one-eighteen. No Steph.",
-     "cap": "*128-118*",
      "do": "badge"
     }
    ]
@@ -347,7 +344,7 @@
      "DAL": 128,
      "GSW": 118
     },
-    "label": "IN SAN FRANCISCO",
+    "label": "ROAD WIN",
     "note": "CHRISTIE 22, RISACHER 20",
     "scene": {
      "mode": "celebrate",
@@ -363,7 +360,6 @@
    "lines": [
     {
      "say": "Christie twenty-two, Risacher twenty. Six Mavs in double figures.",
-     "cap": "*6* IN DOUBLE FIGURES",
      "do": "note"
     }
    ]
