@@ -12,13 +12,26 @@
     "mode": "customScheduled",
     "due": "2026-12-24T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-24T07:50:45-06:00 buzzer: built recap (Thursday Countdown Top 5, full slate of 15: #5 Steph 32 & 10 in LAC win, #4 Bulls 143-110 in Miami, #3 Murray 39 DEN 132-110 at LAL, #2 Tatum OT three, BOS 107-104 OT 10 straight, also-last-night run on the other 10 games, #1 Flagg 39 + career-high 15 ast DAL 117-111 at SAC; shocking-number number-first hook, binary comment question ending; Winward voice; 78.0 s; reality check passed)",
-    "2026-12-24T08:14:32-06:00 whistle: checking"
+    "2026-12-24T08:14:32-06:00 whistle: checking",
+    "2026-12-24T08:16:05-06:00 whistle: approved (facts 2-sourced + 3 spot-checks, 78.0 s, 3D only, audio ok, cover strong)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-24T08:14:32-06:00"
+    "started": "2026-12-24T08:14:32-06:00",
+    "at": "2026-12-24T08:16:05-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken/on-screen claim (15 finals, Flagg 39 + career-high 15 ast, Tatum OT three to 101-95 and 26 pts, Avdija 27-12-9, 10 straight, Murray 39, Curry 32-10, Miller 35, margins 33/22/37/29/27/27/5/4) is in research/2026-12-23.json facts or spec fact_check with 2+ sources.",
+      "Spot-checked myself: AP (ABC News/WRAL/TSN) Flagg 39 + career-high 15 ast, DAL 117-111 at SAC; AP (Yahoo) and Boston Globe BOS 107-104 OT, 10th straight; CBS Miami and NBA.com CHI 143-110 at MIA.",
+      "Jersey numbers Curry 30, Tatum 0, Flagg 32 correct; Murray number omitted as cut. Names match pronunciations.json (Avdija, Flagg). Badges are made-up letter badges. Nothing disrespectful.",
+      "Video: HTTP 200, 78.0 s, 1080x1920, audio mean -17.9 dB / max -0.9 dB. 3D arena throughout, no flat jersey cards; one flat card is the CTA only.",
+      "Frames every 2 s: feet on floor except shots/celebration jumps, Tatum three visibly through the rim, counters land on 32/39/35/39, scoreboards match finals, no overlapping or cut-off text. OT clock shown as ~1:00 (sources say about a minute), acceptable.",
+      "Cover at 1.3 s: '143 IN MIAMI' big, readable, inside safe area.",
+      "Caption: numbers match facts, 5 hashtags, no em dashes."
+    ],
+    "fixed": []
   }
 }
