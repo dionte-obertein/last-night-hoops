@@ -1,0 +1,635 @@
+{
+ "slug": "2026-12-24",
+ "games_date": "2026-12-23",
+ "date_label": "WED DEC 23",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "CHI",
+   "home": "MIA",
+   "card": {
+    "big": "143",
+    "kicker": "IN MIAMI",
+    "punch": "WAIT FOR #1",
+    "big_y": 640,
+    "scene": {
+     "team": "CHI",
+     "opp": "MIA",
+     "home": "MIA",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0,
+     "final": {
+      "CHI": 143,
+      "MIA": 110
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "One forty-three. The Bulls. In Miami."
+    },
+    {
+     "say": "Top five. Wait until you see number one.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "rank": 5,
+   "card": {
+    "first": "STEPHEN",
+    "last": "CURRY",
+    "team": "GSW",
+    "badge": "CLIPPERS 114, WARRIORS 109",
+    "scene": {
+     "opp": "LAC",
+     "home": "LAC",
+     "number": 30,
+     "skin": "tan",
+     "final": {
+      "LAC": 114,
+      "GSW": 109
+     },
+     "spots": [
+      "deep",
+      "left-wing",
+      "paint",
+      "right-wing",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 32,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five. Steph: thirty-two and ten.",
+     "do": "stats"
+    },
+    {
+     "say": "Clippers still win by five.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "CHI",
+   "rank": 4,
+   "card": {
+    "title": "BULLS ROLL IN MIAMI",
+    "final": {
+     "CHI": 143,
+     "MIA": 110
+    },
+    "label": "ROAD WIN",
+    "note": "BY 33",
+    "scene": {
+     "mode": "celebrate",
+     "team": "CHI",
+     "opp": "MIA",
+     "home": "MIA",
+     "final": {
+      "CHI": 143,
+      "MIA": 110
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four. Chicago drops one forty-three on the Heat.",
+     "do": "score"
+    },
+    {
+     "say": "A thirty-three point road win.",
+     "do": "note",
+     "cap": "*143-110*"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DEN",
+   "rank": 3,
+   "card": {
+    "first": "JAMAL",
+    "last": "MURRAY",
+    "team": "DEN",
+    "badge": "NUGGETS 132, LAKERS 110",
+    "scene": {
+     "opp": "LAL",
+     "home": "LAL",
+     "skin": "medium",
+     "final": {
+      "DEN": 132,
+      "LAL": 110
+     },
+     "spots": [
+      "left-elbow",
+      "right-wing",
+      "paint",
+      "top",
+      "left-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 39,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three. Jamal Murray: thirty-nine.",
+     "do": "stats"
+    },
+    {
+     "say": "Denver routs the Lakers.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAL",
+   "same_story": true,
+   "card": {
+    "top": "LAKERS LOSE BY",
+    "value": "22",
+    "label": "AT HOME",
+    "color": "red",
+    "team": "LAL",
+    "scene": {
+     "mode": "walkoff",
+     "team": "LAL",
+     "opp": "DEN",
+     "home": "LAL",
+     "final": {
+      "DEN": 132,
+      "LAL": 110
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "By twenty-two. At home.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "BOS",
+   "home": "BOS",
+   "rank": 2,
+   "card": {
+    "team": "BOS",
+    "opp": "POR",
+    "home": "BOS",
+    "shot": "three",
+    "number": 0,
+    "skin": "dark",
+    "period": "OT",
+    "clock": "~1:00",
+    "clock_label": "LEFT",
+    "spot": "top",
+    "player": "TATUM",
+    "before": {
+     "BOS": 98,
+     "POR": 95
+    },
+    "after": {
+     "BOS": 101,
+     "POR": 95
+    },
+    "label": "DAGGER",
+    "sub": "10 STRAIGHT WINS"
+   },
+   "lines": [
+    {
+     "say": "Number two. Celtics, Blazers, overtime.",
+     "do": "setup",
+     "cap": "*OVERTIME*"
+    },
+    {
+     "say": "Tatum pulls up from three.",
+     "do": "shot"
+    },
+    {
+     "say": "Up six. He finishes with twenty-six.",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "top": "CELTICS WIN",
+    "value": "10",
+    "label": "STRAIGHT",
+    "sub": "107-104 IN OT",
+    "team": "BOS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "POR",
+     "home": "BOS",
+     "final": {
+      "BOS": 107,
+      "POR": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Avdija: twenty-seven, twelve and nine. Still lost.",
+     "do": "number"
+    },
+    {
+     "say": "Ten straight for Boston.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "MEM",
+   "card": {
+    "title": "GRIZZLIES BY 37",
+    "final": {
+     "MEM": 141,
+     "TOR": 104
+    },
+    "label": "FINAL",
+    "note": "PACERS BY 29",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MEM",
+     "opp": "TOR",
+     "home": "MEM",
+     "final": {
+      "MEM": 141,
+      "TOR": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Also last night: Memphis by thirty-seven.",
+     "do": "score"
+    },
+    {
+     "say": "Indiana by twenty-nine in Phoenix.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "CHA",
+   "card": {
+    "first": "BRANDON",
+    "last": "MILLER",
+    "team": "CHA",
+    "badge": "HORNETS 129, MAGIC 114",
+    "scene": {
+     "opp": "ORL",
+     "home": "ORL",
+     "skin": "dark",
+     "final": {
+      "CHA": 129,
+      "ORL": 114
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-wing",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Brandon Miller: thirty-five.",
+     "do": "stats"
+    },
+    {
+     "say": "Hornets win in Orlando.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "UTA",
+   "card": {
+    "title": "JAZZ WIN AT MSG",
+    "final": {
+     "UTA": 127,
+     "NYK": 114
+    },
+    "label": "ROAD WIN",
+    "note": "ROCKETS, HAWKS ROLL",
+    "scene": {
+     "mode": "walkoff",
+     "team": "NYK",
+     "opp": "UTA",
+     "home": "NYK",
+     "final": {
+      "UTA": 127,
+      "NYK": 114
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Utah won at the Garden.",
+     "do": "score"
+    },
+    {
+     "say": "Houston and Atlanta, both by twenty-seven.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "SAS",
+   "card": {
+    "title": "SPURS GRIND IT OUT",
+    "final": {
+     "SAS": 94,
+     "BKN": 90
+    },
+    "label": "IN BROOKLYN",
+    "note": "CAVS, WOLVES, OKC WIN",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "BKN",
+     "home": "BKN",
+     "final": {
+      "SAS": 94,
+      "BKN": 90
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Spurs edge Brooklyn by four.",
+     "do": "score"
+    },
+    {
+     "say": "Cavs, Wolves and Thunder win on the road.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "DAL",
+   "rank": 1,
+   "card": {
+    "top": "COOPER FLAGG",
+    "value": "39",
+    "label": "POINTS",
+    "sub": "MAVS 117, KINGS 111",
+    "team": "DAL",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DAL",
+     "opp": "SAC",
+     "home": "SAC",
+     "final": {
+      "DAL": 117,
+      "SAC": 111
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number one. Cooper Flagg."
+    },
+    {
+     "say": "Thirty-nine points.",
+     "do": "number"
+    },
+    {
+     "say": "Mavs win in Sacramento.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "DAL",
+   "same_story": true,
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "number": 32,
+    "team": "DAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "39",
+      "k": "PTS"
+     },
+     {
+      "v": "15",
+      "k": "AST",
+      "hi": true
+     }
+    ],
+    "badge": "CAREER-HIGH ASSISTS"
+   },
+   "lines": [
+    {
+     "say": "And fifteen assists.",
+     "do": "jersey"
+    },
+    {
+     "say": "A career high.",
+     "do": "stats",
+     "cap": "*15* ASSISTS"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "FLAGG 39 & 15",
+     "OR MURRAY 39?"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Better night: Flagg or Murray?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Better NBA night: Cooper Flagg's 39 and 15 or Jamal Murray's 39? NBA recap last night: Flagg scored 39 with a career-high 15 assists as the Mavericks won 117-111 in Sacramento. Jayson Tatum's overtime three put Boston up six and the Celtics beat Portland 107-104 for their 10th straight win, despite Deni Avdija's 27, 12 and 9. Murray scored 39 in Denver's 132-110 win over the Lakers, the Bulls scored 143 in a 33-point win in Miami, and Stephen Curry's 32 and 10 weren't enough in a 114-109 Clippers win. Also: Memphis beat Toronto by 37, Indiana won by 29 in Phoenix, Brandon Miller scored 35 for Charlotte, and Utah won at the Garden.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#mavericks",
+   "#celtics",
+   "#cooperflagg"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Bulls 143, Heat 110 in Miami (33-point road win)",
+   "sources": [
+    "research/2026-12-23.json facts (AP via Yahoo, keithparnell, AP via panow)",
+    "NBA.com/Fox Sports game pages chi-vs-mia (site)"
+   ]
+  },
+  {
+   "claim": "15 games on Dec 23",
+   "sources": [
+    "research/2026-12-23.json (15 games, each final 2+ sources)",
+    "AP scores list via panow.com"
+   ]
+  },
+  {
+   "claim": "Curry 32 pts, 10 reb; Clippers 114, Warriors 109 in LA",
+   "sources": [
+    "CBS Sports",
+    "NBA.com/Warriors",
+    "AP via panow, keithparnell, sports.ws"
+   ]
+  },
+  {
+   "claim": "Curry #30, skin tan",
+   "sources": [
+    "stories/2026-12-21/spec.json (verified)",
+    "NBA.com roster"
+   ]
+  },
+  {
+   "claim": "Jamal Murray 39 pts; Nuggets 132, Lakers 110 in LA",
+   "sources": [
+    "TalkBasket",
+    "BVM Sports",
+    "NerdSports",
+    "AP via panow, keithparnell"
+   ]
+  },
+  {
+   "claim": "Celtics 107, Blazers 104 in OT; 10th straight win; Tatum 26; Tatum OT three made it 101-95 with about a minute left; Avdija 27-12-9",
+   "sources": [
+    "AP via Yahoo Sports",
+    "Field Level Media via Yardbarker"
+   ]
+  },
+  {
+   "claim": "Tatum #0, skin dark",
+   "sources": [
+    "stories/2026-12-21/spec.json (verified)",
+    "NBA.com roster"
+   ]
+  },
+  {
+   "claim": "Grizzlies 141, Raptors 104 (by 37); Pacers 111, Suns 82 in Phoenix (by 29)",
+   "sources": [
+    "AP via Yahoo",
+    "keithparnell",
+    "AP via panow"
+   ]
+  },
+  {
+   "claim": "Brandon Miller 35 pts; Hornets 129, Magic 114 in Orlando",
+   "sources": [
+    "AP via Yahoo",
+    "sports.ws daily leaders"
+   ]
+  },
+  {
+   "claim": "Jazz 127, Knicks 114 in New York; Rockets 124-97 at PHI; Hawks 129-102 vs DET (both by 27)",
+   "sources": [
+    "AP via Yahoo",
+    "keithparnell",
+    "AP via panow"
+   ]
+  },
+  {
+   "claim": "Spurs 94, Nets 90 in Brooklyn; Cavs 125-112 at WAS, Wolves 104-96 at MIL, Thunder 108-98 at NOP (all road wins)",
+   "sources": [
+    "AP via Yahoo",
+    "keithparnell",
+    "AP via panow"
+   ]
+  },
+  {
+   "claim": "Flagg 39 pts, career-high 15 ast; Mavs 117, Kings 111 in Sacramento",
+   "sources": [
+    "AP via Yahoo/WRAL",
+    "IBTimes",
+    "TalkBasket",
+    "Mavs Moneyball (site)"
+   ]
+  },
+  {
+   "claim": "Flagg #32, skin light",
+   "sources": [
+    "stories/2026-12-20 fact_check (verified)",
+    "NBA.com roster"
+   ]
+  },
+  {
+   "claim": "Spurs won by 4, Clippers by 5, Lakers lost by 22 at home",
+   "sources": [
+    "arithmetic from finals in research/2026-12-23.json (2+ sources each)",
+    "same"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Bucks fired GM Jon Horst: dated confirmation not found within the search cap (search titles only), left out",
+  "Bulls bench 93-41, Hield 25, Heat 13-game home streak ended: AP only, cut",
+  "Murray jersey number: not re-verified, omitted from scene",
+  "Tatum OT three clock: sources say 'about a minute', shown as ABOUT 1:00; score before (98-95) implied by the 101-95 three",
+  "Flagg 'youngest ever with 35 and 15' (IBTimes only), Curry 27,000 points and Clippers streak snapped (IBTimes only), Wemby 25-16 (AP only), Markkanen 30 (AP only): cut",
+  "Camara line conflicts (AP 25 vs FLM 15): not used"
+ ]
+}
