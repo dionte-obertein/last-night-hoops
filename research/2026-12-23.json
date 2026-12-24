@@ -1,0 +1,571 @@
+{
+ "games_date": "2026-12-23",
+ "made_at": "2026-12-24T04:57:45-06:00",
+ "slate": "full",
+ "games": [
+  {
+   "away": "POR",
+   "home": "BOS",
+   "final": {
+    "POR": 104,
+    "BOS": 107
+   },
+   "quarters": {
+    "BOS": [
+     29,
+     11,
+     28,
+     20,
+     19
+    ],
+    "POR": [
+     31,
+     20,
+     15,
+     22,
+     16
+    ],
+    "note": "FLM only, single source; consistent with the 107-104 OT final."
+   },
+   "headline": "Celtics survive Portland in overtime for their 10th straight win, Tatum 26 including the dagger 3",
+   "facts": [
+    {
+     "claim": "The Boston Celtics beat the Portland Trail Blazers 107-104 in overtime in Boston on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    },
+    {
+     "claim": "The win extended Boston's winning streak to 10 games.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win",
+      "Boston Globe syndication via Chron: Celtics beat Trail Blazers 107-104 in OT for 10th straight (headline)"
+     ]
+    },
+    {
+     "claim": "Jayson Tatum scored 26 points for Boston.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+     ]
+    },
+    {
+     "claim": "Neemias Queta had 17 points and 16 rebounds in his return after missing one game.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+     ]
+    },
+    {
+     "claim": "Deni Avdija led Portland with 27 points, 12 rebounds and 9 assists.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+     ]
+    },
+    {
+     "claim": "Tatum's 3-pointer in overtime put Boston up 101-95 with about a minute left.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+     ]
+    },
+    {
+     "claim": "Tatum missed two free throws with 3.4 seconds left, and Portland's last shot to tie fell short.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Avdija 27 pts, 12 reb, 9 ast (POR)",
+    "Tatum 26 pts (BOS)",
+    "Queta 17 pts, 16 reb (BOS)"
+   ],
+   "notes": "Quarters are from FLM only (single source) but add up to the final: BOS 29-11-28-20-19, POR 31-20-15-22-16. Regulation ended 88-88 (implied by FLM, not stated). Camara's line conflicts (AP 25 pts, FLM 15 pts): do not use."
+  },
+  {
+   "away": "DAL",
+   "home": "SAC",
+   "final": {
+    "DAL": 117,
+    "SAC": 111
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Cooper Flagg drops 39 with a career-high 15 assists as Dallas escapes Sacramento",
+   "facts": [
+    {
+     "claim": "The Dallas Mavericks beat the Sacramento Kings 117-111 in Sacramento on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "sports.ws NBA Scoreboard, Dec. 23, 2026"
+     ]
+    },
+    {
+     "claim": "Cooper Flagg scored 39 points with a career-high 15 assists.",
+     "sources": [
+      "AP via Yahoo Sports/WRAL: Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
+      "IBTimes: Cooper Flagg Erupts for 39 Points, Career-High 15 Assists in 117-111 Win in Sacramento",
+      "TalkBasket: Cooper Flagg posts 39 points, 15 assists as Mavericks beat Kings"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Flagg 39 pts, 15 ast (career-high assists)"
+   ],
+   "notes": "Game in Sacramento (keithparnell + Mavs Moneyball 'Dallas wins in Sacramento')."
+  },
+  {
+   "away": "SAS",
+   "home": "BKN",
+   "final": {
+    "SAS": 94,
+    "BKN": 90
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "San Antonio grinds out a 94-90 win in Brooklyn, the closest regulation game of the night",
+   "facts": [
+    {
+     "claim": "The San Antonio Spurs beat the Brooklyn Nets 94-90 in Brooklyn on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut. Closest regulation game of the night."
+  },
+  {
+   "away": "GSW",
+   "home": "LAC",
+   "final": {
+    "GSW": 109,
+    "LAC": 114
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Clippers hold off Stephen Curry's 32-and-10 night",
+   "facts": [
+    {
+     "claim": "The LA Clippers beat the Golden State Warriors 114-109 in Los Angeles on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "sports.ws NBA Scoreboard, Dec. 23, 2026"
+     ]
+    },
+    {
+     "claim": "Stephen Curry had 32 points and 10 rebounds in the loss.",
+     "sources": [
+      "CBS Sports: Warriors' Stephen Curry: Drops 32 points with 10 boards in loss",
+      "NBA.com/Warriors: Curry Records Double-Double in Warriors' Loss to the Clippers",
+      "sports.ws NBA Scoreboard, Dec. 23, 2026 daily leaders (Curry 32)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Curry 32 pts, 10 reb (GSW)"
+   ],
+   "notes": "Game at LAC (CBS gametracker GS@LAC + keithparnell)."
+  },
+  {
+   "away": "DEN",
+   "home": "LAL",
+   "final": {
+    "DEN": 132,
+    "LAL": 110
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Jamal Murray scores 39 as Denver routs the Lakers",
+   "facts": [
+    {
+     "claim": "The Denver Nuggets beat the Los Angeles Lakers 132-110 in Los Angeles on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "sports.ws NBA Scoreboard, Dec. 23, 2026"
+     ]
+    },
+    {
+     "claim": "Jamal Murray scored 39 points.",
+     "sources": [
+      "TalkBasket: Jamal Murray erupts for 39 as Nuggets rout Lakers",
+      "BVM Sports: Jamal Murray Scores 39 as Nuggets Crush Lakers, 132-110",
+      "NerdSports: Nuggets Beat Lakers 132-110 Behind Murray's 39 Points"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Murray 39 pts (DEN)"
+   ],
+   "notes": "Site from keithparnell (Denver at LA) only; final score has 2 sources."
+  },
+  {
+   "away": "CHA",
+   "home": "ORL",
+   "final": {
+    "CHA": 129,
+    "ORL": 114
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Brandon Miller scores 35 as Charlotte wins in Orlando",
+   "facts": [
+    {
+     "claim": "The Charlotte Hornets beat the Orlando Magic 129-114 in Orlando on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    },
+    {
+     "claim": "Brandon Miller scored 35 points for Charlotte.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "sports.ws NBA Scoreboard, Dec. 23, 2026 daily leaders (Miller 35)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Miller 35 pts (CHA)"
+   ],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut."
+  },
+  {
+   "away": "DET",
+   "home": "ATL",
+   "final": {
+    "DET": 102,
+    "ATL": 129
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Atlanta blows out Detroit by 27",
+   "facts": [
+    {
+     "claim": "The Atlanta Hawks beat the Detroit Pistons 129-102 in Atlanta on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut."
+  },
+  {
+   "away": "CLE",
+   "home": "WAS",
+   "final": {
+    "CLE": 125,
+    "WAS": 112
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Cleveland wins 125-112 in Washington",
+   "facts": [
+    {
+     "claim": "The Cleveland Cavaliers beat the Washington Wizards 125-112 in Washington on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut."
+  },
+  {
+   "away": "CHI",
+   "home": "MIA",
+   "final": {
+    "CHI": 143,
+    "MIA": 110
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Chicago drops 143 on Miami in a 33-point road rout",
+   "facts": [
+    {
+     "claim": "The Chicago Bulls beat the Miami Heat 143-110 in Miami on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut. Site also confirmed by NBA.com/Fox Sports game pages (chi-vs-mia)."
+  },
+  {
+   "away": "UTA",
+   "home": "NYK",
+   "final": {
+    "UTA": 127,
+    "NYK": 114
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Utah wins 127-114 in New York",
+   "facts": [
+    {
+     "claim": "The Utah Jazz beat the New York Knicks 127-114 in New York on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut."
+  },
+  {
+   "away": "HOU",
+   "home": "PHI",
+   "final": {
+    "HOU": 124,
+    "PHI": 97
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Houston rolls in Philadelphia",
+   "facts": [
+    {
+     "claim": "The Houston Rockets beat the Philadelphia 76ers 124-97 in Philadelphia on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut. Site also confirmed by NBA.com game page (hou-vs-phi)."
+  },
+  {
+   "away": "TOR",
+   "home": "MEM",
+   "final": {
+    "TOR": 104,
+    "MEM": 141
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Memphis crushes Toronto by 37",
+   "facts": [
+    {
+     "claim": "The Memphis Grizzlies beat the Toronto Raptors 141-104 in Memphis on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut."
+  },
+  {
+   "away": "MIN",
+   "home": "MIL",
+   "final": {
+    "MIN": 104,
+    "MIL": 96
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Minnesota wins in Milwaukee",
+   "facts": [
+    {
+     "claim": "The Minnesota Timberwolves beat the Milwaukee Bucks 104-96 in Milwaukee on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut."
+  },
+  {
+   "away": "OKC",
+   "home": "NOP",
+   "final": {
+    "OKC": 108,
+    "NOP": 98
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Oklahoma City wins in New Orleans",
+   "facts": [
+    {
+     "claim": "The Oklahoma City Thunder beat the New Orleans Pelicans 108-98 in New Orleans on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut."
+  },
+  {
+   "away": "IND",
+   "home": "PHX",
+   "final": {
+    "IND": 111,
+    "PHX": 82
+   },
+   "quarters": {
+    "note": "Line score not found within the research cap."
+   },
+   "headline": "Indiana blows out Phoenix by 29",
+   "facts": [
+    {
+     "claim": "The Indiana Pacers beat the Phoenix Suns 111-82 in Phoenix on Wednesday, Dec. 23, 2026.",
+     "sources": [
+      "AP game stories via Yahoo Sports (Dec 23, 2026)",
+      "keithparnell.com NBA Scores, Wed Dec 23, 2026 (away at home listing)",
+      "AP scores list via panow.com: Sports scores and schedule for Dec. 23"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Final score and site not otherwise verified beyond the score lists; individual stat lines from the AP story were single-source within the research cap and are in cut."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Boston beats Portland 107-104 in overtime for its 10th straight win; Tatum's 3 made it 101-95 with about a minute left in OT.",
+  "Cooper Flagg scores 39 with a career-high 15 assists in Dallas's 117-111 win in Sacramento.",
+  "Jamal Murray scores 39 as Denver routs the Lakers 132-110."
+ ],
+ "game_of_the_night": {
+  "game": "POR @ BOS",
+  "why": "Only overtime game of 15, a 3-point final, Boston rallied late to force OT and won its 10th straight, Avdija nearly had a triple-double (27-12-9) in the loss. Runners-up: SAS @ BKN (4 points, but little verified detail) and DAL @ SAC (6 points, Flagg 39 and 15).",
+  "final_minutes": [
+   {
+    "clock": "1:07 4th",
+    "score": "POR 88-82",
+    "play": "Portland caps an 11-0 run to go up six.",
+    "sources": [
+     "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:02.8 4th",
+    "score": "88-88",
+    "play": "Tatum layup ties it and forces overtime (score implied, not stated).",
+    "sources": [
+     "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "OT",
+    "score": "95-95",
+    "play": "Tatum jumper ties it at 95.",
+    "sources": [
+     "AP game stories via Yahoo Sports (Dec 23, 2026)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "about 1:00 OT",
+    "score": "BOS 101-95",
+    "play": "Tatum 3-pointer (AP: off a Derrick White steal, fading at the shot-clock buzzer; FLM: back-to-back with a Baylor Scheierman 3) puts Boston up six.",
+    "sources": [
+     "AP game stories via Yahoo Sports (Dec 23, 2026)",
+     "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+    ]
+   },
+   {
+    "clock": "OT",
+    "score": "BOS 103-100",
+    "play": "Camara 3 cuts it to three.",
+    "sources": [
+     "AP game stories via Yahoo Sports (Dec 23, 2026)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:13.3 OT",
+    "score": "BOS 105-100",
+    "play": "Derrick White hits two free throws.",
+    "sources": [
+     "AP game stories via Yahoo Sports (Dec 23, 2026)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:03.4 OT",
+    "score": "BOS 107-104",
+    "play": "Tatum misses two free throws, leaving the door open.",
+    "sources": [
+     "AP game stories via Yahoo Sports (Dec 23, 2026)",
+     "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+    ]
+   },
+   {
+    "clock": "0:00 OT",
+    "score": "BOS 107-104",
+    "play": "Portland's last shot to tie falls short (FLM: Camara's 3).",
+    "sources": [
+     "AP game stories via Yahoo Sports (Dec 23, 2026)",
+     "Field Level Media via Yardbarker: Celtics rally late, sink Blazers in OT for 10th straight win"
+    ]
+   }
+  ]
+ },
+ "cut": [
+  "POR-BOS: Ja Morant (POR) out with a nasal fracture from Monday's loss to Brooklyn (AP only).",
+  "POR-BOS: Portland 11-0 run to lead 88-82 with 1:07 left in regulation; Tatum's tying layup with 2.8 seconds left forced OT (FLM only).",
+  "POR-BOS: Tatum jumper tied it at 95 in OT; Camara 3 cut it to 103-100; White free throws made it a five-point lead with 13.3 left (AP only).",
+  "POR-BOS: Paul George 21 pts; Derrick White 15 pts, 9 reb, 6 ast; Tatum 2-of-10 from 3 and 7 turnovers; Holiday 15 (FLM only). Toumani Camara line conflicts: AP 25 pts 6-of-11 3s vs FLM 15 pts.",
+  "DAL-SAC: Flagg youngest ever with 35 points and 15 assists (IBTimes only).",
+  "DEN-LAL: Denver season-high 22 threes (IBTimes only).",
+  "GSW-LAC: Curry reached 27,000 career points; Clippers snapped an eight-game losing streak (IBTimes only). Brandon Ingram sealed the win (VAVEL only).",
+  "SAS-BKN: Wembanyama 25 pts, 16 reb; Harper 21 pts, 8 reb; Randle 19 pts, 14 reb; Spurs scored 9 in the 1st quarter (AP only).",
+  "DET-ATL: Dort season-high 27; Okongwu 21; Alexander-Walker 19; Atlanta 80 first-half points on 69% shooting; Detroit on a back-to-back (AP only).",
+  "CLE-WAS: Harden 26 pts, 11 ast; Mitchell 21; Allen 19 & 11; Kyshawn George 26; Anthony Davis out (midback), Washington 1-4 without him; Cleveland 3rd straight win (AP only).",
+  "ORL-CHA: Naz Reid 23 pts, six 3s; Grant Williams 20; Bane 28; Orlando 13-0 run to 102-98; Charlotte 6-1 in last 7, three starters out (AP only).",
+  "CHI-MIA: Hield 25 in 18 minutes; bench 93-41; 51-17 run; Giannis 28 & 9 for Miami; Miami's 13-game home win streak ended (AP only).",
+  "UTA-NYK: Markkanen 30 (7-of-12 3s); Brunson 29; Bridges 27; Towns 22 & 15; Utah snapped a 5-game skid; Knicks lost 3 straight, 9 of 12 (AP only).",
+  "HOU-PHI: Durant 26; PHI without James (sciatica) and Embiid (ankle) (AP only).",
+  "OKC-NOP: Mara career-high 25 off the bench; SGA 20; Fears 24; Williamson out (family matter) (AP only).",
+  "MIN-MIL: Gobert 23 & 18 but 5-of-18 FT; Ware 19 & 19; Milwaukee 9 straight losses and fired GM Jon Horst (AP only).",
+  "TOR-MEM: Memphis led by 42, largest win margin of season; Coward 24; Spencer 21 & 11 ast (AP only).",
+  "IND-PHX: Toppin 25; Nesmith 24; Booker 20 of 26 in the 1st quarter; Haliburton out 3+ weeks (hamstring) (AP only)."
+ ]
+}
