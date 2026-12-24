@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-24T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-24T07:50:45-06:00 buzzer: built recap (Thursday Countdown Top 5, full slate of 15: #5 Steph 32 & 10 in LAC win, #4 Bulls 143-110 in Miami, #3 Murray 39 DEN 132-110 at LAL, #2 Tatum OT three, BOS 107-104 OT 10 straight, also-last-night run on the other 10 games, #1 Flagg 39 + career-high 15 ast DAL 117-111 at SAC; shocking-number number-first hook, binary comment question ending; Winward voice; 78.0 s; reality check passed)",
     "2026-12-24T08:14:32-06:00 whistle: checking",
-    "2026-12-24T08:16:05-06:00 whistle: approved (facts 2-sourced + 3 spot-checks, 78.0 s, 3D only, audio ok, cover strong)"
+    "2026-12-24T08:16:05-06:00 whistle: approved (facts 2-sourced + 3 spot-checks, 78.0 s, 3D only, audio ok, cover strong)",
+    "2026-12-24T08:45:30-06:00 coach: scheduled on Instagram and TikTok for 9:00 AM (customScheduled)"
   ],
   "check": {
     "by": "whistle",
@@ -33,5 +34,17 @@
       "Caption: numbers match facts, 5 hashtags, no em dashes."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b2d30029b795f9a8da597fd",
+      "due": "2026-12-24T09:00:00-06:00",
+      "scheduled_at": "2026-12-24T08:45:22-06:00"
+    },
+    "tiktok": {
+      "id": "6b2d300abc1a406ff0a2cc70",
+      "due": "2026-12-24T09:00:00-06:00",
+      "scheduled_at": "2026-12-24T08:45:29-06:00"
+    }
   }
 }
