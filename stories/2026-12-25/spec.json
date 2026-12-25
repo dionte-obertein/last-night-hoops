@@ -1,0 +1,480 @@
+{
+ "slug": "2026-12-25",
+ "games_date": "2026-12-24",
+ "date_label": "THU DEC 24",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "NYK",
+   "home": "NYK",
+   "card": {
+    "big": "60",
+    "kicker": "ON CHRISTMAS DAY",
+    "punch": "5 GAMES TODAY",
+    "big_y": 640,
+    "scene": {
+     "team": "NYK",
+     "opp": "BKN",
+     "home": "NYK",
+     "player": "KING",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "Sixty. Nobody has ever scored more on Christmas Day."
+    },
+    {
+     "say": "Five games today get a shot at it.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "NYK",
+   "card": {
+    "first": "BERNARD",
+    "last": "KING",
+    "team": "NYK",
+    "badge": "CHRISTMAS RECORD",
+    "scene": {
+     "opp": "BKN",
+     "home": "NYK",
+     "player": "KING",
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "left-elbow",
+      "right-block",
+      "ft-line",
+      "paint",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 60,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "No games last night. Meet the Christmas king."
+    },
+    {
+     "say": "Bernard King, Knicks versus Nets, nineteen eighty-four. Sixty points."
+    },
+    {
+     "say": "Still the Christmas record.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "NYK",
+   "same_story": true,
+   "card": {
+    "top": "BERNARD KING SCORED",
+    "value": "60",
+    "label": "AND THEY LOST",
+    "color": "red",
+    "team": "NYK",
+    "scene": {
+     "mode": "walkoff",
+     "team": "NYK",
+     "opp": "BKN",
+     "home": "NYK"
+    }
+   },
+   "lines": [
+    {
+     "say": "The twist? The Knicks still lost.",
+     "do": "number"
+    },
+    {
+     "say": "And stay for who came close last Christmas."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "card": {
+    "first": "STEPH",
+    "last": "CURRY",
+    "team": "GSW",
+    "badge": "15TH PLAYER EVER",
+    "scene": {
+     "opp": "LAC",
+     "home": "LAC",
+     "number": 30,
+     "player": "CURRY",
+     "skin": "tan",
+     "final": {
+      "LAC": 114,
+      "GSW": 109
+     },
+     "spots": [
+      "right-wing",
+      "top",
+      "left-corner",
+      "deep",
+      "left-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27000,
+       "label": "CAREER POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Steph just passed twenty-seven thousand career points."
+    },
+    {
+     "say": "The fifteenth player ever.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "leaders",
+   "accent": "#2b2b33",
+   "card": {
+    "title": "CHRISTMAS DAY",
+    "unit": "TIP TIMES (ET)",
+    "rows": [
+     {
+      "name": "SPURS @ KNICKS",
+      "team": "NYK",
+      "v": 1,
+      "label": "NOON"
+     },
+     {
+      "name": "HEAT @ CELTICS",
+      "team": "BOS",
+      "v": 1,
+      "label": "2:30"
+     },
+     {
+      "name": "SIXERS @ LAKERS",
+      "team": "LAL",
+      "v": 1,
+      "label": "5:00"
+     },
+     {
+      "name": "THUNDER @ WOLVES",
+      "team": "MIN",
+      "v": 1,
+      "label": "8:00"
+     },
+     {
+      "name": "NUGGETS @ WARRIORS",
+      "team": "GSW",
+      "v": 1,
+      "label": "10:30"
+     }
+    ],
+    "hi": 0
+   },
+   "lines": [
+    {
+     "say": "Today's slate: Spurs-Knicks at noon Eastern.",
+     "do": "rows"
+    },
+    {
+     "say": "Then Heat-Celtics, Sixers-Lakers, Thunder-Wolves, and Nuggets-Warriors."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "NOON ET",
+    "scene": {
+     "opp": "NYK",
+     "home": "NYK",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "spots": [
+      "paint",
+      "left-block",
+      "right-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "blocks"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Wemby and the Spurs open the day at the Garden."
+    },
+    {
+     "say": "The Knicks beat them in last year's Cup final.",
+     "cap": "CUP FINAL *REMATCH*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "LAL",
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "team": "LAL",
+    "badge": "OUT VS SIXERS",
+    "scene": {
+     "opp": "PHI",
+     "home": "LAL",
+     "number": 77,
+     "player": "DONCIC",
+     "skin": "light",
+     "spots": [
+      "left-wing",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Luka is out against the Sixers."
+    },
+    {
+     "say": "Right quad bruise.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "OKC",
+   "card": {
+    "first": "SHAI",
+    "last": "GILGEOUS-ALEXANDER",
+    "team": "OKC",
+    "badge": "8 PM ET",
+    "scene": {
+     "opp": "MIN",
+     "home": "MIN",
+     "number": 2,
+     "player": "GILGEOUS-ALEXANDER",
+     "skin": "dark",
+     "spots": [
+      "right-elbow",
+      "paint",
+      "left-midrange",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Prime time: SGA's Thunder in Minnesota."
+    },
+    {
+     "say": "Then the man who came close.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DEN",
+   "card": {
+    "first": "NIKOLA",
+    "last": "JOKIC",
+    "team": "DEN",
+    "badge": "FIRST 55-15-15 EVER",
+    "scene": {
+     "opp": "MIN",
+     "home": "DEN",
+     "player": "JOKIC",
+     "skin": "light",
+     "final": {
+      "DEN": 142,
+      "MIN": 138
+     },
+     "spots": [
+      "left-block",
+      "paint",
+      "right-elbow",
+      "top",
+      "paint",
+      "ft-line"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 56,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Last Christmas, Jokic dropped fifty-six."
+    },
+    {
+     "say": "Sixteen boards, fifteen assists, overtime win."
+    },
+    {
+     "say": "The first fifty-five, fifteen, fifteen game ever.",
+     "do": "badge"
+    },
+    {
+     "say": "Tonight: Golden State.",
+     "cap": "*10:30* ET"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "60 IS THE MARK.",
+     "5 GAMES TO CHASE IT."
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Sixty is the mark. Five games to chase it.",
+     "do": "ask"
+    },
+    {
+     "say": "Tired of keeping up with the NBA? We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Can anyone catch Bernard King's 60 on NBA Christmas Day? No NBA games last night, so here's your Christmas Day preview. King's 60 for the Knicks against the Nets in 1984 is still the most points ever scored on Christmas, and New York still lost. Last Christmas, Nikola Jokic scored 56 with 16 rebounds and 15 assists in Denver's 142-138 overtime win over Minnesota, the first 55-15-15 game ever. Today: Spurs at Knicks (noon ET), Heat at Celtics (2:30), 76ers at Lakers (5:00, Luka Doncic out with a right quad contusion), Thunder at Timberwolves (8:00) and Nuggets at Warriors (10:30). Plus: Stephen Curry just became the 15th player with 27,000 career points.",
+  "hashtags": [
+   "#nba",
+   "#nbachristmas",
+   "#basketball",
+   "#knicks",
+   "#nuggets"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "No NBA games on Thu Dec 24, 2026; 5-game Christmas Day slate",
+   "sources": [
+    "research/2026-12-24.json news (windsornewstoday, kornradio)"
+   ]
+  },
+  {
+   "claim": "Christmas 2026 slate and ET tips: SAS@NYK noon, MIA@BOS 2:30, PHI@LAL 5:00, OKC@MIN 8:00, DEN@GSW 10:30",
+   "sources": [
+    "backcourt.news 'NBA on Christmas Day 2026: 5 games, times'",
+    "Yardbarker 'NBA Christmas Day Schedule 2026: All Five Games'"
+   ]
+  },
+  {
+   "claim": "Bernard King scored 60 on Christmas Day 1984, Knicks vs Nets, most points ever in a Christmas game",
+   "sources": [
+    "StatMuse 'most pts in single game on Christmas' (60, 12/25/1984, NYK vs NJN, #1)",
+    "NBA.com 'NBA Christmas Day all-time scoring leaders' (60, 1984, New York vs New Jersey, #1)",
+    "Sports-Reference blog 'NBA Christmas records'"
+   ]
+  },
+  {
+   "claim": "Knicks lost that game",
+   "sources": [
+    "SI 'Five best NBA Christmas Day performances' ('New York lost to the Nets')",
+    "NBA.com Knicks NYK70 1984 Bernard King 60 on Christmas (feature)"
+   ]
+  },
+  {
+   "claim": "Jokic 56 pts, 16 reb, 15 ast, Christmas 2025, DEN 142-138 OT over MIN, first 55-15-15 game ever",
+   "sources": [
+    "CBS Sports/AP 'Jokic's 56-point triple-double powers Nuggets past Timberwolves in OT'",
+    "Al Jazeera 'Jokic sets new NBA triple-double record' ('first NBA game ever with at least 55 points, 15 rebounds and 15 assists')",
+    "StatMuse + NBA.com Christmas scoring lists (56, MIN at DEN OT)"
+   ]
+  },
+  {
+   "claim": "Steph Curry passed 27,000 career points, 15th player ever (Dec 23 at LAC, 114-109 loss)",
+   "sources": [
+    "research/2026-12-24.json news (ABC News/AP, NBC Bay Area)"
+   ]
+  },
+  {
+   "claim": "Luka Doncic out vs 76ers on Christmas, right quad contusion from Wednesday's loss to Denver",
+   "sources": [
+    "research/2026-12-24.json news (ESPN, NBA.com)"
+   ]
+  },
+  {
+   "claim": "Knicks beat the Spurs in last year's NBA Cup final",
+   "sources": [
+    "stories/2026-12-10 fact_check (Yahoo Sports 'unfinished business', Yardbarker)"
+   ]
+  },
+  {
+   "claim": "Jersey numbers: Curry 30, Wembanyama 1, SGA 2 (King and Jokic shown without numbers)",
+   "sources": [
+    "prior verified specs 2026-12-10/2026-12-2x"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Bernard King 19-30 FG / 22-26 FT and 40 in the first half: one source each, cut",
+  "King jersey #30 and Jokic #15: not re-verified this run, figures shown without numbers",
+  "Wilt Chamberlain 59 on Christmas 1961: StatMuse only, NBA.com list doesn't show it; 'came close' framed as last Christmas only",
+  "Anthony Edwards, Steph Curry, Embiid Christmas status: conflicting/one source, cut",
+  "Team records: not checked, left out"
+ ]
+}

@@ -662,5 +662,30 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 78.0
+ },
+ {
+  "slug": "2026-12-25",
+  "games_date": "2026-12-24",
+  "stories": [
+   "Off day (Christmas Eve, no games): Christmas Day preview",
+   "Hook + Player Spotlight (on this day): Bernard King 60 on Christmas 1984, Knicks vs Nets, most ever on Christmas; Knicks still lost (walk-off)",
+   "Steph passed 27,000 career points, 15th ever (Dec 23 at LAC)",
+   "Christmas slate (flat card): SAS@NYK noon, MIA@BOS 2:30, PHI@LAL 5, OKC@MIN 8, DEN@GSW 10:30 ET",
+   "Wemby blocks montage at the Garden; Knicks beat Spurs in last year's Cup final",
+   "Luka out vs Sixers (right quad contusion)",
+   "SGA's Thunder at Minnesota in prime time",
+   "Jokic 56-16-15 last Christmas (DEN 142-138 OT over MIN), first 55-15-15 game ever; plays at GSW tonight"
+  ],
+  "structure": "Player Spotlight opener adapted for an off day (Friday): on-this-day spotlight on Bernard King's Christmas-record 60, then Christmas Day preview of all 5 games + news (Steph 27K, Luka out)",
+  "hook_type": "superlative",
+  "hook": "Sixty. Nobody has ever scored more on Christmas Day. Five games today get a shot at it.",
+  "ending": "strong final stat + follow line",
+  "cover": "60 / ON CHRISTMAS DAY (hook, 1.3 s)",
+  "experiments": [
+   "1 number-first hook ('Sixty.' as the first spoken words, 60 on screen at once)",
+   "2 question caption (first line: \"Can anyone catch Bernard King's 60 on NBA Christmas Day?\")"
+  ],
+  "voice": "Winward (ElevenLabs)",
+  "length_s": 79.0
  }
 ]
