@@ -1,0 +1,44 @@
+{
+  "games_date": "2026-12-24",
+  "made_at": "2026-12-25T05:15:00-06:00",
+  "slate": "off",
+  "games": [],
+  "news": [
+    {
+      "claim": "No NBA games were played on Thursday, Dec. 24 (Christmas Eve). The league returns with a 5-game Christmas Day slate on Dec. 25.",
+      "sources": [
+        "https://windsornewstoday.ca/windsor/sports/2026/12/24/scoreboard-dec-142",
+        "https://kornradio.com/sports/thursday-sports-december-24-2026/"
+      ]
+    },
+    {
+      "claim": "Luka Doncic is out for the Lakers' Christmas Day game against the 76ers with a right quad contusion, suffered in the third quarter of Wednesday's loss to the Nuggets.",
+      "sources": [
+        "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
+        "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
+        "https://kornradio.com/sports/thursday-sports-december-24-2026/"
+      ]
+    },
+    {
+      "claim": "Stephen Curry became the 15th player in NBA history to reach 27,000 career points, scoring 32 in the Warriors' 114-109 loss at the Clippers on Wednesday, Dec. 23.",
+      "sources": [
+        "https://abcnews.com/Sports/wireStory/stephen-curry-15th-player-nba-history-27000-career-139162126",
+        "https://www.nbcbayarea.com/nba/golden-state-warriors/steph-curry-27k-points-all-time-scoring/4195285/",
+        "https://kornradio.com/sports/thursday-sports-december-24-2026/"
+      ]
+    }
+  ],
+  "signature_moments": [
+    "Stephen Curry hit 27,000 career points, 15th player ever (Dec. 23 at the Clippers)",
+    "Luka Doncic ruled out of Lakers vs. 76ers on Christmas Day (right quad contusion)"
+  ],
+  "game_of_the_night": null,
+  "notes": "Off day (Christmas Eve). Curry milestone came from the Dec. 23 slate, already covered in research/2026-12-23.json games; it is listed here as fresh news. Christmas Day lineup (one source, kornradio): Knicks vs Spurs 11 am, Celtics vs Heat 1:30 pm, Lakers vs 76ers 4 pm, Timberwolves vs Thunder 7 pm, Warriors vs Nuggets 9:30 pm CT; confirm before using.",
+  "cut": [
+    "James Harden moved into 10th on the NBA's all-time assists list (one source only: kornradio)",
+    "Anthony Edwards out for Christmas Day vs. Thunder (sources conflict: one preview lists him out, another says a return is likely)",
+    "Donte DiVincenzo questionable for a Christmas Day return (one source only: NBA.com)",
+    "Stephen Curry questionable for Christmas Day (only secondary blogs, not confirmed by 2 major outlets)",
+    "Full 5-game Christmas Day schedule with tip times (one source only)"
+  ]
+}
