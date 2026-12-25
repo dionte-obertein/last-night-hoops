@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-25T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-25T07:41:22-06:00 buzzer: built recap (off day, Christmas Eve had no games; Friday Player Spotlight adapted: on-this-day Bernard King's Christmas-record 60 (Knicks lost), Steph 27,000 career points, Christmas slate card with all 5 games, Wemby at the Garden (Cup final rematch), Luka out vs Sixers, SGA at MIN, Jokic 56-16-15 last Christmas and plays tonight; superlative number-first hook, final stat + follow line ending; Winward voice; 79.0 s; reality check passed)",
     "2026-12-25T08:14:30-06:00 whistle: checking",
-    "2026-12-25T08:24:00-06:00 whistle: approved (facts verified, 79.0 s, 3D style ok, audio ok)"
+    "2026-12-25T08:24:00-06:00 whistle: approved (facts verified, 79.0 s, 3D style ok, audio ok)",
+    "2026-12-25T08:45:11-06:00 coach: scheduled on Instagram and TikTok for 9:00 AM (customScheduled)"
   ],
   "check": {
     "by": "whistle",
@@ -32,5 +33,17 @@
       "Caption: 5 hashtags, no em dashes, numbers match."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b2e81709150bd720a475cbe",
+      "due": "2026-12-25T09:00:00-06:00",
+      "scheduled_at": "2026-12-25T08:45:04-06:00"
+    },
+    "tiktok": {
+      "id": "6b2e81771190b2fe849f394b",
+      "due": "2026-12-25T09:00:00-06:00",
+      "scheduled_at": "2026-12-25T08:45:11-06:00"
+    }
   }
 }
