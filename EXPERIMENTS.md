@@ -52,6 +52,8 @@ Suggested order when a slot frees (Jan 1 or earlier if Replay ends one): D in th
 
 Research note 2026-12-22 (Chalk): Virlo's sports data (posts Oct 6 to Nov 16, 2026, updated 2026-11-19) found sports videos that broke out had a median length of 62 s vs 51 s for all sports videos, "direct address" hooks broke out most often (27.6%) and question hooks least often (19.1%), and first frames with motion beat text-only frames (26.5% vs 23.8%). This lines up with our number-first hook test (it opens with a statement, not a question). Our own direct address data is thin (n=2), so this is a reason to keep it in the rotation, not a new rule.
 
+Research note 2026-12-25 (Chalk): Volume's daily sports and outdoors TikTok/Instagram tracker (704 posts by 347 accounts, measured 2026-12-25) has "pull the climax clip to second zero" as a top format (12 accounts, about 10x their usual views) and "two options, viewers pick the winner" close behind (7 accounts, about 10x). The first backs queued C (Game of the Night: finish first), the second backs queued A and our own head-to-head numbers (best TikTok and Instagram watch-through in SCORECARD 2026-12-23). Not NBA-only data, so it moves C and A up the queue, not into the rules. Both Active tests keep running to 2027-01-01: Replay called them too early on 2026-12-23 (4 test recaps).
+
 ## Finished
 
 ### Name + number cover headline (2026-12-05 to 2026-12-18): Dropped
