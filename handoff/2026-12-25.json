@@ -12,13 +12,25 @@
     "mode": "customScheduled",
     "due": "2026-12-25T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-25T07:41:22-06:00 buzzer: built recap (off day, Christmas Eve had no games; Friday Player Spotlight adapted: on-this-day Bernard King's Christmas-record 60 (Knicks lost), Steph 27,000 career points, Christmas slate card with all 5 games, Wemby at the Garden (Cup final rematch), Luka out vs Sixers, SGA at MIN, Jokic 56-16-15 last Christmas and plays tonight; superlative number-first hook, final stat + follow line ending; Winward voice; 79.0 s; reality check passed)",
-    "2026-12-25T08:14:30-06:00 whistle: checking"
+    "2026-12-25T08:14:30-06:00 whistle: checking",
+    "2026-12-25T08:24:00-06:00 whistle: approved (facts verified, 79.0 s, 3D style ok, audio ok)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-25T08:14:30-06:00"
+    "started": "2026-12-25T08:14:30-06:00",
+    "at": "2026-12-25T08:24:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken/on-screen claim is in research/2026-12-24.json news or spec fact_check with 2+ sources (King 60 Christmas record + Knicks lost, Jokic 56-16-15 DEN 142-138 OT first 55-15-15, Curry 27,000 15th ever, Luka out right quad contusion, Knicks beat Spurs in Cup final, 5-game slate).",
+      "Spot-checked myself: Fox Sports slate SAS@NYK 12:00, MIA@BOS 2:30, PHI@LAL 5:00, OKC@MIN 8:00, DEN@GSW 10:30 ET matches card; King 60 on 12/25/1984 with Nets winning 120-114 (landofbasketball box score, NBA.com, StatMuse); Jokic 56-pt triple-double in 142-138 OT win (CBS/AP, NBA.com, Sky).",
+      "Names and pronunciations: Jokic, Doncic, Luka, Wembanyama, Wemby, Gilgeous-Alexander all in pronunciations.json; made-up badges only; nothing disrespectful.",
+      "Video: HTTP 200, 79.0 s, 1080x1920, audio mean -18.2 dB / max -0.9 dB. 3D arena style throughout, feet grounded except jumps/dunks, no overlapping or cut-off text, on-screen numbers (60, 27000, 56, tip times, 10:30) match facts; Curry counter ticks up to 27000.",
+      "Cover at 1.3 s: big 60 / ON CHRISTMAS DAY over King layup, strong and readable.",
+      "Caption: 5 hashtags, no em dashes, numbers match."
+    ],
+    "fixed": []
   }
 }
