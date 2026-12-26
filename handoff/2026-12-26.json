@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-26",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2026-12-26T07:28:43-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-26.mp4",
+  "length_s": 75.3,
+  "thumbnailOffset": 1300,
+  "cover": "41 / ON CHRISTMAS",
+  "caption": "Who had the better NBA Christmas: Wemby or Jokic? NBA recap Christmas Day: Victor Wembanyama scored 41 with 13 rebounds and hit a late four-point play that fouled out Karl-Anthony Towns as the Spurs beat the Knicks 93-91 in the first Finals rematch, despite 32 from Jalen Brunson. Nikola Jokic had a 22-14-14 triple-double and Jamal Murray 27 as the Nuggets won 116-108 at Golden State. Shai Gilgeous-Alexander (38) and Jared McCain (31) led the Thunder past the Timberwolves 114-107, LeBron James and Bronny became the first father and son to face each other in an NBA game as the 76ers beat the Luka-less Lakers 126-104 behind Tyrese Maxey's 29, and the Celtics beat the Heat by 46 for their 11th straight win.\n\n#nba #nbachristmas #wemby #jokic #nbarecap",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-26T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-26T07:28:43-06:00 buzzer: built recap (Saturday head-to-head, 5 Christmas games: Wemby 41-13 + late 4-point play fouling out Towns, Spurs 93-91 at MSG vs Jokic 22-14-14, Nuggets 116-108 at GSW; quick hits SGA 38 + McCain 31 OKC 114-107 at MIN, LeBron (76ers) vs Bronny first father-son matchup, PHI 126-104 at LAL with Maxey 29, BOS 131-85 MIA for 11 straight; direct-address number-first hook, binary question ending; Winward voice; 75.3 s; reality check passed. Note: PHI-LAL 126-104 confirmed on ESPN + BVM Sports after Tipoff flagged a 126-121 conflict)"
+  ]
+}
