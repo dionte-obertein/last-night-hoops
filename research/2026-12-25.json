@@ -1,0 +1,401 @@
+{
+  "games_date": "2026-12-25",
+  "made_at": "2026-12-26T04:56:36-06:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "SAS",
+      "home": "NYK",
+      "final": {
+        "SAS": 93,
+        "NYK": 91
+      },
+      "quarters": {
+        "SAS": [
+          21,
+          33,
+          14,
+          25
+        ],
+        "NYK": [
+          18,
+          24,
+          19,
+          30
+        ],
+        "source": "NBA.com live blog end-of-quarter scores (SAS 21-18, 54-42, 68-61); Q4 derived from final"
+      },
+      "headline": "Wembanyama drops 41 and the Spurs hold off the Knicks 93-91 at MSG in the Finals rematch",
+      "facts": [
+        {
+          "claim": "Spurs beat the Knicks 93-91 at Madison Square Garden on Christmas Day.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "AP recap via Fox Sports (foxsports.com/articles/nba/wembanyama-uses-another-huge-game-on-christmas-to-make-sure-the-spurs-finish-the-knicks-this-time)",
+            "ESPN recap title: Spurs 93-91 Knicks (espn.com/nba/recap?gameId=401909097)"
+          ]
+        },
+        {
+          "claim": "Victor Wembanyama had 41 points and 13 rebounds.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "AP recap via Fox Sports (foxsports.com/articles/nba/wembanyama-uses-another-huge-game-on-christmas-to-make-sure-the-spurs-finish-the-knicks-this-time)"
+          ]
+        },
+        {
+          "claim": "Wembanyama's late four-point play put the Spurs ahead; it drew Karl-Anthony Towns' sixth foul, fouling him out. AP has it at 85-80 Spurs with 1:03 left.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "AP recap via Fox Sports (foxsports.com/articles/nba/wembanyama-uses-another-huge-game-on-christmas-to-make-sure-the-spurs-finish-the-knicks-this-time)"
+          ]
+        },
+        {
+          "claim": "Jalen Brunson led the Knicks with 32 points.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "It was the first Spurs-Knicks meeting since the 2026 NBA Finals.",
+          "sources": [
+            "AP recap via Fox Sports (foxsports.com/articles/nba/wembanyama-uses-another-huge-game-on-christmas-to-make-sure-the-spurs-finish-the-knicks-this-time)",
+            "AP roundup headline: LeBron lifts 76ers in LA return, Celtics stay hot and Spurs get by Knicks in NBA Finals rematch (sporty.com)"
+          ]
+        },
+        {
+          "claim": "Two years ago, in his first Christmas game at MSG, Wembanyama had 42 points and 18 rebounds in a Spurs loss.",
+          "sources": [
+            "AP recap via Fox Sports (foxsports.com/articles/nba/wembanyama-uses-another-huge-game-on-christmas-to-make-sure-the-spurs-finish-the-knicks-this-time)",
+            "NBC Sports 2024: Wembanyama 42 points 18 rebounds, Knicks win (nbcsports.com)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Wembanyama 41 pts, 13 reb",
+        "Brunson 32 pts, 7 reb, 5 ast",
+        "Hart 17 pts, 10 reb (NBA.com only)",
+        "Towns 15 pts, 11 reb, fouled out (fouled out is 2-source, line is NBA.com only)"
+      ],
+      "notes": "Closest game of the night. Only the four-point play has a clock from sources. Hart/Towns/Vassell lines are NBA.com only: writers need a second source before using the numbers."
+    },
+    {
+      "away": "MIA",
+      "home": "BOS",
+      "final": {
+        "MIA": 85,
+        "BOS": 131
+      },
+      "quarters": {
+        "MIA": [
+          24,
+          17,
+          18,
+          26
+        ],
+        "BOS": [
+          33,
+          27,
+          33,
+          38
+        ],
+        "source": "Q1-Q3 match on NBA.com and ESPN; Q4 derived from final"
+      },
+      "headline": "Celtics bury the Heat 131-85 on Christmas for an 11th straight win",
+      "facts": [
+        {
+          "claim": "Celtics beat the Heat 131-85, a 46-point margin.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "ESPN game page 401909098 (espn.com/nba/game/_/gameId/401909098/heat-celtics)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "Jayson Tatum scored 30 points.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "It is Boston's 11th straight win.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "Boston led 60-41 at halftime and 93-59 after three quarters.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "ESPN game page 401909098 (espn.com/nba/game/_/gameId/401909098/heat-celtics)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Tatum 30 pts (assists disputed: 9 vs 10, do not use)",
+        "Derrick White 20 pts on 8-of-12 (NBA.com only)",
+        "Giannis Antetokounmpo 21 pts, 7 reb for Miami (NBA.com only)"
+      ],
+      "notes": "Blowout. Only Tatum 30 and the streak are 2-source among player/team storylines."
+    },
+    {
+      "away": "PHI",
+      "home": "LAL",
+      "final": {
+        "PHI": 126,
+        "LAL": 104
+      },
+      "quarters": {
+        "PHI": [
+          26,
+          35,
+          34,
+          31
+        ],
+        "LAL": [
+          39,
+          24,
+          25,
+          16
+        ],
+        "source": "NBA.com live blog (LAL 39-26, LAL 63-61, PHI 95-88); Q4 derived from final"
+      },
+      "headline": "Maxey scores 29 as the 76ers beat the Lakers on Christmas in LeBron vs Bronny",
+      "facts": [
+        {
+          "claim": "The 76ers beat the Lakers in Los Angeles.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)",
+            "AP roundup headline: LeBron lifts 76ers in LA return, Celtics stay hot and Spurs get by Knicks in NBA Finals rematch (sporty.com)"
+          ]
+        },
+        {
+          "claim": "Tyrese Maxey scored 29 points.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "LeBron James had 24 points, 12 rebounds and 6 assists.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "LeBron James and his son Bronny faced each other as opponents, the first father and son to do so in the NBA.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "Luka Doncic did not play.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Maxey 29 pts",
+        "LeBron James 24 pts, 12 reb, 6 ast",
+        "Austin Reaves 21 pts, 6 ast through 3Q (NBA.com only)"
+      ],
+      "notes": "WARNING: final score is in question. NBA.com recap blog and Pump It Up say 126-104, but an NBA.com video slug reads 'game-recap-76ers-126-lakers-121'. Buzzer: confirm the Lakers' total on a box score before using the score or margin. Also an AP roundup headline says 'LeBron lifts 76ers in LA return', which suggests LeBron now plays for Philadelphia: confirm his team before writing."
+    },
+    {
+      "away": "OKC",
+      "home": "MIN",
+      "final": {
+        "OKC": 114,
+        "MIN": 107
+      },
+      "quarters": {
+        "OKC": [
+          26,
+          26,
+          28,
+          34
+        ],
+        "MIN": [
+          35,
+          21,
+          22,
+          29
+        ],
+        "source": "NBA.com live blog (MIN 35-26, MIN 56-52, OKC 80-78); Q4 derived from final"
+      },
+      "headline": "SGA scores 38 as the Thunder hold off the Timberwolves 114-107",
+      "facts": [
+        {
+          "claim": "Thunder beat the Timberwolves 114-107 in Minnesota.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)",
+            "Bleacher Report: SGA, Thunder beat T-Wolves, Christmas Day 2026"
+          ]
+        },
+        {
+          "claim": "Shai Gilgeous-Alexander scored 38 points.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "Jared McCain scored 31 points.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Gilgeous-Alexander 38 pts, 7 ast (assists: Pump It Up only)",
+        "McCain 31 pts",
+        "Dosunmu 17 pts (NBA.com only)"
+      ],
+      "notes": "Second-closest game. Team for McCain not stated in sources: confirm before writing."
+    },
+    {
+      "away": "DEN",
+      "home": "GSW",
+      "final": {
+        "DEN": 116,
+        "GSW": 108
+      },
+      "quarters": {
+        "DEN": [
+          24,
+          31,
+          37,
+          24
+        ],
+        "GSW": [
+          30,
+          29,
+          25,
+          24
+        ],
+        "source": "NBA.com live blog (GSW 30-24, GSW 59-55, DEN 92-84); Q4 derived from final"
+      },
+      "headline": "Jokic triple-double, Murray 27 as the Nuggets beat the Warriors 116-108",
+      "facts": [
+        {
+          "claim": "Nuggets beat the Warriors 116-108 in San Francisco on Christmas night.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)",
+            "AP: Jokic posts 205th career triple-double as Nuggets beat Warriors 116-108 (sfgate.com / ctpost.com)"
+          ]
+        },
+        {
+          "claim": "Nikola Jokic had a triple-double: 22 points, 14 rebounds, 14 assists.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "Jamal Murray led all scorers with 27 points.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        },
+        {
+          "claim": "Stephen Curry scored 23 points in the loss.",
+          "sources": [
+            "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+            "Pump It Up Magazine Christmas 2026 roundup, citing Reuters/AP (pumpitupmagazine.com/nba-christmas-day-2026-final-scores-roundup)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Jokic 22 pts, 14 reb, 14 ast",
+        "Murray 27 pts",
+        "Curry 23 pts"
+      ],
+      "notes": "Denver trailed at half (59-55) and led 92-84 after three."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Wembanyama 41 points, 13 rebounds and the go-ahead four-point play that fouled out Towns, Spurs 93-91 at MSG (NBA.com, AP)",
+    "Jokic triple-double (22-14-14) as Denver wins the Christmas nightcap at Golden State 116-108 (NBA.com, AP)",
+    "Celtics win by 46, 131-85 over Miami, their 11th straight (NBA.com, ESPN)"
+  ],
+  "game_of_the_night": {
+    "game": "SAS @ NYK",
+    "why": "Closest final of the night (2 points), first meeting since the 2026 NBA Finals, a 41-point star game, and a go-ahead four-point play in the last 1:03 that fouled out Towns. Runner-up: OKC @ MIN (7 points, SGA 38).",
+    "final_minutes": [
+      {
+        "clock": "1:03",
+        "score": "85-80 SAS",
+        "play": "Wembanyama hits a shot while fouled by Karl-Anthony Towns (Towns' sixth foul, he fouls out) and converts the four-point play.",
+        "sources": [
+          "AP recap via Fox Sports (foxsports.com/articles/nba/wembanyama-uses-another-huge-game-on-christmas-to-make-sure-the-spurs-finish-the-knicks-this-time)",
+          "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)"
+        ],
+        "note": "clock and score from AP; play confirmed by NBA.com"
+      },
+      {
+        "clock": "late",
+        "score": "unknown",
+        "play": "Wembanyama fouls Jalen Brunson on a three-point attempt, giving the Knicks a last chance.",
+        "sources": [
+          "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)"
+        ],
+        "single_source": true
+      },
+      {
+        "clock": "0:00",
+        "score": "93-91 SAS",
+        "play": "Final. Spurs hold on.",
+        "sources": [
+          "NBA.com Christmas Day 2026 recaps (nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights)",
+          "AP recap via Fox Sports (foxsports.com/articles/nba/wembanyama-uses-another-huge-game-on-christmas-to-make-sure-the-spurs-finish-the-knicks-this-time)",
+          "ESPN recap title: Spurs 93-91 Knicks (espn.com/nba/recap?gameId=401909097)"
+        ]
+      }
+    ]
+  },
+  "cut": [
+    "SAS@NYK: Knicks erased a 16-point deficit to tie it 79-79 (AP only)",
+    "SAS@NYK: Spurs lost the 2026 Finals 4-1; Knicks came back from 29 down in Game 4, a Finals record (AP only)",
+    "SAS@NYK: Wembanyama fifth player with multiple 40-point Christmas games (AP only)",
+    "SAS@NYK: Wembanyama youngest player with multiple 30-point Christmas games (NBA.com only)",
+    "SAS@NYK: Wembanyama 17 straight 25-point games (NBA.com only)",
+    "SAS@NYK: Wembanyama 18 points in the 4th quarter (Pump It Up only)",
+    "SAS@NYK: Wembanyama 19 of 22 free throws (AP only)",
+    "SAS@NYK: Spurs 27-6, best record; Knicks 15-16, fourth straight loss, first time under .500 after 30 games since 2021-22 (AP only)",
+    "SAS@NYK: Spurs shot 33.7% and 11-of-40 from three; Knicks 1-for-13 from three at half (NBA.com only)",
+    "SAS@NYK: De'Aaron Fox and Mitchell Robinson out (NBA.com only)",
+    "SAS@NYK: clock and score for Brunson's late three-shot foul (not found)",
+    "MIA@BOS: Tatum assists (NBA.com says both 9 and 10)",
+    "MIA@BOS: Boston led by as many as 43 (NBA.com; contradicts 46-point final margin)",
+    "MIA@BOS: 21 threes, 52.1% FG; Miami 34.1% (NBA.com only)",
+    "MIA@BOS: Tatum passed Jo Jo White for most 30-point Christmas games in Celtics history (NBA.com only)",
+    "MIA@BOS: Miami's second-largest loss of the Spoelstra era (NBA.com only)",
+    "MIA@BOS: Antetokounmpo 21/7, White 20 on 8-of-12 (NBA.com only)",
+    "PHI@LAL: final margin (126-104 vs 126-121 conflict on NBA.com)",
+    "PHI@LAL: 15-0 Philadelphia 4th-quarter run (Pump It Up only)",
+    "PHI@LAL: Philly outscored LA 37-22 in the 2nd quarter (NBA.com, contradicts its own quarter scores)",
+    "PHI@LAL: LeBron record 21st Christmas game, passed Oscar Robertson in Christmas assists (146) and Westbrook in Christmas steals (31) (NBA.com only)",
+    "PHI@LAL: Doncic injury reason, right quad contusion (NBA.com only)",
+    "OKC@MIN: Minnesota 7-0 run late to get within four (NBA.com only)",
+    "OKC@MIN: Minnesota's first Christmas home game (NBA.com only)",
+    "OKC@MIN: DiVincenzo returned from injury (NBA.com only)",
+    "DEN@GSW: Denver 3rd-quarter run (NBA.com says 8-0, Pump It Up says 12 straight: disagree)",
+    "DEN@GSW: Jokic 205th career triple-double (AP only, syndicated)",
+    "DEN@GSW: Jokic third career Christmas triple-double (NBA.com only)",
+    "DEN@GSW: Denver led by 11 going into the 4th (NBA.com, contradicts 92-84 quarter score)",
+    "DEN@GSW: Julian Strawther 19 off the bench (Pump It Up only)",
+    "OKC@MIN: Minnesota led after the 1st quarter and at half, OKC led after three (NBA.com quarter scores only)"
+  ]
+}
