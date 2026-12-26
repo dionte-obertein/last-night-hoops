@@ -12,13 +12,26 @@
     "mode": "customScheduled",
     "due": "2026-12-26T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-26T07:28:43-06:00 buzzer: built recap (Saturday head-to-head, 5 Christmas games: Wemby 41-13 + late 4-point play fouling out Towns, Spurs 93-91 at MSG vs Jokic 22-14-14, Nuggets 116-108 at GSW; quick hits SGA 38 + McCain 31 OKC 114-107 at MIN, LeBron (76ers) vs Bronny first father-son matchup, PHI 126-104 at LAL with Maxey 29, BOS 131-85 MIA for 11 straight; direct-address number-first hook, binary question ending; Winward voice; 75.3 s; reality check passed. Note: PHI-LAL 126-104 confirmed on ESPN + BVM Sports after Tipoff flagged a 126-121 conflict)",
-    "2026-12-26T08:14:30-06:00 whistle: checking"
+    "2026-12-26T08:14:30-06:00 whistle: checking",
+    "2026-12-26T08:15:38-06:00 whistle: approved (all facts 2-source + 3 web spot-checks, 75.3 s, audio ok, frames clean)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-26T08:14:30-06:00"
+    "started": "2026-12-26T08:14:30-06:00",
+    "at": "2026-12-26T08:15:38-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken/on-screen claim is in research/2026-12-25.json facts (93-91, Wemby 41-13, 4-point play fouling out Towns at 85-80 1:03, Brunson 32, first meeting since Finals; DEN 116-108, Jokic 22-14-14, Murray 27, Curry 23; OKC 114-107, SGA 38, McCain 31; Maxey 29, LeBron 24-12-6, father-son first, Luka out; BOS 131-85, Tatum 30, 11 straight) or spec fact_check with 2+ sources (PHI 126-104, LeBron with PHI, McCain on OKC)",
+      "Spot-checked by web: ESPN + US News/AP confirm SAS 93-91 NYK with Wemby 41-13; Sky Sports + Yahoo confirm PHI 126-104 LAL, LeBron vs Bronny first father-son, LeBron's return to LA with Philly; ESPN + CBS Boston + Yahoo confirm BOS 131-85, Tatum 30, 11th straight",
+      "Names/pronunciations: Wembanyama, Jokic, Gilgeous-Alexander, Maxey in pronunciations.json; made-up badges only; nothing disrespectful",
+      "Video: HTTP 200, 75.3 s, 1080x1920, audio mean -18.1 dB / max -1.1 dB",
+      "Frames (every 2 s + 0.5 s through the play): 3D arena style throughout, no flat cards besides cta, feet on floor, 4-point play ball visibly through the net, no overlapping or cut-off text, every on-screen score matches facts",
+      "Cover at 1.3 s: '41 ON CHRISTMAS' over Wemby dunk, big and readable",
+      "Caption: numbers match, 5 hashtags, no em dash"
+    ],
+    "fixed": []
   }
 }
