@@ -1,0 +1,492 @@
+{
+ "slug": "2026-12-26",
+ "games_date": "2026-12-25",
+ "date_label": "THU DEC 25",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "SAS",
+   "home": "NYK",
+   "card": {
+    "big": "41",
+    "kicker": "ON CHRISTMAS",
+    "punch": "OR JOKIC?",
+    "big_y": 640,
+    "scene": {
+     "team": "SAS",
+     "opp": "NYK",
+     "home": "NYK",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "dunk"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0,
+     "final": {
+      "SAS": 93,
+      "NYK": 91
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Forty-one. If you were opening presents, you missed Wemby at the Garden."
+    },
+    {
+     "say": "Or did Jokic have the better night?",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "13 REBOUNDS",
+    "scene": {
+     "opp": "NYK",
+     "home": "NYK",
+     "number": 1,
+     "player": "WEMBANYAMA",
+     "skin": "dark",
+     "final": {
+      "SAS": 93,
+      "NYK": 91
+     },
+     "spots": [
+      "paint",
+      "left-block",
+      "right-elbow",
+      "paint",
+      "top",
+      "right-block"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 41,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Spurs and Knicks, the first meeting since the Finals.",
+     "do": "stats"
+    },
+    {
+     "say": "Wemby: forty-one points, thirteen boards.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "SAS",
+   "home": "NYK",
+   "same_story": true,
+   "card": {
+    "team": "SAS",
+    "opp": "NYK",
+    "home": "NYK",
+    "shot": "three",
+    "number": 1,
+    "skin": "dark",
+    "period": "4TH",
+    "clock": "1:03",
+    "clock_label": "LEFT",
+    "spot": "right-wing",
+    "player": "WEMBANYAMA",
+    "before": {
+     "SAS": 81,
+     "NYK": 80
+    },
+    "after": {
+     "SAS": 85,
+     "NYK": 80
+    },
+    "label": "4-POINT PLAY",
+    "sub": "TOWNS FOULS OUT"
+   },
+   "lines": [
+    {
+     "say": "Then the dagger: a four-point play late.",
+     "do": "setup"
+    },
+    {
+     "say": "It fouled out Towns.",
+     "do": "shot"
+    },
+    {
+     "say": "Brunson had thirty-two. The Spurs hung on by two.",
+     "cap": "*93-91*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DEN",
+   "card": {
+    "first": "NIKOLA",
+    "last": "JOKIC",
+    "team": "DEN",
+    "badge": "14 REB \u00b7 14 AST",
+    "scene": {
+     "opp": "GSW",
+     "home": "GSW",
+     "player": "JOKIC",
+     "skin": "light",
+     "final": {
+      "DEN": 116,
+      "GSW": 108
+     },
+     "spots": [
+      "left-block",
+      "paint",
+      "right-elbow",
+      "ft-line",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 22,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Now Jokic, in San Francisco.",
+     "do": "stats"
+    },
+    {
+     "say": "Twenty-two points, fourteen rebounds, fourteen assists.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "DEN",
+   "home": "GSW",
+   "same_story": true,
+   "card": {
+    "title": "NUGGETS WIN",
+    "final": {
+     "DEN": 116,
+     "GSW": 108
+    },
+    "label": "ROAD WIN",
+    "note": "MURRAY 27",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DEN",
+     "opp": "GSW",
+     "home": "GSW",
+     "final": {
+      "DEN": 116,
+      "GSW": 108
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Murray had twenty-seven. Steph, twenty-three in the loss.",
+     "do": "score"
+    },
+    {
+     "say": "Denver by eight. So: Wemby or Jokic?",
+     "cap": "*116-108*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "OKC",
+   "card": {
+    "first": "SHAI",
+    "last": "GILGEOUS-ALEXANDER",
+    "team": "OKC",
+    "badge": "McCAIN 31",
+    "scene": {
+     "opp": "MIN",
+     "home": "MIN",
+     "number": 2,
+     "player": "GILGEOUS-ALEXANDER",
+     "skin": "dark",
+     "final": {
+      "OKC": 114,
+      "MIN": 107
+     },
+     "spots": [
+      "right-elbow",
+      "paint",
+      "left-elbow",
+      "ft-line",
+      "paint",
+      "left-midrange"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 38,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Also on Christmas: SGA dropped thirty-eight in Minnesota.",
+     "do": "stats"
+    },
+    {
+     "say": "Jared McCain added thirty-one. Thunder by seven.",
+     "cap": "*114-107*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHI",
+   "card": {
+    "first": "LEBRON",
+    "last": "JAMES",
+    "team": "PHI",
+    "badge": "12 REB \u00b7 6 AST",
+    "scene": {
+     "opp": "LAL",
+     "home": "LAL",
+     "player": "JAMES",
+     "skin": "dark",
+     "final": {
+      "PHI": 126,
+      "LAL": 104
+     },
+     "spots": [
+      "paint",
+      "left-wing",
+      "paint",
+      "right-block",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 24,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "In LA, LeBron came back as a Sixer and faced his son Bronny.",
+     "do": "stats"
+    },
+    {
+     "say": "The first father and son ever to face off in the NBA.",
+     "cap": "*FATHER VS SON*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "PHI",
+   "home": "LAL",
+   "same_story": true,
+   "card": {
+    "title": "SIXERS WIN",
+    "final": {
+     "PHI": 126,
+     "LAL": 104
+    },
+    "label": "IN L.A.",
+    "note": "MAXEY 29",
+    "scene": {
+     "mode": "walkoff",
+     "team": "LAL",
+     "opp": "PHI",
+     "home": "LAL",
+     "final": {
+      "PHI": 126,
+      "LAL": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "LeBron had twenty-four and twelve. Maxey scored twenty-nine.",
+     "do": "score"
+    },
+    {
+     "say": "With Luka out, Philly won by twenty-two.",
+     "cap": "*126-104*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "card": {
+    "top": "CELTICS OVER HEAT",
+    "value": "+46",
+    "label": "",
+    "sub": "11 STRAIGHT WINS",
+    "team": "BOS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "MIA",
+     "home": "BOS",
+     "final": {
+      "BOS": 131,
+      "MIA": 85
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Boston buried Miami by forty-six.",
+     "do": "number"
+    },
+    {
+     "say": "Tatum scored thirty. That's eleven straight wins.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "WEMBY 41 & 13",
+     "OR JOKIC 22-14-14?"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Better Christmas: Wemby or Jokic?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Who had the better NBA Christmas: Wemby or Jokic? NBA recap Christmas Day: Victor Wembanyama scored 41 with 13 rebounds and hit a late four-point play that fouled out Karl-Anthony Towns as the Spurs beat the Knicks 93-91 in the first Finals rematch, despite 32 from Jalen Brunson. Nikola Jokic had a 22-14-14 triple-double and Jamal Murray 27 as the Nuggets won 116-108 at Golden State. Shai Gilgeous-Alexander (38) and Jared McCain (31) led the Thunder past the Timberwolves 114-107, LeBron James and Bronny became the first father and son to face each other in an NBA game as the 76ers beat the Luka-less Lakers 126-104 behind Tyrese Maxey's 29, and the Celtics beat the Heat by 46 for their 11th straight win.",
+  "hashtags": [
+   "#nba",
+   "#nbachristmas",
+   "#wemby",
+   "#jokic",
+   "#nbarecap"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Spurs 93, Knicks 91 at MSG; Wembanyama 41 pts 13 reb; Brunson 32; first meeting since 2026 Finals",
+   "sources": [
+    "research/2026-12-25.json facts (NBA.com Christmas live blog)",
+    "AP recap via Fox Sports",
+    "ESPN recap 401909097"
+   ]
+  },
+  {
+   "claim": "Late Wembanyama four-point play fouled out Towns; 85-80 Spurs with 1:03 left (before score 81-80 is arithmetic from the 4-point play)",
+   "sources": [
+    "AP recap via Fox Sports",
+    "NBA.com Christmas live blog"
+   ]
+  },
+  {
+   "claim": "Wembanyama #1, skin dark",
+   "sources": [
+    "13 earlier verified specs (Spurs roster, NBA.com)",
+    "ESPN player page"
+   ]
+  },
+  {
+   "claim": "Nuggets 116, Warriors 108 in SF; Jokic 22-14-14; Murray 27 led all scorers; Curry 23",
+   "sources": [
+    "research facts: NBA.com live blog",
+    "AP via SFGate/CT Post",
+    "Pump It Up (Reuters/AP)"
+   ]
+  },
+  {
+   "claim": "Thunder 114, Timberwolves 107 in Minnesota; SGA 38; McCain 31 for OKC",
+   "sources": [
+    "AP via ABC News: 'Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain'",
+    "Yahoo Sports: SGA, Jared McCain fuel Thunder",
+    "NBA.com live blog"
+   ]
+  },
+  {
+   "claim": "76ers 126, Lakers 104 in LA; LeBron (now with Philadelphia, LA return) 24-12-6; Maxey 29; Luka out",
+   "sources": [
+    "ESPN recap header 76ers 126-104 Lakers (gameId 401909099)",
+    "BVM Sports: LeBron, Bronny make NBA history as 76ers beat Lakers 126-104 (24-12-6, Maxey 29)",
+    "Yahoo: '76ers beat Luka-less Lakers in his return to L.A.'",
+    "AP roundup headline 'LeBron lifts 76ers in LA return'",
+    "NBA.com live blog"
+   ]
+  },
+  {
+   "claim": "LeBron and Bronny the first father and son to face each other in an NBA game",
+   "sources": [
+    "NBA.com live blog",
+    "BVM Sports",
+    "Pump It Up (Reuters/AP)"
+   ]
+  },
+  {
+   "claim": "Celtics 131, Heat 85 (46 pts); Tatum 30; 11th straight win",
+   "sources": [
+    "NBA.com live blog",
+    "ESPN game page 401909098",
+    "Pump It Up (Reuters/AP)"
+   ]
+  },
+  {
+   "claim": "SGA #2 skin dark; Jokic skin light; LeBron skin dark (no number shown: Philly number not verified)",
+   "sources": [
+    "earlier verified specs",
+    "team rosters"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "LeBron's and Jokic's jersey numbers not shown (LeBron's 76ers number not 2-source checked)",
+  "Exact court spot of the four-point play not reported: the right-wing three is an illustration",
+  "Reaves 25 (one source), Wemby 4th-quarter/FT splits, Knicks 16-point comeback, Jokic 205th triple-double, Tatum assists: one source only, cut",
+  "Newsy Today lists PHI-LAL as 124-107: outlier vs ESPN/BVM/NerdSports/NBA.com 126-104, ignored"
+ ]
+}

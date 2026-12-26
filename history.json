@@ -687,5 +687,26 @@
   ],
   "voice": "Winward (ElevenLabs)",
   "length_s": 79.0
+ },
+ {
+  "slug": "2026-12-26",
+  "games_date": "2026-12-25",
+  "stories": [
+   "Wemby 41-13, late 4-point play fouls out Towns, Spurs 93-91 at MSG (Finals rematch, Brunson 32)",
+   "Jokic 22-14-14, Murray 27, Nuggets 116-108 at GSW (Steph 23)",
+   "SGA 38 + McCain 31, Thunder 114-107 at MIN",
+   "LeBron (now a Sixer) vs Bronny, first father-son matchup; 76ers 126-104 at LAL, Maxey 29, Luka out",
+   "Celtics 131-85 over Heat, Tatum 30, 11 straight"
+  ],
+  "structure": "Head-to-head opener 'Who had the better night?' Wemby 41-13 vs Jokic 22-14-14 (Saturday, full slate: 5 Christmas games), then quick hits on every game",
+  "hook_type": "direct address",
+  "hook": "Forty-one. If you were opening presents, you missed Wemby at the Garden.",
+  "ending": "binary comment question",
+  "cover": "41 / ON CHRISTMAS (hook, 1.3 s)",
+  "experiments": [
+   "1 number-first hook ('Forty-one.' as the first spoken words, 41 on screen at once)",
+   "2 question caption (first line: 'Who had the better NBA Christmas: Wemby or Jokic?')"
+  ],
+  "voice": "elevenlabs Winward"
  }
 ]
