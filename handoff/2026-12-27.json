@@ -12,13 +12,29 @@
     "mode": "customScheduled",
     "due": "2026-12-27T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-27T07:18:11-06:00 buzzer: built Sunday classic recap (8 games, games Dec 26): Flagg 41-15 youngest ever leads, Nets-Pelicans Brown Jr. three play card, then every game; superlative number-first hook, final stat + follow ending; Winward voice; 78.7 s; reality check passed",
-    "2026-12-27T08:20:41-06:00 whistle: render glitch in the Brown Jr. play card (ball trail drawn as orange squares over the shooter, about 22.5 to 23.2 s); fixed the engine trail texture, re-rendering now; stays 'checking', do not post the current video"
+    "2026-12-27T08:20:41-06:00 whistle: render glitch in the Brown Jr. play card (ball trail drawn as orange squares over the shooter, about 22.5 to 23.2 s); fixed the engine trail texture, re-rendering now; stays 'checking', do not post the current video",
+    "2026-12-27T09:31:50-06:00 whistle: approved after fix (re-rendered with round ball trail; facts verified; 78.7 s; audio ok). Post time 9:00 passed, post as soon as possible"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-27T08:14:08-06:00"
+    "started": "2026-12-27T08:14:08-06:00",
+    "at": "2026-12-27T09:31:50-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: all 8 finals and every spoken/on-screen stat are in research/2026-12-26.json facts or the spec fact_check with 2+ sources (Flagg 41-15 youngest ever 40-15, Brown Jr. three to 110-106 at 55.9, Randle 33, Zion 29, Reid season-high 31, Isaiah Joe led DET, Bane 29, Morant 35-9, Riley, Hendricks)",
+      "Spot-checked on the web: Flagg youngest 40-15 + 117-109 (NBA.com, theScore, Bleacher Report); Isaiah Joe led Pistons 115-106 (AP via Toledo Blade/WaPo, CBS Chicago); Nets 113-110 with Randle 33, Zion 29, Brown three after Porter basket for 110-106 (AP via ABC News, ESPN)",
+      "Margins check: Mavs by 8, Wizards by 10, Pistons by 9, Grizzlies +22, Nets by 3 = closest finish",
+      "First video REJECTED: Brown Jr. play card (about 22.5 to 23.2 s) drew the ball trail as stacked orange squares over the shooter, ball inside a box",
+      "Fixed: engine/court.js trail sprites now use a soft round texture (were untextured squares, only visible on close jump-shot cameras); re-rendered full video",
+      "New video: 78.7 s, HTTP 200 and matches the pushed file, audio mean -18.0 dB; frames every 2 s + the play at 4 fps: 3D arena only, trail now a soft glow, three goes through the net, no floating, no text collisions; cover at 1.5 s = 41 & 15 ASSISTS headline",
+      "Caption: 5 hashtags, no em dash, numbers match. 9:00 AM slot was missed during the re-render: schedule 15 minutes from now per RUNBOOK"
+    ],
+    "fixed": [
+      "engine/court.js: ball-trail sprites given a round soft texture (no more orange squares)",
+      "videos/2026-12-27.mp4 + .jpg re-rendered with the fix (same spec, same voice)"
+    ]
   }
 }
