@@ -733,5 +733,25 @@
   ],
   "voice": "elevenlabs Winward",
   "length_s": 78.7
+ },
+ {
+  "slug": "2026-12-27-power-ranking",
+  "games_date": "2026-12-21..2026-12-26",
+  "stories": [
+   "#5 Tatum OT dagger vs POR + 30 on Christmas, Celtics 11 straight",
+   "#4 Bane 30 (7 threes) + 29, two Magic wins",
+   "#3 Murray 39 at LAL + 27 on Christmas, Nuggets 3-0",
+   "#2 Wemby 41-13 at MSG, Spurs 3-0 (sat Monday)",
+   "#1 Flagg 29, 39-15, 41-15 = 109 pts, Mavs 3-0, youngest 40-15",
+   "Just missed: SGA 38, Booker 40, Quickley 40"
+  ],
+  "structure": "power_ranking",
+  "hook_type": "shocking number",
+  "hook": "A hundred nine points. Three games. Three wins. Two with fifteen assists. Who is this week's number one?",
+  "ending": "binary comment question",
+  "cover": "109 / 3 GAMES · 3 WINS (hook, 1.5 s)",
+  "experiments": [],
+  "voice": "elevenlabs Winward",
+  "length_s": 75.8
  }
 ]

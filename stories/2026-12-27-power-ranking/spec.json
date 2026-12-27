@@ -1,0 +1,468 @@
+{
+ "slug": "2026-12-27-power-ranking",
+ "games_date": "2026-12-26",
+ "date_label": "DEC 21-26",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "DAL",
+   "home": "DAL",
+   "card": {
+    "big": "109",
+    "kicker": "3 GAMES · 3 WINS",
+    "punch": "WHO'S NO. 1?",
+    "big_y": 640,
+    "scene": {
+     "team": "DAL",
+     "opp": "SAC",
+     "home": "SAC",
+     "skin": "light",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0
+    }
+   },
+   "lines": [
+    {
+     "say": "A hundred nine points. Three games. Three wins."
+    },
+    {
+     "say": "Two with fifteen assists. Who is this week's number one?",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "rank": 5,
+   "card": {
+    "first": "JAYSON",
+    "last": "TATUM",
+    "team": "BOS",
+    "badge": "11 STRAIGHT WINS",
+    "scene": {
+     "team": "BOS",
+     "opp": "MIA",
+     "home": "BOS",
+     "number": 0,
+     "player": "TATUM",
+     "skin": "dark",
+     "final": {
+      "BOS": 131,
+      "MIA": 85
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 30,
+       "label": "ON CHRISTMAS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five: Tatum. The overtime dagger three against Portland,"
+    },
+    {
+     "say": "then thirty in a forty-six-point Christmas win over Miami.",
+     "do": "stats"
+    },
+    {
+     "say": "Boston has won eleven straight.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ORL",
+   "rank": 4,
+   "card": {
+    "first": "DESMOND",
+    "last": "BANE",
+    "team": "ORL",
+    "badge": "7 THREES MONDAY",
+    "scene": {
+     "team": "ORL",
+     "opp": "SAC",
+     "home": "ORL",
+     "player": "BANE",
+     "skin": "medium",
+     "final": {
+      "ORL": 136,
+      "SAC": 103
+     },
+     "spots": [
+      "left-wing",
+      "right-corner",
+      "top",
+      "left-corner",
+      "right-wing",
+      "top",
+      "deep"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 30,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four: Desmond Bane. Thirty with seven threes on Monday,",
+     "do": "stats"
+    },
+    {
+     "say": "then twenty-nine last night. Two Magic wins.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DEN",
+   "rank": 3,
+   "card": {
+    "first": "JAMAL",
+    "last": "MURRAY",
+    "team": "DEN",
+    "badge": "NUGGETS 3-0",
+    "scene": {
+     "team": "DEN",
+     "opp": "LAL",
+     "home": "LAL",
+     "player": "MURRAY",
+     "skin": "medium",
+     "final": {
+      "DEN": 132,
+      "LAL": 110
+     },
+     "spots": [
+      "right-elbow",
+      "left-wing",
+      "paint",
+      "top",
+      "right-corner",
+      "left-elbow"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 39,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three: Jamal Murray. Thirty-nine in a blowout of the Lakers,",
+     "do": "stats"
+    },
+    {
+     "say": "then twenty-seven on Christmas. Denver went three and oh.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "SAS",
+   "rank": 2,
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "number": 1,
+    "team": "SAS",
+    "skin": "dark",
+    "stats": [
+     {
+      "v": "41",
+      "k": "PTS XMAS",
+      "hi": true
+     },
+     {
+      "v": "13",
+      "k": "REB"
+     },
+     {
+      "v": "3-0",
+      "k": "SPURS"
+     }
+    ],
+    "badge": "AT THE GARDEN"
+   },
+   "lines": [
+    {
+     "say": "Number two: Wemby.",
+     "do": "jersey"
+    },
+    {
+     "say": "Forty-one and thirteen at the Garden on Christmas.",
+     "do": "stats"
+    },
+    {
+     "say": "The Spurs went three and oh, even with him sitting Monday.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "DAL",
+   "rank": 1,
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "number": 32,
+    "team": "DAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "109",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "15",
+      "k": "AST TWICE"
+     },
+     {
+      "v": "3-0",
+      "k": "WEEK"
+     }
+    ],
+    "badge": "NO. 1 THIS WEEK"
+   },
+   "lines": [
+    {
+     "say": "Number one: Cooper Flagg.",
+     "do": "jersey"
+    },
+    {
+     "say": "Twenty-nine. Then thirty-nine with fifteen assists. Then forty-one and fifteen.",
+     "do": "stats"
+    },
+    {
+     "say": "The youngest ever with forty and fifteen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "DAL",
+   "same_story": true,
+   "card": {
+    "top": "FLAGG THIS WEEK",
+    "value": "109",
+    "label": "POINTS IN 3 WINS",
+    "sub": "MAVS 3-0",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DAL",
+     "opp": "PHX",
+     "home": "DAL",
+     "final": {
+      "DAL": 117,
+      "PHX": 109
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "That's more than thirty-six a night.",
+     "do": "number"
+    },
+    {
+     "say": "And Dallas never lost.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "OKC",
+   "card": {
+    "first": "SHAI",
+    "last": "GILGEOUS-ALEXANDER",
+    "team": "OKC",
+    "badge": "JUST MISSED",
+    "scene": {
+     "team": "OKC",
+     "opp": "MIN",
+     "home": "MIN",
+     "number": 2,
+     "player": "GILGEOUS-ALEXANDER",
+     "skin": "dark",
+     "final": {
+      "OKC": 114,
+      "MIN": 107
+     },
+     "spots": [
+      "right-elbow",
+      "paint",
+      "left-midrange",
+      "ft-line",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 38,
+       "label": "ON CHRISTMAS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Just missed: SGA's thirty-eight on Christmas,",
+     "do": "stats"
+    },
+    {
+     "say": "and forty-point nights from Booker and Quickley.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "FLAGG 109 IN 3 WINS",
+     "OR WEMBY 41 & 13?"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "So who's really number one: Flagg or Wemby?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment, and follow for next week's top five.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA power rankings this week: the top 5 players from Dec 21 to 26. #1 Cooper Flagg scored 109 points in three Mavericks wins, with 39 points and 15 assists in Sacramento and 41 and 15 against Phoenix, the youngest 40-15 game in NBA history. #2 Victor Wembanyama had 41 and 13 on Christmas at Madison Square Garden as the Spurs went 3-0. #3 Jamal Murray scored 39 against the Lakers and 27 on Christmas in a 3-0 Nuggets week, #4 Desmond Bane had 30 with seven threes and then 29, and #5 Jayson Tatum hit the overtime dagger vs Portland and scored 30 on Christmas as Boston won its 11th straight.",
+  "hashtags": [
+   "#nba",
+   "#nbapowerrankings",
+   "#cooperflagg",
+   "#wemby",
+   "#basketball"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Week = games Mon Dec 21 to Sat Dec 26 (Sunday games not played yet at run time)",
+   "sources": [
+    "research/2026-12-21 .. 2026-12-26.json"
+   ]
+  },
+  {
+   "claim": "Flagg 29 in Mavs 128-118 win at GSW (Tue); 39 pts + career-high 15 ast in 117-111 win at SAC (Wed); 41 pts 15 ast in 117-109 win vs PHX (Sat) = 109 pts, 3-0; Dallas played no other games Dec 21-26",
+   "sources": [
+    "research/2026-12-22.json (3+ sources)",
+    "research/2026-12-23.json (3 sources)",
+    "research/2026-12-26.json + CBS Texas, AP via WaPo",
+    "slates in research files: DAL only on Dec 22, 23, 26"
+   ]
+  },
+  {
+   "claim": "Flagg youngest ever with 40 pts and 15 ast in a game",
+   "sources": [
+    "Yahoo Sports",
+    "NBA.com news + video"
+   ]
+  },
+  {
+   "claim": "Wembanyama 41 pts 13 reb, Spurs 93-91 at MSG on Christmas; sat out Mon vs MIL (Spurs won 118-103); Spurs beat BKN 94-90 Wed -> 3-0 week",
+   "sources": [
+    "research/2026-12-25.json (NBA.com, AP via Fox, ESPN)",
+    "AP via TSN/WRAL 'Harper, Castle lead short-handed Spurs past Bucks 118-103 with Wembanyama sitting out' + NBA.com 'Wembanyama misses game vs Bucks'",
+    "research/2026-12-23.json (3 sources)"
+   ]
+  },
+  {
+   "claim": "Murray 39 in Nuggets 132-110 win at LAL (Wed); 27 in 116-108 win at GSW (Christmas); Nuggets beat LAC 126-88 Mon -> 3-0",
+   "sources": [
+    "research/2026-12-23.json (3 sources)",
+    "research/2026-12-25.json (2 sources)",
+    "research/2026-12-21.json (3 sources)"
+   ]
+  },
+  {
+   "claim": "Bane 30 pts with seven 3s in Magic 136-103 win vs SAC (Mon); 29 in 94-84 win vs TOR (Sat)",
+   "sources": [
+    "research/2026-12-21.json (3 sources)",
+    "research/2026-12-26.json (Yahoo, GMA)"
+   ]
+  },
+  {
+   "claim": "Tatum OT 3 put Boston up 101-95 vs POR (107-104 OT win, Wed); 30 pts in 131-85 win vs MIA (Christmas); Celtics 11 straight wins",
+   "sources": [
+    "research/2026-12-23.json (2 sources)",
+    "research/2026-12-25.json (2 sources)",
+    "stories/2026-12-26 fact_check (11 straight)"
+   ]
+  },
+  {
+   "claim": "SGA 38 on Christmas; Booker 40 (Mon at MIN); Quickley 40 (Tue at WAS, loss)",
+   "sources": [
+    "research/2026-12-25.json",
+    "research/2026-12-21.json",
+    "research/2026-12-22.json"
+   ]
+  },
+  {
+   "claim": "Jerseys/skins: Flagg 32 light, Wemby 1 dark, Tatum 0 dark, SGA 2 dark (earlier specs); Bane medium, Murray medium (photos), numbers omitted",
+   "sources": [
+    "earlier verified specs",
+    "team roster photos"
+   ]
+  },
+  {
+   "claim": "Jokic 22-14-14 triple-double on Christmas; Luka 39 in Lakers 109-108 win vs IND (Mon); Bane 30+29=59; Flagg 109/3=36.3",
+   "sources": [
+    "research/2026-12-25.json (NBA.com, AP)",
+    "research/2026-12-21.json",
+    "arithmetic"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Wemby 25 vs Nets (NerdSports only): not used",
+  "Flagg tied career-high 15 ast on Sat (CBS Texas only): said 'fifteen' only",
+  "Murray's Monday line unknown: not used",
+  "Bane's Wednesday game (loss to CHA) left out: said 'two Magic wins' for the two games named"
+ ]
+}
