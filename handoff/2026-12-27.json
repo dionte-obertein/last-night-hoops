@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-27T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-27T07:18:11-06:00 buzzer: built Sunday classic recap (8 games, games Dec 26): Flagg 41-15 youngest ever leads, Nets-Pelicans Brown Jr. three play card, then every game; superlative number-first hook, final stat + follow ending; Winward voice; 78.7 s; reality check passed",
     "2026-12-27T08:20:41-06:00 whistle: render glitch in the Brown Jr. play card (ball trail drawn as orange squares over the shooter, about 22.5 to 23.2 s); fixed the engine trail texture, re-rendering now; stays 'checking', do not post the current video",
-    "2026-12-27T09:31:50-06:00 whistle: approved after fix (re-rendered with round ball trail; facts verified; 78.7 s; audio ok). Post time 9:00 passed, post as soon as possible"
+    "2026-12-27T09:31:50-06:00 whistle: approved after fix (re-rendered with round ball trail; facts verified; 78.7 s; audio ok). Post time 9:00 passed, post as soon as possible",
+    "2026-12-27T09:45:13-06:00 coach: 9:00 slot had passed, scheduled on Instagram + TikTok for 10:00 AM Central"
   ],
   "check": {
     "by": "whistle",
@@ -36,5 +37,17 @@
       "engine/court.js: ball-trail sprites given a round soft texture (no more orange squares)",
       "videos/2026-12-27.mp4 + .jpg re-rendered with the fix (same spec, same voice)"
     ]
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b3132887b4f623d927cf0cc",
+      "due": "2026-12-27T10:00:00-06:00",
+      "scheduled_at": "2026-12-27T09:45:12-06:00"
+    },
+    "tiktok": {
+      "id": "6b313289becfa98201832ef5",
+      "due": "2026-12-27T10:00:00-06:00",
+      "scheduled_at": "2026-12-27T09:45:13-06:00"
+    }
   }
 }
