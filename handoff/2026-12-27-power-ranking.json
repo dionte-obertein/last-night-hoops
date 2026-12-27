@@ -12,10 +12,11 @@
     "mode": "customScheduled",
     "due": "2026-12-27T16:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-27T08:14:02-06:00 buzzer: built Weekly Power Ranking (games Dec 21-26): #5 Tatum, #4 Bane, #3 Murray, #2 Wemby, #1 Flagg 109 pts in a 3-0 week; shocking number hook, binary comment question ending; Winward voice; 75.8 s; reality check passed",
-    "2026-12-27T08:20:41-06:00 whistle: approved (facts verified, 3D style ok, 75.8 s, audio ok)"
+    "2026-12-27T08:20:41-06:00 whistle: approved (facts verified, 3D style ok, 75.8 s, audio ok)",
+    "2026-12-27T08:45:07-06:00 coach: scheduled on Instagram and TikTok for 4:00 PM Central (customScheduled)"
   ],
   "check": {
     "by": "whistle",
@@ -30,5 +31,17 @@
       "Caption: 5 hashtags, no em dash, numbers match"
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b3124724276e63d638f4de7",
+      "due": "2026-12-27T16:00:00-06:00",
+      "scheduled_at": "2026-12-27T08:45:06-06:00"
+    },
+    "tiktok": {
+      "id": "6b312473d0309689438c5d2c",
+      "due": "2026-12-27T16:00:00-06:00",
+      "scheduled_at": "2026-12-27T08:45:07-06:00"
+    }
   }
 }
