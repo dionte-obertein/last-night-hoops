@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-27-power-ranking",
+  "type": "power_ranking",
+  "made_by": "buzzer",
+  "made_at": "2026-12-27T08:14:02-06:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2026-12-27-power-ranking.mp4",
+  "length_s": 75.8,
+  "thumbnailOffset": 1500,
+  "cover": "109 / 3 GAMES · 3 WINS",
+  "caption": "NBA power rankings this week: the top 5 players from Dec 21 to 26. #1 Cooper Flagg scored 109 points in three Mavericks wins, with 39 points and 15 assists in Sacramento and 41 and 15 against Phoenix, the youngest 40-15 game in NBA history. #2 Victor Wembanyama had 41 and 13 on Christmas at Madison Square Garden as the Spurs went 3-0. #3 Jamal Murray scored 39 against the Lakers and 27 on Christmas in a 3-0 Nuggets week, #4 Desmond Bane had 30 with seven threes and then 29, and #5 Jayson Tatum hit the overtime dagger vs Portland and scored 30 on Christmas as Boston won its 11th straight.\n\n#nba #nbapowerrankings #cooperflagg #wemby #basketball",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2026-12-27T16:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2026-12-27T08:14:02-06:00 buzzer: built Weekly Power Ranking (games Dec 21-26): #5 Tatum, #4 Bane, #3 Murray, #2 Wemby, #1 Flagg 109 pts in a 3-0 week; shocking number hook, binary comment question ending; Winward voice; 75.8 s; reality check passed"
+  ]
+}
