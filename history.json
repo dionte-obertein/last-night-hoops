@@ -337,9 +337,9 @@
   "hook_type": "contradiction",
   "hook": "Wemby scored thirty in the NBA Cup final. Tatum scored fourteen. And Tatum's the one holding the MVP trophy.",
   "ending": "binary comment question",
-  "cover": "30 / WEMBY \u00b7 NO CUP (hook, 1.5 s)",
+  "cover": "30 / WEMBY · NO CUP (hook, 1.5 s)",
   "experiments": [
-   "1 name + number cover (30 / WEMBY \u00b7 NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
+   "1 name + number cover (30 / WEMBY · NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
    "2 send line not used (comment question day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -406,9 +406,9 @@
   "hook_type": "shocking number",
   "hook": "Forty-six points. Fifteen boards. Eight assists. And Wemby's Spurs were down twenty-four. That's number one.",
   "ending": "seamless loop",
-  "cover": "46 / WEMBY \u00b7 DOWN 24 (hook, 1.3 s)",
+  "cover": "46 / WEMBY · DOWN 24 (hook, 1.3 s)",
   "experiments": [
-   "1 name + number cover (46 / WEMBY \u00b7 DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
+   "1 name + number cover (46 / WEMBY · DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
    "2 send line not used (seamless loop day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -565,7 +565,7 @@
   "hook_type": "contradiction",
   "hook": "A hundred twenty-eight points this week. Four games. Four wins. And this week's number one is not Luka.",
   "ending": "seamless loop",
-  "cover": "128 / 4 GAMES \u00b7 4 WINS (hook, 1.3 s)",
+  "cover": "128 / 4 GAMES · 4 WINS (hook, 1.3 s)",
   "experiments": [],
   "voice": "Winward (ElevenLabs)",
   "length_s": 71.7
@@ -708,5 +708,30 @@
    "2 question caption (first line: 'Who had the better NBA Christmas: Wemby or Jokic?')"
   ],
   "voice": "elevenlabs Winward"
+ },
+ {
+  "slug": "2026-12-27",
+  "games_date": "2026-12-26",
+  "stories": [
+   "Flagg 41 pts 15 ast, youngest ever 40-15 game, Mavs rally past Suns 117-109",
+   "Mikel Brown Jr. 3 with 55.9 left, Randle 33, Nets 113-110 over Pelicans (Zion 29)",
+   "Naz Reid season-high 31, Hornets 111-107 at ATL",
+   "Isaiah Joe leads Pistons 115-106 at CHI",
+   "Bane 29, Magic 94-84 over cold Raptors",
+   "Morant 35-9 in loss, Wizards 123-113 (Will Riley)",
+   "Pacers hold off Jazz 118-114",
+   "Grizzlies 122-100 at LAC (Hendricks)"
+  ],
+  "structure": "Classic recap (Sunday, full slate: 8 games), Flagg historic 41-15 leads, then every game",
+  "hook_type": "superlative",
+  "hook": "Forty-one points. Fifteen assists. Cooper Flagg. Nobody this young has ever done that in the NBA.",
+  "ending": "strong final stat + follow line",
+  "cover": "41 / & 15 ASSISTS / YOUNGEST EVER (hook, 1.5 s)",
+  "experiments": [
+   "1 number-first hook ('Forty-one points. Fifteen assists. Cooper Flagg.' as the first spoken words, 41 on screen at once)",
+   "2 question caption (first line: \"Was Cooper Flagg's 41 and 15 the best NBA game of the week?\")"
+  ],
+  "voice": "elevenlabs Winward",
+  "length_s": 78.7
  }
 ]

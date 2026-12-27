@@ -1,0 +1,591 @@
+{
+ "slug": "2026-12-27",
+ "games_date": "2026-12-26",
+ "date_label": "SAT DEC 26",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "DAL",
+   "home": "DAL",
+   "card": {
+    "big": "41",
+    "kicker": "& 15 ASSISTS",
+    "punch": "YOUNGEST EVER",
+    "big_y": 640,
+    "scene": {
+     "team": "DAL",
+     "opp": "PHX",
+     "home": "DAL",
+     "number": 32,
+     "player": "FLAGG",
+     "skin": "light",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "dunk"
+     ],
+     "freeze": 0.7,
+     "freeze_cam": 0,
+     "final": {
+      "DAL": 117,
+      "PHX": 109
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Forty-one points. Fifteen assists. Cooper Flagg."
+    },
+    {
+     "say": "Nobody this young has ever done that in the NBA.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DAL",
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "team": "DAL",
+    "badge": "15 ASSISTS",
+    "scene": {
+     "opp": "PHX",
+     "home": "DAL",
+     "number": 32,
+     "player": "FLAGG",
+     "skin": "light",
+     "final": {
+      "DAL": 117,
+      "PHX": 109
+     },
+     "spots": [
+      "paint",
+      "right-elbow",
+      "left-wing",
+      "paint",
+      "ft-line",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 41,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Dallas trailed Phoenix. Then Flagg took over.",
+     "do": "stats"
+    },
+    {
+     "say": "Forty-one points, and fifteen assists for everybody else.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "DAL",
+   "home": "DAL",
+   "same_story": true,
+   "card": {
+    "title": "MAVS RALLY",
+    "final": {
+     "DAL": 117,
+     "PHX": 109
+    },
+    "label": "COMEBACK WIN",
+    "note": "FLAGG 41 & 15",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DAL",
+     "opp": "PHX",
+     "home": "DAL",
+     "final": {
+      "DAL": 117,
+      "PHX": 109
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Mavs win by eight.",
+     "cap": "*117-109*",
+     "do": "score"
+    },
+    {
+     "say": "And stay for the closest finish of the night.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "BKN",
+   "home": "BKN",
+   "card": {
+    "team": "BKN",
+    "opp": "NOP",
+    "home": "BKN",
+    "shot": "three",
+    "skin": "dark",
+    "period": "4TH",
+    "clock": "55.9",
+    "clock_label": "LEFT",
+    "spot": "right-wing",
+    "player": "BROWN JR.",
+    "before": {
+     "BKN": 107,
+     "NOP": 106
+    },
+    "after": {
+     "BKN": 110,
+     "NOP": 106
+    },
+    "label": "BIG THREE",
+    "sub": "RANDLE 33"
+   },
+   "lines": [
+    {
+     "say": "Pelicans at Nets, under a minute left.",
+     "do": "setup"
+    },
+    {
+     "say": "Mikel Brown Junior lets it fly from deep. Splash.",
+     "do": "shot"
+    },
+    {
+     "say": "Julius Randle scored thirty-three. Brooklyn hangs on by three.",
+     "cap": "*113-110*",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "NOP",
+   "same_story": true,
+   "card": {
+    "first": "ZION",
+    "last": "WILLIAMSON",
+    "team": "NOP",
+    "badge": "ZION 29",
+    "scene": {
+     "team": "NOP",
+     "opp": "BKN",
+     "home": "BKN",
+     "player": "WILLIAMSON",
+     "skin": "dark",
+     "final": {
+      "NOP": 110,
+      "BKN": 113
+     },
+     "spots": [
+      "paint",
+      "left-block",
+      "paint",
+      "right-block",
+      "paint"
+     ],
+     "shots": [
+      "dunk",
+      "layup",
+      "dunk",
+      "layup",
+      "dunk"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 29,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Zion bullied his way to twenty-nine.",
+     "do": "stats"
+    },
+    {
+     "say": "Still not enough for New Orleans.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "CHA",
+   "card": {
+    "first": "NAZ",
+    "last": "REID",
+    "team": "CHA",
+    "badge": "SEASON HIGH",
+    "scene": {
+     "opp": "ATL",
+     "home": "ATL",
+     "player": "REID",
+     "skin": "medium",
+     "final": {
+      "CHA": 111,
+      "ATL": 107
+     },
+     "spots": [
+      "top",
+      "left-wing",
+      "paint",
+      "right-corner",
+      "left-elbow"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 31,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "In Atlanta, Naz Reid dropped a season-high thirty-one.",
+     "do": "stats"
+    },
+    {
+     "say": "Hornets edge the Hawks by four.",
+     "cap": "*111-107*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "DET",
+   "home": "CHI",
+   "card": {
+    "title": "PISTONS WIN",
+    "final": {
+     "DET": 115,
+     "CHI": 106
+    },
+    "label": "IN CHICAGO",
+    "note": "ISAIAH JOE",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DET",
+     "opp": "CHI",
+     "home": "CHI",
+     "final": {
+      "DET": 115,
+      "CHI": 106
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Isaiah Joe led Detroit to a nine-point win in Chicago.",
+     "cap": "*115-106*",
+     "do": "score"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "ORL",
+   "card": {
+    "first": "DESMOND",
+    "last": "BANE",
+    "team": "ORL",
+    "badge": "MAGIC RALLY",
+    "scene": {
+     "opp": "TOR",
+     "home": "ORL",
+     "player": "BANE",
+     "skin": "medium",
+     "final": {
+      "ORL": 94,
+      "TOR": 84
+     },
+     "spots": [
+      "right-wing",
+      "left-corner",
+      "top",
+      "right-elbow",
+      "left-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 29,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Desmond Bane scored twenty-nine,",
+     "do": "stats"
+    },
+    {
+     "say": "and Orlando came back on an ice-cold Toronto.",
+     "cap": "*94-84*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "POR",
+   "card": {
+    "first": "JA",
+    "last": "MORANT",
+    "team": "POR",
+    "badge": "9 ASSISTS",
+    "scene": {
+     "opp": "WAS",
+     "home": "WAS",
+     "player": "MORANT",
+     "skin": "dark",
+     "final": {
+      "POR": 113,
+      "WAS": 123
+     },
+     "spots": [
+      "paint",
+      "right-elbow",
+      "paint",
+      "left-wing",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Ja Morant put up thirty-five for Portland,",
+     "do": "stats"
+    },
+    {
+     "say": "but Will Riley sparked the Wizards to a ten-point win.",
+     "cap": "*123-113*",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "UTA",
+   "home": "UTA",
+   "card": {
+    "title": "PACERS HOLD ON",
+    "final": {
+     "IND": 118,
+     "UTA": 114
+    },
+    "label": "IN UTAH",
+    "note": "RALLY FALLS SHORT",
+    "scene": {
+     "mode": "walkoff",
+     "team": "UTA",
+     "opp": "IND",
+     "home": "UTA",
+     "final": {
+      "IND": 118,
+      "UTA": 114
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Utah rallied hard in the fourth against Indiana.",
+     "do": "score"
+    },
+    {
+     "say": "Just short. Pacers by four.",
+     "cap": "*118-114*",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "MEM",
+   "card": {
+    "top": "GRIZZLIES ROUT CLIPPERS",
+    "value": "+22",
+    "label": "",
+    "sub": "HENDRICKS LEADS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MEM",
+     "opp": "LAC",
+     "home": "LAC",
+     "final": {
+      "MEM": 122,
+      "LAC": 100
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Memphis beat the Clippers by twenty-two,",
+     "do": "number"
+    },
+    {
+     "say": "led by Taylor Hendricks.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "41 PTS · 15 AST",
+     "YOUNGEST EVER"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Final stat: forty and fifteen. Youngest ever.",
+     "do": "ask"
+    },
+    {
+     "say": "Tired of keeping up with the NBA? We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Was Cooper Flagg's 41 and 15 the best NBA game of the week? NBA recap last night: Flagg had 41 points and 15 assists, becoming the youngest player in NBA history with a 40-point, 15-assist game, as the Mavericks rallied past the Suns 117-109. Mikel Brown Jr. hit a 3 with 55.9 seconds left and Julius Randle scored 33 as the Nets beat Zion and the Pelicans 113-110. Naz Reid's season-high 31 lifted the Hornets past the Hawks 111-107, Desmond Bane's 29 led the Magic past the Raptors 94-84, and Ja Morant's 35 wasn't enough as the Wizards beat the Blazers 123-113. Also: Pistons 115-106 at Chicago, Pacers held off the Jazz 118-114, and the Grizzlies beat the Clippers 122-100.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#cooperflagg",
+   "#mavericks",
+   "#basketball"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Mavericks 117, Suns 109 in Dallas; came from behind (rally)",
+   "sources": [
+    "research facts: ESPN recap 401910193",
+    "CBS Texas",
+    "AP via Washington Post"
+   ]
+  },
+  {
+   "claim": "Flagg 41 pts, 15 ast; youngest player in NBA history with 40+ pts and 15+ ast in a game",
+   "sources": [
+    "Yahoo Sports (youngest player in NBA history with at least 40 points, 15 assists)",
+    "NBA.com news 'cooper-flagg-40-points-15-assists' + NBA.com video 'becomes youngest to score 40+ points, 15+ assists'",
+    "AOL (same AP-style headline)"
+   ]
+  },
+  {
+   "claim": "Flagg #32, skin light",
+   "sources": [
+    "verified in earlier specs (stories/2026-12-20 power ranking, 4 specs)",
+    "Mavericks roster"
+   ]
+  },
+  {
+   "claim": "Nets 113, Pelicans 110 in Brooklyn; Randle 33; Zion 29; Brown Jr. 3 after Porter Jr. basket made it 110-106 with 55.9 left (before 107-106 = arithmetic)",
+   "sources": [
+    "research facts: AP via ABC News",
+    "VAVEL play-by-play and box",
+    "ESPN recap 401910190"
+   ]
+  },
+  {
+   "claim": "Hornets 111, Hawks 107 in Atlanta; Naz Reid season-high 31",
+   "sources": [
+    "AP via Yahoo",
+    "GMA News roundup",
+    "ESPN recap 401910188"
+   ]
+  },
+  {
+   "claim": "Pistons 115, Bulls 106 in Chicago; Isaiah Joe led Detroit",
+   "sources": [
+    "AP via ABC News: 'Joe hits key 3-pointer, finishes with season-best 28 points as Pistons top Bulls 115-106'",
+    "Archysport: 'Isaiah Joe Leads Pistons to 115-106 Road Win Over Bulls'",
+    "CBS Chicago (score)"
+   ]
+  },
+  {
+   "claim": "Magic 94, Raptors 84; Bane 29; Orlando came from behind vs cold-shooting Raptors",
+   "sources": [
+    "Yahoo Sports headline",
+    "GMA News",
+    "The Sports Leader headline"
+   ]
+  },
+  {
+   "claim": "Wizards 123, Blazers 113; Morant 35 pts 9 ast; Will Riley sparked Washington",
+   "sources": [
+    "NBA.com Blazers video title",
+    "GMA News",
+    "JOX FM headline",
+    "ESPN recap 401910187"
+   ]
+  },
+  {
+   "claim": "Pacers 118, Jazz 114 in Utah; Jazz 4th-quarter rally fell just short",
+   "sources": [
+    "ESPN recap 401910189",
+    "GMA News",
+    "107.5 The Game headline"
+   ]
+  },
+  {
+   "claim": "Grizzlies 122, Clippers 100 in Inglewood; Hendricks led Memphis",
+   "sources": [
+    "NBA.com game recap video",
+    "VAVEL",
+    "Legion Report",
+    "NerdSports headline"
+   ]
+  },
+  {
+   "claim": "Skin tones: Flagg light, Zion dark, Randle dark, Morant dark (earlier specs); Brown Jr. dark, Reid medium, Bane medium (photos); numbers omitted where not verified this run",
+   "sources": [
+    "earlier specs",
+    "team roster photos"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Dallas trailed by 14 / 15-2 closing run (CBS Texas only, conflicts with an 11-0 run headline): said only 'was behind'",
+  "Isaiah Joe season-best 28 (AP only): said only that he led Detroit",
+  "Pelicans 7 straight losses (AP only): badge changed to plain text",
+  "Flagg 15-16 FT and tying his career-high 15 assists (CBS Texas only)",
+  "Nets franchise record 10+ threes in 31 straight (AP only)",
+  "Fears layup score (sources conflict)"
+ ]
+}
