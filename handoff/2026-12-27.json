@@ -12,8 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-27T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
     "2026-12-27T07:18:11-06:00 buzzer: built Sunday classic recap (8 games, games Dec 26): Flagg 41-15 youngest ever leads, Nets-Pelicans Brown Jr. three play card, then every game; superlative number-first hook, final stat + follow ending; Winward voice; 78.7 s; reality check passed"
-  ]
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-27T08:14:08-06:00"
+  }
 }
