@@ -1,0 +1,446 @@
+{
+ "games_date": "2026-12-26",
+ "made_at": "2026-12-27T10:56:42+00:00",
+ "slate": "full",
+ "games": [
+  {
+   "away": "NOP",
+   "home": "BKN",
+   "final": {
+    "NOP": 110,
+    "BKN": 113
+   },
+   "quarters": {
+    "NOP": [
+     27,
+     28,
+     22,
+     33
+    ],
+    "BKN": [
+     28,
+     29,
+     24,
+     32
+    ],
+    "source": "VAVEL box only (Q1 28-27 BKN stated directly); sums match final. Single source."
+   },
+   "headline": "Mikel Brown Jr.'s late threes and Julius Randle's 33 get the Nets past Zion and the Pelicans 113-110",
+   "facts": [
+    {
+     "claim": "Nets beat the Pelicans 113-110 in Brooklyn.",
+     "sources": [
+      "ESPN recap title: Nets 113-110 Pelicans (espn.com/nba/recap?gameId=401910190)",
+      "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+      "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+     ]
+    },
+    {
+     "claim": "Julius Randle had 33 points (12 of 24 FG) and 9 rebounds.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+      "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+     ]
+    },
+    {
+     "claim": "Zion Williamson scored 29 points on 12 of 23 shooting for New Orleans.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+      "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+     ]
+    },
+    {
+     "claim": "Trey Murphy III scored 27 points on 8 of 12 shooting for Brooklyn.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+      "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+     ]
+    },
+    {
+     "claim": "Mikel Brown Jr. scored 23 points with five 3-pointers.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+      "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+     ]
+    },
+    {
+     "claim": "Brown Jr. hit a 3-pointer right after a Michael Porter Jr. basket to put Brooklyn up 110-106 with 55.9 seconds left.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+      "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+     ]
+    },
+    {
+     "claim": "Jeremiah Fears' late layup cut the Nets' lead to one before Brooklyn closed it out.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+      "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Randle 33 pts, 9 reb, 12-24 FG",
+    "Williamson 29 pts, 12-23 FG",
+    "Murphy III 27 pts, 8-12 FG",
+    "Brown Jr. 23 pts, 5 threes"
+   ],
+   "notes": "Per VAVEL box, Porter Jr. (19) and Saddiq Bey (17) played for New Orleans. Score after Fears layup derives to 111-110 (VAVEL: Zion dunk, Brown 1-of-2 FT, Fears layup); my AP read said 110-110, so don't say a score there."
+  },
+  {
+   "away": "CHA",
+   "home": "ATL",
+   "final": {
+    "CHA": 111,
+    "ATL": 107
+   },
+   "quarters": {
+    "note": "Not found in 2 sources this run; writers need their own sources for quarter scores."
+   },
+   "headline": "Naz Reid drops a season-high 31 as the Hornets edge the Hawks 111-107 in Atlanta",
+   "facts": [
+    {
+     "claim": "Hornets beat the Hawks 111-107 in Atlanta.",
+     "sources": [
+      "ESPN recap title: Hornets 111-107 Hawks (espn.com/nba/recap?gameId=401910188)",
+      "AP via Yahoo Sports (sports.yahoo.com/nba/articles/naz-reid-scores-season-high-231054358.html)",
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)"
+     ]
+    },
+    {
+     "claim": "Naz Reid scored a season-high 31 points for Charlotte.",
+     "sources": [
+      "AP via Yahoo Sports (sports.yahoo.com/nba/articles/naz-reid-scores-season-high-231054358.html)",
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)"
+     ]
+    },
+    {
+     "claim": "Dyson Daniels had 22 points and 14 rebounds for Atlanta.",
+     "sources": [
+      "AP via Yahoo Sports (sports.yahoo.com/nba/articles/naz-reid-scores-season-high-231054358.html)",
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Reid 31 pts (season high)",
+    "Daniels 22 pts, 14 reb"
+   ],
+   "notes": "Close game, but late-play details are AP-only (see cut)."
+  },
+  {
+   "away": "PHX",
+   "home": "DAL",
+   "final": {
+    "PHX": 109,
+    "DAL": 117
+   },
+   "quarters": {
+    "note": "Not found in 2 sources this run; writers need their own sources for quarter scores."
+   },
+   "headline": "Cooper Flagg goes for 41 and 15 assists as the Mavericks rally past the Suns 117-109",
+   "facts": [
+    {
+     "claim": "Mavericks beat the Suns 117-109 in Dallas.",
+     "sources": [
+      "ESPN recap title: Mavericks 117-109 Suns (espn.com/nba/recap?gameId=401910193)",
+      "CBS Texas (cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026)",
+      "AP via Washington Post headline: Cooper Flagg has 41 points, 15 assists as Mavericks rally past Suns 117-109"
+     ]
+    },
+    {
+     "claim": "Cooper Flagg had 41 points and 15 assists.",
+     "sources": [
+      "CBS Texas (cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026)",
+      "AP via Washington Post headline: Cooper Flagg has 41 points, 15 assists as Mavericks rally past Suns 117-109"
+     ]
+    },
+    {
+     "claim": "Dallas came from behind to win (a rally/comeback win).",
+     "sources": [
+      "CBS Texas (cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026)",
+      "AP via Washington Post headline: Cooper Flagg has 41 points, 15 assists as Mavericks rally past Suns 117-109"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Flagg 41 pts, 15 ast, 13-23 FG, 15-16 FT (shooting line CBS Texas only)"
+   ],
+   "notes": "Lots of good single-source detail in cut (14-pt deficit, youngest 40/15 claim, Gafford go-ahead alley-oop). Find second sources before using."
+  },
+  {
+   "away": "TOR",
+   "home": "ORL",
+   "final": {
+    "TOR": 84,
+    "ORL": 94
+   },
+   "quarters": {
+    "note": "Not found in 2 sources this run; writers need their own sources for quarter scores."
+   },
+   "headline": "Desmond Bane scores 29 as the Magic rally past a cold-shooting Raptors team 94-84",
+   "facts": [
+    {
+     "claim": "Magic beat the Raptors 94-84 in Orlando.",
+     "sources": [
+      "ESPN recap title: Magic 94-84 Raptors (espn.com/nba/recap?gameId=401910191)",
+      "Yahoo Sports headline: Orlando Magic defeat Toronto Raptors 94-84 behind Desmond Bane's 29 points",
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)"
+     ]
+    },
+    {
+     "claim": "Desmond Bane led Orlando with 29 points.",
+     "sources": [
+      "Yahoo Sports headline (sports.yahoo.com/nba/articles/orlando-magic-defeat-toronto-raptors-031940429.html)",
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)"
+     ]
+    },
+    {
+     "claim": "Orlando came from behind against a Raptors team that shot poorly.",
+     "sources": [
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)",
+      "The Sports Leader headline: Desmond Bane, Magic rally past cold-shooting Raptors"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Bane 29 pts"
+   ],
+   "notes": ""
+  },
+  {
+   "away": "DET",
+   "home": "CHI",
+   "final": {
+    "DET": 115,
+    "CHI": 106
+   },
+   "quarters": {
+    "note": "Not found in 2 sources this run; writers need their own sources for quarter scores."
+   },
+   "headline": "Pistons beat the Bulls 115-106 in Chicago",
+   "facts": [
+    {
+     "claim": "Pistons beat the Bulls 115-106 at the United Center.",
+     "sources": [
+      "ESPN recap title: Pistons 115-106 Bulls (espn.com/nba/recap?gameId=401910192)",
+      "CBS Chicago (cbsnews.com/chicago/news/pistons-top-bulls-115-106)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "No 2-source stat lines found within the research cap."
+  },
+  {
+   "away": "POR",
+   "home": "WAS",
+   "final": {
+    "POR": 113,
+    "WAS": 123
+   },
+   "quarters": {
+    "note": "Not found in 2 sources this run; writers need their own sources for quarter scores."
+   },
+   "headline": "Will Riley sparks the Wizards past Ja Morant and the Blazers 123-113",
+   "facts": [
+    {
+     "claim": "Wizards beat the Trail Blazers 123-113 in Washington.",
+     "sources": [
+      "ESPN recap title: Wizards 123-113 Trail Blazers (espn.com/nba/recap?gameId=401910187)",
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)",
+      "NBA.com Blazers video: Ja Morant Highlights (35 PTS, 9 AST), Trail Blazers 113 Washington Wizards 123"
+     ]
+    },
+    {
+     "claim": "Ja Morant had 35 points and 9 assists for Portland in the loss.",
+     "sources": [
+      "NBA.com Blazers video title (nba.com/blazers/videos/ja-morant-highlights-35-pts-9-ast-...)",
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)"
+     ]
+    },
+    {
+     "claim": "Will Riley sparked the Wizards.",
+     "sources": [
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)",
+      "JOX FM headline: Will Riley sparks Wizards in triumph over Trail Blazers"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Morant 35 pts, 9 ast"
+   ],
+   "notes": "Riley's 24 and 9 is GMA only."
+  },
+  {
+   "away": "IND",
+   "home": "UTA",
+   "final": {
+    "IND": 118,
+    "UTA": 114
+   },
+   "quarters": {
+    "note": "Not found in 2 sources this run; writers need their own sources for quarter scores."
+   },
+   "headline": "Pacers hold off a furious fourth-quarter Jazz rally to win 118-114 in Utah",
+   "facts": [
+    {
+     "claim": "Pacers beat the Jazz 118-114 in Utah.",
+     "sources": [
+      "ESPN recap title: Pacers 118-114 Jazz (espn.com/nba/recap?gameId=401910189)",
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)"
+     ]
+    },
+    {
+     "claim": "Utah's fourth-quarter rally came up just short.",
+     "sources": [
+      "GMA News scores roundup (gmanetwork.com/news/sports/basketball/1013829)",
+      "107.5 The Game headline: Furious 4th quarter Jazz rally comes up just short as Pacers prevail"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Siakam 20/8 and Markkanen 19/8 are GMA only."
+  },
+  {
+   "away": "MEM",
+   "home": "LAC",
+   "final": {
+    "MEM": 122,
+    "LAC": 100
+   },
+   "quarters": {
+    "note": "Not found in 2 sources this run; writers need their own sources for quarter scores."
+   },
+   "headline": "Grizzlies rout the Clippers 122-100 in Inglewood behind Taylor Hendricks",
+   "facts": [
+    {
+     "claim": "Grizzlies beat the Clippers 122-100 on the road.",
+     "sources": [
+      "NBA.com video: Game Recap: Grizzlies 122, Clippers 100 (Dec. 26)",
+      "VAVEL (vavel.com/en-us/nba/2026/12/26/1285188)",
+      "Legion Report recap"
+     ]
+    },
+    {
+     "claim": "Taylor Hendricks led Memphis.",
+     "sources": [
+      "VAVEL headline: Taylor Hendricks shines in road NBA rout",
+      "NerdSports headline: Hendricks Leads 122-100 Win"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Hendricks' stat line not found in 2 sources."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Cooper Flagg: 41 points and 15 assists as Dallas rallied past Phoenix 117-109 (CBS Texas, AP via Washington Post)",
+  "Mikel Brown Jr.'s 3 put Brooklyn up 110-106 with 55.9 left in a 113-110 win over New Orleans (AP via ABC News, VAVEL)",
+  "Naz Reid's season-high 31 in Charlotte's 111-107 win at Atlanta (AP via Yahoo, GMA)"
+ ],
+ "game_of_the_night": {
+  "game": "NOP @ BKN",
+  "why": "Closest game of the night (3 points) and the only one with late lead swings: New Orleans took a 102-101 lead with 3:20 left, Brooklyn answered on Brown Jr.'s threes, and the Pelicans got within one in the last 14 seconds before a final 30-foot try fell short. Two 29+ scorers (Randle 33, Zion 29). Runners-up: PHX @ DAL (Flagg 41/15 comeback, but an 8-point final) and CHA @ ATL (4 points, late details single-source).",
+  "final_minutes": [
+   {
+    "clock": "4:16",
+    "score": "98-97 BKN",
+    "play": "Saddiq Bey cuts the Nets' lead to one, capping six straight Pelicans points.",
+    "sources": [
+     "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "3:20",
+    "score": "102-101 NOP",
+    "play": "Michael Porter Jr. layup finishes an 11-3 Pelicans run and gives New Orleans the lead.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "",
+    "score": "104-104",
+    "play": "Mikel Brown Jr. 3-pointer ties it.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "1:58",
+    "score": "107-104 BKN",
+    "play": "Randle pull-up jumper, then a Brown Jr. mid-range shot, puts Brooklyn up three (VAVEL wording).",
+    "sources": [
+     "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:55.9",
+    "score": "110-106 BKN",
+    "play": "After a Porter Jr. basket, Brown Jr. answers with a 3-pointer.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+     "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+    ]
+   },
+   {
+    "clock": "",
+    "score": "",
+    "play": "Zion Williamson dunk, then Brown Jr. makes 1 of 2 free throws.",
+    "sources": [
+     "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:14",
+    "score": "one-point game",
+    "play": "Jeremiah Fears layup cuts it to one (clock from AP only; exact score not confirmed).",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)",
+     "VAVEL live play-by-play and box (vavel.com/en-us/nba/2026/12/26/1285171)"
+    ]
+   },
+   {
+    "clock": "",
+    "score": "113-110 BKN",
+    "play": "Randle makes two free throws.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:00",
+    "score": "113-110 BKN (final)",
+    "play": "Saddiq Bey's 30-foot 3-pointer at the end falls short.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/julius-randle-scores-33-leads-nets-113-110-139191242)"
+    ],
+    "single_source": true
+   }
+  ]
+ },
+ "cut": [
+  "NOP@BKN: Nets set a franchise record with 10+ threes in 31 straight games (AP only)",
+  "NOP@BKN: Pelicans have lost 7 straight and 10 of 11; Nets won 3 of last 4, 5-11 at home (AP only)",
+  "NOP@BKN: Fears layup made it 110-110 (my AP read; VAVEL sequence gives 111-110). Conflict, dropped",
+  "CHA@ATL: Reid's go-ahead basket with 1:05 left (AP only)",
+  "CHA@ATL: Sion James steal with 10 seconds left, Alexander-Walker missed tying 3 (AP only)",
+  "CHA@ATL: Okongwu 29 and 8, Schroder 20 and 5, Miller 19, Dort 19 with four 3s (AP only)",
+  "CHA@ATL: Daniels' 22 was a season high (AP only); Reid 10 rebounds (GMA only)",
+  "CHA@ATL: Hornets won 7 of 8; Hawks beat CHA by 47 and 14 earlier; Jalen Johnson out with left ankle sprain (AP only)",
+  "PHX@DAL: Dallas trailed by 14 late in the 3rd and finished on a 15-2 run (CBS Texas only); an '11-0 run' (Dallas Sports Journal headline) conflicts",
+  "PHX@DAL: Flagg youngest ever with 40 points and 15 assists; tied career-high 15 assists (CBS Texas only)",
+  "PHX@DAL: Gafford alley-oop from Flagg broke 109-109 tie with 1:29 left (CBS Texas only)",
+  "PHX@DAL: Booker 31 pts; Kyrie Irving and P.J. Washington out; Mavs 4 straight wins (CBS Texas only)",
+  "TOR@ORL: RJ Barrett 28 pts, 9 reb; Bane 6 ast (GMA only)",
+  "DET@CHI: John Collins lost early (one site only); Duncan Robinson sealed the win late (VAVEL only)",
+  "POR@WAS: Will Riley 24 pts, 9 reb (GMA only)",
+  "IND@UTA: Siakam 20 pts 8 ast; Markkanen 19 pts 8 reb (GMA only)"
+ ]
+}
