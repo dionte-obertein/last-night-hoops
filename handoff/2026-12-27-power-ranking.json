@@ -12,12 +12,23 @@
     "mode": "customScheduled",
     "due": "2026-12-27T16:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
-    "2026-12-27T08:14:02-06:00 buzzer: built Weekly Power Ranking (games Dec 21-26): #5 Tatum, #4 Bane, #3 Murray, #2 Wemby, #1 Flagg 109 pts in a 3-0 week; shocking number hook, binary comment question ending; Winward voice; 75.8 s; reality check passed"
+    "2026-12-27T08:14:02-06:00 buzzer: built Weekly Power Ranking (games Dec 21-26): #5 Tatum, #4 Bane, #3 Murray, #2 Wemby, #1 Flagg 109 pts in a 3-0 week; shocking number hook, binary comment question ending; Winward voice; 75.8 s; reality check passed",
+    "2026-12-27T08:20:41-06:00 whistle: approved (facts verified, 3D style ok, 75.8 s, audio ok)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-27T08:14:19-06:00"
+    "started": "2026-12-27T08:14:19-06:00",
+    "at": "2026-12-27T08:20:41-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken/on-screen claim is in research facts Dec 21-26 (Flagg 29/39-15/41-15 = 109 in 3 DAL wins, Wemby 41-13 at MSG + Spurs 3-0 with him sitting Mon, Murray 39 and 27 + DEN 3-0, Bane 30 w/ 7 threes and 29, Tatum OT three vs POR + 30 in 131-85 Christmas win + 11 straight, SGA 38, Booker 40, Quickley 40)",
+      "Spot-checked on the web: Flagg youngest ever 40-15 (NBA.com, theScore, Bleacher Report), Mavs 117-109",
+      "Arithmetic ok: 29+39+41=109, 109/3=36.3 (\"more than thirty-six a night\")",
+      "Video: 75.8 s, HTTP 200, audio mean -18.1 dB; 3D arena throughout, #5..#1 rank badges, no text collisions, cover at 1.5 s = big 109 headline, readable",
+      "Caption: 5 hashtags, no em dash, numbers match"
+    ],
+    "fixed": []
   }
 }
