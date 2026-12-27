@@ -12,8 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-27T16:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
     "2026-12-27T08:14:02-06:00 buzzer: built Weekly Power Ranking (games Dec 21-26): #5 Tatum, #4 Bane, #3 Murray, #2 Wemby, #1 Flagg 109 pts in a 3-0 week; shocking number hook, binary comment question ending; Winward voice; 75.8 s; reality check passed"
-  ]
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-27T08:14:19-06:00"
+  }
 }
