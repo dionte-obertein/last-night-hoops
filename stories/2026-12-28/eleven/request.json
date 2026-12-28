@@ -4,10 +4,6 @@
  "voice_settings": {},
  "lines": [
   {
-   "id": "5c62d4d4878c9cd3",
-   "text": "Forty points. Austin Reeves. Playing through a fever."
-  },
-  {
    "id": "0f6c43e6278692a6",
    "text": "Top five. Wait till you see number one."
   },
@@ -18,14 +14,6 @@
   {
    "id": "f4b8ae41b2b75ed9",
    "text": "Knicks over Brooklyn, sixteenth straight time."
-  },
-  {
-   "id": "6b1e5505b5bb5a16",
-   "text": "Number four. Miami led Charlotte by twenty-two."
-  },
-  {
-   "id": "5affbddd84d42ec2",
-   "text": "Gone."
   },
   {
    "id": "c17342e75173ecd7",
@@ -40,10 +28,6 @@
    "text": "Comeback complete."
   },
   {
-   "id": "28ffecedc042439a",
-   "text": "Number three. Tie-reese Max-ee: thirty-nine."
-  },
-  {
    "id": "f77a9e2b2309904d",
    "text": "Sixers escape the Clippers by two."
   },
@@ -54,10 +38,6 @@
   {
    "id": "a10d4536cb501982",
    "text": "Under thirty seconds left, both free throws."
-  },
-  {
-   "id": "398386743374711b",
-   "text": "Warriors by one."
   },
   {
    "id": "acda05acc90d6378",
@@ -76,16 +56,8 @@
    "text": "Denver's fourth straight."
   },
   {
-   "id": "c749fd544c5a9bb5",
-   "text": "Shen-goon: thirty-six and eighteen."
-  },
-  {
    "id": "ff8ed3aa789540c2",
    "text": "Still lost to OKC by seventeen."
-  },
-  {
-   "id": "612243f17e36c43a",
-   "text": "Milwaukee loses a tenth straight."
   },
   {
    "id": "e0b25b061246043a",
@@ -98,10 +70,6 @@
   {
    "id": "cc812ede60ef35dc",
    "text": "Cavs, Pistons and Jazz win too."
-  },
-  {
-   "id": "917b0e33d2a50aae",
-   "text": "Number one. Austin Reeves."
   },
   {
    "id": "5b9a8697841fb1a4",
@@ -124,5 +92,5 @@
    "text": "Then he walked out and dropped..."
   }
  ],
- "requested_at": 1798460231.507821
+ "requested_at": 1798460696.41372
 }
