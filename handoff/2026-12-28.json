@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-28T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-28T07:31:17-06:00 buzzer: built Monday countdown (12 games, games Dec 27): #5 Towns 30 straight double-doubles, #4 Hornets erase 22 (Miller 33), #3 Maxey 39, #2 Lendeborg FTs / Warriors by 1 + Curry knee, also-last-night run (Murray 38, Sengun 36-18, Bucks 10 straight, Spurs by 36), #1 Reaves 40 through a fever; contradiction number-first hook, seamless loop ending; Winward voice; 78.2 s; reality check passed"
-  ]
+    "2026-12-28T07:31:17-06:00 buzzer: built Monday countdown (12 games, games Dec 27): #5 Towns 30 straight double-doubles, #4 Hornets erase 22 (Miller 33), #3 Maxey 39, #2 Lendeborg FTs / Warriors by 1 + Curry knee, also-last-night run (Murray 38, Sengun 36-18, Bucks 10 straight, Spurs by 36), #1 Reaves 40 through a fever; contradiction number-first hook, seamless loop ending; Winward voice; 78.2 s; reality check passed",
+    "2026-12-28T08:14:40-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-28T08:14:40-06:00"
+  }
 }
