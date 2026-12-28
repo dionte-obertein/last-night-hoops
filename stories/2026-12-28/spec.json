@@ -1,0 +1,633 @@
+{
+ "slug": "2026-12-28",
+ "games_date": "2026-12-27",
+ "date_label": "SUN DEC 27",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "LAL",
+   "home": "LAL",
+   "card": {
+    "big": "40",
+    "kicker": "WITH A FEVER",
+    "punch": "WAIT FOR #1",
+    "big_y": 640,
+    "skin": "light",
+    "scene": {
+     "team": "LAL",
+     "opp": "MEM",
+     "home": "LAL",
+     "number": 15,
+     "player": "REAVES",
+     "skin": "light",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.62,
+     "freeze_cam": 0,
+     "final": {
+      "LAL": 110,
+      "MEM": 98
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Forty points. Austin Reaves. Through a fever."
+    },
+    {
+     "say": "Top five. Wait till you see number one.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "NYK",
+   "rank": 5,
+   "card": {
+    "top": "KARL-ANTHONY TOWNS",
+    "value": "30",
+    "label": "STRAIGHT",
+    "sub": "DOUBLE-DOUBLES",
+    "team": "NYK",
+    "scene": {
+     "mode": "celebrate",
+     "team": "NYK",
+     "opp": "BKN",
+     "home": "NYK",
+     "final": {
+      "NYK": 115,
+      "BKN": 106
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five. Towns: thirty straight double-doubles.",
+     "do": "number"
+    },
+    {
+     "say": "Knicks over Brooklyn, sixteenth straight time.",
+     "do": "sub",
+     "cap": "*16* STRAIGHT"
+    }
+   ]
+  },
+  {
+   "type": "lead",
+   "team": "MIA",
+   "rank": 4,
+   "card": {
+    "team": "MIA",
+    "opp": "CHA",
+    "lead": 22,
+    "final": {
+     "CHA": 129,
+     "MIA": 123
+    },
+    "tag": "IN MIAMI"
+   },
+   "lines": [
+    {
+     "say": "Number four. Miami led Charlotte by twenty-two.",
+     "do": "up"
+    },
+    {
+     "say": "Gone.",
+     "do": "collapse"
+    },
+    {
+     "say": "Hornets win by six.",
+     "do": "final"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "CHA",
+   "same_story": true,
+   "card": {
+    "first": "BRANDON",
+    "last": "MILLER",
+    "team": "CHA",
+    "badge": "HORNETS 129, HEAT 123",
+    "scene": {
+     "opp": "MIA",
+     "home": "MIA",
+     "number": 24,
+     "skin": "dark",
+     "final": {
+      "CHA": 129,
+      "MIA": 123
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-wing",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 33,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Brandon Miller: thirty-three.",
+     "do": "stats"
+    },
+    {
+     "say": "Comeback complete.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHI",
+   "rank": 3,
+   "card": {
+    "first": "TYRESE",
+    "last": "MAXEY",
+    "team": "PHI",
+    "badge": "76ERS 119, CLIPPERS 117",
+    "scene": {
+     "opp": "LAC",
+     "home": "LAC",
+     "number": 0,
+     "skin": "medium",
+     "final": {
+      "PHI": 119,
+      "LAC": 117
+     },
+     "spots": [
+      "top",
+      "left-elbow",
+      "paint",
+      "right-corner",
+      "deep"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 39,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three. Tyrese Maxey: thirty-nine.",
+     "do": "stats"
+    },
+    {
+     "say": "Sixers escape the Clippers by two.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "rank": 2,
+   "card": {
+    "first": "YAXEL",
+    "last": "LENDEBORG",
+    "team": "GSW",
+    "badge": "WARRIORS 105, WOLVES 104",
+    "skin": "dark",
+    "scene": {
+     "team": "GSW",
+     "opp": "MIN",
+     "home": "GSW",
+     "skin": "dark",
+     "final": {
+      "GSW": 105,
+      "MIN": 104
+     },
+     "spots": [
+      "paint",
+      "left-wing",
+      "right-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 28,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number two. Lendeborg: twenty-eight and eleven.",
+     "do": "stats"
+    },
+    {
+     "say": "Under thirty seconds left, both free throws.",
+     "do": "badge"
+    },
+    {
+     "say": "Warriors by one.",
+     "cap": "*105-104*"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "GSW",
+   "same_story": true,
+   "card": {
+    "top": "STEPH SCORES",
+    "value": "23",
+    "label": "POINTS",
+    "sub": "3-GAME SKID OVER",
+    "team": "GSW",
+    "scene": {
+     "mode": "celebrate",
+     "team": "GSW",
+     "opp": "MIN",
+     "home": "GSW",
+     "final": {
+      "GSW": 105,
+      "MIN": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Steph hurt his knee late, came back, finished with twenty-three.",
+     "do": "number"
+    },
+    {
+     "say": "Skid snapped.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DEN",
+   "card": {
+    "first": "JAMAL",
+    "last": "MURRAY",
+    "team": "DEN",
+    "badge": "NUGGETS 125, PACERS 102",
+    "scene": {
+     "opp": "IND",
+     "home": "DEN",
+     "number": 27,
+     "skin": "medium",
+     "final": {
+      "DEN": 125,
+      "IND": 102
+     },
+     "spots": [
+      "left-elbow",
+      "right-wing",
+      "paint",
+      "top",
+      "left-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 38,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Also last night: Murray, thirty-eight.",
+     "do": "stats"
+    },
+    {
+     "say": "Denver's fourth straight.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "HOU",
+   "card": {
+    "first": "ALPEREN",
+    "last": "SENGUN",
+    "team": "HOU",
+    "badge": "THUNDER 119, ROCKETS 102",
+    "scene": {
+     "opp": "OKC",
+     "home": "HOU",
+     "number": 28,
+     "skin": "light",
+     "final": {
+      "OKC": 119,
+      "HOU": 102
+     },
+     "spots": [
+      "left-elbow",
+      "paint",
+      "right-elbow",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 36,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Sengun: thirty-six and eighteen.",
+     "do": "stats"
+    },
+    {
+     "say": "Still lost to OKC by seventeen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "MIL",
+   "card": {
+    "top": "BUCKS HAVE LOST",
+    "value": "10",
+    "label": "STRAIGHT",
+    "color": "red",
+    "team": "MIL",
+    "scene": {
+     "mode": "walkoff",
+     "team": "MIL",
+     "opp": "ORL",
+     "home": "ORL",
+     "final": {
+      "ORL": 113,
+      "MIL": 92
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Milwaukee loses a tenth straight.",
+     "do": "number"
+    },
+    {
+     "say": "Kevin Porter Junior drops twenty-seven on them.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "SAS",
+   "card": {
+    "title": "SPURS BY 36",
+    "final": {
+     "SAS": 132,
+     "ATL": 96
+    },
+    "label": "FINAL",
+    "note": "CAVS, PISTONS, JAZZ WIN",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "ATL",
+     "home": "SAS",
+     "final": {
+      "SAS": 132,
+      "ATL": 96
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Spurs by thirty-six.",
+     "do": "score"
+    },
+    {
+     "say": "Cavs, Pistons and Jazz win too.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "LAL",
+   "rank": 1,
+   "card": {
+    "first": "AUSTIN",
+    "last": "REAVES",
+    "number": 15,
+    "team": "LAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "40",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "2ND",
+      "k": "40-PT GAME"
+     }
+    ],
+    "badge": "LAKERS 110, GRIZZLIES 98"
+   },
+   "lines": [
+    {
+     "say": "Number one. Austin Reaves.",
+     "do": "jersey"
+    },
+    {
+     "say": "Fever broke just in time. Second forty-point game this season.",
+     "do": "stats"
+    },
+    {
+     "say": "Lakers by twelve.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "HAD A FEVER",
+     "THEN..."
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "He had a fever.",
+     "do": "ask"
+    },
+    {
+     "say": "Then he walked out and dropped...",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Was Austin Reaves' 40 with a fever the best NBA performance last night? NBA recap last night: Reaves scored 40 as the Lakers beat Memphis 110-98 without Luka Doncic. Yaxel Lendeborg had 28 and 11 and hit both free throws in the final 30 seconds as Golden State edged Minnesota 105-104, with Stephen Curry scoring 23 after hurting his right knee late. Tyrese Maxey scored 39 in Philly's 119-117 win over the Clippers, and Charlotte erased a 22-point deficit in Miami behind Brandon Miller's 33. Also: Karl-Anthony Towns' 30th straight double-double, Jamal Murray's 38, Alperen Sengun's 36 and 18 in a loss to OKC, and the Bucks' 10th straight loss.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#lakers",
+   "#austinreaves",
+   "#warriors"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "Reaves 40 points, Lakers 110-98 over Grizzlies",
+   "sources": [
+    "ESPN (austin-reaves-sheds-fever-sparks-lakers-win-grizzlies)",
+    "Yahoo Sports (Grizzlies Fall 110-98 To Lakers As Austin Reaves Scores 40)",
+    "Tipoff research: final ESPN + FLM"
+   ]
+  },
+  {
+   "claim": "Reaves played after a fever ('fever broke in time')",
+   "sources": [
+    "ESPN story above",
+    "Yahoo Sports (Reaves' fever broke in time for him to score a game-high 40)",
+    "Yahoo Sports (Ailing Austin Reaves scores 40)"
+   ]
+  },
+  {
+   "claim": "Reaves' second 40-point game of the season",
+   "sources": [
+    "ESPN story above",
+    "Field Level Media NBA roundup via Yardbarker (Dec 27)"
+   ]
+  },
+  {
+   "claim": "Luka Doncic missed the game (second straight)",
+   "sources": [
+    "ESPN story above",
+    "Field Level Media NBA roundup via Yardbarker (Dec 27)"
+   ]
+  },
+  {
+   "claim": "Lakers pulled away / second-half rally",
+   "sources": [
+    "VAVEL headline (Reaves leads second-half rally)",
+    "Field Level Media NBA roundup via Yardbarker (Dec 27)"
+   ]
+  },
+  {
+   "claim": "Reaves #15, skin light",
+   "sources": [
+    "prior verified specs 2026-12-2x",
+    "Lakers roster / NBA.com"
+   ]
+  },
+  {
+   "claim": "Towns 30 straight double-doubles; Knicks 115-106 over Nets",
+   "sources": [
+    "Yahoo Sports (first Knick with 30 straight double-doubles in a season)",
+    "NBC Sports (Towns records 30th double-double)",
+    "Field Level Media NBA roundup via Yardbarker (Dec 27)",
+    "Tipoff research final"
+   ]
+  },
+  {
+   "claim": "Knicks 16th straight win over Nets",
+   "sources": [
+    "The Big 1050 (16th straight win against Nets)",
+    "IBTimes AU (Knicks beat Nets for 16th straight time)",
+    "Field Level Media NBA roundup via Yardbarker (Dec 27)"
+   ]
+  },
+  {
+   "claim": "Hornets erased 22-point deficit, won 129-123 in Miami; Miller 33",
+   "sources": [
+    "AP via QC News (Miller scores 33, Hornets erase 22-point deficit)",
+    "Yahoo Sports (Hornets rally from 22 down ... Brandon Miller's 33)",
+    "CBS Sports fantasy (Miller scores 33)"
+   ]
+  },
+  {
+   "claim": "Maxey 39, 76ers 119-117 at Clippers",
+   "sources": [
+    "Tipoff research facts (FLM, Legion Report, NerdSports, ESPN, VAVEL)"
+   ]
+  },
+  {
+   "claim": "Lendeborg 28 pts 11 reb, tying + go-ahead FTs in final half minute, Warriors 105-104",
+   "sources": [
+    "Tipoff research facts (AP, FLM, Yahoo, ESPN)"
+   ]
+  },
+  {
+   "claim": "Curry hurt right knee late, returned, 23 pts; win ended 3-game skid",
+   "sources": [
+    "Tipoff research facts (AP, Yahoo, FLM)"
+   ]
+  },
+  {
+   "claim": "Murray 38, Nuggets 125-102 over Pacers, fourth straight win",
+   "sources": [
+    "AP via WRAL (Murray scores 38, Nuggets beat Pacers 125-102 for fourth straight win)",
+    "NBC Sports (Murray game-high 38)",
+    "Field Level Media NBA roundup via Yardbarker (Dec 27)"
+   ]
+  },
+  {
+   "claim": "Sengun 36 and 18, Thunder 119-102",
+   "sources": [
+    "Tipoff research facts (RealGM, FLM, NBA.com)"
+   ]
+  },
+  {
+   "claim": "Bucks 10th straight loss, Magic 113-92; Kevin Porter Jr. 27 off bench",
+   "sources": [
+    "NewsBreak/AP headline (Kevin Porter Jr. scores 27 as Magic hand Bucks 10th straight loss)",
+    "TalkBasket (Porter Jr. punishes former team)",
+    "Headtopics (Porter Jr. scores 27 off the bench)",
+    "Field Level Media NBA roundup via Yardbarker (Dec 27)"
+   ]
+  },
+  {
+   "claim": "Spurs 132-96 Hawks; Cavs 123-104, Pistons 104-97, Jazz 122-117 wins",
+   "sources": [
+    "Tipoff research facts (NBA.com + FLM each)"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "Reaves 'bedridden two days' (ESPN only) -> 'he had a fever'",
+  "Reaves 17 in Q3 and cramps (ESPN only)",
+  "Towns 'first Knick in 60 years' / 'to start the season' (one source each) -> '30 straight double-doubles'",
+  "Heat third straight loss (one clean source)",
+  "Lendeborg exact clock (0:25 vs 0:26) -> 'under thirty seconds'",
+  "Mitchell 34, Jokic 24/12, Acuff 37 and other single-source lines left out"
+ ]
+}
