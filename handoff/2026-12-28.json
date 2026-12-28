@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2026-12-28T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-28T07:31:17-06:00 buzzer: built Monday countdown (12 games, games Dec 27): #5 Towns 30 straight double-doubles, #4 Hornets erase 22 (Miller 33), #3 Maxey 39, #2 Lendeborg FTs / Warriors by 1 + Curry knee, also-last-night run (Murray 38, Sengun 36-18, Bucks 10 straight, Spurs by 36), #1 Reaves 40 through a fever; contradiction number-first hook, seamless loop ending; Winward voice; 78.2 s; reality check passed",
     "2026-12-28T08:14:40-06:00 whistle: checking",
-    "2026-12-28T08:17:02-06:00 whistle: approved (facts, video, audio, caption all pass)"
+    "2026-12-28T08:17:02-06:00 whistle: approved (facts, video, audio, caption all pass)",
+    "2026-12-28T08:46:00-06:00 coach: posted, scheduled on Instagram and TikTok for 9:00 AM CT"
   ],
   "check": {
     "by": "whistle",
@@ -31,5 +32,17 @@
       "Cover at 2.0 s: big '40 / WITH A FEVER' over a Reaves layup, readable and strong."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b3275ff648b3eea779cc0e6",
+      "due": "2026-12-28T09:00:00-06:00",
+      "scheduled_at": "2026-12-28T08:45:19-06:00"
+    },
+    "tiktok": {
+      "id": "6b327608fcf6738affb3fc0b",
+      "due": "2026-12-28T09:00:00-06:00",
+      "scheduled_at": "2026-12-28T08:45:28-06:00"
+    }
   }
 }
