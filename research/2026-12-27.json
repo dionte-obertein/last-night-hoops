@@ -1,0 +1,486 @@
+{
+ "games_date": "2026-12-27",
+ "made_at": "2026-12-28T10:56:21+00:00",
+ "slate": "full",
+ "games": [
+  {
+   "away": "MIN",
+   "home": "GSW",
+   "final": {
+    "MIN": 104,
+    "GSW": 105
+   },
+   "quarters": {
+    "MIN": [
+     16,
+     32,
+     31,
+     25
+    ],
+    "GSW": [
+     33,
+     22,
+     20,
+     30
+    ],
+    "source": "Q1 to Q3 from ESPN line score; Q4 derived from final. Halftime 55-48 matches AP."
+   },
+   "headline": "Warriors edge Timberwolves 105-104 on Yaxel Lendeborg's late free throws while Stephen Curry plays through a knee scare",
+   "facts": [
+    {
+     "claim": "Warriors beat the Timberwolves 105-104 in San Francisco.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)",
+      "ESPN game page title: Warriors 105-104 Timberwolves (espn.com, gameId 401910204)",
+      "NBA.com Game Recap video title: Warriors 105, Timberwolves 104"
+     ]
+    },
+    {
+     "claim": "Yaxel Lendeborg scored 28 points with 11 rebounds.",
+     "sources": [
+      "Yahoo Sports (sports.yahoo.com/nba/articles/warriors-hold-off-timberwolves-steal-082917569.html)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    },
+    {
+     "claim": "Lendeborg made the tying and go-ahead free throws in the final half minute (0:26 per AP, 0:25 per Field Level Media, so do not quote an exact clock).",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    },
+    {
+     "claim": "Stephen Curry scored 23 points.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+      "Yahoo Sports (sports.yahoo.com/nba/articles/warriors-hold-off-timberwolves-steal-082917569.html)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    },
+    {
+     "claim": "Curry got hurt going up for a rebound in the final three minutes, left, and returned to finish the game.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+      "Yahoo Sports (sports.yahoo.com/nba/articles/warriors-hold-off-timberwolves-steal-082917569.html)"
+     ]
+    },
+    {
+     "claim": "Steve Kerr said Curry hyperextended his right knee; he will have an MRI and miss Monday's game at Phoenix.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+      "Yahoo Sports (sports.yahoo.com/nba/articles/warriors-hold-off-timberwolves-steal-082917569.html)"
+     ]
+    },
+    {
+     "claim": "The win ended a three-game Warriors losing streak.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+      "Yahoo Sports (sports.yahoo.com/nba/articles/warriors-hold-off-timberwolves-steal-082917569.html)"
+     ]
+    },
+    {
+     "claim": "Golden State led 55-48 at halftime.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+      "ESPN line score (Q1 33-16, Q2 22-32)"
+     ]
+    },
+    {
+     "claim": "Gui Santos had 14 points and 10 rebounds.",
+     "sources": [
+      "Yahoo Sports (sports.yahoo.com/nba/articles/warriors-hold-off-timberwolves-steal-082917569.html)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    },
+    {
+     "claim": "Jaden McDaniels led Minnesota with 22 points; Rudy Gobert had 17 points and 14 rebounds.",
+     "sources": [
+      "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Lendeborg 28 pts, 11 reb",
+    "Curry 23 pts (played through hyperextended right knee)",
+    "McDaniels 22 pts",
+    "Gobert 17 pts, 14 reb"
+   ],
+   "notes": "Game of the Night. Q4 split derived from final minus ESPN 3-quarter line score."
+  },
+  {
+   "away": "PHI",
+   "home": "LAC",
+   "final": {
+    "PHI": 119,
+    "LAC": 117
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Tyrese Maxey drops 39 as the 76ers slip past the Clippers 119-117",
+   "facts": [
+    {
+     "claim": "76ers beat the Clippers 119-117 at Intuit Dome.",
+     "sources": [
+      "ESPN game page title: 76ers 119-117 Clippers (espn.com, gameId 401910205)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)",
+      "VAVEL (vavel.com/en-us/nba/2026/12/27/1285261)"
+     ]
+    },
+    {
+     "claim": "Tyrese Maxey scored 39 points.",
+     "sources": [
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)",
+      "Legion Report headline: Tyrese Maxey Scores 39 as the 76ers Edge the Clippers",
+      "NerdSports headline: 76ers Edge Clippers 119-117 Behind Maxey's 39 Points"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Maxey 39 pts"
+   ],
+   "notes": "Runner-up for Game of the Night. VAVEL headline says a late Joel Embiid free throw held off LA, single source so not in facts."
+  },
+  {
+   "away": "MEM",
+   "home": "LAL",
+   "final": {
+    "MEM": 98,
+    "LAL": 110
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Austin Reaves leads a second-half rally as the Lakers beat the Grizzlies 110-98",
+   "facts": [
+    {
+     "claim": "Lakers beat the Grizzlies 110-98.",
+     "sources": [
+      "ESPN game page title: Lakers 110-98 Grizzlies (espn.com, gameId 401910206)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)",
+      "VAVEL (vavel.com/en-us/nba/2026/12/27/1285260)"
+     ]
+    },
+    {
+     "claim": "Austin Reaves led the Lakers.",
+     "sources": [
+      "VAVEL headline: Austin Reaves leads second-half rally",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Reaves 40 pts (14 of 22) is Field Level Media only; needs a second source before use."
+  },
+  {
+   "away": "OKC",
+   "home": "HOU",
+   "final": {
+    "OKC": 119,
+    "HOU": 102
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Jared McCain scores 29 as the Thunder beat the Rockets 119-102 despite 36 and 18 from Alperen Sengun",
+   "facts": [
+    {
+     "claim": "Thunder beat the Rockets 119-102 in Houston.",
+     "sources": [
+      "RealGM scoreboard Dec 27, 2026 (basketball.realgm.com/nba/scores)",
+      "NBA.com Game Recap video title: Thunder 119, Rockets 102",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    },
+    {
+     "claim": "Jared McCain scored 29 points for Oklahoma City.",
+     "sources": [
+      "RealGM scoreboard Dec 27, 2026 (basketball.realgm.com/nba/scores)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    },
+    {
+     "claim": "Alperen Sengun had 36 points and 18 rebounds for Houston.",
+     "sources": [
+      "RealGM scoreboard Dec 27, 2026 (basketball.realgm.com/nba/scores)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "McCain 29 pts",
+    "Sengun 36 pts, 18 reb"
+   ],
+   "notes": ""
+  },
+  {
+   "away": "WAS",
+   "home": "CLE",
+   "final": {
+    "WAS": 104,
+    "CLE": 123
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Cavaliers beat the Wizards 123-104",
+   "facts": [
+    {
+     "claim": "Cavaliers beat the Wizards 123-104.",
+     "sources": [
+      "NBA.com Game Recap video title: Cavaliers 123, Wizards 104",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Stat lines single source only."
+  },
+  {
+   "away": "CHA",
+   "home": "MIA",
+   "final": {
+    "CHA": 129,
+    "MIA": 123
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Hornets beat the Heat 129-123 in Miami",
+   "facts": [
+    {
+     "claim": "Hornets beat the Heat 129-123 in Miami.",
+     "sources": [
+      "NBA.com Game Recap video title: Hornets 129, Heat 123",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)",
+      "RealGM scoreboard Dec 27, 2026 (basketball.realgm.com/nba/scores) (listed Charlotte at Miami)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Comeback from 22 down is single source only."
+  },
+  {
+   "away": "BKN",
+   "home": "NYK",
+   "final": {
+    "BKN": 106,
+    "NYK": 115
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Knicks beat the Nets 115-106",
+   "facts": [
+    {
+     "claim": "Knicks beat the Nets 115-106.",
+     "sources": [
+      "ESPN game page title: Knicks 115-106 Nets (espn.com, gameId 401910198)",
+      "NBA.com Game Recap video title: Knicks 115, Nets 106",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Stat lines and streaks single source only."
+  },
+  {
+   "away": "MIL",
+   "home": "ORL",
+   "final": {
+    "MIL": 92,
+    "ORL": 113
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Magic rout the Bucks 113-92",
+   "facts": [
+    {
+     "claim": "Magic beat the Bucks 113-92.",
+     "sources": [
+      "ESPN game page title: Magic 113-92 Bucks (espn.com, gameId 401910199)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Bucks 10-game losing streak is single source only."
+  },
+  {
+   "away": "UTA",
+   "home": "SAC",
+   "final": {
+    "UTA": 122,
+    "SAC": 117
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Jazz beat the Kings 122-117",
+   "facts": [
+    {
+     "claim": "Jazz beat the Kings 122-117 in Sacramento.",
+     "sources": [
+      "NBA.com Game Recap video title: Jazz 122, Kings 117",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": ""
+  },
+  {
+   "away": "ATL",
+   "home": "SAS",
+   "final": {
+    "ATL": 96,
+    "SAS": 132
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Spurs blow out the Hawks 132-96",
+   "facts": [
+    {
+     "claim": "Spurs beat the Hawks 132-96.",
+     "sources": [
+      "NBA.com Game Recap video title: Spurs 132, Hawks 96",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Wembanyama absence is single source only; do not mention without a second source."
+  },
+  {
+   "away": "POR",
+   "home": "DET",
+   "final": {
+    "POR": 97,
+    "DET": 104
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Pistons beat the Trail Blazers 104-97",
+   "facts": [
+    {
+     "claim": "Pistons beat the Trail Blazers 104-97.",
+     "sources": [
+      "NBA.com Game Recap video title: Pistons 104, Trail Blazers 97",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": ""
+  },
+  {
+   "away": "IND",
+   "home": "DEN",
+   "final": {
+    "IND": 102,
+    "DEN": 125
+   },
+   "quarters": {
+    "note": "Quarter scores not found within the research cap. Writers: do not use quarter splits for this game."
+   },
+   "headline": "Nuggets beat the Pacers 125-102",
+   "facts": [
+    {
+     "claim": "Nuggets beat the Pacers 125-102.",
+     "sources": [
+      "ESPN game page title: Nuggets 125-102 Pacers (espn.com, gameId 401910203)",
+      "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+     ]
+    }
+   ],
+   "top_lines": [],
+   "notes": "Jamal Murray 38 is single source only."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Yaxel Lendeborg (28 pts, 11 reb) makes the tying and go-ahead free throws in the final half minute as Golden State beats Minnesota 105-104, with Curry (23 pts) playing through a hyperextended right knee.",
+  "Tyrese Maxey scores 39 in Philadelphia's 119-117 win at the Clippers.",
+  "Alperen Sengun posts 36 points and 18 rebounds in Houston's loss to OKC."
+ ],
+ "game_of_the_night": {
+  "game": "MIN @ GSW",
+  "why": "Closest game of the night (1 point), decided in the final half minute on Lendeborg's tying and go-ahead free throws, with a star subplot: Curry hurt his right knee in the last three minutes, came back, and the Warriors snapped a 3-game skid. Runner-up: PHI @ LAC, 119-117 with Maxey 39.",
+  "final_minutes": [
+   {
+    "clock": "under 3:00",
+    "score": "",
+    "play": "Stephen Curry goes up for a rebound, is hurt (hyperextended right knee), heads to the locker room, later returns.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+     "Yahoo Sports (sports.yahoo.com/nba/articles/warriors-hold-off-timberwolves-steal-082917569.html)"
+    ]
+   },
+   {
+    "clock": "0:48",
+    "score": "104-103 MIN",
+    "play": "Down 104-100, Yaxel Lendeborg hits a 3-pointer to cut it to 1.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "",
+    "score": "104-103 MIN",
+    "play": "Lendeborg blocks LaMelo Ball's shot and is fouled.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:26",
+    "score": "105-104 GSW",
+    "play": "Lendeborg makes both free throws, the tying and go-ahead points.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)",
+     "Field Level Media NBA roundup via Yardbarker (yardbarker.com/nba/articles/nba_roundup_stephen_curry_injured_in_warriors_tight_win_over_wolves/s1_17045_44767757)"
+    ],
+    "note": "Clock disputed: AP 0:26, FLM 0:25. Say 'under 30 seconds left'."
+   },
+   {
+    "clock": "0:00",
+    "score": "105-104 GSW",
+    "play": "Ayo Dosunmu's 35-foot buzzer attempt misses. Final.",
+    "sources": [
+     "AP via ABC News (abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778)"
+    ],
+    "single_source": true
+   }
+  ]
+ },
+ "cut": [
+  "GSW-MIN: Warriors 14-0 run late in Q1 to lead 32-13, Gui Santos back-to-back 3s (AP only)",
+  "GSW-MIN: Warriors led by 20 in Q2 (AP only)",
+  "GSW-MIN: Lendeborg 3-pointer cut it to 104-103 with 48 seconds left after trailing 104-100 (AP only)",
+  "GSW-MIN: Lendeborg blocked LaMelo Ball, was fouled (AP only)",
+  "GSW-MIN: Ayo Dosunmu 35-foot buzzer attempt missed (AP only)",
+  "GSW-MIN: Trey Lyles basket gave MIN 75-73 lead, first since opening moments (AP only)",
+  "GSW-MIN: Jonathan Kuminga left 7 seconds into Q3 with right shoulder injury, 11 pts (AP only)",
+  "GSW-MIN: Gobert fifth straight double-double; Warriors had lost six of seven (AP only)",
+  "PHI-LAC: Embiid returned after missing 3 games, 16 pts 10 reb; LeBron James sat out; Simons 17; Lopez 21; Clippers lost 17 of 19; missing Garland, Jackson, Ingram; 76ers unbeaten on 5-game trip (FLM only)",
+  "PHI-LAC: Embiid late free throw held off the Clippers (VAVEL only)",
+  "LAL-MEM: Reaves 40 on 14-22, second 40-point game of season; Doncic missed 2nd straight game (quad); Grimes 23; Edey 12/11; Grizzlies 3-game win streak ended (FLM only)",
+  "OKC-HOU: Nikola Topic career-high 20 off bench; McCain 10-16; OKC missing 8 rotation players incl. Gilgeous-Alexander (ankle); OKC won 7 of 9; Houston 40.7% FG, 5 of 26 from 3 (FLM only)",
+  "CLE-WAS: Mitchell 34 (15 in Q4), Harden 29; Cavs 19 straight wins over Wizards (franchise record), 4 straight overall; Trae Young 24; Anthony Davis 22/10 back from back soreness (FLM only)",
+  "CHA-MIA: Brandon Miller 33, Grayson Allen 24; Hornets overcame 22-point deficit, won 8 of 9; Giannis 27/10, Adebayo 26/10 (FLM only)",
+  "NYK-BKN: Brunson 27, Bridges 27; Towns 24/13, 30th straight double-double to start season; Knicks 16 straight over Nets; Randle 23 (FLM only)",
+  "ORL-MIL: Kevin Porter Jr. season-high 27 off bench; Magic led by 29; Black 20, Bane 19; Bucks 10th straight loss; Ware 16/11 (FLM only)",
+  "UTA-SAC: Keyonte George 21/14 ast; Markkanen 25; Ace Bailey 19; Kings 4 straight losses; Darius Acuff Jr. 37 on 13-24; Sabonis 25/12/7 (FLM only)",
+  "DET-POR: Huerter 19/6/4; Pistons led by 32; Paul Reed 15/11; Camara 24/11; Blazers 2-4 trip (FLM only)",
+  "DEN-IND: Jamal Murray 38 (11 in Q4); Jokic 24/12 ast; Strawther 18; Nuggets 4 straight; Huff 21; Zubac 13/11 (FLM only)",
+  "SAS-ATL: Harper 26/8 ast, Castle 24; Wembanyama out (sprained left ankle); Spurs 5 straight; Carter Bryant career-high 21; Hawks missing Johnson, McCollum, Wiggins; Jalen Wilson 16 (FLM only)"
+ ],
+ "research_notes": "Research cap hit (10 searches, 6 fetches). Field Level Media roundup was the only detailed source for 10 of 12 games, so most stat lines are in cut. Writers wanting those need one more source each (box score counts). Facts per game are below 3 for most games for this reason."
+}
