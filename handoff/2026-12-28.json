@@ -12,13 +12,24 @@
     "mode": "customScheduled",
     "due": "2026-12-28T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-28T07:31:17-06:00 buzzer: built Monday countdown (12 games, games Dec 27): #5 Towns 30 straight double-doubles, #4 Hornets erase 22 (Miller 33), #3 Maxey 39, #2 Lendeborg FTs / Warriors by 1 + Curry knee, also-last-night run (Murray 38, Sengun 36-18, Bucks 10 straight, Spurs by 36), #1 Reaves 40 through a fever; contradiction number-first hook, seamless loop ending; Winward voice; 78.2 s; reality check passed",
-    "2026-12-28T08:14:40-06:00 whistle: checking"
+    "2026-12-28T08:14:40-06:00 whistle: checking",
+    "2026-12-28T08:17:02-06:00 whistle: approved (facts, video, audio, caption all pass)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-28T08:14:40-06:00"
+    "started": "2026-12-28T08:14:40-06:00",
+    "at": "2026-12-28T08:17:02-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: all 13 segments' spoken lines and on-screen numbers match research/2026-12-27.json game facts or the spec fact_check with 2+ sources (finals LAL 110-98, GSW 105-104, PHI 119-117, CHA 129-123, NYK 115-106, DEN 125-102, OKC 119-102, ORL 113-92, SAS 132-96).",
+      "Spot-checked myself: ESPN confirms Reaves 40 after fever broke, his second 40-point game this season, Doncic out, 110-98; AP confirms Lendeborg 28, both FTs with 26 s left, Curry hurt right knee late and returned, 23 pts, 3-game skid ended; NBC Sports/IBTimes/95.3 confirm Towns 30th straight double-double and Knicks' 16th straight win over Nets.",
+      "Caption matches facts, 5 hashtags, no em dashes. Pronunciations present for Reaves, Lendeborg, Sengun, Maxey.",
+      "Video: HTTP 200, 78.2 s, 3D arena style throughout, feet planted, shots drop through the rim, count-ups land on correct finals (Miller 33, Maxey 39, Lendeborg 28), no overlapping or clipped text outside brief transitions, made-up badges only. Audio mean -18.1 dB, max -0.9 dB.",
+      "Cover at 2.0 s: big '40 / WITH A FEVER' over a Reaves layup, readable and strong."
+    ],
+    "fixed": []
   }
 }
