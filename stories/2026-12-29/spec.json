@@ -1,0 +1,446 @@
+{
+ "slug": "2026-12-29",
+ "games_date": "2026-12-28",
+ "date_label": "MON DEC 28",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "GSW",
+   "home": "PHX",
+   "card": {
+    "big": "34",
+    "kicker": "WITH NO STEPH",
+    "punch": "STAY FOR THE STAT",
+    "big_y": 640,
+    "skin": "dark",
+    "scene": {
+     "team": "GSW",
+     "opp": "PHX",
+     "home": "PHX",
+     "player": "WILLIAMS",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.62,
+     "freeze_cam": 0,
+     "final": {
+      "GSW": 107,
+      "PHX": 110
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Thirty-four points. Brandon Williams. With no Steph."
+    },
+    {
+     "say": "He almost stole one in Phoenix. Stay for the stat of the night.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "card": {
+    "first": "BRANDON",
+    "last": "WILLIAMS",
+    "team": "GSW",
+    "badge": "LEAD CUT TO 1",
+    "scene": {
+     "opp": "PHX",
+     "home": "PHX",
+     "skin": "dark",
+     "final": {
+      "GSW": 107,
+      "PHX": 110
+     },
+     "spots": [
+      "right-wing",
+      "paint",
+      "left-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 34,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "The Suns led the Warriors by twenty-three.",
+     "cap": "DOWN *23*"
+    },
+    {
+     "say": "Then Williams caught fire. Bucket after bucket.",
+     "do": "stats"
+    },
+    {
+     "say": "Golden State cut it to one.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHX",
+   "same_story": true,
+   "card": {
+    "first": "DEVIN",
+    "last": "BOOKER",
+    "team": "PHX",
+    "badge": "SUNS 110, WARRIORS 107",
+    "scene": {
+     "opp": "GSW",
+     "home": "PHX",
+     "skin": "medium",
+     "final": {
+      "PHX": 110,
+      "GSW": 107
+     },
+     "spots": [
+      "left-midrange",
+      "right-elbow",
+      "top",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 32,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "But Booker answered every time. Thirty-two.",
+     "do": "stats"
+    },
+    {
+     "say": "Suns hold on, one-ten, one-oh-seven.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "BOS",
+   "card": {
+    "title": "12 STRAIGHT",
+    "final": {
+     "BOS": 134,
+     "CLE": 120
+    },
+    "label": "IN BOSTON",
+    "note": "WIN STREAK",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "CLE",
+     "home": "BOS",
+     "final": {
+      "BOS": 134,
+      "CLE": 120
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Boston? Still can't lose. To anybody.",
+     "do": "score"
+    },
+    {
+     "say": "Twelve straight, one thirty-four, one-twenty over Cleveland."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "same_story": true,
+   "card": {
+    "first": "PAYTON",
+    "last": "PRITCHARD",
+    "team": "BOS",
+    "badge": "TATUM 22 \u00b7 GEORGE 20",
+    "scene": {
+     "opp": "CLE",
+     "home": "BOS",
+     "skin": "light",
+     "final": {
+      "BOS": 134,
+      "CLE": 120
+     },
+     "spots": [
+      "deep",
+      "left-wing",
+      "right-corner",
+      "deep",
+      "right-wing",
+      "left-corner",
+      "top"
+     ],
+     "shots": [
+      "three",
+      "three",
+      "three",
+      "three",
+      "three",
+      "three",
+      "three"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 7,
+       "label": "THREES"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Payton Pritchard rained seven threes for twenty-eight.",
+     "do": "stats"
+    },
+    {
+     "say": "Tatum twenty-two, Paul George twenty.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "CLE",
+   "same_story": true,
+   "card": {
+    "top": "MITCHELL + HARDEN",
+    "value": "48",
+    "label": "COMBINED",
+    "sub": "STILL LOST BY 14",
+    "team": "CLE",
+    "scene": {
+     "mode": "walkoff",
+     "team": "CLE",
+     "opp": "BOS",
+     "home": "BOS",
+     "final": {
+      "BOS": 134,
+      "CLE": 120
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Mitchell and Harden: twenty-four each.",
+     "do": "number"
+    },
+    {
+     "say": "Didn't matter.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "TOR",
+   "card": {
+    "first": "RJ",
+    "last": "BARRETT",
+    "team": "TOR",
+    "badge": "RAPTORS 108, PELICANS 95",
+    "scene": {
+     "opp": "NOP",
+     "home": "TOR",
+     "skin": "dark",
+     "final": {
+      "TOR": 108,
+      "NOP": 95
+     },
+     "spots": [
+      "paint",
+      "right-wing",
+      "left-elbow",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 27,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "In Toronto, RJ Barrett dropped twenty-seven.",
+     "do": "stats"
+    },
+    {
+     "say": "Raptors snap a three-game skid, one-oh-eight, ninety-five.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "NOP",
+   "same_story": true,
+   "card": {
+    "top": "PELICANS HAVE LOST",
+    "value": "8",
+    "label": "STRAIGHT",
+    "color": "red",
+    "team": "NOP",
+    "scene": {
+     "mode": "walkoff",
+     "team": "NOP",
+     "opp": "TOR",
+     "home": "TOR",
+     "final": {
+      "TOR": 108,
+      "NOP": 95
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "And New Orleans? That's eight straight losses.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "MIN",
+   "card": {
+    "title": "STREAK OVER",
+    "final": {
+     "MIN": 113,
+     "DEN": 101
+    },
+    "label": "IN DENVER",
+    "note": "SHORTHANDED WOLVES",
+    "scene": {
+     "mode": "celebrate",
+     "team": "MIN",
+     "opp": "DEN",
+     "home": "DEN",
+     "final": {
+      "MIN": 113,
+      "DEN": 101
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "A shorthanded Wolves team went into Denver",
+     "do": "score"
+    },
+    {
+     "say": "and ended the Nuggets' win streak. One-thirteen, one-oh-one.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "MIN",
+   "same_story": true,
+   "card": {
+    "top": "STAT OF THE NIGHT",
+    "value": "20",
+    "label": "REBOUNDS",
+    "sub": "GOBERT \u00b7 17 PTS TOO",
+    "team": "MIN",
+    "scene": {
+     "mode": "walkoff",
+     "team": "DEN",
+     "opp": "MIN",
+     "home": "DEN",
+     "final": {
+      "MIN": 113,
+      "DEN": 101
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Stat of the night.",
+     "do": "number"
+    },
+    {
+     "say": "Rudy Gobert: twenty rebounds, seventeen points.",
+     "do": "sub"
+    },
+    {
+     "say": "In Jokic's building.",
+     "cap": "IN *DENVER*"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "BOOKER 32 IN A WIN",
+     "OR WILLIAMS 34?"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Better night: Booker's thirty-two, or Williams' thirty-four in a loss?",
+     "do": "ask"
+    },
+    {
+     "say": "Comment below, and follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Better NBA night: Booker's 32 in a win or Brandon Williams' 34 in a loss? NBA recap last night: with Stephen Curry out, Brandon Williams scored 34 as the Warriors cut a 23-point Phoenix lead to one, but Devin Booker's 32 held off Golden State 110-107. The Celtics won their 12th straight, 134-120 over Cleveland, behind Payton Pritchard's 28 and seven threes, Jayson Tatum's 22 and Paul George's 20. RJ Barrett scored 27 as Toronto snapped a three-game skid and handed New Orleans its eighth straight loss, 108-95. Stat of the night: Rudy Gobert's 20 rebounds as the shorthanded Timberwolves ended Denver's win streak 113-101.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#warriors",
+   "#suns",
+   "#celtics"
+  ]
+ },
+ "fact_check": {
+  "_note": "All claims from research/2026-12-28.json facts (Tipoff, 2 sources each) unless noted.",
+  "GSW-PHX": "Suns 110-107 in Phoenix; Booker 32; Curry did not play; Suns led by 23, Warriors cut it to 1; Brandon Williams 34 (FLM via KFGO, GSM/AP, SF Chronicle, NBC Sports Bay Area).",
+  "CLE-BOS": "Celtics 134-120; 12th straight win (GSM/AP, NBA.com game page); Pritchard 28 with seven 3s; Tatum 22 and 7 ast; George 20 (FLM, GSM/AP); Mitchell and Harden 24 each (FLM, GSM/AP). 48 combined = arithmetic; 14-point margin = arithmetic.",
+  "MIN-DEN": "Wolves 113-101 at Denver (FLM, ESPN, IBTimes); Gobert 20 rebounds (FLM, IBTimes, TalkBasket); shorthanded (FLM, IBTimes, Yardbarker headline); ended Denver's win streak (FLM, IBTimes). NEW: Gobert 17 points: FLM via KFGO + Matrix News headline 'Gobert leads Timberwolves past Nuggets with 17 points and 20 rebounds' + Particle.",
+  "NOP-TOR": "Raptors 108-95; Barrett 27; snapped three-game skid (FLM, TSN); Pelicans 8th straight loss (FLM, GSM/AP).",
+  "skins": "Tone only, from photos: Brandon Williams dark, Booker medium (as in earlier episodes), Pritchard light, Barrett dark. Jersey numbers left off (not double-verified this run)."
+ },
+ "cut_or_softened": [
+  "Williams 'career high' 34: FLM, SF Chronicle, HITC, BBN Times say career high, GSM says season high, no AP/NBA.com/ESPN wording seen: dropped the phrase.",
+  "Jokic 32, McDaniels 25, named Wolves absences (Edwards etc.), Denver streak length: single source, cut.",
+  "Quarter/halftime scores not used (not retrieved). Booker free throws at 6.3 s: single source, cut."
+ ]
+}

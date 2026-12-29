@@ -776,5 +776,27 @@
   ],
   "voice": "elevenlabs Winward",
   "length_s": 78.2
+ },
+ {
+  "slug": "2026-12-29",
+  "games_date": "2026-12-28",
+  "stories": [
+   "Brandon Williams 34 with no Steph, Warriors cut a 23-point Suns lead to 1; Booker 32, Suns 110-107",
+   "Celtics 12 straight, 134-120 over CLE; Pritchard 28 + seven 3s, Tatum 22, George 20; Mitchell/Harden 24 each",
+   "Barrett 27, Raptors snap 3-game skid 108-95; Pelicans 8 straight losses",
+   "Shorthanded Wolves end Denver's win streak 113-101",
+   "Stat of the Night: Gobert 20 rebounds, 17 points in Denver"
+  ],
+  "structure": "Classic recap closing on Stat of the Night (Tuesday, light night: 4 games), every game covered",
+  "hook_type": "shocking number",
+  "hook": "Thirty-four points. Brandon Williams. With no Steph.",
+  "ending": "binary comment question",
+  "cover": "34 / WITH NO STEPH (hook, 1.3 s)",
+  "experiments": [
+   "1 number-first hook ('Thirty-four points. Brandon Williams.' first words, 34 on screen at once)",
+   "2 question caption (first line: \"Better NBA night: Booker's 32 in a win or Brandon Williams' 34 in a loss?\")"
+  ],
+  "voice": "elevenlabs Winward",
+  "length_s": 74.9
  }
 ]
