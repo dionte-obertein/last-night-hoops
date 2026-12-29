@@ -12,13 +12,25 @@
     "mode": "customScheduled",
     "due": "2026-12-29T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-29T07:34:48-06:00 buzzer: built Tuesday classic recap closing on Stat of the Night (light night, 4 games, games Dec 28): Brandon Williams 34 with no Steph as GSW cut a 23-pt PHX lead to 1, Booker 32, Suns 110-107; Celtics 12 straight 134-120 (Pritchard 28 + seven 3s, Tatum 22, George 20, Mitchell/Harden 24 each); Barrett 27, Raptors snap skid, Pelicans 8 straight losses; shorthanded Wolves end Denver's streak 113-101; Stat of the Night Gobert 20 reb + 17 pts; shocking-number number-first hook, binary comment question ending; Winward voice; 74.9 s; reality check passed; 'career high' for Williams dropped (no AP/NBA.com/ESPN wording)",
-    "2026-12-29T08:14:48-06:00 whistle: checking"
+    "2026-12-29T08:14:48-06:00 whistle: checking",
+    "2026-12-29T08:16:10-06:00 whistle: approved. All claims 2-source verified, 3 spot-checked; 74.9 s, audio ok, 3D frames clean, cover strong."
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-29T08:14:48-06:00"
+    "started": "2026-12-29T08:14:48-06:00",
+    "at": "2026-12-29T08:16:10-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line and on-screen number matches research/2026-12-28.json facts (2 sources each) or the spec fact_check (Gobert 17 pts: 3 sources). 48 combined and 14-pt margin are arithmetic.",
+      "Spot-checked by search: Suns 110-107 Warriors with Williams 34 (ESPN, SF Chronicle, NBA.com); Celtics 134-120 Cavs for 12th straight (Boston Globe, NBC Sports Boston, Yahoo); Wolves 113-101 at Denver, Gobert 20 reb, shorthanded, ended Denver streak (AP via ABC/CBS Minnesota, Yardbarker).",
+      "Williams 'career high' correctly left out (not in AP/NBA.com/ESPN wording). Names fine, Gobert/Pritchard/Barrett in pronunciations.json. Made-up badges only.",
+      "Video: HTTP 200, 74.9 s, audio mean -18.1 dB / max -1.2 dB. 37 frames at 2 s + dense hook and Pritchard sheets: 3D arena throughout, no flat jersey-card style, feet on floor unless jumping, threes drop through the net, no overlapping or cut-off text, on-screen scores match facts.",
+      "Cover at 1.3 s: '34 WITH NO STEPH' big and readable over a drive to the rim, inside the 3:4 area.",
+      "Caption: numbers match, 5 hashtags, no em dashes."
+    ],
+    "fixed": []
   }
 }
