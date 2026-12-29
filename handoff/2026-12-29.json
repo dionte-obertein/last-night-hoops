@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2026-12-29T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2026-12-29T07:34:48-06:00 buzzer: built Tuesday classic recap closing on Stat of the Night (light night, 4 games, games Dec 28): Brandon Williams 34 with no Steph as GSW cut a 23-pt PHX lead to 1, Booker 32, Suns 110-107; Celtics 12 straight 134-120 (Pritchard 28 + seven 3s, Tatum 22, George 20, Mitchell/Harden 24 each); Barrett 27, Raptors snap skid, Pelicans 8 straight losses; shorthanded Wolves end Denver's streak 113-101; Stat of the Night Gobert 20 reb + 17 pts; shocking-number number-first hook, binary comment question ending; Winward voice; 74.9 s; reality check passed; 'career high' for Williams dropped (no AP/NBA.com/ESPN wording)"
-  ]
+    "2026-12-29T07:34:48-06:00 buzzer: built Tuesday classic recap closing on Stat of the Night (light night, 4 games, games Dec 28): Brandon Williams 34 with no Steph as GSW cut a 23-pt PHX lead to 1, Booker 32, Suns 110-107; Celtics 12 straight 134-120 (Pritchard 28 + seven 3s, Tatum 22, George 20, Mitchell/Harden 24 each); Barrett 27, Raptors snap skid, Pelicans 8 straight losses; shorthanded Wolves end Denver's streak 113-101; Stat of the Night Gobert 20 reb + 17 pts; shocking-number number-first hook, binary comment question ending; Winward voice; 74.9 s; reality check passed; 'career high' for Williams dropped (no AP/NBA.com/ESPN wording)",
+    "2026-12-29T08:14:48-06:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2026-12-29T08:14:48-06:00"
+  }
 }
