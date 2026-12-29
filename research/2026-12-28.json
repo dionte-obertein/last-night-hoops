@@ -1,0 +1,274 @@
+{
+ "games_date": "2026-12-28",
+ "made_at": "2026-12-29T10:55:40+00:00",
+ "slate": "light",
+ "games": [
+  {
+   "away": "GSW",
+   "home": "PHX",
+   "final": {
+    "GSW": 107,
+    "PHX": 110
+   },
+   "quarters": {
+    "note": "Quarter scores not retrieved: NBA.com game pages served no line score and the research cap was reached. Writers should not quote quarter or halftime scores without pulling them."
+   },
+   "headline": "Suns blow almost all of a 23-point lead but hold off the Curry-less Warriors 110-107 as Devin Booker scores 32 and Brandon Williams drops 34",
+   "facts": [
+    {
+     "claim": "Suns beat the Warriors 110-107 in Phoenix.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)",
+      "AP headline via Cecil Daily: 'Booker scores 32, Suns hold off Curry-less Warriors 110-107' (cecildaily.com/ap/booker-scores-32-suns-hold-off-curry-less-warriors-110-107/...)"
+     ]
+    },
+    {
+     "claim": "Devin Booker scored 32 points for Phoenix.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)",
+      "AP headline via Cecil Daily: 'Booker scores 32, Suns hold off Curry-less Warriors 110-107' (cecildaily.com/ap/booker-scores-32-suns-hold-off-curry-less-warriors-110-107/...)"
+     ]
+    },
+    {
+     "claim": "Stephen Curry did not play for Golden State.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "AP headline via Cecil Daily: 'Booker scores 32, Suns hold off Curry-less Warriors 110-107' (cecildaily.com/ap/booker-scores-32-suns-hold-off-curry-less-warriors-110-107/...)"
+     ]
+    },
+    {
+     "claim": "Phoenix led by 23 points (GSM/AP: in the third quarter) and the Warriors cut it to one point before Phoenix held on.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+     ]
+    },
+    {
+     "claim": "Brandon Williams scored 34 points for Golden State.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)",
+      "San Francisco Chronicle headline: 'Brandon Williams scores career-high 34 but Warriors' comeback falls short in Phoenix' (sfchronicle.com/sports/warriors/article/brandon-williams-scores-career-high-34-warriors-22599299.php)",
+      "NBC Sports Bay Area headline: 'Warriors observations: Brandon Williams' 34 not enough in loss' (nbcsportsbayarea.com/nba/golden-state-warriors/takeaways-observations-recap-suns/1991601/)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Brandon Williams 34 pts (GSW)",
+    "Devin Booker 32 pts (PHX)"
+   ],
+   "notes": "Game of the Night. 'Career high 34' for Williams: FLM and SF Chronicle say career high, GSM says season high; no AP/NBA.com/ESPN wording seen, so not in facts (see cut). Other stat lines are FLM only (in cut)."
+  },
+  {
+   "away": "CLE",
+   "home": "BOS",
+   "final": {
+    "CLE": 120,
+    "BOS": 134
+   },
+   "quarters": {
+    "note": "Quarter scores not retrieved: NBA.com game pages served no line score and the research cap was reached. Writers should not quote quarter or halftime scores without pulling them."
+   },
+   "headline": "Celtics win their 12th straight, 134-120 over Cleveland, behind Payton Pritchard's 28 and seven 3s",
+   "facts": [
+    {
+     "claim": "Celtics beat the Cavaliers 134-120 in Boston.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+     ]
+    },
+    {
+     "claim": "It was Boston's 12th straight win.",
+     "sources": [
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)",
+      "NBA.com game page CLE @ BOS, caption 'Celtics win 12th straight' (nba.com/game/cle-vs-bos-0022600459)"
+     ]
+    },
+    {
+     "claim": "Payton Pritchard scored 28 points with seven 3-pointers.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+     ]
+    },
+    {
+     "claim": "Jayson Tatum had 22 points and 7 assists.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+     ]
+    },
+    {
+     "claim": "Paul George had 20 points, 8 rebounds and 6 assists.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+     ]
+    },
+    {
+     "claim": "Donovan Mitchell and James Harden each scored 24 for Cleveland.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Pritchard 28 pts, 7 threes",
+    "Tatum 22 pts, 7 ast",
+    "George 20 pts, 8 reb, 6 ast",
+    "Mitchell 24 pts / Harden 24 pts (CLE)"
+   ],
+   "notes": "Pritchard off the bench, team 3-point totals and Boston's record are single source (cut)."
+  },
+  {
+   "away": "MIN",
+   "home": "DEN",
+   "final": {
+    "MIN": 113,
+    "DEN": 101
+   },
+   "quarters": {
+    "note": "Quarter scores not retrieved: NBA.com game pages served no line score and the research cap was reached. Writers should not quote quarter or halftime scores without pulling them."
+   },
+   "headline": "Shorthanded Timberwolves end Denver's win streak 113-101 as Rudy Gobert grabs 20 rebounds",
+   "facts": [
+    {
+     "claim": "Timberwolves won 113-101 at Denver.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "ESPN recap title: 'Timberwolves 113-101 Nuggets (Dec 28, 2026)' (espn.com/nba/recap?gameId=401910210)",
+      "IBTimes headline: 'Gobert Grabs 20 Rebounds as Shorthanded Timberwolves Stun Nuggets 113-101 and End Denver's Hot Streak' (ibtimes.com.au/timberwolves-beat-nuggets-gobert-jokic-1882237)"
+     ]
+    },
+    {
+     "claim": "Rudy Gobert grabbed 20 rebounds.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "IBTimes headline: 'Gobert Grabs 20 Rebounds as Shorthanded Timberwolves Stun Nuggets 113-101 and End Denver's Hot Streak' (ibtimes.com.au/timberwolves-beat-nuggets-gobert-jokic-1882237)"
+     ]
+    },
+    {
+     "claim": "Minnesota was shorthanded.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "IBTimes headline: 'Gobert Grabs 20 Rebounds as Shorthanded Timberwolves Stun Nuggets 113-101 and End Denver's Hot Streak' (ibtimes.com.au/timberwolves-beat-nuggets-gobert-jokic-1882237)"
+     ]
+    },
+    {
+     "claim": "The win ended Denver's winning streak.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "IBTimes headline: 'Gobert Grabs 20 Rebounds as Shorthanded Timberwolves Stun Nuggets 113-101 and End Denver's Hot Streak' (ibtimes.com.au/timberwolves-beat-nuggets-gobert-jokic-1882237)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Gobert 17 pts, 20 reb (rebounds 2-source, points FLM only)"
+   ],
+   "notes": "Only FLM gives the detailed box (McDaniels 25, Jokic 32, Murray 19 pts 9 ast, named absences incl. Anthony Edwards). All in cut. Writers need a 2nd source before using them."
+  },
+  {
+   "away": "NOP",
+   "home": "TOR",
+   "final": {
+    "NOP": 95,
+    "TOR": 108
+   },
+   "quarters": {
+    "note": "Quarter scores not retrieved: NBA.com game pages served no line score and the research cap was reached. Writers should not quote quarter or halftime scores without pulling them."
+   },
+   "headline": "RJ Barrett scores 27 as Toronto snaps a 3-game skid and hands New Orleans its 8th straight loss, 108-95",
+   "facts": [
+    {
+     "claim": "Raptors beat the Pelicans 108-95 in Toronto.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)",
+      "EverythingGP headline: 'RJ Barrett leads Raptors past Pelicans 108-95; Toronto snaps three-game losing skid' (everythinggp.com/2026/12/28/...)"
+     ]
+    },
+    {
+     "claim": "RJ Barrett scored 27 points.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+     ]
+    },
+    {
+     "claim": "Toronto snapped a three-game losing streak.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "TSN headline: 'RJ Barrett leads Toronto Raptors past New Orleans Pelicans to snap three-game losing skid' (tsn.ca/nba/article/barrett-leads-raptors-past-pelicans-to-snap-three-game-losing-skid/)"
+     ]
+    },
+    {
+     "claim": "New Orleans lost its eighth straight game.",
+     "sources": [
+      "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+      "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "RJ Barrett 27 pts (TOR)"
+   ],
+   "notes": "Quickley, Poeltl, Murray-Boyles and Pelicans lines are FLM only (cut)."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Brandon Williams scores 34 for the Curry-less Warriors as Golden State cuts a 23-point Phoenix lead to one, but Booker (32) and the Suns hold on 110-107.",
+  "The Celtics win their 12th straight, 134-120 over Cleveland, with Payton Pritchard hitting seven 3s for 28."
+ ],
+ "game_of_the_night": {
+  "game": "GSW @ PHX",
+  "why": "Closest game of a 4-game night (3 points), the biggest comeback (Warriors erased all but one point of a 23-point deficit), and a 34-point night from Brandon Williams with Curry out, against Booker's 32. Runner-up: CLE @ BOS for Boston's 12th straight win, but it was a 14-point game.",
+  "final_minutes": [
+   {
+    "clock": "late Q4",
+    "score": "one-point game",
+    "play": "Golden State completes the rally from 23 down and gets within one point.",
+    "sources": [
+     "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)",
+     "GSM News recap, credits ESPN and AP (gsmglobalnews.com/article/d20261229-bfre2.html)"
+    ]
+   },
+   {
+    "clock": "0:06.3",
+    "score": "110-107 PHX",
+    "play": "Devin Booker makes two free throws to set the final margin.",
+    "sources": [
+     "Field Level Media NBA roundup via KFGO (kfgo.com/2026/12/29/nba-roundup-undermanned-timberwolves-end-nuggets-win-streak/)"
+    ],
+    "single_source": true
+   }
+  ],
+  "note": "Play-by-play was not retrievable within the research cap; only these two beats are known. Clutch should not invent clock times or scores for other plays."
+ },
+ "cut": [
+  "GSW-PHX: Brandon Williams 34 was a 'career high' (FLM + SF Chronicle say career high, GSM says season high; RUNBOOK wants AP/NBA.com/ESPN/team wording)",
+  "GSW-PHX: Williams 34 in 22 minutes (Dallas Sports Journal headline only)",
+  "GSW-PHX: Williams came off the bench (GSM 'reserve' only)",
+  "GSW-PHX: Booker 12-of-19 shooting, 5 threes (FLM only)",
+  "GSW-PHX: Dejounte Murray 23, Miles Bridges 21, Ryan Dunn season-high 14 (FLM only)",
+  "GSW-PHX: Niang 17, Lendeborg 16, Podziemski 15 (FLM only)",
+  "GSW-PHX: Warriors have lost 7 of 9 (FLM only)",
+  "GSW-PHX: Booker free throws with 6.3 seconds left (FLM only)",
+  "CLE-BOS: Boston improved to 24-8, longest win streak since 2017-18 (GSM only)",
+  "CLE-BOS: Cleveland's four-game win streak ended (GSM only)",
+  "CLE-BOS: Pritchard came off the bench (FLM only)",
+  "CLE-BOS: Boston 21 of 51 from three, Cleveland 16 of 45, Mitchell 2 of 10 from three, George 4 of 8 (FLM only)",
+  "CLE-BOS: White 12 pts, 7 ast (FLM only)",
+  "MIN-DEN: McDaniels 25, Gobert 17 pts, Dosunmu 16 and 9, LaMelo Ball 14 and 7 ast, Broome 10 (FLM only)",
+  "MIN-DEN: Jokic 32 pts, 7 reb; Murray 19 pts, 9 ast; Braun 16 (FLM only)",
+  "MIN-DEN: Minnesota without Anthony Edwards, Jaylen Clark, Bones Hyland, Terrence Shannon Jr.; Kuminga out weeks with right shoulder injury (FLM only)",
+  "MIN-DEN: Hachimura out ill (3rd straight), Derrick Jones Jr. left Q1 with adductor injury (FLM only)",
+  "MIN-DEN: streak was four games (FLM only)",
+  "NOP-TOR: Quickley 23 pts 10 ast, Poeltl 20, Murray-Boyles 14 and 13, Toronto 10 of 36 from three (FLM only)",
+  "NOP-TOR: Bey 16, Fears 14, Green 14, Zion 12, MPJ 10; Pelicans under 100 four times in five games (FLM only)"
+ ]
+}
