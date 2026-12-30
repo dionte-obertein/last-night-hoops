@@ -12,10 +12,11 @@
     "mode": "customScheduled",
     "due": "2026-12-30T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2026-12-30T07:27:21-06:00 buzzer: built Wednesday Collapse of the Night recap (full slate, 9 games, games Dec 29): Clippers blew a 23-pt lead, Pacers won the 4th 40-21, Oubre left-corner 3 with 7.7 s left for 120-118 (play card), Clippers 6-26; Luka 40 in return (jersey); Flagg 39-pt triple-double; SGA 40; Wemby 25 + 7 blk back from ankle injury (block montage); Hawks 112-111 (NAW 28); Avdija 34 + Dame 24 in return; 76ers by 43; Hornets held ORL to 79; contradiction number-first hook, final stat + follow line ending; Winward voice; 76.4 s; reality check passed; cut: Avdija 'season high', Oubre #10, single-source stats",
-    "2026-12-30T08:17:04-06:00 whistle: approved (facts verified, 76.4 s, 3D style, audio OK, cover readable)"
+    "2026-12-30T08:17:04-06:00 whistle: approved (facts verified, 76.4 s, 3D style, audio OK, cover readable)",
+    "2026-12-30T08:45:15-06:00 coach: scheduled on Instagram (reel) and TikTok for 9:01 AM Central (9:00 was under 10 min away)"
   ],
   "check": {
     "by": "whistle",
@@ -31,5 +32,17 @@
       "Caption: numbers match facts, 5 hashtags, no em dash."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b3518f4bb0f54f22d56ccfd",
+      "due": "2026-12-30T09:01:00-06:00",
+      "scheduled_at": "2026-12-30T08:45:08-06:00"
+    },
+    "tiktok": {
+      "id": "6b3518fb0ddb17bb3ee78302",
+      "due": "2026-12-30T09:01:00-06:00",
+      "scheduled_at": "2026-12-30T08:45:15-06:00"
+    }
   }
 }
