@@ -798,5 +798,30 @@
   ],
   "voice": "elevenlabs Winward",
   "length_s": 74.9
+ },
+ {
+  "slug": "2026-12-30",
+  "games_date": "2026-12-29",
+  "stories": [
+   "Collapse of the Night: Clippers blew a 23-point lead (up 19 at half, Pacers won the 4th 40-21); Oubre left-corner 3 with 7.7 s left, Pacers 120-118; Siakam 26; Clippers 6-26",
+   "Luka 40 in his return from injury, Lakers 131-113 over HOU",
+   "Flagg 39-point triple-double, Mavs 115-99 over MIA",
+   "SGA 40, Thunder 116-104 over MIL",
+   "Wemby back from ankle injury: 25 pts, 7 blk, Spurs 123-104 at MEM",
+   "Hawks 112-111 over CHI (Bulls blew double-digit lead), Alexander-Walker 28",
+   "Avdija 34, Lillard 24 in return, Blazers 132-118 over BKN",
+   "76ers by 43 over the Kings 128-85; Hornets held Magic to 79, 102-79"
+  ],
+  "structure": "Collapse of the Night opener (Wednesday, full slate: 9 games): Clippers 23-point collapse + Oubre game-winner, then quick hits on every game",
+  "hook_type": "contradiction",
+  "hook": "Twenty-three. The Clippers led by twenty-three. They lost.",
+  "ending": "strong final stat + follow line",
+  "cover": "23 / POINT COLLAPSE (hook, 1.5 s)",
+  "experiments": [
+   "1 number-first hook ('Twenty-three.' first word, 23 on screen at once)",
+   "2 question caption (first line: \"Bigger NBA story last night: the Pacers' 23-point comeback or Luka's 40 in his return?\")"
+  ],
+  "voice": "elevenlabs Winward",
+  "length_s": 76.4
  }
 ]

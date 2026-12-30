@@ -1,0 +1,517 @@
+{
+ "slug": "2026-12-30",
+ "games_date": "2026-12-29",
+ "date_label": "TUE DEC 29",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "IND",
+   "home": "IND",
+   "card": {
+    "big": "23",
+    "kicker": "POINT COLLAPSE",
+    "punch": "LUKA'S BACK",
+    "big_y": 640,
+    "skin": "dark",
+    "scene": {
+     "team": "IND",
+     "opp": "LAC",
+     "home": "IND",
+     "player": "OUBRE",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.62,
+     "freeze_cam": 0,
+     "final": {
+      "IND": 120,
+      "LAC": 118
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Twenty-three. The Clippers led by twenty-three. They lost."
+    },
+    {
+     "say": "Wait for who came back with forty.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "lead",
+   "team": "LAC",
+   "card": {
+    "team": "LAC",
+    "opp": "IND",
+    "lead": 23,
+    "final": {
+     "IND": 120,
+     "LAC": 118
+    },
+    "tag": "IN INDIANA"
+   },
+   "lines": [
+    {
+     "say": "Collapse of the night. LA led by nineteen at the half.",
+     "do": "up"
+    },
+    {
+     "say": "Then Indy won the fourth, forty to twenty-one.",
+     "do": "collapse",
+     "cap": "*40-21* IN THE 4TH"
+    },
+    {
+     "say": "Gone.",
+     "do": "final"
+    }
+   ]
+  },
+  {
+   "type": "play",
+   "team": "IND",
+   "home": "IND",
+   "same_story": true,
+   "card": {
+    "team": "IND",
+    "opp": "LAC",
+    "home": "IND",
+    "shot": "three",
+    "period": "4TH",
+    "clock": "7.7",
+    "clock_label": "SECONDS LEFT",
+    "spot": "left-corner",
+    "player": "OUBRE",
+    "skin": "dark",
+    "before": {
+     "IND": 117,
+     "LAC": 118
+    },
+    "after": {
+     "IND": 120,
+     "LAC": 118
+    },
+    "label": "GAME WINNER",
+    "sub": "WERE DOWN 23"
+   },
+   "lines": [
+    {
+     "say": "Down one. Seven point seven left.",
+     "do": "setup"
+    },
+    {
+     "say": "Oubre, left corner...",
+     "do": "shot"
+    },
+    {
+     "say": "Pacers win by two.",
+     "do": "result"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "LAC",
+   "same_story": true,
+   "card": {
+    "top": "CLIPPERS FALL TO",
+    "value": "6-26",
+    "label": "ON THE SEASON",
+    "sub": "SIAKAM 26 FOR INDY",
+    "color": "red",
+    "team": "LAC",
+    "scene": {
+     "mode": "walkoff",
+     "team": "LAC",
+     "opp": "IND",
+     "home": "IND",
+     "final": {
+      "IND": 120,
+      "LAC": 118
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Clippers fall to six and twenty-six.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "jersey",
+   "team": "LAL",
+   "card": {
+    "first": "LUKA",
+    "last": "DONCIC",
+    "number": 77,
+    "team": "LAL",
+    "skin": "light",
+    "stats": [
+     {
+      "v": "40",
+      "k": "PTS",
+      "hi": true
+     },
+     {
+      "v": "1ST",
+      "k": "GAME BACK"
+     }
+    ],
+    "badge": "LAKERS 131, ROCKETS 113"
+   },
+   "lines": [
+    {
+     "say": "Who came back? Luka, from injury.",
+     "do": "jersey"
+    },
+    {
+     "say": "Forty points.",
+     "do": "stats"
+    },
+    {
+     "say": "Lakers by eighteen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DAL",
+   "card": {
+    "first": "COOPER",
+    "last": "FLAGG",
+    "team": "DAL",
+    "badge": "MAVS 115, HEAT 99",
+    "scene": {
+     "opp": "MIA",
+     "home": "DAL",
+     "number": 32,
+     "skin": "light",
+     "final": {
+      "DAL": 115,
+      "MIA": 99
+     },
+     "spots": [
+      "paint",
+      "right-elbow",
+      "top",
+      "left-wing",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 39,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Cooper Flagg: thirty-nine,",
+     "do": "stats"
+    },
+    {
+     "say": "and a triple-double.",
+     "do": "badge",
+     "cap": "*TRIPLE-DOUBLE*"
+    },
+    {
+     "say": "Mavs over Miami."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "OKC",
+   "card": {
+    "first": "SHAI",
+    "last": "GILGEOUS-ALEXANDER",
+    "team": "OKC",
+    "badge": "THUNDER 116, BUCKS 104",
+    "scene": {
+     "opp": "MIL",
+     "home": "OKC",
+     "number": 2,
+     "skin": "dark",
+     "final": {
+      "OKC": 116,
+      "MIL": 104
+     },
+     "spots": [
+      "right-elbow",
+      "left-midrange",
+      "paint",
+      "top",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 40,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "SGA? Forty too.",
+     "do": "stats"
+    },
+    {
+     "say": "Thunder beat the Bucks.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAS",
+    "badge": "SPURS 123, GRIZZLIES 104",
+    "scene": {
+     "opp": "MEM",
+     "home": "MEM",
+     "number": 1,
+     "skin": "dark",
+     "final": {
+      "SAS": 123,
+      "MEM": 104
+     },
+     "spots": [
+      "paint",
+      "top",
+      "left-elbow",
+      "paint",
+      "right-wing"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 25,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "blocks",
+       "value": 7,
+       "label": "BLOCKS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Wemby, back from an ankle injury: twenty-five,",
+     "do": "stats"
+    },
+    {
+     "say": "and seven blocks."
+    },
+    {
+     "say": "Spurs roll in Memphis.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "ATL",
+   "card": {
+    "title": "WON BY ONE",
+    "final": {
+     "ATL": 112,
+     "CHI": 111
+    },
+    "label": "IN ATLANTA",
+    "note": "ALEXANDER-WALKER 28",
+    "scene": {
+     "mode": "celebrate",
+     "team": "ATL",
+     "opp": "CHI",
+     "home": "ATL",
+     "final": {
+      "ATL": 112,
+      "CHI": 111
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Chicago blew a double-digit lead.",
+     "do": "score"
+    },
+    {
+     "say": "Alexander-Walker scored twenty-eight. Hawks by one.",
+     "do": "note"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "POR",
+   "card": {
+    "first": "DENI",
+    "last": "AVDIJA",
+    "team": "POR",
+    "badge": "BLAZERS 132, NETS 118",
+    "scene": {
+     "opp": "BKN",
+     "home": "POR",
+     "skin": "light",
+     "final": {
+      "POR": 132,
+      "BKN": 118
+     },
+     "spots": [
+      "paint",
+      "right-wing",
+      "top",
+      "left-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 34,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Deni Avdija dropped thirty-four,",
+     "do": "stats"
+    },
+    {
+     "say": "and Dame scored twenty-four in his return.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "PHI",
+   "card": {
+    "top": "SIXERS WIN BY",
+    "value": "43",
+    "label": "POINTS",
+    "sub": "128-85",
+    "team": "PHI",
+    "scene": {
+     "mode": "walkoff",
+     "team": "SAC",
+     "opp": "PHI",
+     "home": "SAC",
+     "final": {
+      "PHI": 128,
+      "SAC": 85
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Philly beat the Kings by forty-three.",
+     "do": "number"
+    }
+   ]
+  },
+  {
+   "type": "score",
+   "team": "CHA",
+   "card": {
+    "title": "HELD TO 79",
+    "final": {
+     "CHA": 102,
+     "ORL": 79
+    },
+    "label": "IN CHARLOTTE",
+    "note": "HORNETS BY 23",
+    "scene": {
+     "mode": "celebrate",
+     "team": "CHA",
+     "opp": "ORL",
+     "home": "CHA",
+     "final": {
+      "CHA": 102,
+      "ORL": 79
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Charlotte held Orlando to seventy-nine.",
+     "do": "score"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "DOWN 23",
+     "WON BY 2"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Down twenty-three, won by two.",
+     "do": "ask"
+    },
+    {
+     "say": "Tired of keeping up with the NBA? We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Bigger NBA story last night: the Pacers' 23-point comeback or Luka's 40 in his return? NBA recap last night: Indiana erased a 23-point Clippers lead, won the fourth quarter 40-21 and beat LA 120-118 on Kelly Oubre Jr.'s corner 3 with 7.7 seconds left. Luka Doncic scored 40 in his return from injury as the Lakers beat the Rockets 131-113, and Shai Gilgeous-Alexander had 40 in OKC's 116-104 win over the Bucks. Cooper Flagg posted a 39-point triple-double in Dallas' 115-99 win over Miami, Victor Wembanyama had 25 points and 7 blocks in the Spurs' 123-104 win in Memphis, and Deni Avdija's 34 led Portland past Brooklyn 132-118. Also: Hawks 112-111 over the Bulls (Nickeil Alexander-Walker 28), 76ers 128-85 over the Kings, Hornets 102-79 over the Magic.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#pacers",
+   "#clippers",
+   "#lakers"
+  ]
+ },
+ "fact_check": {
+  "_note": "Facts from research/2026-12-29.json (Tipoff, 2 sources each) unless marked NEW.",
+  "IND-LAC": "Pacers 120-118, 23-point comeback, Oubre game-winning 3, Clippers 6-26 (Tipoff). NEW: halftime 67-48 (ESPN line score + Yahoo 'How the Pacers completed a 23-point comeback'); 4th quarter 40-21 (ESPN line score + Yahoo same article); 7.7 s left, left corner (AP via myMotherLode/SFGate: 'left corner', 7.7 s; Yahoo: 'corner 3, less than 8 seconds'); down 1 before the shot (Yahoo 'Kelly Oubre's three gives Pacers improbable comeback': Pacers cut it to 1 before the shot; arithmetic 120-3=117 vs 118); Siakam 26 (AP + Yahoo 'improbable comeback'). Oubre skin dark (tone only). No jersey number shown (#10 only one source).",
+  "HOU-LAL": "Lakers 131-113, Luka 40 in return from injury (Tipoff: AP, Eurohoops, Basketballsphere). Luka #77 skin light (prior specs).",
+  "MIA-DAL": "Mavs 115-99, Flagg 39-pt triple-double, Aldama 24 (Tipoff). 16-pt margin = arithmetic. Flagg #32 skin light (prior specs).",
+  "MIL-OKC": "Thunder 116-104, SGA 40 (Tipoff). SGA #2 skin dark (prior specs).",
+  "SAS-MEM": "Spurs 123-104 in Memphis, Wemby 25 (Tipoff). NEW: 7 blocks (TalkBasket 'Wembanyama dominates with seven blocks as Spurs crush Grizzlies' + Eurohoops); back from ankle injury (AP via NewsBreak 'Wembanyama returns from ankle injury to lead Spurs past Grizzlies 123-104' + Eurohoops 'back after missing a game'). Wemby #1 skin dark.",
+  "CHI-ATL": "Hawks 112-111, NAW 28, Bulls blew double-digit lead (Tipoff).",
+  "BKN-POR": "Blazers 132-118 (Tipoff). NEW: Avdija 34 (JNS, CBS Sports, Yardbarker/FLM); Lillard 24 in his return (AP via ABC7 NY 'Lillard scores 24 points in return as Trail Blazers beat Nets 132-118' + Archysport + Eurohoops). Avdija skin light, no number shown.",
+  "PHI-SAC": "76ers 128-85, 43-point margin (Tipoff: InfoNews scoreboard, Eurohoops). Did not say 'in Sacramento' (home team one source); scene court uses SAC colors only.",
+  "ORL-CHA": "Hornets 102-79 in Charlotte, Orlando 79 (Tipoff). 23-pt margin = arithmetic."
+ },
+ "cut_or_softened": [
+  "'Season-high' for Avdija: one source says 'matches season high'; said only 'thirty-four'.",
+  "Oubre #10: one source (photo caption), number left off.",
+  "Luka 10 ast/six 3s, Flagg 11 reb 10 ast, Hartenstein 16, Clippers 'NBA history' claim: one source each, cut.",
+  "Pacers down 16 with 6 min left / 26-8 finish: one source, cut.",
+  "Bulls' biggest lead 13 vs 14: said 'double-digit'."
+ ]
+}
