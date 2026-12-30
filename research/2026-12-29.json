@@ -1,0 +1,392 @@
+{
+  "games_date": "2026-12-29",
+  "made_at": "2026-12-30T10:56:18+00:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "LAC",
+      "home": "IND",
+      "final": {
+        "LAC": 118,
+        "IND": 120
+      },
+      "quarters": {
+        "LAC": [
+          30,
+          37,
+          30,
+          21
+        ],
+        "IND": [
+          30,
+          18,
+          32,
+          40
+        ],
+        "source": "ESPN line score only (1 source). Halftime LAC 67-48. Writers need a second source before quoting quarter scores."
+      },
+      "headline": "Pacers erase a 23-point deficit and Kelly Oubre Jr. drills the game-winning 3 to beat the Clippers 120-118",
+      "facts": [
+        {
+          "claim": "Pacers beat the Clippers 120-118 in Indiana.",
+          "sources": [
+            "ESPN Pacers 120-118 Clippers game page with line score (espn.com/nba/recap?gameId=401910213)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)",
+            "AP headline via Washington Post: 'Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118'"
+          ]
+        },
+        {
+          "claim": "Indiana came back from a 23-point deficit.",
+          "sources": [
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)",
+            "theScore: 'Oubre hits game-winning 3 to cap Pacers' 23-point comeback win over Clippers'",
+            "Yahoo Sports: 'How the Pacers completed a 23-point comeback to beat the Clippers on a Kelly Oubre 3'"
+          ]
+        },
+        {
+          "claim": "Kelly Oubre Jr. hit the game-winning 3-pointer.",
+          "sources": [
+            "AP headline via Washington Post: 'Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118'",
+            "theScore: 'Oubre hits game-winning 3 to cap Pacers' 23-point comeback win over Clippers'",
+            "TSN: 'Kelly Oubre Jr. hits game-winning 3 as Indiana Pacers rally past Los Angeles Clippers'",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        },
+        {
+          "claim": "The Clippers fell to 6-26; the Pacers improved to 15-18.",
+          "sources": [
+            "ESPN Pacers 120-118 Clippers game page with line score (espn.com/nba/recap?gameId=401910213)",
+            "VAVEL pregame blog (records Clippers 6-25, Pacers 14-18 before tip)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "No stat line had 2 sources inside the research cap (Eurohoops only: Baba Miller 19 off the bench, Zubac 11 pts 11 reb). Exact clock of Oubre's 3 not found. Game played at Gainbridge Fieldhouse."
+    },
+    {
+      "away": "CHI",
+      "home": "ATL",
+      "final": {
+        "CHI": 111,
+        "ATL": 112
+      },
+      "quarters": {
+        "note": "Not retrieved within research cap."
+      },
+      "headline": "Nickeil Alexander-Walker scores 28 as the Hawks erase a double-digit Bulls lead and edge Chicago 112-111",
+      "facts": [
+        {
+          "claim": "Hawks beat the Bulls 112-111 in Atlanta.",
+          "sources": [
+            "ESPN Hawks 112-111 Bulls recap page (espn.com/nba/recap?gameId=401910211)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)",
+            "OnTap Sports Net: 'Bulls Squander 13-Point Lead as Turnovers Doom Them in 112-111 Loss at Hawks'"
+          ]
+        },
+        {
+          "claim": "Nickeil Alexander-Walker scored a team-high 28 points.",
+          "sources": [
+            "Yahoo Sports: 'Hawks Hold Off Bulls 112-111 As Nickeil Alexander-Walker Scores 28'",
+            "NBC Sports player news: 'Alexander-Walker gets hot late, scores 28 points'"
+          ]
+        },
+        {
+          "claim": "Chicago blew a double-digit lead.",
+          "sources": [
+            "OnTap Sports Net: 'Bulls Squander 13-Point Lead as Turnovers Doom Them in 112-111 Loss at Hawks'",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Nickeil Alexander-Walker 28 pts"
+      ],
+      "notes": "Bulls' biggest lead is 13 (OnTap) or 14 (Eurohoops): conflicting, say 'double-digit lead'."
+    },
+    {
+      "away": "HOU",
+      "home": "LAL",
+      "final": {
+        "HOU": 113,
+        "LAL": 131
+      },
+      "quarters": {
+        "note": "Not retrieved within research cap."
+      },
+      "headline": "Luka Doncic drops 40 in his return from injury as the Lakers beat the Rockets 131-113",
+      "facts": [
+        {
+          "claim": "Lakers beat the Rockets 131-113 at home.",
+          "sources": [
+            "AP via News4Jax: 'Luka Doncic drops 40 in his return from injury, leading Lakers past Rockets 131-113'",
+            "NBA.com game page 0022600470 (Rockets vs Lakers, Los Angeles CA, Dec 29 2026)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        },
+        {
+          "claim": "Luka Doncic scored 40 points.",
+          "sources": [
+            "AP via News4Jax: 'Luka Doncic drops 40 in his return from injury, leading Lakers past Rockets 131-113'",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)",
+            "Basketballsphere NBA Morning Brief Dec 30 2026 (basketballsphere.com/en/nba-morning-brief-dec-30-2026-...)"
+          ]
+        },
+        {
+          "claim": "Doncic was returning from injury after missing games.",
+          "sources": [
+            "AP via News4Jax: 'Luka Doncic drops 40 in his return from injury, leading Lakers past Rockets 131-113'",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Luka Doncic 40 pts"
+      ],
+      "notes": "Single source only: Doncic 10 ast, 13-of-26, six 3s (Eurohoops); Grimes 21, Reaves 19, Doncic 18 in Q1 (Basketballsphere). Sengun scoring conflicts (28 vs 30)."
+    },
+    {
+      "away": "MIA",
+      "home": "DAL",
+      "final": {
+        "MIA": 99,
+        "DAL": 115
+      },
+      "quarters": {
+        "note": "Not retrieved within research cap."
+      },
+      "headline": "Cooper Flagg posts a 39-point triple-double as the Mavericks run away from the Heat 115-99",
+      "facts": [
+        {
+          "claim": "Mavericks beat the Heat 115-99 in Dallas.",
+          "sources": [
+            "ESPN Mavericks 115-99 Heat recap page (espn.com/nba/recap/_/gameId/401910214)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)",
+            "Basketballsphere NBA Morning Brief Dec 30 2026 (basketballsphere.com/en/nba-morning-brief-dec-30-2026-...)"
+          ]
+        },
+        {
+          "claim": "Cooper Flagg had a triple-double with 39 points.",
+          "sources": [
+            "Basketballsphere NBA Morning Brief Dec 30 2026 (basketballsphere.com/en/nba-morning-brief-dec-30-2026-...)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)",
+            "Razon y Saber match report: 'Flagg's 39-point triple-double and Aldama's late answer stop Miami'"
+          ]
+        },
+        {
+          "claim": "Santi Aldama scored 24 points.",
+          "sources": [
+            "Basketballsphere NBA Morning Brief Dec 30 2026 (basketballsphere.com/en/nba-morning-brief-dec-30-2026-...)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        },
+        {
+          "claim": "Dallas led by as many as 24 points.",
+          "sources": [
+            "Basketballsphere NBA Morning Brief Dec 30 2026 (basketballsphere.com/en/nba-morning-brief-dec-30-2026-...)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Cooper Flagg 39-point triple-double",
+        "Santi Aldama 24 pts"
+      ],
+      "notes": "Exact rebound/assist split (11 reb, 10 ast) is Basketballsphere only."
+    },
+    {
+      "away": "MIL",
+      "home": "OKC",
+      "final": {
+        "MIL": 104,
+        "OKC": 116
+      },
+      "quarters": {
+        "note": "Not retrieved within research cap."
+      },
+      "headline": "Shai Gilgeous-Alexander scores 40 as the Thunder beat the Bucks 116-104",
+      "facts": [
+        {
+          "claim": "Thunder beat the Bucks 116-104 in Oklahoma City.",
+          "sources": [
+            "InfoNews scoreboard (infonews.ca/news/8020794/sports-scores-and-schedule-for-tuesday-dec-29-2026/)",
+            "NBA.com game recap video 'Thunder 116, Bucks 104 (Dec. 29)'",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)",
+            "Legion Report: 'Shai Gilgeous-Alexander Scores 40 as the Thunder Beat the Bucks' (bucks-vs-thunder)"
+          ]
+        },
+        {
+          "claim": "Shai Gilgeous-Alexander scored 40 points.",
+          "sources": [
+            "Legion Report: 'Shai Gilgeous-Alexander Scores 40 as the Thunder Beat the Bucks' (bucks-vs-thunder)",
+            "NerdSports: 'Thunder Beat Bucks 116-104 Behind Gilgeous-Alexander's 40'",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Shai Gilgeous-Alexander 40 pts"
+      ],
+      "notes": "Only 2 facts cleared 2 sources. Single source: Hartenstein 16 on 7-of-8 (Eurohoops)."
+    },
+    {
+      "away": "SAS",
+      "home": "MEM",
+      "final": {
+        "SAS": 123,
+        "MEM": 104
+      },
+      "quarters": {
+        "note": "Not retrieved within research cap."
+      },
+      "headline": "Victor Wembanyama scores 25 as the Spurs roll in Memphis 123-104",
+      "facts": [
+        {
+          "claim": "Spurs beat the Grizzlies 123-104 in Memphis.",
+          "sources": [
+            "InfoNews scoreboard (infonews.ca/news/8020794/sports-scores-and-schedule-for-tuesday-dec-29-2026/)",
+            "NBA.com game recap video 'Spurs 123, Grizzlies 104 (Dec. 29)'",
+            "VAVEL: 'San Antonio Spurs 123-104 Memphis Grizzlies, Wembanyama and Harper lead road win'",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        },
+        {
+          "claim": "Victor Wembanyama scored 25 points.",
+          "sources": [
+            "Legion Report: 'Victor Wembanyama Scores 25 as the Spurs Beat the Grizzlies'",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Victor Wembanyama 25 pts"
+      ],
+      "notes": "Single source only: Wemby 9 reb, 7 blk in 27 min, back after missing a game, Spurs 29-6, Memphis trailed by 32 (all Eurohoops)."
+    },
+    {
+      "away": "ORL",
+      "home": "CHA",
+      "final": {
+        "ORL": 79,
+        "CHA": 102
+      },
+      "quarters": {
+        "note": "Not retrieved within research cap."
+      },
+      "headline": "Hornets hold the Magic to 79 points in a 102-79 win in Charlotte",
+      "facts": [
+        {
+          "claim": "Hornets beat the Magic 102-79 in Charlotte.",
+          "sources": [
+            "InfoNews scoreboard (infonews.ca/news/8020794/sports-scores-and-schedule-for-tuesday-dec-29-2026/)",
+            "NBA.com game page 0022600463 (Magic vs Hornets, Charlotte NC, Dec 29 2026)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        },
+        {
+          "claim": "Orlando scored only 79 points.",
+          "sources": [
+            "InfoNews scoreboard (infonews.ca/news/8020794/sports-scores-and-schedule-for-tuesday-dec-29-2026/)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Single source only: Charlotte led wire-to-wire, Anderson Jr. 18 off the bench (Eurohoops)."
+    },
+    {
+      "away": "BKN",
+      "home": "POR",
+      "final": {
+        "BKN": 118,
+        "POR": 132
+      },
+      "quarters": {
+        "note": "Not retrieved within research cap."
+      },
+      "headline": "Trail Blazers beat the Nets 132-118 in Portland",
+      "facts": [
+        {
+          "claim": "Trail Blazers beat the Nets 132-118 in Portland.",
+          "sources": [
+            "InfoNews scoreboard (infonews.ca/news/8020794/sports-scores-and-schedule-for-tuesday-dec-29-2026/)",
+            "NBA.com game page bkn-vs-por-0022600468 (Dec 29 2026)",
+            "Fox Sports box score: Nets vs. Trail Blazers Final, December 29, 2026",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Only the result cleared 2 sources. Single source (Eurohoops): Avdija season-high 34 pts, 9 reb, 7 ast; Lillard 24 in return from a month-long absence. Worth a second source if Buzzer wants this game."
+    },
+    {
+      "away": "PHI",
+      "home": "SAC",
+      "final": {
+        "PHI": 128,
+        "SAC": 85
+      },
+      "quarters": {
+        "note": "Not retrieved within research cap."
+      },
+      "headline": "76ers blow out the Kings by 43, 128-85",
+      "facts": [
+        {
+          "claim": "76ers beat the Kings 128-85, a 43-point margin.",
+          "sources": [
+            "InfoNews scoreboard (infonews.ca/news/8020794/sports-scores-and-schedule-for-tuesday-dec-29-2026/)",
+            "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+          ]
+        }
+      ],
+      "top_lines": [],
+      "notes": "Home team (Sacramento) from Eurohoops only. No 2-source stat lines."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Pacers erase a 23-point deficit and Kelly Oubre Jr. hits the game-winning 3 to beat the Clippers 120-118",
+    "Luka Doncic scores 40 in his return from injury as the Lakers beat the Rockets 131-113",
+    "Cooper Flagg posts a 39-point triple-double in the Mavericks' 115-99 win over the Heat"
+  ],
+  "game_of_the_night": {
+    "game": "LAC @ IND",
+    "why": "Biggest comeback of the night (23 points), a 2-point final, and a game-winning 3 by Kelly Oubre Jr.; Pacers won the fourth 40-21 per the ESPN line score. Hawks-Bulls (1-point game, double-digit comeback) was the runner-up but had no game-winner.",
+    "final_minutes": [
+      {
+        "clock": "unknown",
+        "score": "Pacers lead (final 120-118)",
+        "play": "Kelly Oubre Jr. hits the game-winning 3-pointer to complete the 23-point comeback.",
+        "sources": [
+          "AP headline via Washington Post: 'Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118'",
+          "theScore: 'Oubre hits game-winning 3 to cap Pacers' 23-point comeback win over Clippers'",
+          "TSN: 'Kelly Oubre Jr. hits game-winning 3 as Indiana Pacers rally past Los Angeles Clippers'",
+          "Eurohoops NBA roundup (eurohoops.net/en/nba-news/2057401/...)"
+        ]
+      }
+    ],
+    "final_minutes_note": "Play-by-play and recap text not reachable within the research cap (AP page fetch failed, VAVEL page was pregame only). Only the game-winner is verified; its clock and the score before it were not found. Clutch needs to pull the last 2 to 3 minutes from NBA.com play-by-play."
+  },
+  "cut": [
+    "Clippers comeback size 20 points (BVM Sports) conflicts with 23 (4 sources); use 23.",
+    "Pacers outscored Clippers 40-21 in the fourth (ESPN line score only).",
+    "Clippers 'made NBA history' with the 23-point collapse (Yahoo headline only; what record not stated).",
+    "Baba Miller 19 off the bench, Ivica Zubac 11 pts 11 reb (Eurohoops only).",
+    "Aaron Nesmith sparked the fourth-quarter rally (VAVEL headline only); Pascal Siakam led the Pacers (NerdSports headline only).",
+    "Bulls' biggest lead 13 (OnTap) vs 14 (Eurohoops): conflicting.",
+    "Norman Powell late surge in Hawks-Bulls (wire.report only, doubtful).",
+    "Caleb Wilson homecoming game (Yahoo headline only).",
+    "Matas Buzelis 14 pts 10 reb (Eurohoops only).",
+    "Doncic 10 ast, 13-of-26, six 3s; missed the previous two games (Eurohoops only).",
+    "Doncic 18 points in the first quarter; Houston cut it to one at halftime; Grimes 21, Reaves 19 (Basketballsphere only).",
+    "Alperen Sengun 28 (Basketballsphere) vs 30 (Eurohoops): conflicting.",
+    "Miami's fourth straight loss; Giannis 12 pts for Miami (Eurohoops only).",
+    "Aldama's 24 was a season high; Flagg minor late injury (Eurohoops only).",
+    "Bam Adebayo 17, Myron Gardner 17 (Basketballsphere only).",
+    "Isaiah Hartenstein 16 pts on 7-of-8 (Eurohoops only).",
+    "Wembanyama 9 reb, 7 blk, back after missing a game; Spurs 29-6; Memphis trailed by 32 (Eurohoops only).",
+    "Charlotte led wire-to-wire; Anderson Jr. 18 off the bench (Eurohoops only).",
+    "Deni Avdija season-high 34 pts, 9 reb, 7 ast; Damian Lillard 24 in return from month-long absence (Eurohoops only).",
+    "Alexander-Walker scored 17 in the fourth quarter (AP headline only, carried by Washington Post and Fox Sports: one source).",
+    "Flagg's 11 rebounds and 10 assists (Basketballsphere only; other sources say only '39-point triple-double')."
+  ]
+}
