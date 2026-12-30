@@ -12,12 +12,24 @@
     "mode": "customScheduled",
     "due": "2026-12-30T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
-    "2026-12-30T07:27:21-06:00 buzzer: built Wednesday Collapse of the Night recap (full slate, 9 games, games Dec 29): Clippers blew a 23-pt lead, Pacers won the 4th 40-21, Oubre left-corner 3 with 7.7 s left for 120-118 (play card), Clippers 6-26; Luka 40 in return (jersey); Flagg 39-pt triple-double; SGA 40; Wemby 25 + 7 blk back from ankle injury (block montage); Hawks 112-111 (NAW 28); Avdija 34 + Dame 24 in return; 76ers by 43; Hornets held ORL to 79; contradiction number-first hook, final stat + follow line ending; Winward voice; 76.4 s; reality check passed; cut: Avdija 'season high', Oubre #10, single-source stats"
+    "2026-12-30T07:27:21-06:00 buzzer: built Wednesday Collapse of the Night recap (full slate, 9 games, games Dec 29): Clippers blew a 23-pt lead, Pacers won the 4th 40-21, Oubre left-corner 3 with 7.7 s left for 120-118 (play card), Clippers 6-26; Luka 40 in return (jersey); Flagg 39-pt triple-double; SGA 40; Wemby 25 + 7 blk back from ankle injury (block montage); Hawks 112-111 (NAW 28); Avdija 34 + Dame 24 in return; 76ers by 43; Hornets held ORL to 79; contradiction number-first hook, final stat + follow line ending; Winward voice; 76.4 s; reality check passed; cut: Avdija 'season high', Oubre #10, single-source stats",
+    "2026-12-30T08:17:04-06:00 whistle: approved (facts verified, 76.4 s, 3D style, audio OK, cover readable)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-30T08:14:48-06:00"
+    "started": "2026-12-30T08:14:48-06:00",
+    "at": "2026-12-30T08:17:04-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line and on-screen number matches research/2026-12-29.json facts (2+ sources) or the spec fact_check with 2 sources (halftime 67-48 = up 19, 4th 40-21, 7.7 s left corner, down 1 before the shot, Siakam 26, Wemby 7 blk + back from ankle injury, Avdija 34, Lillard 24 in return).",
+      "Spot-checked myself: AP (WRAL) says Oubre hit from the left corner with 7.7 s left, 40-point 4th, 23-point deficit, Siakam 26; Luka 40 in return, Lakers 131-113 (AP via US News/CBS LA); Flagg 39 in a triple-double, Mavs 115-99 (AP via ABC/US News).",
+      "Names and pronunciations OK (Doncic, Wemby, Avdija, Gilgeous-Alexander, Nickeil in pronunciations.json); badges are the made-up ones; nothing disrespectful; skipped 'season high' and Oubre #10 correctly.",
+      "Video: HTTP 200, 76.43 s, 1080x1920, audio mean -17.9 dB / max -1.1 dB. 3D arena style throughout (one flat lead tracker allowed); feet on the floor; game-winner replay shows the ball dropping through the net; scoreboard flips 117-118 to 120-118; '40-21 IN THE 4TH' is a word-by-word reveal, not cut off; no text overlaps.",
+      "Cover at 1.5 s: '23 POINT COLLAPSE' big and readable over a layup, inside the 3:4 safe area.",
+      "Caption: numbers match facts, 5 hashtags, no em dash."
+    ],
+    "fixed": []
   }
 }
