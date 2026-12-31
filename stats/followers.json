@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-30T04:05:00Z",
+  "updatedAt": "2026-12-31T05:40:33Z",
   "accounts": {
     "lnh-ig": {
-      "followers": null,
-      "following": null,
+      "followers": 4,
+      "following": 0,
       "posts": null,
-      "shown": "null: Chrome extension not connected and built-in browser unavailable, page not read"
+      "shown": "4 followers, 0 following (posts count not shown on logged-out page)"
     },
     "lnh-tt": {
-      "followers": null,
-      "following": null,
-      "likes": null,
-      "shown": "null: Chrome extension not connected and built-in browser unavailable, page not read"
+      "followers": 28,
+      "following": 0,
+      "likes": 1495,
+      "shown": "28 Followers, 0 Following, 1495 Likes"
     },
     "disaster-rewind-ig": {
-      "followers": null,
-      "following": null,
+      "followers": 1,
+      "following": 0,
       "posts": null,
-      "shown": "null: Chrome extension not connected and built-in browser unavailable, page not read"
+      "shown": "1 follower, 0 following (posts count not shown on logged-out page)"
     }
   },
   "history": [
@@ -153,6 +153,13 @@
       "lnh-tt": null,
       "lnh-tt-likes": null,
       "disaster-rewind-ig": null
+    },
+    {
+      "date": "2026-12-30",
+      "lnh-ig": 4,
+      "lnh-tt": 28,
+      "lnh-tt-likes": 1495,
+      "disaster-rewind-ig": 1
     }
   ]
 }
