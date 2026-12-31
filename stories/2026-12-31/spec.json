@@ -1,0 +1,452 @@
+{
+ "slug": "2026-12-31",
+ "games_date": "2026-12-30",
+ "date_label": "WED DEC 30",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "PHX",
+   "home": "PHX",
+   "card": {
+    "big": "36",
+    "kicker": "AND 36. AND 34.",
+    "punch": "WAIT FOR #1",
+    "big_y": 640,
+    "skin": "medium",
+    "scene": {
+     "team": "PHX",
+     "opp": "PHI",
+     "home": "PHX",
+     "player": "BOOKER",
+     "skin": "medium",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.62,
+     "freeze_cam": 0,
+     "final": {
+      "PHX": 123,
+      "PHI": 117
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Thirty-six. Thirty-six. Thirty-four. One game."
+    },
+    {
+     "say": "Top five. Wait till you see number one.",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "TOR",
+   "rank": 5,
+   "card": {
+    "first": "RJ",
+    "last": "BARRETT",
+    "team": "TOR",
+    "badge": "RAPTORS 113, WIZARDS 100",
+    "scene": {
+     "opp": "WAS",
+     "home": "TOR",
+     "skin": "dark",
+     "final": {
+      "TOR": 113,
+      "WAS": 100
+     },
+     "spots": [
+      "left-wing",
+      "paint",
+      "right-elbow",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 35,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number five. RJ Barrett: thirty-five, a season high.",
+     "do": "stats"
+    },
+    {
+     "say": "Raptors by thirteen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "rank": 4,
+   "card": {
+    "top": "CELTICS HAVE WON",
+    "value": "13",
+    "label": "STRAIGHT",
+    "sub": "TATUM: 18 IN THE 3RD",
+    "team": "BOS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "CHI",
+     "home": "CHI",
+     "final": {
+      "BOS": 115,
+      "CHI": 100
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number four. Boston wins a thirteenth straight.",
+     "do": "number"
+    },
+    {
+     "say": "Tatum scores eighteen in the third. Pritchard, twenty-seven off the bench.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "NYK",
+   "rank": 3,
+   "card": {
+    "top": "KNICKS LED BY",
+    "value": "20",
+    "label": "ALL GONE",
+    "sub": "COACH EJECTED",
+    "team": "NYK",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "UTA",
+     "opp": "NYK",
+     "home": "UTA",
+     "final": {
+      "NYK": 115,
+      "UTA": 111
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Number three. The Knicks led Utah by twenty.",
+     "do": "number"
+    },
+    {
+     "say": "Utah erased it all. Then coach Mike Brown got ejected in the third.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "NYK",
+   "same_story": true,
+   "card": {
+    "first": "OG",
+    "last": "ANUNOBY",
+    "team": "NYK",
+    "badge": "KNICKS 115, JAZZ 111",
+    "scene": {
+     "opp": "UTA",
+     "home": "UTA",
+     "skin": "dark",
+     "final": {
+      "NYK": 115,
+      "UTA": 111
+     },
+     "spots": [
+      "left-corner",
+      "paint",
+      "right-wing",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 25,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "OG Anunoby, twenty-five.",
+     "do": "stats"
+    },
+    {
+     "say": "Knicks still win by four.",
+     "do": "badge",
+     "cap": "*115-111*"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "GSW",
+   "rank": 2,
+   "card": {
+    "first": "BRANDIN",
+    "last": "PODZIEMSKI",
+    "team": "GSW",
+    "badge": "NO STEPH. NO KD.",
+    "scene": {
+     "opp": "HOU",
+     "home": "GSW",
+     "skin": "light",
+     "final": {
+      "GSW": 106,
+      "HOU": 105
+     },
+     "spots": [
+      "paint",
+      "left-wing",
+      "right-elbow",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 26,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number two. Podziemski drops twenty-six.",
+     "do": "stats"
+    },
+    {
+     "say": "No Steph. And no KD for Houston.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "HOU",
+   "same_story": true,
+   "card": {
+    "top": "JABARI SMITH JR.",
+    "value": "28",
+    "label": "POINTS",
+    "sub": "MISSED AT THE BUZZER",
+    "team": "HOU",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "HOU",
+     "opp": "GSW",
+     "home": "GSW",
+     "final": {
+      "GSW": 106,
+      "HOU": 105
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Jabari Smith had twenty-eight. Then missed the last shot.",
+     "do": "number"
+    },
+    {
+     "say": "Warriors by one.",
+     "do": "sub",
+     "cap": "*106-105*"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "NOP",
+   "card": {
+    "top": "PELICANS HAVE LOST",
+    "value": "9",
+    "label": "STRAIGHT",
+    "sub": "PISTONS 115-97",
+    "team": "NOP",
+    "color": "red",
+    "scene": {
+     "mode": "walkoff",
+     "team": "NOP",
+     "opp": "DET",
+     "home": "DET",
+     "final": {
+      "DET": 115,
+      "NOP": 97
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Also last night: New Orleans drops a ninth straight.",
+     "do": "number"
+    },
+    {
+     "say": "Isaiah Joe twenty, Pistons pull away.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHX",
+   "rank": 1,
+   "card": {
+    "first": "DEVIN",
+    "last": "BOOKER",
+    "team": "PHX",
+    "badge": "SUNS 123, 76ERS 117",
+    "scene": {
+     "opp": "PHI",
+     "home": "PHX",
+     "skin": "medium",
+     "final": {
+      "PHX": 123,
+      "PHI": 117
+     },
+     "spots": [
+      "right-elbow",
+      "paint",
+      "left-wing",
+      "top",
+      "right-corner"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 36,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Number one. The shootout in Phoenix. Booker: thirty-six.",
+     "do": "stats"
+    },
+    {
+     "say": "Suns win by six, on late threes.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHI",
+   "same_story": true,
+   "card": {
+    "first": "JAYLEN",
+    "last": "BROWN",
+    "team": "PHI",
+    "badge": "MAXEY ADDS 34",
+    "scene": {
+     "opp": "PHX",
+     "home": "PHX",
+     "skin": "dark",
+     "final": {
+      "PHX": 123,
+      "PHI": 117
+     },
+     "spots": [
+      "left-elbow",
+      "paint",
+      "right-wing",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 36,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Jaylen Brown matched him. Thirty-six.",
+     "do": "stats"
+    },
+    {
+     "say": "Maxey added thirty-four. Still not enough.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "THREE SCORERS",
+     "ONE BOX SCORE"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Three scorers. One box score.",
+     "do": "ask"
+    },
+    {
+     "say": "And it read...",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Better NBA night: Devin Booker's 36 in a win or Jaylen Brown's 36 in a loss? NBA recap last night: Booker scored 36 as Phoenix beat Philadelphia 123-117, with Jaylen Brown scoring 36 and Tyrese Maxey 34 for the 76ers, who played without LeBron James. Brandin Podziemski scored 26 as Golden State, without Stephen Curry, beat Houston 106-105 when Jabari Smith Jr. (28 points) missed the last shot. The Knicks blew a 20-point lead and lost coach Mike Brown to a third-quarter ejection, then beat Utah 115-111 behind OG Anunoby's 25. Also: Boston's 13th straight win (Payton Pritchard 27, Jayson Tatum 18 in the third quarter), RJ Barrett's season-high 35 for Toronto, and New Orleans' ninth straight loss in Detroit.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#suns",
+   "#celtics",
+   "#knicks"
+  ]
+ },
+ "fact_check": {
+  "_note": "All facts from research/2026-12-30.json (Tipoff, 2+ sources each). Arithmetic margins derived from verified finals. No new web research needed.",
+  "PHI-PHX": "Suns 123-117; Booker 36; Jaylen Brown 36, Maxey 34; Booker + Gillespie late 3s; LeBron did not play (Sports Leader + Flashscore; final also uxScoreboard, NBA.com, SI). Margin 6 = arithmetic. Booker skin medium, Brown dark (tone only, prior specs/photos). No jersey numbers shown.",
+  "HOU-GSW": "Warriors 106-105 at Chase Center; Smith Jr. missed the last shot; Podziemski 26; Smith 28 (TalkBasket + Yahoo); Curry out (knee); Durant sat (rest) (TalkBasket, Yahoo, Sports Leader, Flashscore). Podziemski skin light (prior spec).",
+  "NYK-UTA": "Knicks 115-111 in Utah; led by 20 and Utah erased the whole lead (Sports Leader, Flashscore, Yahoo); Mike Brown ejected in the third (AP headline + Flashscore); Anunoby 25, Brunson 23. Margin 4 = arithmetic. Anunoby skin dark.",
+  "BOS-CHI": "Celtics 115-100 in Chicago; 13 straight wins; Tatum 18 of 24 in the third + 10 ast; Pritchard 27 off the bench; George 25 (Sports Leader + Flashscore). Margin 15 = arithmetic. Tatum #0 skin dark (prior specs).",
+  "WAS-TOR": "Raptors 113-100; Barrett season-high 35 (Sports Leader + Flashscore). Margin 13 = arithmetic. Barrett skin dark (prior spec).",
+  "NOP-DET": "Pistons 115-97; Pelicans' 9th straight loss (Sports Leader + AP headline); Isaiah Joe 20; dominant third quarter (Sports Leader + Headtopics)."
+ },
+ "cut_or_softened": [
+  "Smith 'buzzer-beater' miss: said 'missed the last shot' (sources: missed final shot / buzzer-beater attempt), no shot location or type invented; no play card since the shot missed.",
+  "Brandon Williams' 10 late points and the double jump balls: left out for length (Clutch covers the game in depth).",
+  "Celtics' streak 'longest this season' and 'unbeaten December': single source, cut.",
+  "Mike Brown ejection reason (non-call on Towns): single source, cut. Towns 20/13 left out for length.",
+  "Philly's 14-point fourth-quarter comeback, LeBron's birthday framing, Embiid out: single source, cut.",
+  "Detroit's 34-14 third quarter: single source, said only 'pulls away in the third'.",
+  "Anthony Davis / Draymond Green trade talk: rumor, cut.",
+  "Trimmed for length: separate Tatum montage and Suns final-score scene, Paul George's 25, Tatum's 10 assists, 'No LeBron' and Gillespie's name in narration (both stay in caption/fact check)."
+ ]
+}
