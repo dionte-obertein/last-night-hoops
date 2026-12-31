@@ -12,13 +12,25 @@
     "mode": "customScheduled",
     "due": "2026-12-31T09:00:00-06:00"
   },
-  "status": "checking",
+  "status": "approved",
   "history": [
     "2026-12-31T07:33:29-06:00 buzzer: built Thursday Countdown recap (full slate, 6 games, games Dec 30): #5 Barrett season-high 35; #4 Celtics 13 straight (Tatum 18 in the 3rd, Pritchard 27 off the bench); #3 Knicks blew a 20-pt lead, coach Mike Brown ejected, still won 115-111 (Anunoby 25, Brunson 23); #2 Warriors 106-105, Podziemski 26, Jabari Smith Jr. 28 but missed the last shot (no Steph, no KD); also: Pelicans' 9th straight loss at DET (Isaiah Joe 20); #1 Suns 123-117 shootout, Booker 36 vs Jaylen Brown 36 + Maxey 34; shocking-number number-first hook, seamless loop ending; Winward voice; 74.67 s; reality check passed; cut: Celtics 'longest streak', ejection reason, Detroit 34-14 3rd, single-source lines",
-    "2026-12-31T08:14:30-06:00 whistle: checking"
+    "2026-12-31T08:14:30-06:00 whistle: checking",
+    "2026-12-31T08:45:00-06:00 whistle: approved (facts verified, 74.67 s, style/reality pass, audio ok)"
   ],
   "check": {
     "by": "whistle",
-    "started": "2026-12-31T08:14:30-06:00"
+    "started": "2026-12-31T08:14:30-06:00",
+    "at": "2026-12-31T08:45:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line and on-screen number matches research/2026-12-30.json facts (2+ sources) or spec fact_check; margins 6/13/15/4/1 are arithmetic from verified finals.",
+      "Spot-check (Sports Leader roundup fetched): Suns 123-117 with Booker 36, Jaylen Brown 36; Warriors 106-105, Podziemski 26, Smith Jr. 28; Celtics 115-100, 13 straight, Pritchard 27, Tatum 18 in the 3rd; Knicks 115-111 after blowing a 20-pt lead, Anunoby 25; Barrett season-high 35; Pelicans 9th straight loss, Isaiah Joe 20. Ejection is in research via AP headline + Flashscore.",
+      "Names and pronunciations present in pipeline/pronunciations.json; badges are the made-up ones; nothing disrespectful.",
+      "Video: HTTP 200, 74.67 s, 3D arena style throughout (only cta is flat), feet on floor, hook layup visibly drops through the net, no overlapping or cut-off text, on-screen scores match facts, counters count up to correct finals.",
+      "Cover at 1.3 s: big 36 / AND 36. AND 34. over a layup, readable. Audio mean -18.2 dB, max -1.1 dB.",
+      "Caption: 5 hashtags, no em dash, numbers match."
+    ],
+    "fixed": []
   }
 }
