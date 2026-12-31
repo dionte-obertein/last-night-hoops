@@ -1,0 +1,437 @@
+{
+ "games_date": "2026-12-30",
+ "made_at": "2026-12-31T10:55:46+00:00",
+ "slate": "full",
+ "games": [
+  {
+   "away": "HOU",
+   "home": "GSW",
+   "final": {
+    "HOU": 105,
+    "GSW": 106
+   },
+   "quarters": {
+    "HOU": [
+     30,
+     24,
+     30,
+     21
+    ],
+    "GSW": [
+     30,
+     27,
+     26,
+     23
+    ],
+    "source": "Yahoo Sports line (full quarters). TalkBasket confirms HOU led 84-83 after three and GSW won the fourth 23-21. Q1/Q2 split single source."
+   },
+   "headline": "Shorthanded Warriors hold off the Rockets 106-105 as Jabari Smith Jr. misses at the buzzer",
+   "facts": [
+    {
+     "claim": "Warriors beat the Rockets 106-105 at Chase Center.",
+     "sources": [
+      "uxScoreboard NBA scores Dec 30 2026 (uxscoreboard.com/nba/scores/2026-12-30)",
+      "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "NBA.com video: 'Game Recap: Warriors 106, Rockets 105 (Dec. 30)'"
+     ]
+    },
+    {
+     "claim": "Houston led 84-83 entering the fourth quarter; Golden State won the fourth 23-21.",
+     "sources": [
+      "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)",
+      "Yahoo Sports: 'Rockets show signs of improvement against Warriors but lose 3rd straight' (sports.yahoo.com/nba/articles/rockets-show-signs-improvement-against-090854937.html)"
+     ]
+    },
+    {
+     "claim": "Houston had a final chance to win in the last seconds and Jabari Smith Jr. missed the last shot.",
+     "sources": [
+      "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)"
+     ]
+    },
+    {
+     "claim": "Brandin Podziemski led Golden State with 26 points.",
+     "sources": [
+      "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)",
+      "Yahoo Sports: 'Rockets show signs of improvement against Warriors but lose 3rd straight' (sports.yahoo.com/nba/articles/rockets-show-signs-improvement-against-090854937.html)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)",
+      "Legion Report headline: 'Warriors 106, Rockets 105: Brandin Podziemski Scores 26'"
+     ]
+    },
+    {
+     "claim": "Brandon Williams scored 18, with 10 of them late in the fourth quarter.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "Stephen Curry missed the game with a knee injury.",
+     "sources": [
+      "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "Kevin Durant sat out for Houston (rest).",
+     "sources": [
+      "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)",
+      "Yahoo Sports: 'Rockets show signs of improvement against Warriors but lose 3rd straight' (sports.yahoo.com/nba/articles/rockets-show-signs-improvement-against-090854937.html)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)"
+     ]
+    },
+    {
+     "claim": "Warriors moved to 17-17; Rockets fell to 22-11.",
+     "sources": [
+      "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)",
+      "ESPN game page 'Warriors 106-105 Rockets (Dec 30, 2026)' (espn.com/nba/game/_/gameId/401910225), pregame records HOU 22-10, GS 16-17"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Jabari Smith Jr. 28 pts, 11-17 FG",
+    "Brandin Podziemski 26 pts",
+    "Alperen Sengun 17 pts, 10 reb, 9 ast",
+    "Yaxel Lendeborg 19 pts, 7 reb"
+   ],
+   "notes": "Top lines 2-sourced: Smith 28 + 11-17 (TalkBasket, Yahoo), Sengun 17/10/9 (TalkBasket, Sports Leader; Yahoo 17 + 9 ast), Lendeborg 19/7 (TalkBasket, Flashscore). Houston also without VanVleet and Eason per Yahoo only."
+  },
+  {
+   "away": "NYK",
+   "home": "UTA",
+   "final": {
+    "NYK": 115,
+    "UTA": 111
+   },
+   "quarters": {
+    "note": "Not found inside research cap."
+   },
+   "headline": "Knicks blow a 20-point lead, lose coach Mike Brown to an ejection, and still beat the Jazz 115-111",
+   "facts": [
+    {
+     "claim": "Knicks beat the Jazz 115-111 in Utah.",
+     "sources": [
+      "uxScoreboard NBA scores Dec 30 2026 (uxscoreboard.com/nba/scores/2026-12-30)",
+      "AP headline (WRAL/Chron/TSN): 'Knicks rally past Jazz for 115-111 victory; Brown ejected in third'",
+      "NBA.com video: 'Game Recap: Knicks 115, Jazz 111 (Dec. 30)'"
+     ]
+    },
+    {
+     "claim": "New York led by 20 and Utah erased the whole lead before the Knicks won.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)",
+      "Yahoo Sports headline: 'Jazz Erase 20-Point Deficit but Fall Short Against Knicks'"
+     ]
+    },
+    {
+     "claim": "Knicks coach Mike Brown was ejected in the third quarter.",
+     "sources": [
+      "AP headline (WRAL/Chron/TSN): 'Knicks rally past Jazz for 115-111 victory; Brown ejected in third'",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "OG Anunoby led New York with 25 points.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "Jalen Brunson scored 23; Karl-Anthony Towns had 20 points and 13 rebounds.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "OG Anunoby 25 pts",
+    "Jalen Brunson 23 pts",
+    "Karl-Anthony Towns 20 pts, 13 reb"
+   ],
+   "notes": "Brown's ejection came after a non-call on Towns per Flashscore only. Utah side (Markkanen 24/8, Mykhailiuk 23 with seven 3s) single source."
+  },
+  {
+   "away": "PHI",
+   "home": "PHX",
+   "final": {
+    "PHI": 117,
+    "PHX": 123
+   },
+   "quarters": {
+    "note": "Not found inside research cap."
+   },
+   "headline": "Devin Booker's 36 outduels Jaylen Brown's 36 and Tyrese Maxey's 34 as the Suns beat the 76ers 123-117",
+   "facts": [
+    {
+     "claim": "Suns beat the 76ers 123-117 in Phoenix.",
+     "sources": [
+      "uxScoreboard NBA scores Dec 30 2026 (uxscoreboard.com/nba/scores/2026-12-30)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)",
+      "NBA.com video: 'Game Recap: Suns 123, 76ers 117 (Dec. 30)'",
+      "SI scoreboard: '76ers vs Suns Final Score & Box Score, December 30, 2026'"
+     ]
+    },
+    {
+     "claim": "Devin Booker scored 36 for Phoenix.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "Jaylen Brown scored 36 and Tyrese Maxey 34 for Philadelphia.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "Booker and Collin Gillespie both hit 3-pointers late to close it out.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "LeBron James did not play for Philadelphia.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Devin Booker 36 pts",
+    "Jaylen Brown 36 pts",
+    "Tyrese Maxey 34 pts"
+   ],
+   "notes": "Two 36-point scorers plus a 34 in the same game."
+  },
+  {
+   "away": "BOS",
+   "home": "CHI",
+   "final": {
+    "BOS": 115,
+    "CHI": 100
+   },
+   "quarters": {
+    "note": "Not found inside research cap. Tatum scored 18 in the third (2 sources)."
+   },
+   "headline": "Celtics run their winning streak to 13 behind Payton Pritchard's 27 off the bench and Jayson Tatum's 18-point third quarter",
+   "facts": [
+    {
+     "claim": "Celtics beat the Bulls 115-100 in Chicago.",
+     "sources": [
+      "uxScoreboard NBA scores Dec 30 2026 (uxscoreboard.com/nba/scores/2026-12-30)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)",
+      "Legion Report: 'Celtics vs Bulls Score: Celtics 115, Bulls 100 (Dec 30)'"
+     ]
+    },
+    {
+     "claim": "Boston has won 13 straight games.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "Jayson Tatum scored 18 of his 24 points in the third quarter and added 10 assists.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "Payton Pritchard led Boston with 27 points; Paul George added 25.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Payton Pritchard 27 pts (off the bench)",
+    "Paul George 25 pts",
+    "Jayson Tatum 24 pts, 10 ast"
+   ],
+   "notes": "Bulls scorers conflict (Powell 17 vs 16), left out."
+  },
+  {
+   "away": "WAS",
+   "home": "TOR",
+   "final": {
+    "WAS": 100,
+    "TOR": 113
+   },
+   "quarters": {
+    "note": "Not found inside research cap."
+   },
+   "headline": "RJ Barrett drops a season-high 35 as the Raptors beat the Wizards 113-100",
+   "facts": [
+    {
+     "claim": "Raptors beat the Wizards 113-100 in Toronto.",
+     "sources": [
+      "uxScoreboard NBA scores Dec 30 2026 (uxscoreboard.com/nba/scores/2026-12-30)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    },
+    {
+     "claim": "RJ Barrett scored a season-high 35 points.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Flashscore USA NBA recap Dec 30 2026 (flashscoreusa.com/news/nba-recap-december-30-2026/848LzeJa/)"
+     ]
+    }
+   ],
+   "top_lines": [
+    "RJ Barrett 35 pts (season high)"
+   ],
+   "notes": "Other stat lines single source (Sports Leader): Poeltl 19/9, Shead 17 pts 10 ast, Sarr 24, Dybantsa 19/7."
+  },
+  {
+   "away": "NOP",
+   "home": "DET",
+   "final": {
+    "NOP": 97,
+    "DET": 115
+   },
+   "quarters": {
+    "note": "Not found. Detroit won the third quarter big (2 sources), exact 34-14 single source."
+   },
+   "headline": "Pistons pull away in the third and hand the Pelicans their ninth straight loss, 115-97",
+   "facts": [
+    {
+     "claim": "Pistons beat the Pelicans 115-97 in Detroit.",
+     "sources": [
+      "uxScoreboard NBA scores Dec 30 2026 (uxscoreboard.com/nba/scores/2026-12-30)",
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "AP headline (ABC News/TSN/WGNO): 'Pistons hand the Pelicans their 9th straight loss, 115-97'"
+     ]
+    },
+    {
+     "claim": "New Orleans has lost nine straight games.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "AP headline (ABC News/TSN/WGNO): 'Pistons hand the Pelicans their 9th straight loss, 115-97'"
+     ]
+    },
+    {
+     "claim": "Isaiah Joe led Detroit with 20 points.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Headtopics headline: 'Pistons Beat Pelicans 115-97 Behind Isaiah Joe's 20 Points and a Dominant Third Quarter'"
+     ]
+    },
+    {
+     "claim": "Detroit broke the game open with a dominant third quarter.",
+     "sources": [
+      "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)",
+      "Headtopics headline: 'Pistons Beat Pelicans 115-97 Behind Isaiah Joe's 20 Points and a Dominant Third Quarter'"
+     ]
+    }
+   ],
+   "top_lines": [
+    "Isaiah Joe 20 pts"
+   ],
+   "notes": "Duren 12/11, Jenkins 15, Mathurin 20, Green 19, Queen 15/10 all single source (Sports Leader)."
+  }
+ ],
+ "news": [],
+ "signature_moments": [
+  "Warriors survive 106-105 without Curry as Jabari Smith Jr. (28 pts) misses the potential winner at the end.",
+  "Booker 36 vs Jaylen Brown 36 and Maxey 34 in the Suns' 123-117 win.",
+  "Celtics win their 13th straight, Tatum with 18 in the third quarter."
+ ],
+ "game_of_the_night": {
+  "game": "HOU @ GSW",
+  "why": "One-point final, the closest game of the night; Houston led after three, Golden State won it late without Curry, and the Rockets missed two chances to win in the last seconds. Edged Suns-76ers (36-36-34 scoring duel, 6-point margin) and Knicks-Jazz (20-point lead blown plus a coach ejection, 4-point margin).",
+  "final_minutes": [
+   {
+    "clock": "5:57",
+    "score": "unknown",
+    "play": "Brandon Williams three-point play puts Golden State ahead.",
+    "sources": [
+     "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "1:36",
+    "score": "unknown",
+    "play": "Williams hits a 13-footer.",
+    "sources": [
+     "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:32",
+    "score": "106-105 GSW",
+    "play": "Alperen Sengun layup pulls Houston within one.",
+    "sources": [
+     "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:10.6",
+    "score": "106-105 GSW",
+    "play": "Houston wins a jump ball.",
+    "sources": [
+     "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:01.5",
+    "score": "106-105 GSW",
+    "play": "Houston wins a second jump ball.",
+    "sources": [
+     "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)"
+    ],
+    "single_source": true
+   },
+   {
+    "clock": "0:00",
+    "score": "106-105 GSW (final)",
+    "play": "Jabari Smith Jr. misses the final shot; Smith and Sengun both missed go-ahead chances in the final four seconds.",
+    "sources": [
+     "TalkBasket: 'Warriors edge Rockets as Smith misses buzzer-beater' (talkbasket.net/237391-...)",
+     "The Sports Leader NBA roundup Dec 30 2026 (thesportsleader.com/2026/12/30/nba-roundup-celtics-best-bulls-run-winning-streak-to-13-games/)"
+    ]
+   }
+  ]
+ },
+ "cut": [
+  "Rockets lost their third straight (Yahoo only).",
+  "Jabari Smith Jr. reached 600 career 3-pointers (TalkBasket only).",
+  "Neither team led by double digits in HOU-GSW (TalkBasket only).",
+  "Warriors won rebounding 51-46 (TalkBasket only).",
+  "Podziemski hip issue, MRI pending (TalkBasket only, unclear wording).",
+  "Golden State had lost 7 of its previous 9 (Sports Leader only).",
+  "Fred VanVleet and Tari Eason out for Houston (Yahoo only).",
+  "Knicks made their first 11 shots (Flashscore only).",
+  "Mike Brown ejection came after a non-call on Towns (Flashscore only).",
+  "Towns 8 assists; Markkanen 24/8; Mykhailiuk 23 with seven 3s; Utah 3-14 at home; Knicks avenged home loss to Utah (Sports Leader only).",
+  "Philadelphia erased a 14-point fourth-quarter deficit (Sports Leader only).",
+  "Booker 3 with 18 seconds left for a 4-point lead (Flashscore only).",
+  "Miles Bridges 33 on 11-of-14; Gillespie 19 off the bench; Suns 52.5% from three (Sports Leader only).",
+  "Joel Embiid out (Sports Leader only); LeBron sat out on his 42nd birthday (Flashscore only for birthday framing).",
+  "Philadelphia 3.5 games behind Boston (Flashscore only).",
+  "Boston's streak is the longest in the NBA this season, topping San Antonio's 12 (Sports Leader only).",
+  "Boston finished December unbeaten, 25-8 overall (Flashscore only).",
+  "Bulls led by as many as 17; Chicago shot 34.8%; Chicago lost 5 of 6 (single sources; Powell 17 vs 16 conflict).",
+  "Raptors home winning streak at four; Poeltl, Shead, Sarr, Dybantsa lines (Sports Leader only).",
+  "Anthony Davis / Draymond Green trade: reported but not finalized (rumor-level, no confirmed deal).",
+  "Detroit outscored New Orleans 34-14 in the third; Detroit won 3 straight; Duren, Jenkins, Mathurin, Green, Queen lines (Sports Leader only)."
+ ]
+}
