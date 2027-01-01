@@ -337,9 +337,9 @@
   "hook_type": "contradiction",
   "hook": "Wemby scored thirty in the NBA Cup final. Tatum scored fourteen. And Tatum's the one holding the MVP trophy.",
   "ending": "binary comment question",
-  "cover": "30 / WEMBY · NO CUP (hook, 1.5 s)",
+  "cover": "30 / WEMBY \u00b7 NO CUP (hook, 1.5 s)",
   "experiments": [
-   "1 name + number cover (30 / WEMBY · NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
+   "1 name + number cover (30 / WEMBY \u00b7 NO CUP, Wemby spoken in first 2 s, caption opens with Wemby 30, Tatum Cup MVP)",
    "2 send line not used (comment question day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -406,9 +406,9 @@
   "hook_type": "shocking number",
   "hook": "Forty-six points. Fifteen boards. Eight assists. And Wemby's Spurs were down twenty-four. That's number one.",
   "ending": "seamless loop",
-  "cover": "46 / WEMBY · DOWN 24 (hook, 1.3 s)",
+  "cover": "46 / WEMBY \u00b7 DOWN 24 (hook, 1.3 s)",
   "experiments": [
-   "1 name + number cover (46 / WEMBY · DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
+   "1 name + number cover (46 / WEMBY \u00b7 DOWN 24, Wemby spoken in first 3 s, caption opens with Wemby 46)",
    "2 send line not used (seamless loop day)"
   ],
   "voice": "Winward (ElevenLabs)",
@@ -565,7 +565,7 @@
   "hook_type": "contradiction",
   "hook": "A hundred twenty-eight points this week. Four games. Four wins. And this week's number one is not Luka.",
   "ending": "seamless loop",
-  "cover": "128 / 4 GAMES · 4 WINS (hook, 1.3 s)",
+  "cover": "128 / 4 GAMES \u00b7 4 WINS (hook, 1.3 s)",
   "experiments": [],
   "voice": "Winward (ElevenLabs)",
   "length_s": 71.7
@@ -749,7 +749,7 @@
   "hook_type": "shocking number",
   "hook": "A hundred nine points. Three games. Three wins. Two with fifteen assists. Who is this week's number one?",
   "ending": "binary comment question",
-  "cover": "109 / 3 GAMES · 3 WINS (hook, 1.5 s)",
+  "cover": "109 / 3 GAMES \u00b7 3 WINS (hook, 1.5 s)",
   "experiments": [],
   "voice": "elevenlabs Winward",
   "length_s": 75.8
@@ -846,5 +846,32 @@
   ],
   "voice": "elevenlabs Winward",
   "length_s": 74.67
+ },
+ {
+  "slug": "2027-01-01",
+  "games_date": "2026-12-31",
+  "stories": [
+   "Player Spotlight: SGA 40 (16 in 3rd, 14-16 FT, 7 ast), shorthanded Thunder (5 out) 114-109 over Giannis' Heat (27-13-8), OKC 5th straight, won 4th 28-22",
+   "Mitchell season-high 42, Cavs 135-123 over LAC",
+   "Luka 36 + 11 ast, Reaves 33 (13-13 FT), 69 combined, Lakers 116-111 at NOP",
+   "Spurs 7th straight, Wemby 31, 115-93 at CHA",
+   "Booker 37, Suns 121-102 over NYK",
+   "Murray 32, Nuggets 123-114 at MIN",
+   "Bucks 12th straight loss, NAW 32, Hawks 128-111",
+   "Magic 135-110 at IND (Bane 22)",
+   "Nets 129-105 at SAC"
+  ],
+  "structure": "Player Spotlight opener (Friday, full slate: 9 games): SGA 40 built up piece by piece, then quick hits on every game",
+  "hook_type": "direct address",
+  "hook": "Forty. SGA. If you were waiting on midnight, you missed this. Five Thunder out. Stay for Mitchell.",
+  "ending": "binary comment question",
+  "cover": "40 / WITH 5 OUT (hook, 1.3 s)",
+  "experiments": [
+   "1 number-first hook ('Forty.' first word, 40 on screen at once)",
+   "2 question caption (first line: \"Better NBA night: Shai Gilgeous-Alexander's 40 with five Thunder players out, or Donovan Mitchell's season-high 42?\")"
+  ],
+  "voice": "elevenlabs Winward",
+  "length_s": 78.1,
+  "made_by": "buzzer"
  }
 ]
