@@ -12,12 +12,23 @@
   "mode": "customScheduled",
   "due": "2027-01-01T09:00:00-06:00"
  },
- "status": "checking",
+ "status": "approved",
  "history": [
-  "2027-01-01T13:39:17+00:00 buzzer: built Friday Player Spotlight recap (SGA 40 + all 9 games), 78.1 s, elevenlabs Winward, reality check passed; ready for Whistle"
+  "2027-01-01T13:39:17+00:00 buzzer: built Friday Player Spotlight recap (SGA 40 + all 9 games), 78.1 s, elevenlabs Winward, reality check passed; ready for Whistle",
+  "2027-01-01T08:26:00-06:00 whistle: approved (facts re-checked, 3 web spot-checks, frames and audio pass, 78.1 s)"
  ],
  "check": {
   "by": "whistle",
-  "started": "2027-01-01T08:14:00-06:00"
+  "started": "2027-01-01T08:14:00-06:00",
+  "at": "2027-01-01T08:26:00-06:00",
+  "verdict": "approved",
+  "notes": [
+   "Facts: every spoken line and on-screen number matches research/2026-12-31.json facts (2+ sources) or spec fact_check with 2+ sources (SGA 7 ast, 14/16 FT, 16 in 3rd; Giannis 27-13-8; Mitchell 42 season high; Magic 135-110, Bane 22). Margins 5/12/5/19/9/25/24 check out.",
+   "Spot-checked by web: OKC 114-109 MIA, SGA 40, 5th straight (GMA/FLM, TalkBasket, BVM); CLE 135-123 LAC, Mitchell season-high 42 (Yahoo/AP, theScore, ESPN); SAS 115-93 CHA, Wemby 31, 7th straight (AP via US News, ABC, ESPN).",
+   "Caption: numbers match facts, 5 hashtags, no em dashes. Badges are the made-up ones, skin tones match prior verified specs, nothing disrespectful.",
+   "Video: HTTP 200, 78.1 s (in 65 to 80), 1080x1920, audio mean -18.1 dB / max -1.1 dB. 3D arena style throughout, one flat card (cta) only. Feet on floor except jumps, hook layup drops through rim, counters land on 14/40/42/36/33, no overlapping or cut-off text.",
+   "Cover at 1.3 s: big 40 / WITH 5 OUT over SGA driving, strong and readable."
+  ],
+  "fixed": []
  }
 }
