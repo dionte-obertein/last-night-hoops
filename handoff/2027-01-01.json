@@ -12,8 +12,12 @@
   "mode": "customScheduled",
   "due": "2027-01-01T09:00:00-06:00"
  },
- "status": "ready",
+ "status": "checking",
  "history": [
   "2027-01-01T13:39:17+00:00 buzzer: built Friday Player Spotlight recap (SGA 40 + all 9 games), 78.1 s, elevenlabs Winward, reality check passed; ready for Whistle"
- ]
+ ],
+ "check": {
+  "by": "whistle",
+  "started": "2027-01-01T08:14:00-06:00"
+ }
 }
