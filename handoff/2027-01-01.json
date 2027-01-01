@@ -1,0 +1,19 @@
+{
+ "slug": "2027-01-01",
+ "type": "recap",
+ "made_by": "buzzer",
+ "made_at": "2027-01-01T13:39:17+00:00",
+ "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2027-01-01.mp4",
+ "length_s": 78.1,
+ "thumbnailOffset": 1300,
+ "cover": "40 / WITH 5 OUT",
+ "caption": "Better NBA night: Shai Gilgeous-Alexander's 40 with five Thunder players out, or Donovan Mitchell's season-high 42? NBA recap last night: SGA scored 40 (16 in the third, 14 of 16 free throws, 7 assists) as shorthanded Oklahoma City beat Giannis Antetokounmpo's Heat 114-109 for a fifth straight win. Mitchell's 42 led Cleveland past the Clippers 135-123, and Luka Doncic (36) and Austin Reaves (33, 13 of 13 FT) combined for 69 in the Lakers' 116-111 win in New Orleans. Victor Wembanyama scored 31 as the Spurs won a seventh straight, Devin Booker had 37 in Phoenix's 121-102 win over the Knicks, and Jamal Murray's 32 led Denver past Minnesota 123-114. Orlando's Desmond Bane scored 22 in a 135-110 rout at Indiana. Also: Milwaukee's 12th straight loss in Atlanta (Nickeil Alexander-Walker 32), Brooklyn 129-105 at Sacramento.\n\n#nba #nbarecap #thunder #cavaliers #lakers",
+ "post": {
+  "mode": "customScheduled",
+  "due": "2027-01-01T09:00:00-06:00"
+ },
+ "status": "ready",
+ "history": [
+  "2027-01-01T13:39:17+00:00 buzzer: built Friday Player Spotlight recap (SGA 40 + all 9 games), 78.1 s, elevenlabs Winward, reality check passed; ready for Whistle"
+ ]
+}
