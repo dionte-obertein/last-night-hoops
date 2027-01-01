@@ -1,34 +1,35 @@
 {
- "slug": "2027-01-01",
- "type": "recap",
- "made_by": "buzzer",
- "made_at": "2027-01-01T13:39:17+00:00",
- "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2027-01-01.mp4",
- "length_s": 78.1,
- "thumbnailOffset": 1300,
- "cover": "40 / WITH 5 OUT",
- "caption": "Better NBA night: Shai Gilgeous-Alexander's 40 with five Thunder players out, or Donovan Mitchell's season-high 42? NBA recap last night: SGA scored 40 (16 in the third, 14 of 16 free throws, 7 assists) as shorthanded Oklahoma City beat Giannis Antetokounmpo's Heat 114-109 for a fifth straight win. Mitchell's 42 led Cleveland past the Clippers 135-123, and Luka Doncic (36) and Austin Reaves (33, 13 of 13 FT) combined for 69 in the Lakers' 116-111 win in New Orleans. Victor Wembanyama scored 31 as the Spurs won a seventh straight, Devin Booker had 37 in Phoenix's 121-102 win over the Knicks, and Jamal Murray's 32 led Denver past Minnesota 123-114. Orlando's Desmond Bane scored 22 in a 135-110 rout at Indiana. Also: Milwaukee's 12th straight loss in Atlanta (Nickeil Alexander-Walker 32), Brooklyn 129-105 at Sacramento.\n\n#nba #nbarecap #thunder #cavaliers #lakers",
- "post": {
-  "mode": "customScheduled",
-  "due": "2027-01-01T09:00:00-06:00"
- },
- "status": "approved",
- "history": [
-  "2027-01-01T13:39:17+00:00 buzzer: built Friday Player Spotlight recap (SGA 40 + all 9 games), 78.1 s, elevenlabs Winward, reality check passed; ready for Whistle",
-  "2027-01-01T08:26:00-06:00 whistle: approved (facts re-checked, 3 web spot-checks, frames and audio pass, 78.1 s)"
- ],
- "check": {
-  "by": "whistle",
-  "started": "2027-01-01T08:14:00-06:00",
-  "at": "2027-01-01T08:26:00-06:00",
-  "verdict": "approved",
-  "notes": [
-   "Facts: every spoken line and on-screen number matches research/2026-12-31.json facts (2+ sources) or spec fact_check with 2+ sources (SGA 7 ast, 14/16 FT, 16 in 3rd; Giannis 27-13-8; Mitchell 42 season high; Magic 135-110, Bane 22). Margins 5/12/5/19/9/25/24 check out.",
-   "Spot-checked by web: OKC 114-109 MIA, SGA 40, 5th straight (GMA/FLM, TalkBasket, BVM); CLE 135-123 LAC, Mitchell season-high 42 (Yahoo/AP, theScore, ESPN); SAS 115-93 CHA, Wemby 31, 7th straight (AP via US News, ABC, ESPN).",
-   "Caption: numbers match facts, 5 hashtags, no em dashes. Badges are the made-up ones, skin tones match prior verified specs, nothing disrespectful.",
-   "Video: HTTP 200, 78.1 s (in 65 to 80), 1080x1920, audio mean -18.1 dB / max -1.1 dB. 3D arena style throughout, one flat card (cta) only. Feet on floor except jumps, hook layup drops through rim, counters land on 14/40/42/36/33, no overlapping or cut-off text.",
-   "Cover at 1.3 s: big 40 / WITH 5 OUT over SGA driving, strong and readable."
+  "slug": "2027-01-01",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2027-01-01T13:39:17+00:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2027-01-01.mp4",
+  "length_s": 78.1,
+  "thumbnailOffset": 1300,
+  "cover": "40 / WITH 5 OUT",
+  "caption": "Better NBA night: Shai Gilgeous-Alexander's 40 with five Thunder players out, or Donovan Mitchell's season-high 42? NBA recap last night: SGA scored 40 (16 in the third, 14 of 16 free throws, 7 assists) as shorthanded Oklahoma City beat Giannis Antetokounmpo's Heat 114-109 for a fifth straight win. Mitchell's 42 led Cleveland past the Clippers 135-123, and Luka Doncic (36) and Austin Reaves (33, 13 of 13 FT) combined for 69 in the Lakers' 116-111 win in New Orleans. Victor Wembanyama scored 31 as the Spurs won a seventh straight, Devin Booker had 37 in Phoenix's 121-102 win over the Knicks, and Jamal Murray's 32 led Denver past Minnesota 123-114. Orlando's Desmond Bane scored 22 in a 135-110 rout at Indiana. Also: Milwaukee's 12th straight loss in Atlanta (Nickeil Alexander-Walker 32), Brooklyn 129-105 at Sacramento.\n\n#nba #nbarecap #thunder #cavaliers #lakers",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2027-01-01T09:00:00-06:00"
+  },
+  "status": "approved",
+  "history": [
+    "2027-01-01T13:39:17+00:00 buzzer: built Friday Player Spotlight recap (SGA 40 + all 9 games), 78.1 s, elevenlabs Winward, reality check passed; ready for Whistle",
+    "2027-01-01T08:26:00-06:00 whistle: approved (facts re-checked, 3 web spot-checks, frames and audio pass, 78.1 s)",
+    "2027-01-01T08:47:00-06:00 coach: could not schedule; Buffer upload_asset refused with 'This connector requires additional permissions. The user needs to reconnect it from connector settings.' Left approved so the next run retries after Buffer is reconnected."
   ],
-  "fixed": []
- }
+  "check": {
+    "by": "whistle",
+    "started": "2027-01-01T08:14:00-06:00",
+    "at": "2027-01-01T08:26:00-06:00",
+    "verdict": "approved",
+    "notes": [
+      "Facts: every spoken line and on-screen number matches research/2026-12-31.json facts (2+ sources) or spec fact_check with 2+ sources (SGA 7 ast, 14/16 FT, 16 in 3rd; Giannis 27-13-8; Mitchell 42 season high; Magic 135-110, Bane 22). Margins 5/12/5/19/9/25/24 check out.",
+      "Spot-checked by web: OKC 114-109 MIA, SGA 40, 5th straight (GMA/FLM, TalkBasket, BVM); CLE 135-123 LAC, Mitchell season-high 42 (Yahoo/AP, theScore, ESPN); SAS 115-93 CHA, Wemby 31, 7th straight (AP via US News, ABC, ESPN).",
+      "Caption: numbers match facts, 5 hashtags, no em dashes. Badges are the made-up ones, skin tones match prior verified specs, nothing disrespectful.",
+      "Video: HTTP 200, 78.1 s (in 65 to 80), 1080x1920, audio mean -18.1 dB / max -1.1 dB. 3D arena style throughout, one flat card (cta) only. Feet on floor except jumps, hook layup drops through rim, counters land on 14/40/42/36/33, no overlapping or cut-off text.",
+      "Cover at 1.3 s: big 40 / WITH 5 OUT over SGA driving, strong and readable."
+    ],
+    "fixed": []
+  }
 }
