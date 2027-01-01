@@ -1,0 +1,445 @@
+{
+  "games_date": "2026-12-31",
+  "made_at": "2027-01-01T10:56:45+00:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "MIA",
+      "home": "OKC",
+      "final": {
+        "MIA": 109,
+        "OKC": 114
+      },
+      "quarters": {
+        "MIA": [
+          24,
+          30,
+          33,
+          22
+        ],
+        "OKC": [
+          23,
+          33,
+          30,
+          28
+        ],
+        "source": "Q1-Q3 from ESPN and CBS scoreboards plus Hoops Nightly (MIA led 87-86 after three); Q4 derived from the 2-source final and agrees with Hoops Nightly (22-28)."
+      },
+      "headline": "Shorthanded Thunder outlast Giannis and the Heat 114-109 behind 40 from Shai Gilgeous-Alexander",
+      "facts": [
+        {
+          "claim": "Thunder beat the Heat 114-109 in Oklahoma City on New Year's Eve.",
+          "sources": [
+            "ESPN Thunder 114-109 Heat recap/scoreboard (espn.com/nba/recap/_/gameId/401910233)",
+            "Hoops Nightly MIA @ OKC story (hoopsnightly.com/games/2026-12-31-mia-at-okc/story)",
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)"
+          ]
+        },
+        {
+          "claim": "Shai Gilgeous-Alexander scored 40 points.",
+          "sources": [
+            "Hoops Nightly MIA @ OKC story (hoopsnightly.com/games/2026-12-31-mia-at-okc/story)",
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "TalkBasket: 'Gilgeous-Alexander scores 40 in Thunder win over Heat'"
+          ]
+        },
+        {
+          "claim": "Miami led 87-86 entering the fourth quarter; Oklahoma City won the fourth 28-22.",
+          "sources": [
+            "Hoops Nightly MIA @ OKC story (hoopsnightly.com/games/2026-12-31-mia-at-okc/story)",
+            "ESPN Thunder 114-109 Heat recap/scoreboard (espn.com/nba/recap/_/gameId/401910233) (Q1-Q3 line)",
+            "CBS Sports gametracker MIA@OKC (cbssports.com/nba/gametracker/recap/NBA_20261231_MIA@OKC/) (Q1-Q3 line)"
+          ]
+        },
+        {
+          "claim": "Oklahoma City led 56-54 at halftime.",
+          "sources": [
+            "Hoops Nightly MIA @ OKC story (hoopsnightly.com/games/2026-12-31-mia-at-okc/story)",
+            "CBS Sports gametracker MIA@OKC (cbssports.com/nba/gametracker/recap/NBA_20261231_MIA@OKC/)"
+          ]
+        },
+        {
+          "claim": "Giannis Antetokounmpo, now with Miami, scored 27 points against the Thunder.",
+          "sources": [
+            "Hoops Nightly MIA @ OKC story (hoopsnightly.com/games/2026-12-31-mia-at-okc/story)",
+            "The Bay Area Brief: 'Shai Gilgeous-Alexander Drops 40 as Thunder Edge Giannis and the Heat 114-109' (title: Giannis 27)"
+          ]
+        },
+        {
+          "claim": "Jared McCain scored 24 points with six 3-pointers.",
+          "sources": [
+            "Hoops Nightly MIA @ OKC story (hoopsnightly.com/games/2026-12-31-mia-at-okc/story) (24 pts, 6-11 3PT)",
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)"
+          ]
+        },
+        {
+          "claim": "The win was Oklahoma City's fifth straight (OKC entered on a four-game win streak).",
+          "sources": [
+            "Hoops Nightly MIA @ OKC story (hoopsnightly.com/games/2026-12-31-mia-at-okc/story)",
+            "FLM: 'Shai Gilgeous-Alexander wills Thunder past Heat for 5th straight win' (sportscapitoldc.com/2026/12/31/...)",
+            "CBS Sports gametracker MIA@OKC (cbssports.com/nba/gametracker/recap/NBA_20261231_MIA@OKC/) (pre-game: won four straight)",
+            "VAVEL USA Heat vs Thunder live blog (vavel.com/en-us/nba/2026/12/31/1285681-...) (pre-game: four-game win streak)"
+          ]
+        },
+        {
+          "claim": "Miami has lost five straight (entered on a four-game losing streak).",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "CBS Sports gametracker MIA@OKC (cbssports.com/nba/gametracker/recap/NBA_20261231_MIA@OKC/) (pre-game: lost four straight)",
+            "VAVEL USA Heat vs Thunder live blog (vavel.com/en-us/nba/2026/12/31/1285681-...) (pre-game)"
+          ]
+        },
+        {
+          "claim": "The Thunder ruled out five players before the game.",
+          "sources": [
+            "VAVEL USA Heat vs Thunder live blog (vavel.com/en-us/nba/2026/12/31/1285681-...) (injury report)",
+            "Yardbarker: 'Thunder Rule Out Five Players Before Thursday's Heat Game'"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Gilgeous-Alexander 40 pts, 7 ast, 14-16 FT",
+        "Antetokounmpo 27 pts, 13 reb, 8 ast",
+        "McCain 24 pts, 6 threes"
+      ],
+      "notes": "Game of the Night. Top lines: SGA 40 and Giannis 27 pts are 2-source; SGA 7 ast / 14-16 FT and Giannis 13 reb / 8 ast are Hoops Nightly only (FLM roundup lists McCain 24 with six 3s, Adebayo 18 pts 6 reb, Conwell 17). Heat record entering 20-13, Thunder 19-14 (ESPN, VAVEL)."
+    },
+    {
+      "away": "LAL",
+      "home": "NOP",
+      "final": {
+        "LAL": 116,
+        "NOP": 111
+      },
+      "quarters": {
+        "LAL": [
+          32,
+          37,
+          21,
+          26
+        ],
+        "NOP": [
+          28,
+          31,
+          19,
+          33
+        ],
+        "source": "SI box score only (single source). NOP won the 4th 33-26 per SI; use only as context."
+      },
+      "headline": "Luka Doncic and Austin Reaves combine for 69 as the Lakers hold off the Pelicans 116-111",
+      "facts": [
+        {
+          "claim": "Lakers beat the Pelicans 116-111 in New Orleans.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "NBA.com video 'Game Recap: Lakers 116, Pelicans 111 (Dec. 31)'",
+            "SI box score Lakers vs Pelicans (si.com/nba/scoreboard/lakers-vs-pelicans-12-31-2026-1963)"
+          ]
+        },
+        {
+          "claim": "Luka Doncic had 36 points, 11 assists and 8 rebounds.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "SI box score Lakers vs Pelicans (si.com/nba/scoreboard/lakers-vs-pelicans-12-31-2026-1963)"
+          ]
+        },
+        {
+          "claim": "Austin Reaves scored 33 points and made all 13 of his free throws.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "SI box score Lakers vs Pelicans (si.com/nba/scoreboard/lakers-vs-pelicans-12-31-2026-1963)"
+          ]
+        },
+        {
+          "claim": "Doncic and Reaves combined for 69 of the Lakers' 116 points.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/) (36 + 33)",
+            "SI box score Lakers vs Pelicans (si.com/nba/scoreboard/lakers-vs-pelicans-12-31-2026-1963)"
+          ]
+        },
+        {
+          "claim": "Jeremiah Fears led New Orleans with 27 points; Jalen Green scored 24.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "SI box score Lakers vs Pelicans (si.com/nba/scoreboard/lakers-vs-pelicans-12-31-2026-1963)"
+          ]
+        },
+        {
+          "claim": "Derik Queen had 20 points and 10 rebounds, and Bennedict Mathurin added 20.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "SI box score Lakers vs Pelicans (si.com/nba/scoreboard/lakers-vs-pelicans-12-31-2026-1963)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Doncic 36 pts, 11 ast, 8 reb",
+        "Reaves 33 pts, 13-13 FT",
+        "Fears 27 pts, 5 stl (stl SI only)"
+      ],
+      "notes": "SI page's schedule table oddly lists this as a Jan 1 game; NBA.com recap and FLM both date it Dec 31. SI says only one lead change."
+    },
+    {
+      "away": "SAS",
+      "home": "CHA",
+      "final": {
+        "SAS": 115,
+        "CHA": 93
+      },
+      "quarters": null,
+      "headline": "Victor Wembanyama scores 31 as the Spurs win their seventh straight, 115-93 in Charlotte",
+      "facts": [
+        {
+          "claim": "Spurs beat the Hornets 115-93 in Charlotte.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "NBA.com video 'Game Recap: Spurs 115, Hornets 93 (Dec. 31)'",
+            "AP: 'Spurs beat Hornets 115-93 for their 7th straight win' (chron.com)"
+          ]
+        },
+        {
+          "claim": "It was San Antonio's seventh straight win.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "AP: 'Spurs beat Hornets 115-93 for their 7th straight win' (chron.com)",
+            "TSN: 'Wembanyama scores 31 as Spurs beat Hornets for seventh straight win'"
+          ]
+        },
+        {
+          "claim": "Victor Wembanyama scored 31 points.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/) (31 pts, 13 reb)",
+            "TSN: 'Wembanyama scores 31 as Spurs beat Hornets for seventh straight win'"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Wembanyama 31 pts, 13 reb (reb FLM only)",
+        "Castle 28 pts, 14 ast (FLM only)"
+      ],
+      "notes": "Quarter scores not found."
+    },
+    {
+      "away": "DEN",
+      "home": "MIN",
+      "final": {
+        "DEN": 123,
+        "MIN": 114
+      },
+      "quarters": null,
+      "headline": "Jamal Murray scores 32 as the Nuggets get revenge in Minnesota, 123-114",
+      "facts": [
+        {
+          "claim": "Nuggets beat the Timberwolves 123-114 in Minneapolis.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "ESPN: 'Nuggets 123-114 Timberwolves (Dec 31, 2026)'",
+            "AP via Yahoo: 'Murray scores 32 points, Nuggets pull away in second half to beat Timberwolves 123-114'"
+          ]
+        },
+        {
+          "claim": "Jamal Murray scored 32 points.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "AP via Yahoo: 'Murray scores 32 points...'",
+            "The Sports Leader: 'Jamal Murray scores 32 as Nuggets get revenge vs. Timberwolves'"
+          ]
+        },
+        {
+          "claim": "Cam Johnson scored 27 points.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "The Bay Area Brief: 'Nuggets Beat Timberwolves 123-114 Behind Murray's 32 & Cam Johnson's 27'"
+          ]
+        },
+        {
+          "claim": "Denver avenged a recent loss to Minnesota (FLM: a home loss three days earlier).",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "The Sports Leader: '...Nuggets get revenge vs. Timberwolves'"
+          ]
+        },
+        {
+          "claim": "Denver pulled away in the second half.",
+          "sources": [
+            "AP via Yahoo headline",
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/) (FLM roundup framing of the win)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Murray 32 pts, 8 ast (ast FLM only)",
+        "C. Johnson 27 pts",
+        "Gobert 20 pts, 16 reb (FLM only)"
+      ],
+      "notes": "Quarter scores not found. Jokic 19 pts 10 reb per FLM only."
+    },
+    {
+      "away": "NYK",
+      "home": "PHX",
+      "final": {
+        "NYK": 102,
+        "PHX": 121
+      },
+      "quarters": null,
+      "headline": "Devin Booker keeps rolling with 37 as the Suns beat the Knicks 121-102",
+      "facts": [
+        {
+          "claim": "Suns beat the Knicks 121-102 in Phoenix.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "ESPN: 'Suns 121-102 Knicks (Dec 31, 2026)'",
+            "CBS New York: 'Devin Booker continues scoring spree, drops 37 points as Suns beat Knicks 121-102'"
+          ]
+        },
+        {
+          "claim": "Devin Booker scored 37 points.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "CBS New York headline",
+            "Long Island Basketball: 'Booker Scores 37 as Suns Beat Knicks, 121-102'"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Booker 37 pts, 9 ast (ast FLM only)",
+        "Towns 24 pts, 20 reb (FLM only)",
+        "Brunson 24 pts (FLM only)"
+      ],
+      "notes": "Quarter scores not found."
+    },
+    {
+      "away": "MIL",
+      "home": "ATL",
+      "final": {
+        "MIL": 111,
+        "ATL": 128
+      },
+      "quarters": null,
+      "headline": "Nickeil Alexander-Walker drops 32 and the Bucks' skid hits 12 straight in Atlanta",
+      "facts": [
+        {
+          "claim": "Hawks beat the Bucks 128-111 in Atlanta.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "ESPN: 'Hawks 128-111 Bucks (Dec 31, 2026)'",
+            "Wire Report: 'Hawks beat Bucks 128-111 as Alexander-Walker scores 32'"
+          ]
+        },
+        {
+          "claim": "Nickeil Alexander-Walker scored 32 points.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "Wire Report: 'Alexander-Walker scores 32 as Hawks defeat Bucks, 128-111'"
+          ]
+        },
+        {
+          "claim": "Milwaukee has lost 12 straight games.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "AP via Washington Post: 'Hawks get double-digit scoring from 8 players, send the Bucks to their 12th straight loss'"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Alexander-Walker 32 pts, 6-7 3PT (3PT FLM only)",
+        "Ware 29 pts, 13 reb (FLM only)"
+      ],
+      "notes": "Quarter scores not found."
+    },
+    {
+      "away": "BKN",
+      "home": "SAC",
+      "final": {
+        "BKN": 129,
+        "SAC": 105
+      },
+      "quarters": null,
+      "headline": "Nets blow out the Kings 129-105 in Sacramento",
+      "facts": [
+        {
+          "claim": "Nets beat the Kings 129-105 in Sacramento.",
+          "sources": [
+            "Field Level Media NBA roundup 'Donovan Mitchell drops 42 as Cavaliers down Clippers' (fieldlevelmedia.com; syndicated mix929.com/2026/12/31/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/)",
+            "NBA.com video 'Game Recap: Nets 129, Kings 105 (Dec. 31)'"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Murphy III 23 pts, 7 threes (FLM only)",
+        "LaVine 29 pts (FLM only)"
+      ],
+      "notes": "Only the final is 2-source. Quarter scores not found."
+    },
+    {
+      "away": "LAC",
+      "home": "CLE",
+      "final": {
+        "LAC": 123,
+        "CLE": 135
+      },
+      "quarters": null,
+      "headline": "Donovan Mitchell scores 42 as the Cavaliers beat the Clippers 135-123 (needs 2nd source)",
+      "facts": [],
+      "top_lines": [
+        "Mitchell 42 pts, 9 ast (FLM only)",
+        "Niederhauser 21 pts, career high (FLM only)"
+      ],
+      "notes": "Only one independent source found (FLM roundup); writers need their own 2nd source before using. Final score and all stats are FLM only; NBA.com has the game page (0022600479) but no score seen."
+    },
+    {
+      "away": "ORL",
+      "home": "IND",
+      "final": {
+        "ORL": 135,
+        "IND": 110
+      },
+      "quarters": null,
+      "headline": "Magic go wire to wire and rout the Pacers 135-110 (needs 2nd source)",
+      "facts": [],
+      "top_lines": [
+        "Bane 22 pts (FLM only)",
+        "Nesmith 20 pts (FLM only)"
+      ],
+      "notes": "Only one independent source found (FLM roundup); writers need their own 2nd source before using. Final score and all stats are FLM only."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "Shai Gilgeous-Alexander scores 40 as the shorthanded Thunder beat Giannis Antetokounmpo's Heat 114-109 for their fifth straight win",
+    "Victor Wembanyama scores 31 as the Spurs win their seventh straight",
+    "Devin Booker drops 37 as the Suns beat the Knicks 121-102"
+  ],
+  "game_of_the_night": {
+    "game": "MIA @ OKC",
+    "why": "Closest finish of the night (5 points, tied with LAL-NOP) and the only one with a late flip: Miami led 87-86 after three before OKC won the fourth 28-22. Star duel: Gilgeous-Alexander 40 vs Antetokounmpo 27, with the Thunder missing five players and extending their win streak to five while Miami's losing streak hit five. LAL-NOP was just as close on the scoreboard but the Lakers led most of the way.",
+    "final_minutes": [
+      {
+        "clock": "4:01",
+        "score": "OKC 104-101",
+        "play": "Thunder lead by three midway through the fourth (ESPN scoreboard snapshot; CBS snapshot at the same moment shows Miami with 100, so the score is not confirmed)",
+        "sources": [
+          "ESPN Thunder 114-109 Heat recap/scoreboard (espn.com/nba/recap/_/gameId/401910233)"
+        ],
+        "single_source": true
+      }
+    ],
+    "final_minutes_note": "No play-by-play or recap text covering the last 3 minutes was reachable within the research budget. Clutch should pull the last 2 to 3 minutes from the NBA.com play-by-play (nba.com/game/mia-vs-okc-0022600484) plus one recap before using any late play."
+  },
+  "cut": [
+    "OKC-MIA: 23 lead changes, largest leads OKC 8 / MIA 6, turnovers OKC 7 MIA 15 (Hoops Nightly only)",
+    "OKC-MIA: names of Thunder players out (Holmgren, J. Williams, A. Mitchell, Sorber, Wallace) are VAVEL injury report only; CBS says three starters incl. two All-Stars were out but names none",
+    "OKC-MIA: FLM roundup summary called it OKC's 'sixth straight win'; conflicts with 4 other sources saying fifth. Sixth dropped",
+    "OKC-MIA: SGA's 21st 30-point game in 32 games and sixth 40-point game (FLM only)",
+    "OKC-MIA: final 3 minutes play-by-play: no source found in budget",
+    "LAL-NOP: quarter scores and 'one lead change' (SI only)",
+    "LAL-NOP: Lakers' 26th win before January, first since 2019; Pelicans' 10th straight loss (FLM only)",
+    "SAS-CHA: Castle 28 pts 14 ast; Hornets' five-game win streak ended; both teams 9-1 in previous 10 (FLM only)",
+    "PHX-NYK: Booker's 11th 30-point game in December as franchise record for a month; led NBA with 460 December points; Towns 24 pts 20 reb; Suns' three-game win streak (FLM only)",
+    "ATL-MIL: eight Hawks scored in double figures (AP headline only); Daniels 7 steals; Ware fifth straight double-double (FLM only)",
+    "DEN-MIN: Jokic 19 pts 10 reb; Gobert 20 pts 16 reb (FLM only)",
+    "BKN-SAC: 20-0 second-quarter run; Murphy season-high seven 3s; Kings' sixth straight loss and winless homestand; first Brown Jr. vs Acuff matchup (FLM only)",
+    "CLE-LAC: everything (final, Mitchell 42 season high, Cavs' season-high 4th straight home win, Atkinson's 250th win, Clippers 4th straight loss and 1-16 road) (FLM only)",
+    "ORL-IND: everything (final, wire to wire, 56.8% FG, 20-of-42 from 3) (FLM only)"
+  ]
+}
