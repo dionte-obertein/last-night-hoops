@@ -36,10 +36,10 @@
    },
    "lines": [
     {
-     "say": "Nobody this old has ever had a triple-double. LeBron just broke his own record."
+     "say": "Oldest triple-double ever. LeBron just broke his own record."
     },
     {
-     "say": "Then Paul George against a career night in Toronto. Who had the better night?",
+     "say": "Then: Paul George, or a career night? You pick.",
      "do": "punch"
     }
    ]
@@ -93,10 +93,10 @@
      "say": "eleven rebounds, eleven assists."
     },
     {
-     "say": "His second straight triple-double."
+     "say": "Second straight."
     },
     {
-     "say": "Sixers win by twelve in Milwaukee.",
+     "say": "Sixers by twelve.",
      "do": "badge"
     }
    ]
@@ -124,11 +124,11 @@
    },
    "lines": [
     {
-     "say": "The Bucks have now lost thirteen straight.",
+     "say": "Bucks: thirteen straight losses.",
      "do": "number"
     },
     {
-     "say": "Brown thirty, Maxey twenty-eight, Embiid twenty-six.",
+     "say": "Brown thirty, Maxey twenty-eight.",
      "do": "sub"
     }
    ],
@@ -170,11 +170,11 @@
    },
    "lines": [
     {
-     "say": "So who had the better night? Paul George: thirty-three points,",
+     "say": "Who had the better night? Paul George: thirty-three,",
      "do": "stats"
     },
     {
-     "say": "with no Tatum, in Utah."
+     "say": "with no Tatum."
     },
     {
      "say": "Celtics by fourteen.",
@@ -204,7 +204,7 @@
    },
    "lines": [
     {
-     "say": "That's fourteen straight wins for Boston.",
+     "say": "Fourteen straight for Boston.",
      "do": "number"
     }
    ],
@@ -250,10 +250,10 @@
      "do": "stats"
     },
     {
-     "say": "plus nine steals."
+     "say": "and nine steals."
     },
     {
-     "say": "Raptors by thirty-five, the biggest win of the night.",
+     "say": "Raptors by thirty-five.",
      "do": "badge",
      "cap": "BY *35*"
     }
@@ -281,7 +281,7 @@
    },
    "lines": [
     {
-     "say": "Third straight win for Toronto. Comment George or Murray-Boyles.",
+     "say": "Third straight for Toronto. Comment your pick.",
      "do": "number"
     }
    ],
@@ -317,26 +317,20 @@
        "mode": "score",
        "value": 21,
        "label": "POINTS"
-      },
-      {
-       "line": 1,
-       "mode": "score",
-       "value": 12,
-       "label": "ASSISTS"
       }
      ]
     }
    },
    "lines": [
     {
-     "say": "In Washington, Dylan Harper scores twenty-one,",
+     "say": "Dylan Harper: twenty-one and twelve assists,",
      "do": "stats"
     },
     {
-     "say": "with twelve assists. One rebound short of a triple-double."
+     "say": "one rebound shy of a triple-double."
     },
     {
-     "say": "Wemby adds twenty-four.",
+     "say": "Wemby, twenty-four.",
      "do": "badge"
     }
    ]
@@ -363,11 +357,11 @@
    },
    "lines": [
     {
-     "say": "Spurs win an eighth straight.",
+     "say": "Spurs: eighth straight.",
      "do": "number"
     },
     {
-     "say": "Thirty-one and six, best record in the league.",
+     "say": "Thirty-one and six.",
      "do": "sub"
     }
    ],
@@ -395,14 +389,14 @@
    },
    "lines": [
     {
-     "say": "Dallas was missing all five usual starters,",
+     "say": "Dallas, missing all five usual starters,",
      "do": "number"
     },
     {
-     "say": "and still won in Houston, one-fourteen to one-oh-four."
+     "say": "still won in Houston."
     },
     {
-     "say": "Santi Aldama: twenty-three off the bench. Sixth straight win.",
+     "say": "Aldama: twenty-three. Six straight.",
      "do": "sub"
     }
    ]
@@ -442,11 +436,11 @@
    },
    "lines": [
     {
-     "say": "And in Detroit, Daniss Jenkins scores twenty-five.",
+     "say": "Daniss Jenkins: twenty-five.",
      "do": "stats"
     },
     {
-     "say": "Pistons beat Orlando for a fourth straight.",
+     "say": "Pistons: four straight.",
      "do": "badge"
     }
    ]
@@ -464,7 +458,7 @@
    },
    "lines": [
     {
-     "say": "Forty-two years old. Two straight triple-doubles.",
+     "say": "Forty-two. Two straight triple-doubles.",
      "do": "ask"
     },
     {
