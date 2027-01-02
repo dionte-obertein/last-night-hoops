@@ -1,0 +1,19 @@
+{
+  "slug": "2027-01-02",
+  "type": "recap",
+  "made_by": "buzzer",
+  "made_at": "2027-01-02T13:40:55+00:00",
+  "video": "https://raw.githubusercontent.com/dionte-obertein/last-night-hoops/main/videos/2027-01-02.mp4",
+  "length_s": 78.3,
+  "thumbnailOffset": 1300,
+  "cover": "42 / OLDEST EVER",
+  "caption": "NBA recap Jan 1: LeBron James oldest triple-double ever, Paul George 33, Collin Murray-Boyles 28 and 9 steals. LeBron, 42, broke his own record with 17 points, 11 rebounds and 11 assists, his second straight triple-double, as the 76ers won 113-101 in Milwaukee, the Bucks' 13th straight loss. George scored 33 without Jayson Tatum as Boston won 121-107 in Utah for its 14th straight, and Murray-Boyles' career-high 28 led Toronto's 130-95 rout of the Clippers. Dylan Harper had 21 and 12 assists, one rebound short of a triple-double, in the Spurs' eighth straight win, 120-101 at Washington. Dallas won its sixth straight, 114-104 in Houston, without all five usual starters (Santi Aldama 23 off the bench), and Daniss Jenkins scored 25 as Detroit beat Orlando 119-104 for a fourth straight.\n\n#nba #nbarecap #lebronjames #celtics #raptors",
+  "post": {
+    "mode": "customScheduled",
+    "due": "2027-01-02T09:00:00-06:00"
+  },
+  "status": "ready",
+  "history": [
+    "2027-01-02T13:40:55+00:00 buzzer: built Saturday head-to-head recap with historic lead (LeBron oldest triple-double, George vs Murray-Boyles, all 6 games), 78.3 s, elevenlabs Winward, reality check passed; ready for Whistle"
+  ]
+}
