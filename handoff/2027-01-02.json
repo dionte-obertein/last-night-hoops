@@ -12,8 +12,13 @@
     "mode": "customScheduled",
     "due": "2027-01-02T09:00:00-06:00"
   },
-  "status": "ready",
+  "status": "checking",
   "history": [
-    "2027-01-02T13:40:55+00:00 buzzer: built Saturday head-to-head recap with historic lead (LeBron oldest triple-double, George vs Murray-Boyles, all 6 games), 78.3 s, elevenlabs Winward, reality check passed; ready for Whistle"
-  ]
+    "2027-01-02T13:40:55+00:00 buzzer: built Saturday head-to-head recap with historic lead (LeBron oldest triple-double, George vs Murray-Boyles, all 6 games), 78.3 s, elevenlabs Winward, reality check passed; ready for Whistle",
+    "2027-01-02T14:14:00+00:00 whistle: checking"
+  ],
+  "check": {
+    "by": "whistle",
+    "started": "2027-01-02T08:14:00-06:00"
+  }
 }
