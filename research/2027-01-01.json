@@ -1,0 +1,279 @@
+{
+  "games_date": "2027-01-01",
+  "made_at": "2027-01-02T10:56:51+00:00",
+  "slate": "full",
+  "games": [
+    {
+      "away": "BOS",
+      "home": "UTA",
+      "final": {
+        "BOS": 121,
+        "UTA": 107
+      },
+      "quarters": {
+        "BOS": [
+          35,
+          39,
+          23,
+          24
+        ],
+        "UTA": [
+          28,
+          36,
+          24,
+          19
+        ],
+        "source": "ESPN line score only (single source); sums match the 2-source final."
+      },
+      "headline": "No Tatum, no problem: Paul George drops 33 as the Celtics win their 14th straight, 121-107 in Utah",
+      "facts": [
+        {
+          "claim": "Celtics beat the Jazz 121-107 in Salt Lake City.",
+          "sources": [
+            "ESPN/AP Celtics 121-107 Jazz recap (espn.com/nba/recap?gameId=401910240)",
+            "Yahoo Sports 'Paul George, Boston Celtics silence Utah Jazz, 121-107, en route to 14th straight win'",
+            "NewsBreak/AP 'Paul George scores 33 points as Celtics top Jazz 121-107 without Tatum for 14th straight win'",
+            "Deseret News '3 takeaways as Jazz's late-game slips fuel 121-107 loss to Celtics' (deseret.com, 2027-01-01)"
+          ]
+        },
+        {
+          "claim": "It was Boston's 14th straight win.",
+          "sources": [
+            "ESPN/AP Celtics 121-107 Jazz recap (espn.com/nba/recap?gameId=401910240)",
+            "Yahoo Sports 'Paul George, Boston Celtics silence Utah Jazz, 121-107, en route to 14th straight win'",
+            "NewsBreak/AP 'Paul George scores 33 points as Celtics top Jazz 121-107 without Tatum for 14th straight win'"
+          ]
+        },
+        {
+          "claim": "Paul George scored 33 points.",
+          "sources": [
+            "ESPN/AP Celtics 121-107 Jazz recap (espn.com/nba/recap?gameId=401910240)",
+            "NewsBreak/AP 'Paul George scores 33 points as Celtics top Jazz 121-107 without Tatum for 14th straight win'"
+          ]
+        },
+        {
+          "claim": "Boston played without Jayson Tatum.",
+          "sources": [
+            "ESPN/AP Celtics 121-107 Jazz recap (espn.com/nba/recap?gameId=401910240)",
+            "NewsBreak/AP 'Paul George scores 33 points as Celtics top Jazz 121-107 without Tatum for 14th straight win'"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Paul George 33 pts, 8 reb, 4 ast, 10-16 FG, 9-10 FT",
+        "Derrick White 28 pts, 9 reb, 7 ast",
+        "Cam Thomas (UTA) 17 pts off the bench"
+      ],
+      "notes": "Game of the Night. Only George's 33 pts is 2-source; the rest of the George line, White 28-9-7 and Thomas 17 are ESPN/AP only. Boston 26-8, Utah 9-26 (ESPN only). Utah was missing Ace Bailey, Darryn Peterson, Jusuf Nurkic, Jaxson Hayes and Josh Green (ESPN only)."
+    },
+    {
+      "away": "PHI",
+      "home": "MIL",
+      "final": {
+        "PHI": 113,
+        "MIL": 101
+      },
+      "quarters": null,
+      "headline": "LeBron James, 42, breaks his own record for oldest triple-double as the 76ers beat the Bucks 113-101",
+      "facts": [
+        {
+          "claim": "76ers beat the Bucks 113-101 in Milwaukee.",
+          "sources": [
+            "ESPN 76ers 113-101 Bucks recap (espn.com/nba/recap/_/gameId/401910238)",
+            "Flashscore NBA recap & highlights: January 1, 2027 (flashscoreusa.com/news/nba-recap-january-1-2027/zsJVWHfC/)",
+            "CBS Sports gametracker NBA_20270101_PHI@MIL",
+            "The Big Lead NBA New Year's Day 2027 TV schedule (thebiglead.com/nba-games-today-new-years-day-2027-tv-schedule/)"
+          ]
+        },
+        {
+          "claim": "LeBron James recorded a triple-double and broke his own record as the oldest player in NBA history to do it.",
+          "sources": [
+            "ESPN '76ers' LeBron James breaks own mark for oldest triple-double' (espn.com/nba/story/_/id/50942817)",
+            "TalkBasket 'LeBron James sets triple-double record as 76ers beat Bucks'",
+            "The Big Lead 'LeBron James makes NBA history by breaking own 3-day old record'",
+            "Flashscore NBA recap & highlights: January 1, 2027 (flashscoreusa.com/news/nba-recap-january-1-2027/zsJVWHfC/)"
+          ]
+        },
+        {
+          "claim": "LeBron James is 42 years old.",
+          "sources": [
+            "anews 'LeBron James, 42, oldest with triple-double as Sixers win'",
+            "Dallas Sports Journal 'LeBron James Makes NBA History Again In 76ers Win Over Bucks'"
+          ]
+        }
+      ],
+      "top_lines": [
+        "LeBron James 17 pts, 11 reb, 11 ast (line is Flashscore only)",
+        "Jaylen Brown 30 pts (Flashscore only)",
+        "Tyrese Maxey 28 pts (Flashscore only)",
+        "Joel Embiid 26 pts (Flashscore only)"
+      ],
+      "notes": "Quarter scores not found. Flashscore wrongly lists this as a Philadelphia home game; the schedule (Big Lead), CBS gametracker ID PHI@MIL and ESPN recap put it in Milwaukee. All individual lines are single-source: do not use numbers without a second source."
+    },
+    {
+      "away": "ORL",
+      "home": "DET",
+      "final": {
+        "ORL": 104,
+        "DET": 119
+      },
+      "quarters": null,
+      "headline": "Daniss Jenkins scores 25 as the Pistons handle the Magic 119-104 for their fourth straight win",
+      "facts": [
+        {
+          "claim": "Pistons beat the Magic 119-104 in Detroit.",
+          "sources": [
+            "Toledo Blade/AP 'Daniss Jenkins leads balanced scoring for Pistons in 119-104 win over Magic'",
+            "Sportando 'Detroit Pistons defeat Magic 119-104'",
+            "Flashscore NBA recap & highlights: January 1, 2027 (flashscoreusa.com/news/nba-recap-january-1-2027/zsJVWHfC/)",
+            "The Big Lead NBA New Year's Day 2027 TV schedule (thebiglead.com/nba-games-today-new-years-day-2027-tv-schedule/)"
+          ]
+        },
+        {
+          "claim": "Daniss Jenkins scored 25 points and led Detroit's balanced scoring.",
+          "sources": [
+            "Toledo Blade/AP 'Daniss Jenkins leads balanced scoring for Pistons in 119-104 win over Magic'",
+            "IBTimes AU 'Daniss Jenkins Drops 25 and Jalen Duren Blocks Four in 17 Minutes as Pistons Roll Past the Magic 119-104'",
+            "Flashscore NBA recap & highlights: January 1, 2027 (flashscoreusa.com/news/nba-recap-january-1-2027/zsJVWHfC/)"
+          ]
+        },
+        {
+          "claim": "It was Detroit's fourth straight win.",
+          "sources": [
+            "Flashscore NBA recap & highlights: January 1, 2027 (flashscoreusa.com/news/nba-recap-january-1-2027/zsJVWHfC/)",
+            "BVM Sports 'Detroit Pistons Win 4 Straight! Daniss Jenkins Takes Over vs Orlando Magic'"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Daniss Jenkins 25 pts"
+      ],
+      "notes": "Quarter scores not found. Detroit third in the East per Flashscore only."
+    },
+    {
+      "away": "LAC",
+      "home": "TOR",
+      "final": {
+        "LAC": 95,
+        "TOR": 130
+      },
+      "quarters": null,
+      "headline": "Collin Murray-Boyles erupts for a career-high 28 with 9 steals as the Raptors blow out the Clippers 130-95",
+      "facts": [
+        {
+          "claim": "Raptors beat the Clippers 130-95 in Toronto.",
+          "sources": [
+            "Yahoo Sports/AP 'Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak'",
+            "Raptors Republic 'Collin Murray-Boyles offers career highs, dreams, as Raptors smash Clippers 130-95'",
+            "Flashscore NBA recap & highlights: January 1, 2027 (flashscoreusa.com/news/nba-recap-january-1-2027/zsJVWHfC/)",
+            "The Big Lead NBA New Year's Day 2027 TV schedule (thebiglead.com/nba-games-today-new-years-day-2027-tv-schedule/)"
+          ]
+        },
+        {
+          "claim": "Collin Murray-Boyles scored a career-high 28 points.",
+          "sources": [
+            "Yahoo Sports/AP 'Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak'",
+            "Raptors Republic 'Collin Murray-Boyles offers career highs, dreams, as Raptors smash Clippers 130-95'",
+            "Archysport 'Murray-Boyles' 28 Points, 9 Steals Lead Raptors Past Clippers for Third Straight Win'"
+          ]
+        },
+        {
+          "claim": "Murray-Boyles had 9 steals.",
+          "sources": [
+            "IBTimes AU 'Collin Murray-Boyles Ties Raptors Record With Nine Steals and Scores 28 in 130-95 Rout of the Clippers'",
+            "Archysport 'Murray-Boyles' 28 Points, 9 Steals Lead Raptors Past Clippers for Third Straight Win'"
+          ]
+        },
+        {
+          "claim": "Toronto won its third straight game.",
+          "sources": [
+            "Yahoo Sports/AP 'Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak'",
+            "Archysport 'Murray-Boyles' 28 Points, 9 Steals Lead Raptors Past Clippers for Third Straight Win'"
+          ]
+        },
+        {
+          "claim": "The 35-point margin was the biggest win of the night.",
+          "sources": [
+            "Finals from Yahoo Sports/AP 'Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak'",
+            "Flashscore NBA recap & highlights: January 1, 2027 (flashscoreusa.com/news/nba-recap-january-1-2027/zsJVWHfC/)"
+          ]
+        }
+      ],
+      "top_lines": [
+        "Collin Murray-Boyles 28 pts (career high), 9 steals"
+      ],
+      "notes": "Quarter scores not found. 9 steals sourced by IBTimes AU and Archysport only (no major outlet seen); treat the steals number with care."
+    },
+    {
+      "away": "SAS",
+      "home": "WAS",
+      "final": {
+        "SAS": 120,
+        "WAS": 101
+      },
+      "quarters": null,
+      "headline": "Spurs roll past the Wizards 120-101 (single-source final, see notes)",
+      "facts": [],
+      "top_lines": [
+        "Victor Wembanyama 24 pts (Flashscore only)",
+        "Dylan Harper 21 pts, 9 reb, 12 ast (Flashscore only)",
+        "AJ Dybantsa (WAS) 23 pts (Flashscore only)"
+      ],
+      "notes": "Research cap hit before a second source was found. Final 120-101 is Flashscore only; NBA.com game page confirms the game (San Antonio at Washington) but showed no score text. Everything about this game is in cut. Writers need 2 sources before using any of it."
+    },
+    {
+      "away": "DAL",
+      "home": "HOU",
+      "final": {
+        "DAL": 114,
+        "HOU": 104
+      },
+      "quarters": null,
+      "headline": "Mavericks win 114-104 in Houston without Cooper Flagg (single-source final, see notes)",
+      "facts": [],
+      "top_lines": [],
+      "notes": "Research cap hit. Final 114-104 is Flashscore only; NBA.com game page image caption reads 'Mavs push win streak to 6' but does not give the score. No stat lines found. Everything in cut."
+    }
+  ],
+  "news": [],
+  "signature_moments": [
+    "LeBron James, 42, breaks his own record as the oldest player ever with a triple-double in the 76ers' 113-101 win at Milwaukee",
+    "Celtics win their 14th straight, 121-107 at Utah, without Jayson Tatum as Paul George scores 33",
+    "Collin Murray-Boyles scores a career-high 28 with 9 steals in Toronto's 130-95 rout of the Clippers"
+  ],
+  "game_of_the_night": {
+    "game": "BOS @ UTA",
+    "why": "A soft night: every game was decided by 10 or more. Boston-Utah wins on stakes and star power: the Celtics stretched their winning streak to 14 on the road without Jayson Tatum, Paul George scored 33 and Derrick White added 28. It also gives Clutch the best material (verified quarter line, a clear fourth-quarter pull-away). Runner-up: PHI @ MIL for LeBron's record, but no quarter line or play detail was found there, so LeBron goes to the recap via signature_moments.",
+    "final_minutes": [
+      {
+        "clock": "9:14 (4th)",
+        "score": "BOS 109-90",
+        "play": "Derrick White 3-pointer caps a 12-0 Celtics run and makes it a 19-point lead, the game's largest reported",
+        "sources": [
+          "ESPN/AP Celtics 121-107 Jazz recap (espn.com/nba/recap?gameId=401910240)"
+        ],
+        "single_source": true
+      }
+    ],
+    "final_minutes_note": "No play-by-play of the last 2 to 3 minutes was reachable within the research cap (ESPN/AP recap has none). The game was settled by the 12-0 run midway through the fourth."
+  },
+  "cut": [
+    "BOS-UTA: Jazz got within four before Boston pulled away in the fourth (Yahoo headline only; not in the ESPN/AP recap)",
+    "BOS-UTA: Tatum and Mitchell Robinson rested ahead of a back-to-back (ESPN/AP only; 2nd source only says Tatum was out)",
+    "BOS-UTA: Boston led 74-64 at halftime and the 12-0 run to 109-90 at 9:14 of the fourth (ESPN/AP only)",
+    "BOS-UTA: Boston 26-8 and six straight road wins; Utah 9-26, 3-15 at home, 8 losses in last 10 (ESPN/AP only)",
+    "PHI-MIL: LeBron's previous oldest-triple-double record was set three days earlier (Big Lead headline only)",
+    "PHI-MIL: LeBron 17 pts, 11 reb, 11 ast; Jaylen Brown 30; Maxey 28; Embiid 26; Philadelphia second in the East (Flashscore only)",
+    "ORL-DET: Detroit played without Cade Cunningham (IBTimes AU headline only; Yahoo says 'another injury' without naming it)",
+    "ORL-DET: Jalen Duren 4 blocks in 17 minutes (IBTimes AU only); Detroit third in the East (Flashscore only)",
+    "LAC-TOR: Murray-Boyles tied the Raptors franchise record for steals (IBTimes AU and TalkBasket only, no major outlet; RUNBOOK requires a major outlet for records)",
+    "LAC-TOR: Toronto's first 3-game winning streak of the season (Yahoo/AP only)",
+    "SAS-WAS: final 120-101, Spurs led 62-53 at half, led by as many as 34, 16-0 run around halftime (Flashscore only)",
+    "SAS-WAS: Wembanyama 24 pts, his franchise-record streak of 19 straight 25-point games ended (Flashscore only)",
+    "SAS-WAS: Dylan Harper 21-9-12, pulled just short of a triple-double; Ja'Kobi Gillespie first career start; Spurs 31-6 (Flashscore only)",
+    "SAS-WAS: AJ Dybantsa 23 pts and tied Luka Doncic as fastest teen to 500 pts, 200 reb, 100 ast (Flashscore only)",
+    "DAL-HOU: final 114-104 Dallas, Cooper Flagg out injured (Flashscore only); Mavs six-game win streak (NBA.com image caption only)",
+    "News: Denver's Kris Dunn suspended one game without pay for shoving Rudy Gobert (Flashscore only)",
+    "Suns 121-102 over Knicks with Booker 37 (one low-quality site, and not on the Jan 1 schedule): ignored"
+  ]
+}
