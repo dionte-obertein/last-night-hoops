@@ -1,0 +1,573 @@
+{
+ "slug": "2027-01-02",
+ "games_date": "2027-01-01",
+ "date_label": "FRI JAN 1",
+ "segments": [
+  {
+   "type": "hook",
+   "team": "PHI",
+   "home": "MIL",
+   "card": {
+    "big": "42",
+    "kicker": "OLDEST EVER",
+    "punch": "BETTER NIGHT?",
+    "big_y": 640,
+    "skin": "dark",
+    "scene": {
+     "team": "PHI",
+     "opp": "MIL",
+     "home": "MIL",
+     "player": "JAMES",
+     "skin": "dark",
+     "mode": "score",
+     "spots": [
+      "paint"
+     ],
+     "shots": [
+      "layup"
+     ],
+     "freeze": 0.62,
+     "freeze_cam": 0,
+     "final": {
+      "PHI": 113,
+      "MIL": 101
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Nobody this old has ever had a triple-double. LeBron just broke his own record."
+    },
+    {
+     "say": "Then Paul George against a career night in Toronto. Who had the better night?",
+     "do": "punch"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "PHI",
+   "card": {
+    "first": "LEBRON",
+    "last": "JAMES",
+    "team": "PHI",
+    "badge": "76ERS 113, BUCKS 101",
+    "scene": {
+     "opp": "MIL",
+     "home": "MIL",
+     "player": "JAMES",
+     "skin": "dark",
+     "final": {
+      "PHI": 113,
+      "MIL": 101
+     },
+     "spots": [
+      "paint",
+      "left-elbow",
+      "top",
+      "paint",
+      "right-elbow"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 17,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 11,
+       "label": "ASSISTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Forty-two years old. Seventeen points,",
+     "do": "stats"
+    },
+    {
+     "say": "eleven rebounds, eleven assists."
+    },
+    {
+     "say": "His second straight triple-double."
+    },
+    {
+     "say": "Sixers win by twelve in Milwaukee.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "MIL",
+   "card": {
+    "top": "BUCKS HAVE LOST",
+    "value": "13",
+    "label": "STRAIGHT",
+    "sub": "BROWN 30 \u00b7 MAXEY 28",
+    "team": "MIL",
+    "scene": {
+     "mode": "walkoff",
+     "team": "MIL",
+     "opp": "PHI",
+     "home": "MIL",
+     "final": {
+      "PHI": 113,
+      "MIL": 101
+     }
+    },
+    "color": "red"
+   },
+   "lines": [
+    {
+     "say": "The Bucks have now lost thirteen straight.",
+     "do": "number"
+    },
+    {
+     "say": "Brown thirty, Maxey twenty-eight, Embiid twenty-six.",
+     "do": "sub"
+    }
+   ],
+   "same_story": true
+  },
+  {
+   "type": "stat",
+   "team": "BOS",
+   "card": {
+    "first": "PAUL",
+    "last": "GEORGE",
+    "team": "BOS",
+    "badge": "CELTICS 121, JAZZ 107",
+    "scene": {
+     "opp": "UTA",
+     "home": "UTA",
+     "player": "GEORGE",
+     "skin": "medium",
+     "final": {
+      "BOS": 121,
+      "UTA": 107
+     },
+     "spots": [
+      "right-elbow",
+      "paint",
+      "ft-line",
+      "left-midrange",
+      "paint"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 33,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "So who had the better night? Paul George: thirty-three points,",
+     "do": "stats"
+    },
+    {
+     "say": "with no Tatum, in Utah."
+    },
+    {
+     "say": "Celtics by fourteen.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "BOS",
+   "card": {
+    "top": "CELTICS HAVE WON",
+    "value": "14",
+    "label": "STRAIGHT",
+    "sub": "NO TATUM",
+    "team": "BOS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "BOS",
+     "opp": "UTA",
+     "home": "UTA",
+     "final": {
+      "BOS": 121,
+      "UTA": 107
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "That's fourteen straight wins for Boston.",
+     "do": "number"
+    }
+   ],
+   "same_story": true
+  },
+  {
+   "type": "stat",
+   "team": "TOR",
+   "card": {
+    "first": "COLLIN",
+    "last": "MURRAY-BOYLES",
+    "team": "TOR",
+    "badge": "RAPTORS 130, CLIPPERS 95",
+    "scene": {
+     "opp": "LAC",
+     "home": "TOR",
+     "player": "MURRAY-BOYLES",
+     "skin": "dark",
+     "final": {
+      "TOR": 130,
+      "LAC": 95
+     },
+     "spots": [
+      "paint",
+      "left-block",
+      "right-elbow",
+      "paint",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 28,
+       "label": "CAREER HIGH"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "Or Collin Murray-Boyles: a career-high twenty-eight,",
+     "do": "stats"
+    },
+    {
+     "say": "plus nine steals."
+    },
+    {
+     "say": "Raptors by thirty-five, the biggest win of the night.",
+     "do": "badge",
+     "cap": "BY *35*"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "TOR",
+   "card": {
+    "top": "RAPTORS HAVE WON",
+    "value": "3",
+    "label": "STRAIGHT",
+    "sub": "9 STEALS",
+    "team": "TOR",
+    "scene": {
+     "mode": "celebrate",
+     "team": "TOR",
+     "opp": "LAC",
+     "home": "TOR",
+     "final": {
+      "TOR": 130,
+      "LAC": 95
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Third straight win for Toronto. Comment George or Murray-Boyles.",
+     "do": "number"
+    }
+   ],
+   "same_story": true
+  },
+  {
+   "type": "stat",
+   "team": "SAS",
+   "card": {
+    "first": "DYLAN",
+    "last": "HARPER",
+    "team": "SAS",
+    "badge": "SPURS 120, WIZARDS 101",
+    "scene": {
+     "opp": "WAS",
+     "home": "WAS",
+     "player": "HARPER",
+     "skin": "medium",
+     "final": {
+      "SAS": 120,
+      "WAS": 101
+     },
+     "spots": [
+      "top",
+      "paint",
+      "left-wing",
+      "paint",
+      "right-elbow"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 21,
+       "label": "POINTS"
+      },
+      {
+       "line": 1,
+       "mode": "score",
+       "value": 12,
+       "label": "ASSISTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "In Washington, Dylan Harper scores twenty-one,",
+     "do": "stats"
+    },
+    {
+     "say": "with twelve assists. One rebound short of a triple-double."
+    },
+    {
+     "say": "Wemby adds twenty-four.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "team": "SAS",
+   "card": {
+    "top": "SPURS HAVE WON",
+    "value": "8",
+    "label": "STRAIGHT",
+    "sub": "31-6",
+    "team": "SAS",
+    "scene": {
+     "mode": "celebrate",
+     "team": "SAS",
+     "opp": "WAS",
+     "home": "WAS",
+     "final": {
+      "SAS": 120,
+      "WAS": 101
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Spurs win an eighth straight.",
+     "do": "number"
+    },
+    {
+     "say": "Thirty-one and six, best record in the league.",
+     "do": "sub"
+    }
+   ],
+   "same_story": true
+  },
+  {
+   "type": "number",
+   "team": "DAL",
+   "card": {
+    "top": "MAVS PLAYED WITHOUT",
+    "value": "5",
+    "label": "STARTERS",
+    "sub": "ALDAMA 23",
+    "team": "DAL",
+    "scene": {
+     "mode": "celebrate",
+     "team": "DAL",
+     "opp": "HOU",
+     "home": "HOU",
+     "final": {
+      "DAL": 114,
+      "HOU": 104
+     }
+    }
+   },
+   "lines": [
+    {
+     "say": "Dallas was missing all five usual starters,",
+     "do": "number"
+    },
+    {
+     "say": "and still won in Houston, one-fourteen to one-oh-four."
+    },
+    {
+     "say": "Santi Aldama: twenty-three off the bench. Sixth straight win.",
+     "do": "sub"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "team": "DET",
+   "card": {
+    "first": "DANISS",
+    "last": "JENKINS",
+    "team": "DET",
+    "badge": "PISTONS 119, MAGIC 104",
+    "scene": {
+     "opp": "ORL",
+     "home": "DET",
+     "player": "JENKINS",
+     "skin": "dark",
+     "final": {
+      "DET": 119,
+      "ORL": 104
+     },
+     "spots": [
+      "left-wing",
+      "paint",
+      "right-elbow",
+      "top"
+     ],
+     "beats": [
+      {
+       "line": 0,
+       "mode": "score",
+       "value": 25,
+       "label": "POINTS"
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "say": "And in Detroit, Daniss Jenkins scores twenty-five.",
+     "do": "stats"
+    },
+    {
+     "say": "Pistons beat Orlando for a fourth straight.",
+     "do": "badge"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "accent": "#3a3a10",
+   "nocap": true,
+   "card": {
+    "ask": [
+     "AGE 42",
+     "2 STRAIGHT TRIPLE-DOUBLES"
+    ],
+    "line": "FOLLOW LAST NIGHT HOOPS"
+   },
+   "lines": [
+    {
+     "say": "Forty-two years old. Two straight triple-doubles.",
+     "do": "ask"
+    },
+    {
+     "say": "Tired of keeping up with the NBA? We'll do it for you. Follow Last Night Hoops.",
+     "do": "follow"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "NBA recap Jan 1: LeBron James oldest triple-double ever, Paul George 33, Collin Murray-Boyles 28 and 9 steals. LeBron, 42, broke his own record with 17 points, 11 rebounds and 11 assists, his second straight triple-double, as the 76ers won 113-101 in Milwaukee, the Bucks' 13th straight loss. George scored 33 without Jayson Tatum as Boston won 121-107 in Utah for its 14th straight, and Murray-Boyles' career-high 28 led Toronto's 130-95 rout of the Clippers. Dylan Harper had 21 and 12 assists, one rebound short of a triple-double, in the Spurs' eighth straight win, 120-101 at Washington. Dallas won its sixth straight, 114-104 in Houston, without all five usual starters (Santi Aldama 23 off the bench), and Daniss Jenkins scored 25 as Detroit beat Orlando 119-104 for a fourth straight.",
+  "hashtags": [
+   "#nba",
+   "#nbarecap",
+   "#lebronjames",
+   "#celtics",
+   "#raptors"
+  ]
+ },
+ "fact_check": [
+  {
+   "claim": "76ers 113, Bucks 101 in Milwaukee; LeBron triple-double, broke his own record as oldest ever with one; LeBron is 42",
+   "sources": [
+    "research/2027-01-01.json facts (ESPN recap 401910238, ESPN story 50942817, TalkBasket, Big Lead, Flashscore, anews, Dallas Sports Journal)"
+   ]
+  },
+  {
+   "claim": "LeBron 17 pts, 11 reb, 11 ast; second straight triple-double",
+   "sources": [
+    "Bleacher Report 'LeBron's Triple-Double Keys 76ers' Win vs. Bucks' (17-11-11, second straight triple-double)",
+    "Flashscore NBA recap Jan 1 2027 (17-11-11)",
+    "Yahoo Sports 'LeBron James records second straight triple-double...'",
+    "Particle 'Sixers Beat Bucks 113-101 as LeBron Records Second Straight Triple-Double'"
+   ]
+  },
+  {
+   "claim": "Brown 30, Maxey 28, Embiid 26",
+   "sources": [
+    "Bleacher Report box score article",
+    "Flashscore NBA recap Jan 1 2027"
+   ]
+  },
+  {
+   "claim": "Bucks have lost 13 straight",
+   "sources": [
+    "IBTimes AU 'LeBron James Makes Triple-Double History at 42 as 76ers Beat Bucks 113-101 for Milwaukee's 13th Loss in a Row'",
+    "Our verified 2027-01-01 spec: Bucks 12th straight loss on Dec 31 (ESPN/AP) + this loss"
+   ]
+  },
+  {
+   "claim": "Celtics 121, Jazz 107 in Utah; George 33; no Tatum; 14th straight",
+   "sources": [
+    "research/2027-01-01.json facts (ESPN/AP, Yahoo, NewsBreak/AP, Deseret News)"
+   ]
+  },
+  {
+   "claim": "Raptors 130, Clippers 95; Murray-Boyles career-high 28, 9 steals; third straight; 35 biggest margin of the night",
+   "sources": [
+    "research/2027-01-01.json facts (Yahoo/AP, Raptors Republic, Archysport, IBTimes AU, Flashscore)"
+   ]
+  },
+  {
+   "claim": "Spurs 120, Wizards 101 in Washington; Harper 21 pts, 12 ast, one rebound short of a triple-double; Wemby 24; 8th straight; Spurs 31-6 best record",
+   "sources": [
+    "KSAT/AP 'Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101' (21 pts, 12 ast, one rebound short; Wemby 24; eighth straight; 31-6 best in NBA)",
+    "ESPN recap 401910235 (Spurs 120-101 Wizards)",
+    "Flashscore NBA recap Jan 1 2027 (Harper 21-9-12, Wemby 24, Spurs 31-6)",
+    "philnews 'Victor Wembanyama, Dylan Harper Lead Spurs To 8th Straight Win Over Wizards'",
+    "TalkBasket 'Harper, Wembanyama lead Spurs to dominate Wizards 120-101'"
+   ]
+  },
+  {
+   "claim": "Mavericks 114, Rockets 104 in Houston; missing all five usual starters (Flagg, Irving, Gafford, Martin, Washington); Aldama 23 off the bench; sixth straight (season high)",
+   "sources": [
+    "Yahoo Sports/AP 'Mavericks beat Rockets 114-104 for a season-high 6th straight win'",
+    "Washington Post/AP headline 'Mavericks reserves notch a 114-104 win over the Rockets despite missing all 5 usual starters'",
+    "TalkBasket 'Mavericks rout Rockets 114-104 despite missing usual starters' (Aldama 23 off bench, six straight)",
+    "ESPN recap 401910239 (114-104)",
+    "VAVEL 'Santi Aldama guides key NBA win'"
+   ]
+  },
+  {
+   "claim": "Pistons 119, Magic 104; Jenkins 25; fourth straight",
+   "sources": [
+    "research/2027-01-01.json facts (Toledo Blade/AP, Sportando, IBTimes AU, Flashscore, BVM Sports)"
+   ]
+  },
+  {
+   "claim": "Skin tones: LeBron dark, Murray-Boyles dark (prior specs 2026-12-05, 2026-12-21); George medium (2026-12-12); Harper medium, Jenkins dark (checked vs public photos). No jersey numbers shown (none verified today)",
+   "sources": [
+    "earlier specs",
+    "public team photos"
+   ]
+  }
+ ],
+ "cut_or_softened": [
+  "LeBron record set three days earlier (single headline) -> said only 'broke his own record'",
+  "Derrick White 28-9-7, George 10-16 FG / 9-10 FT, Celtics 26-8 (ESPN/AP only)",
+  "Tyler Herro 35 for Milwaukee (Bleacher Report only)",
+  "Murray-Boyles tied Raptors steals record (no major outlet)",
+  "Wemby's 19-game 25-point streak ended, Dybantsa milestone (Flashscore only)",
+  "Kris Dunn suspension (Flashscore only)",
+  "Cade Cunningham out for Detroit (one headline only)",
+  "Sengun 21 for Houston (TalkBasket only, AP copy didn't list it)"
+ ]
+}
