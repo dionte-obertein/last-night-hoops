@@ -12,11 +12,12 @@
     "mode": "customScheduled",
     "due": "2027-01-02T09:00:00-06:00"
   },
-  "status": "approved",
+  "status": "posted",
   "history": [
     "2027-01-02T13:40:55+00:00 buzzer: built Saturday head-to-head recap with historic lead (LeBron oldest triple-double, George vs Murray-Boyles, all 6 games), 78.3 s, elevenlabs Winward, reality check passed; ready for Whistle",
     "2027-01-02T14:14:00+00:00 whistle: checking",
-    "2027-01-02T14:32:00+00:00 whistle: approved (facts verified, 78.3 s, 3D style and reality check pass, audio OK)"
+    "2027-01-02T14:32:00+00:00 whistle: approved (facts verified, 78.3 s, 3D style and reality check pass, audio OK)",
+    "2027-01-02T14:45:32+00:00 coach: scheduled on Instagram and TikTok for 9:00 AM Central (customScheduled)"
   ],
   "check": {
     "by": "whistle",
@@ -33,5 +34,17 @@
       "Caption: 5 hashtags, no em dashes, numbers correct."
     ],
     "fixed": []
+  },
+  "posted": {
+    "instagram": {
+      "id": "6b390d826f411e80c71b4333",
+      "due": "2027-01-02T09:00:00-06:00",
+      "scheduled_at": "2027-01-02T08:45:22-06:00"
+    },
+    "tiktok": {
+      "id": "6b390d8c392b2fb2d3541ea3",
+      "due": "2027-01-02T09:00:00-06:00",
+      "scheduled_at": "2027-01-02T08:45:32-06:00"
+    }
   }
 }
